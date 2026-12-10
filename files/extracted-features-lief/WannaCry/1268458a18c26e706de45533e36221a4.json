@@ -1,0 +1,388 @@
+{
+  "data_directories": [
+    {
+      "RVA": 8592,
+      "section": ".rdata",
+      "size": 72,
+      "type": "EXPORT_TABLE"
+    },
+    {
+      "RVA": 8252,
+      "section": ".rdata",
+      "size": 60,
+      "type": "IMPORT_TABLE"
+    },
+    {
+      "RVA": 16384,
+      "section": ".rsrc",
+      "size": 5242976,
+      "type": "RESOURCE_TABLE"
+    },
+    {
+      "RVA": 0,
+      "size": 0,
+      "type": "EXCEPTION_TABLE"
+    },
+    {
+      "RVA": 0,
+      "size": 0,
+      "type": "CERTIFICATE_TABLE"
+    },
+    {
+      "RVA": 5263360,
+      "section": ".reloc",
+      "size": 92,
+      "type": "BASE_RELOCATION_TABLE"
+    },
+    {
+      "RVA": 0,
+      "size": 0,
+      "type": "DEBUG"
+    },
+    {
+      "RVA": 0,
+      "size": 0,
+      "type": "ARCHITECTURE"
+    },
+    {
+      "RVA": 0,
+      "size": 0,
+      "type": "GLOBAL_PTR"
+    },
+    {
+      "RVA": 0,
+      "size": 0,
+      "type": "TLS_TABLE"
+    },
+    {
+      "RVA": 0,
+      "size": 0,
+      "type": "LOAD_CONFIG_TABLE"
+    },
+    {
+      "RVA": 0,
+      "size": 0,
+      "type": "BOUND_IMPORT"
+    },
+    {
+      "RVA": 8192,
+      "section": ".rdata",
+      "size": 60,
+      "type": "IAT"
+    },
+    {
+      "RVA": 0,
+      "size": 0,
+      "type": "DELAY_IMPORT_DESCRIPTOR"
+    },
+    {
+      "RVA": 0,
+      "size": 0,
+      "type": "CLR_RUNTIME_HEADER"
+    }
+  ],
+  "dos_header": {
+    "addressof_new_exeheader": 224,
+    "addressof_relocation_table": 64,
+    "checksum": 0,
+    "file_size_in_pages": 3,
+    "header_size_in_paragraphs": 4,
+    "initial_ip": 0,
+    "initial_relative_cs": 0,
+    "initial_relative_ss": 0,
+    "initial_sp": 184,
+    "magic": 23117,
+    "maximum_extra_paragraphs": 65535,
+    "minimum_extra_paragraphs": 0,
+    "numberof_relocation": 0,
+    "oem_id": 0,
+    "oem_info": 0,
+    "overlay_number": 0,
+    "used_bytes_in_last_page": 144
+  },
+  "entrypoint": 268440041,
+  "export": {
+    "entries": [
+      {
+        "address": 4372,
+        "name": "PlayGame",
+        "ordinal": 1
+      }
+    ],
+    "name": "launcher.dll"
+  },
+  "header": {
+    "characteristics": 8462,
+    "machine": "I386",
+    "numberof_sections": 5,
+    "numberof_symbols": 0,
+    "pointerto_symbol_table": 0,
+    "signature": [
+      80,
+      69,
+      0,
+      0
+    ],
+    "sizeof_optional_header": 224,
+    "time_date_stamp": 1494505297
+  },
+  "imports": [
+    {
+      "entries": [
+        {
+          "data": 8372,
+          "hint": 52,
+          "iat_value": 8372,
+          "name": "CloseHandle"
+        },
+        {
+          "data": 8386,
+          "hint": 932,
+          "iat_value": 8386,
+          "name": "WriteFile"
+        },
+        {
+          "data": 8398,
+          "hint": 83,
+          "iat_value": 8398,
+          "name": "CreateFileA"
+        },
+        {
+          "data": 8412,
+          "hint": 853,
+          "iat_value": 8412,
+          "name": "SizeofResource"
+        },
+        {
+          "data": 8430,
+          "hint": 613,
+          "iat_value": 8430,
+          "name": "LockResource"
+        },
+        {
+          "data": 8446,
+          "hint": 599,
+          "iat_value": 8446,
+          "name": "LoadResource"
+        },
+        {
+          "data": 8462,
+          "hint": 227,
+          "iat_value": 8462,
+          "name": "FindResourceA"
+        },
+        {
+          "data": 8478,
+          "hint": 102,
+          "iat_value": 8478,
+          "name": "CreateProcessA"
+        }
+      ],
+      "forwarder_chain": 0,
+      "import_address_table_rva": 8192,
+      "import_lookup_table_rva": 8312,
+      "name": "KERNEL32.dll",
+      "timedatestamp": 0
+    },
+    {
+      "entries": [
+        {
+          "data": 8532,
+          "hint": 606,
+          "iat_value": 8532,
+          "name": "free"
+        },
+        {
+          "data": 8540,
+          "hint": 271,
+          "iat_value": 8540,
+          "name": "_initterm"
+        },
+        {
+          "data": 8552,
+          "hint": 657,
+          "iat_value": 8552,
+          "name": "malloc"
+        },
+        {
+          "data": 8562,
+          "hint": 157,
+          "iat_value": 8562,
+          "name": "_adjust_fdiv"
+        },
+        {
+          "data": 8510,
+          "hint": 690,
+          "iat_value": 8510,
+          "name": "sprintf"
+        }
+      ],
+      "forwarder_chain": 0,
+      "import_address_table_rva": 8228,
+      "import_lookup_table_rva": 8348,
+      "name": "MSVCRT.dll",
+      "timedatestamp": 0
+    }
+  ],
+  "optional_header": {
+    "addressof_entrypoint": 4585,
+    "baseof_code": 4096,
+    "baseof_data": 8192,
+    "checksum": 0,
+    "dll_characteristics": 0,
+    "file_alignment": 4096,
+    "imagebase": 268435456,
+    "loader_flags": 0,
+    "magic": "PE32",
+    "major_image_version": 0,
+    "major_linker_version": 6,
+    "major_operating_system_version": 4,
+    "major_subsystem_version": 4,
+    "minor_image_version": 0,
+    "minor_linker_version": 0,
+    "minor_operating_system_version": 0,
+    "minor_subsystem_version": 0,
+    "numberof_rva_and_size": 16,
+    "section_alignment": 4096,
+    "sizeof_code": 4096,
+    "sizeof_headers": 4096,
+    "sizeof_heap_commit": 4096,
+    "sizeof_heap_reserve": 1048576,
+    "sizeof_image": 5267456,
+    "sizeof_initialized_data": 5259264,
+    "sizeof_stack_commit": 4096,
+    "sizeof_stack_reserve": 1048576,
+    "sizeof_uninitialized_data": 0,
+    "subsystem": "WINDOWS_GUI",
+    "win32_version_value": 0
+  },
+  "relocations": [],
+  "resources_manager": {},
+  "resources_tree": {
+    "childs": [
+      {
+        "childs": [
+          {
+            "childs": [
+              {
+                "id": 1033
+              }
+            ],
+            "id": 101
+          }
+        ],
+        "name": "W"
+      }
+    ]
+  },
+  "rich_header": {
+    "entries": [
+      {
+        "build_id": 8168,
+        "count": 3,
+        "id": 16384
+      },
+      {
+        "build_id": 27520,
+        "count": 1,
+        "id": 24576
+      },
+      {
+        "build_id": 8168,
+        "count": 1,
+        "id": 45056
+      },
+      {
+        "build_id": 64560,
+        "count": 3,
+        "id": 23808
+      },
+      {
+        "build_id": 0,
+        "count": 15,
+        "id": 4096
+      },
+      {
+        "build_id": 8168,
+        "count": 4,
+        "id": 40960
+      },
+      {
+        "build_id": 0,
+        "count": 0,
+        "id": 0
+      }
+    ],
+    "key": 203226425
+  },
+  "sections": [
+    {
+      "characteristics": [
+        "CNT_CODE",
+        "MEM_EXECUTE",
+        "MEM_READ"
+      ],
+      "entropy": 5.86986,
+      "name": ".text",
+      "offset": 4096,
+      "pointerto_relocation": 0,
+      "size": 4096,
+      "virtual_address": 4096,
+      "virtual_size": 652
+    },
+    {
+      "characteristics": [
+        "CNT_INITIALIZED_DATA",
+        "MEM_READ"
+      ],
+      "entropy": 4.23668,
+      "name": ".rdata",
+      "offset": 8192,
+      "pointerto_relocation": 0,
+      "size": 4096,
+      "virtual_address": 8192,
+      "virtual_size": 472
+    },
+    {
+      "characteristics": [
+        "CNT_INITIALIZED_DATA",
+        "MEM_READ",
+        "MEM_WRITE"
+      ],
+      "entropy": 0.726553,
+      "name": ".data",
+      "offset": 12288,
+      "pointerto_relocation": 0,
+      "size": 4096,
+      "virtual_address": 12288,
+      "virtual_size": 340
+    },
+    {
+      "characteristics": [
+        "CNT_INITIALIZED_DATA",
+        "MEM_READ"
+      ],
+      "entropy": 2.31841,
+      "name": ".rsrc",
+      "offset": 16384,
+      "pointerto_relocation": 0,
+      "size": 5246976,
+      "virtual_address": 16384,
+      "virtual_size": 5242976
+    },
+    {
+      "characteristics": [
+        "CNT_INITIALIZED_DATA",
+        "MEM_DISCARDABLE",
+        "MEM_READ"
+      ],
+      "entropy": -0.0,
+      "name": ".reloc",
+      "offset": 5263360,
+      "pointerto_relocation": 0,
+      "size": 4096,
+      "virtual_address": 5263360,
+      "virtual_size": 684
+    }
+  ]
+}

@@ -1,0 +1,512 @@
+Dos Header
+==========
+Magic:                        5a4d
+Used Bytes In The LastPage:   90
+File Size In Pages:           3
+Number Of Relocation:         0
+Header Size In Paragraphs:    4
+Minimum Extra Paragraphs:     0
+Maximum Extra Paragraphs:     ffff
+Initial Relative SS:          0
+Initial SP:                   b8
+Checksum:                     0
+Initial IP:                   0
+Initial Relative CS:          0
+Address Of Relocation Table:  40
+Overlay Number:               0
+OEM id:                       0
+OEM info:                     0
+Address Of New Exe Header:    e8
+
+Rich Header
+===========
+Key: fc8c864
+  - ID: 0x9d00 Build ID: 0x9d1b Count: 1
+  - ID: 0xaf00 Build ID: 0x9d1b Count: 2
+  - ID: 0x1900 Build ID: 0x23fa Count: 3
+  - ID: 0x1000 Build ID: 0x0000 Count: 105
+  - ID: 0xb000 Build ID: 0x1f6f Count: 1
+  - ID: 0x4000 Build ID: 0x1f6f Count: 2
+  - ID: 0x9300 Build ID: 0x7809 Count: 20
+  - ID: 0x0000 Build ID: 0x0000 Count: 0
+
+
+Header
+======
+Signature:                    50 45 0 0 
+Machine:                      I386
+Number Of Sections:           4
+Pointer To Symbol Table:      0
+Number Of Symbols:            0
+Size Of Optional Header:      e0
+Characteristics:              EXECUTABLE_IMAGE - LARGE_ADDRESS_AWARE - CHARA_32BIT_MACHINE
+Time Date Stamp:              4af93dc4
+
+Optional Header
+===============
+Magic:                           10b
+Major Linker Version:            a
+Minor Linker Version:            0
+Size Of Code:                    2200
+Size Of Initialized Data:        a000
+Size Of Uninitialized Data:      0
+Address Of Entry Point:          2510
+Base Of Code:                    1000
+Base Of Data:                    4000
+Image Base:                      400000
+Section Alignment:               1000
+File Alignment:                  200
+Major Operating System Version:  5
+Minor Operating System Version:  1
+Major Image Version:             0
+Minor Image Version:             0
+Major Subsystem Version:         5
+Minor Subsystem Version:         1
+Win32 Version Value:             0
+Size Of Image:                   10000
+Size Of Headers:                 400
+CheckSum:                        12fdc
+Subsystem:                       WINDOWS_GUI
+DLL Characteristics:             
+- NO_ISOLATION
+- TERMINAL_SERVER_AWARE
+Size Of Stack Reserve:           100000
+Size Of Stack Commit:            1000
+Size Of Heap Reserve:            100000
+Size Of Heap Commit:             1000
+Loader Flags:                    0
+Number Of RVA And Size:          10
+
+Data directories
+================
+Data directory "EXPORT_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "IMPORT_TABLE"
+RVA: 0x   2f58
+Size: 0x  64
+Section:  .text
+
+Data directory "RESOURCE_TABLE"
+RVA: 0x   e000
+Size: 0x  2b8
+Section:  .rsrc
+
+Data directory "EXCEPTION_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "CERTIFICATE_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "BASE_RELOCATION_TABLE"
+RVA: 0x   f000
+Size: 0x  248
+Section:  .reloc
+
+Data directory "DEBUG"
+RVA: 0x   1090
+Size: 0x  1c
+Section:  .text
+
+Data directory "ARCHITECTURE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "GLOBAL_PTR"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "TLS_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "LOAD_CONFIG_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "BOUND_IMPORT"
+RVA: 0x   280
+Size: 0x  58
+
+Data directory "IAT"
+RVA: 0x   1000
+Size: 0x  64
+Section:  .text
+
+Data directory "DELAY_IMPORT_DESCRIPTOR"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "CLR_RUNTIME_HEADER"
+RVA: 0x   0
+Size: 0x  0
+
+
+Sections
+========
+.text     3000      1000      2200      400       0         6.35661   CNT_CODE - MEM_EXECUTE - MEM_READ
+.data     a000      4000      9800      2600      0         5.98593   CNT_INITIALIZED_DATA - MEM_READ - MEM_WRITE
+.rsrc     1000      e000      400       be00      0         5.16755   CNT_INITIALIZED_DATA - MEM_READ
+.reloc    3a2       f000      400       c200      0         4.98062   CNT_INITIALIZED_DATA - MEM_DISCARDABLE - MEM_READ
+
+Imports
+=======
+ntdll.dll           3000      1044      ffffffff  ffffffff  
+	 - vsprintf                         302c                9add1               89c                 
+	 - memmove                          3038                ab241               871                 
+	 - NtYieldExecution                 3042                a5601               270                 
+	 - strchr                           3056                99b91               87f                 
+	 - strncpy                          3060                9a071               888                 
+	 - _stricmp                         3020                96631               824                 
+	 - memset                           315a                ab581               873                 
+
+KERNEL32.dll        2fbc      1000      ffffffff  ffffffff  
+	 - GetLocalTime                     3074                24831               258                 
+	 - OutputDebugStringA               3084                2a301               404                 
+
+USER32.dll          2ff8      103c      ffffffff  ffffffff  
+	 - MessageBoxA                      30a8                7e0a1               259                 
+
+OPENGL32.dll        2fc8      100c      ffffffff  ffffffff  
+	 - glEnd                            30da                dfa01               51                  
+	 - glEnable                         3140                dff01               4f                  
+	 - glLineWidth                      3132                e0f51               a2                  
+	 - glPolygonMode                    3122                e0fb1               cf                  
+	 - glColor3d                        3116                df801               19                  
+	 - glBegin                          310c                df7d1               a                   
+	 - glDisable                        3100                dfef1               46                  
+	 - glClear                          30c2                e02c1               10                  
+	 - glPointSize                      30cc                e0f81               ce                  
+	 - glLineStipple                    30f0                e0f21               a1                  
+	 - glVertex3d                       30e2                dfdb1               145                 
+
+
+Debug
+=====
+Characteristics:    0
+Timestamp:          4af93dc4
+Major version:      0
+Minor version:      0
+Type:               FIXUP
+Size of data:       34
+Address of rawdata: 1244
+Pointer to rawdata: 644
+
+
+Relocations
+===========
+1000      118       
+    - HIGHLOW   2a5   
+    - HIGHLOW   2ec   
+    - HIGHLOW   2fc   
+    - HIGHLOW   31c   
+    - HIGHLOW   324   
+    - HIGHLOW   330   
+    - HIGHLOW   336   
+    - HIGHLOW   343   
+    - HIGHLOW   35a   
+    - HIGHLOW   36a   
+    - HIGHLOW   37b   
+    - HIGHLOW   389   
+    - HIGHLOW   39b   
+    - HIGHLOW   3c5   
+    - HIGHLOW   3d3   
+    - HIGHLOW   3e2   
+    - HIGHLOW   40f   
+    - HIGHLOW   41d   
+    - HIGHLOW   42a   
+    - HIGHLOW   432   
+    - HIGHLOW   43e   
+    - HIGHLOW   45c   
+    - HIGHLOW   477   
+    - HIGHLOW   485   
+    - HIGHLOW   497   
+    - HIGHLOW   4c1   
+    - HIGHLOW   4cf   
+    - HIGHLOW   4de   
+    - HIGHLOW   502   
+    - HIGHLOW   51e   
+    - HIGHLOW   526   
+    - HIGHLOW   532   
+    - HIGHLOW   53d   
+    - HIGHLOW   55b   
+    - HIGHLOW   576   
+    - HIGHLOW   584   
+    - HIGHLOW   596   
+    - HIGHLOW   5c0   
+    - HIGHLOW   5ce   
+    - HIGHLOW   5dd   
+    - HIGHLOW   60a   
+    - HIGHLOW   61d   
+    - HIGHLOW   628   
+    - HIGHLOW   630   
+    - HIGHLOW   63c   
+    - HIGHLOW   65a   
+    - HIGHLOW   675   
+    - HIGHLOW   683   
+    - HIGHLOW   69e   
+    - HIGHLOW   6ac   
+    - HIGHLOW   6be   
+    - HIGHLOW   6e8   
+    - HIGHLOW   6f6   
+    - HIGHLOW   711   
+    - HIGHLOW   71f   
+    - HIGHLOW   72c   
+    - HIGHLOW   734   
+    - HIGHLOW   740   
+    - HIGHLOW   75e   
+    - HIGHLOW   779   
+    - HIGHLOW   787   
+    - HIGHLOW   7a2   
+    - HIGHLOW   7b0   
+    - HIGHLOW   7c2   
+    - HIGHLOW   7ec   
+    - HIGHLOW   7fa   
+    - HIGHLOW   809   
+    - HIGHLOW   836   
+    - HIGHLOW   844   
+    - HIGHLOW   851   
+    - HIGHLOW   859   
+    - HIGHLOW   865   
+    - HIGHLOW   870   
+    - HIGHLOW   87b   
+    - HIGHLOW   888   
+    - HIGHLOW   8a6   
+    - HIGHLOW   8c1   
+    - HIGHLOW   8cf   
+    - HIGHLOW   8ea   
+    - HIGHLOW   8f8   
+    - HIGHLOW   90a   
+    - HIGHLOW   934   
+    - HIGHLOW   942   
+    - HIGHLOW   951   
+    - HIGHLOW   97e   
+    - HIGHLOW   98c   
+    - HIGHLOW   999   
+    - HIGHLOW   9a4   
+    - HIGHLOW   9af   
+    - HIGHLOW   9bf   
+    - HIGHLOW   9dd   
+    - HIGHLOW   9f8   
+    - HIGHLOW   a06   
+    - HIGHLOW   a21   
+    - HIGHLOW   a2f   
+    - HIGHLOW   a4a   
+    - HIGHLOW   a58   
+    - HIGHLOW   a65   
+    - HIGHLOW   a6d   
+    - HIGHLOW   a79   
+    - HIGHLOW   a89   
+    - HIGHLOW   a98   
+    - HIGHLOW   ac2   
+    - HIGHLOW   ad0   
+    - HIGHLOW   ae2   
+    - HIGHLOW   b0c   
+    - HIGHLOW   b1a   
+    - HIGHLOW   b2c   
+    - HIGHLOW   b48   
+    - HIGHLOW   b53   
+    - HIGHLOW   b63   
+    - HIGHLOW   b6f   
+    - HIGHLOW   b9c   
+    - HIGHLOW   baa   
+    - HIGHLOW   bc5   
+    - HIGHLOW   bd3   
+    - HIGHLOW   bee   
+    - HIGHLOW   c0f   
+    - HIGHLOW   c1d   
+    - HIGHLOW   c2a   
+    - HIGHLOW   c35   
+    - HIGHLOW   c40   
+    - HIGHLOW   d4f   
+    - HIGHLOW   d58   
+    - HIGHLOW   e52   
+    - HIGHLOW   e6a   
+    - HIGHLOW   e6f   
+    - HIGHLOW   e7f   
+    - HIGHLOW   e88   
+    - HIGHLOW   e94   
+    - HIGHLOW   f42   
+    - HIGHLOW   f4e   
+    - HIGHLOW   f60   
+    - HIGHLOW   f66   
+    - HIGHLOW   fd5   
+    - HIGHLOW   fe4   
+
+2000      130       
+    - HIGHLOW   15    
+    - HIGHLOW   1b    
+    - HIGHLOW   6e    
+    - HIGHLOW   86    
+    - HIGHLOW   8c    
+    - HIGHLOW   93    
+    - HIGHLOW   a4    
+    - HIGHLOW   b7    
+    - HIGHLOW   bc    
+    - HIGHLOW   cb    
+    - HIGHLOW   e5    
+    - HIGHLOW   138   
+    - HIGHLOW   14c   
+    - HIGHLOW   159   
+    - HIGHLOW   15e   
+    - HIGHLOW   169   
+    - HIGHLOW   176   
+    - HIGHLOW   17e   
+    - HIGHLOW   186   
+    - HIGHLOW   18b   
+    - HIGHLOW   19d   
+    - HIGHLOW   1a6   
+    - HIGHLOW   1ad   
+    - HIGHLOW   1b7   
+    - HIGHLOW   1bd   
+    - HIGHLOW   1c2   
+    - HIGHLOW   1ca   
+    - HIGHLOW   1d0   
+    - HIGHLOW   1e6   
+    - HIGHLOW   1ee   
+    - HIGHLOW   1f5   
+    - HIGHLOW   205   
+    - HIGHLOW   213   
+    - HIGHLOW   219   
+    - HIGHLOW   224   
+    - HIGHLOW   229   
+    - HIGHLOW   23d   
+    - HIGHLOW   245   
+    - HIGHLOW   256   
+    - HIGHLOW   260   
+    - HIGHLOW   274   
+    - HIGHLOW   286   
+    - HIGHLOW   293   
+    - HIGHLOW   29a   
+    - HIGHLOW   2a3   
+    - HIGHLOW   2c0   
+    - HIGHLOW   2cd   
+    - HIGHLOW   2d8   
+    - HIGHLOW   2f6   
+    - HIGHLOW   2fd   
+    - HIGHLOW   305   
+    - HIGHLOW   30e   
+    - HIGHLOW   313   
+    - HIGHLOW   324   
+    - HIGHLOW   329   
+    - HIGHLOW   34d   
+    - HIGHLOW   36b   
+    - HIGHLOW   382   
+    - HIGHLOW   389   
+    - HIGHLOW   39b   
+    - HIGHLOW   3af   
+    - HIGHLOW   3bc   
+    - HIGHLOW   3db   
+    - HIGHLOW   3e0   
+    - HIGHLOW   3e6   
+    - HIGHLOW   405   
+    - HIGHLOW   40d   
+    - HIGHLOW   416   
+    - HIGHLOW   41b   
+    - HIGHLOW   424   
+    - HIGHLOW   42a   
+    - HIGHLOW   442   
+    - HIGHLOW   45f   
+    - HIGHLOW   4c7   
+    - HIGHLOW   516   
+    - HIGHLOW   521   
+    - HIGHLOW   526   
+    - HIGHLOW   530   
+    - HIGHLOW   549   
+    - HIGHLOW   555   
+    - HIGHLOW   5d9   
+    - HIGHLOW   5de   
+    - HIGHLOW   5e3   
+    - HIGHLOW   61d   
+    - HIGHLOW   622   
+    - HIGHLOW   63e   
+    - HIGHLOW   649   
+    - HIGHLOW   64e   
+    - HIGHLOW   653   
+    - HIGHLOW   6d7   
+    - HIGHLOW   6dc   
+    - HIGHLOW   6ef   
+    - HIGHLOW   6f3   
+    - HIGHLOW   7c9   
+    - HIGHLOW   7ce   
+    - HIGHLOW   7f8   
+    - HIGHLOW   809   
+    - HIGHLOW   80e   
+    - HIGHLOW   823   
+    - HIGHLOW   828   
+    - HIGHLOW   849   
+    - HIGHLOW   864   
+    - HIGHLOW   869   
+    - HIGHLOW   877   
+    - HIGHLOW   891   
+    - HIGHLOW   896   
+    - HIGHLOW   8ef   
+    - HIGHLOW   8f4   
+    - HIGHLOW   908   
+    - HIGHLOW   90d   
+    - HIGHLOW   915   
+    - HIGHLOW   919   
+    - HIGHLOW   91f   
+    - HIGHLOW   92b   
+    - HIGHLOW   a03   
+    - HIGHLOW   a8b   
+    - HIGHLOW   aaa   
+    - HIGHLOW   ab0   
+    - HIGHLOW   b21   
+    - HIGHLOW   b39   
+    - HIGHLOW   b49   
+    - HIGHLOW   b5b   
+    - HIGHLOW   baf   
+    - HIGHLOW   bb8   
+    - HIGHLOW   bce   
+    - HIGHLOW   bdf   
+    - HIGHLOW   bf1   
+    - HIGHLOW   c04   
+    - HIGHLOW   ca8   
+    - HIGHLOW   cc0   
+    - HIGHLOW   d62   
+    - HIGHLOW   dd1   
+    - HIGHLOW   de9   
+    - HIGHLOW   e07   
+    - HIGHLOW   e20   
+    - HIGHLOW   e7c   
+    - HIGHLOW   e81   
+    - HIGHLOW   e91   
+    - HIGHLOW   e97   
+    - HIGHLOW   ea8   
+    - HIGHLOW   ead   
+    - HIGHLOW   eb5   
+    - HIGHLOW   ebe   
+    - HIGHLOW   ecc   
+    - HIGHLOW   ed3   
+    - HIGHLOW   ee7   
+    - HIGHLOW   f42   
+    - HIGHLOW   f47   
+
+
+Resources
+=========
+  [[36mDirectory[0m] ID: 24 - MANIFEST
+    [[36mDirectory[0m] ID: 01
+      [[33mData[0m] ID: 1033 - ENGLISH/ENGLISH_US
+
+Types: MANIFEST
+
+Langs: ENGLISH
+
+Sub-langs: ENGLISH_US
+
+Manifest
+========
+
+<assembly xmlns="urn:schemas-microsoft-com:asm.v1" manifestVersion="1.0"><trustInfo xmlns="urn:schemas-microsoft-com:asm.v3"><security><requestedPrivileges><requestedExecutionLevel level="asInvoker" uiAccess="false"></requestedExecutionLevel></requestedPrivileges></security></trustInfo><application xmlns="urn:schemas-microsoft-com:asm.v3"><windowsSettings><ms_windowsSettings:dpiAware xmlns:ms_windowsSettings="http://schemas.microsoft.com/SMI/2005/WindowsSettings" xmlns="http://schemas.microsoft.com/SMI/2005/WindowsSettings">true</ms_windowsSettings:dpiAware></windowsSettings></application></assembly>
+
+
+
+Symbols
+=======
+
+

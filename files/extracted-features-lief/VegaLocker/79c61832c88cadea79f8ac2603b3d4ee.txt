@@ -1,0 +1,369 @@
+Dos Header
+==========
+Magic:                        5a4d
+Used Bytes In The LastPage:   50
+File Size In Pages:           2
+Number Of Relocation:         0
+Header Size In Paragraphs:    4
+Minimum Extra Paragraphs:     f
+Maximum Extra Paragraphs:     ffff
+Initial Relative SS:          0
+Initial SP:                   b8
+Checksum:                     0
+Initial IP:                   0
+Initial Relative CS:          0
+Address Of Relocation Table:  40
+Overlay Number:               1a
+OEM id:                       0
+OEM info:                     0
+Address Of New Exe Header:    100
+
+Header
+======
+Signature:                    50 45 0 0 
+Machine:                      I386
+Number Of Sections:           9
+Pointer To Symbol Table:      0
+Number Of Symbols:            0
+Size Of Optional Header:      e0
+Characteristics:              EXECUTABLE_IMAGE - LINE_NUMS_STRIPPED - LOCAL_SYMS_STRIPPED - BYTES_REVERSED_LO - CHARA_32BIT_MACHINE - BYTES_REVERSED_HI
+Time Date Stamp:              5d29c570
+
+Optional Header
+===============
+Magic:                           10b
+Major Linker Version:            2
+Minor Linker Version:            19
+Size Of Code:                    27c00
+Size Of Initialized Data:        6400
+Size Of Uninitialized Data:      0
+Address Of Entry Point:          2931c
+Base Of Code:                    1000
+Base Of Data:                    2a000
+Image Base:                      400000
+Section Alignment:               1000
+File Alignment:                  200
+Major Operating System Version:  4
+Minor Operating System Version:  0
+Major Image Version:             0
+Minor Image Version:             0
+Major Subsystem Version:         4
+Minor Subsystem Version:         0
+Win32 Version Value:             0
+Size Of Image:                   3b000
+Size Of Headers:                 1000
+CheckSum:                        0
+Subsystem:                       WINDOWS_GUI
+DLL Characteristics:             
+- DYNAMIC_BASE
+- NX_COMPAT
+Size Of Stack Reserve:           100000
+Size Of Stack Commit:            4000
+Size Of Heap Reserve:            100000
+Size Of Heap Commit:             1000
+Loader Flags:                    0
+Number Of RVA And Size:          10
+
+Data directories
+================
+Data directory "EXPORT_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "IMPORT_TABLE"
+RVA: 0x   32000
+Size: 0x  115a
+Section:  .idata
+
+Data directory "RESOURCE_TABLE"
+RVA: 0x   39000
+Size: 0x  1400
+Section:  .rsrc
+
+Data directory "EXCEPTION_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "CERTIFICATE_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "BASE_RELOCATION_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "DEBUG"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "ARCHITECTURE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "GLOBAL_PTR"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "TLS_TABLE"
+RVA: 0x   35000
+Size: 0x  18
+Section:  .rdata
+
+Data directory "LOAD_CONFIG_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "BOUND_IMPORT"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "IAT"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "DELAY_IMPORT_DESCRIPTOR"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "CLR_RUNTIME_HEADER"
+RVA: 0x   0
+Size: 0x  0
+
+
+Sections
+========
+.text     2739c     1000      27400     400       0         6.63309   CNT_CODE - MEM_EXECUTE - MEM_READ
+.itext    614       29000     800       27800     0         6.27843   CNT_CODE - MEM_EXECUTE - MEM_READ
+.data     16ec      2a000     1800      28000     0         4.14144   CNT_INITIALIZED_DATA - MEM_READ - MEM_WRITE
+.bss      5238      2c000     0         29800     0         -0        MEM_READ - MEM_WRITE
+.idata    115a      32000     1200      29800     0         4.99355   CNT_INITIALIZED_DATA - MEM_READ - MEM_WRITE
+.tls      c         34000     0         2aa00     0         -0        MEM_READ - MEM_WRITE
+.rdata    18        35000     200       2aa00     0         2.2991    CNT_INITIALIZED_DATA - MEM_READ
+.reloc    237c      36000     2400      2ac00     0         -0        CNT_INITIALIZED_DATA - MEM_DISCARDABLE - MEM_READ
+.rsrc     1400      39000     1400      2d000     0         3.76622   CNT_INITIALIZED_DATA - MEM_READ
+
+TLS
+===
+Address Of Index:                       42a798
+Address Of Callbacks:                   435010
+Virtual Address of RawData (start):     434000
+Virtual Address of RawData (end):       43400c
+Size Of Zero Fill:                      0
+Associated section:                     .rdata
+
+
+Imports
+=======
+KERNEL32.DLL        0         32478     0         0         
+	 - TlsSetValue                      32976               32976               0                   
+	 - TlsGetValue                      32984               32984               0                   
+	 - LocalAlloc                       32992               32992               0                   
+	 - GetModuleHandleA                 329a0               329a0               0                   
+
+KERNEL32.DLL        0         324c4     0         0         
+	 - WriteFile                        32aac               32aac               0                   
+	 - WaitForSingleObject              32ab8               32ab8               0                   
+	 - VirtualQuery                     32ace               32ace               0                   
+	 - SetFilePointer                   32ade               32ade               0                   
+	 - SetFileAttributesW               32af0               32af0               0                   
+	 - SetEvent                         32b06               32b06               0                   
+	 - SetEndOfFile                     32b12               32b12               0                   
+	 - ResumeThread                     32b22               32b22               0                   
+	 - ResetEvent                       32b32               32b32               0                   
+	 - ReadFile                         32b40               32b40               0                   
+	 - MoveFileW                        32b4c               32b4c               0                   
+	 - LeaveCriticalSection             32b58               32b58               0                   
+	 - InitializeCriticalSection        32b70               32b70               0                   
+	 - GlobalUnlock                     32b8c               32b8c               0                   
+	 - GlobalReAlloc                    32b9c               32b9c               0                   
+	 - GlobalHandle                     32bac               32bac               0                   
+	 - GlobalLock                       32bbc               32bbc               0                   
+	 - GlobalFree                       32bca               32bca               0                   
+	 - GlobalAlloc                      32bd8               32bd8               0                   
+	 - GetVersionExA                    32be6               32be6               0                   
+	 - GetTickCount                     32bf6               32bf6               0                   
+	 - GetThreadLocale                  32c06               32c06               0                   
+	 - GetStdHandle                     32c18               32c18               0                   
+	 - GetProcAddress                   32c28               32c28               0                   
+	 - GetModuleHandleA                 32c3a               32c3a               0                   
+	 - GetModuleFileNameA               32c4e               32c4e               0                   
+	 - GetLocaleInfoA                   32c64               32c64               0                   
+	 - GetLocalTime                     32c76               32c76               0                   
+	 - GetLastError                     32c86               32c86               0                   
+	 - GetFullPathNameA                 32c96               32c96               0                   
+	 - GetExitCodeThread                32caa               32caa               0                   
+	 - GetEnvironmentVariableW          32cbe               32cbe               0                   
+	 - GetEnvironmentVariableA          32cd8               32cd8               0                   
+	 - GetDriveTypeA                    32cf2               32cf2               0                   
+	 - GetDiskFreeSpaceA                32d02               32d02               0                   
+	 - GetDateFormatA                   32d16               32d16               0                   
+	 - GetCurrentThreadId               32d28               32d28               0                   
+	 - GetCurrentProcess                32d3e               32d3e               0                   
+	 - GetCPInfo                        32d52               32d52               0                   
+	 - InterlockedIncrement             32d5e               32d5e               0                   
+	 - InterlockedExchange              32d76               32d76               0                   
+	 - InterlockedDecrement             32d8c               32d8c               0                   
+	 - FreeLibrary                      32da4               32da4               0                   
+	 - FormatMessageA                   32db2               32db2               0                   
+	 - FindNextFileW                    32dc4               32dc4               0                   
+	 - FindFirstFileW                   32dd4               32dd4               0                   
+	 - FindClose                        32de6               32de6               0                   
+	 - FileTimeToLocalFileTime          32df2               32df2               0                   
+	 - FileTimeToDosDateTime            32e0c               32e0c               0                   
+	 - EnumCalendarInfoA                32e24               32e24               0                   
+	 - EnterCriticalSection             32e38               32e38               0                   
+	 - DeleteCriticalSection            32e50               32e50               0                   
+	 - CreateProcessW                   32e68               32e68               0                   
+	 - CreateProcessA                   32e7a               32e7a               0                   
+	 - CreatePipe                       32e8c               32e8c               0                   
+	 - CreateFileW                      32e9a               32e9a               0                   
+	 - CreateFileA                      32ea8               32ea8               0                   
+	 - CreateEventA                     32eb6               32eb6               0                   
+	 - CompareStringA                   32ec6               32ec6               0                   
+	 - CloseHandle                      32ed8               32ed8               0                   
+
+KERNEL32.DLL        0         323f0     0         0         
+	 - GetACP                           32730               32730               0                   
+	 - Sleep                            3273a               3273a               0                   
+	 - VirtualFree                      32742               32742               0                   
+	 - VirtualAlloc                     32750               32750               0                   
+	 - GetTickCount                     32760               32760               0                   
+	 - QueryPerformanceCounter          32770               32770               0                   
+	 - GetCurrentThreadId               3278a               3278a               0                   
+	 - InterlockedDecrement             327a0               327a0               0                   
+	 - InterlockedIncrement             327b8               327b8               0                   
+	 - VirtualQuery                     327d0               327d0               0                   
+	 - WideCharToMultiByte              327e0               327e0               0                   
+	 - MultiByteToWideChar              327f6               327f6               0                   
+	 - lstrlenA                         3280c               3280c               0                   
+	 - lstrcpynA                        32818               32818               0                   
+	 - LoadLibraryExA                   32824               32824               0                   
+	 - GetThreadLocale                  32836               32836               0                   
+	 - GetStartupInfoA                  32848               32848               0                   
+	 - GetProcAddress                   3285a               3285a               0                   
+	 - GetModuleHandleA                 3286c               3286c               0                   
+	 - GetModuleFileNameA               32880               32880               0                   
+	 - GetLocaleInfoA                   32896               32896               0                   
+	 - GetCommandLineA                  328a8               328a8               0                   
+	 - FreeLibrary                      328ba               328ba               0                   
+	 - FindFirstFileA                   328c8               328c8               0                   
+	 - FindClose                        328da               328da               0                   
+	 - ExitProcess                      328e6               328e6               0                   
+	 - ExitThread                       328f4               328f4               0                   
+	 - CreateThread                     32902               32902               0                   
+	 - WriteFile                        32912               32912               0                   
+	 - UnhandledExceptionFilter         3291e               3291e               0                   
+	 - RtlUnwind                        3293a               3293a               0                   
+	 - RaiseException                   32946               32946               0                   
+	 - GetStdHandle                     32958               32958               0                   
+
+KERNEL32.DLL        0         325e4     0         0         
+	 - Sleep                            32fb8               32fb8               0                   
+
+advapi32.dll        0         323c8     0         0         
+	 - RegQueryValueExA                 3269a               3269a               0                   
+	 - RegOpenKeyExA                    326ae               326ae               0                   
+	 - RegCloseKey                      326be               326be               0                   
+
+advapi32.dll        0         325b8     0         0         
+	 - RegSetValueExA                   32ef4               32ef4               0                   
+	 - RegQueryValueExA                 32f06               32f06               0                   
+	 - RegOpenKeyExA                    32f1a               32f1a               0                   
+	 - RegCreateKeyExA                  32f2a               32f2a               0                   
+	 - RegCloseKey                      32f3c               32f3c               0                   
+	 - OpenProcessToken                 32f4a               32f4a               0                   
+	 - LookupPrivilegeValueA            32f5e               32f5e               0                   
+	 - AdjustTokenPrivileges            32f76               32f76               0                   
+
+oleaut32.dll        0         325ec     0         0         
+	 - SafeArrayPtrOfIndex              32fce               32fce               0                   
+	 - SafeArrayGetUBound               32fe4               32fe4               0                   
+	 - SafeArrayGetLBound               32ffa               32ffa               0                   
+	 - SafeArrayCreate                  33010               33010               0                   
+	 - VariantChangeType                33022               33022               0                   
+	 - VariantCopy                      33036               33036               0                   
+	 - VariantClear                     33044               33044               0                   
+	 - VariantInit                      33054               33054               0                   
+
+oleaut32.dll        0         323b8     0         0         
+	 - SysFreeString                    32652               32652               0                   
+	 - SysReAllocStringLen              32662               32662               0                   
+	 - SysAllocStringLen                32678               32678               0                   
+
+shell32.dll         0         32638     0         0         
+	 - SHGetPathFromIDListW             33134               33134               0                   
+	 - SHGetMalloc                      3314c               3314c               0                   
+
+shell32.dll         0         325dc     0         0         
+	 - ShellExecuteW                    32f9a               32f9a               0                   
+
+shell32.dll         0         32630     0         0         
+	 - SHGetSpecialFolderLocation       3310a               3310a               0                   
+
+user32.dll          0         323d8     0         0         
+	 - GetKeyboardType                  326d8               326d8               0                   
+	 - DestroyWindow                    326ea               326ea               0                   
+	 - LoadStringA                      326fa               326fa               0                   
+	 - MessageBoxA                      32708               32708               0                   
+	 - CharNextA                        32716               32716               0                   
+
+user32.dll          0         3248c     0         0         
+	 - TranslateMessage                 329c0               329c0               0                   
+	 - PeekMessageA                     329d4               329d4               0                   
+	 - MsgWaitForMultipleObjects        329e4               329e4               0                   
+	 - MessageBoxA                      32a00               32a00               0                   
+	 - LoadStringA                      32a0e               32a0e               0                   
+	 - GetSystemMetrics                 32a1c               32a1c               0                   
+	 - DispatchMessageA                 32a30               32a30               0                   
+	 - CharLowerBuffW                   32a44               32a44               0                   
+	 - CharNextA                        32a56               32a56               0                   
+	 - CharLowerBuffA                   32a62               32a62               0                   
+	 - CharLowerA                       32a74               32a74               0                   
+	 - CharUpperA                       32a82               32a82               0                   
+	 - CharToOemA                       32a90               32a90               0                   
+
+wininet.dll         0         32610     0         0         
+	 - InternetReadFile                 3306e               3306e               0                   
+	 - InternetOpenA                    33082               33082               0                   
+	 - InternetConnectA                 33092               33092               0                   
+	 - InternetCloseHandle              330a6               330a6               0                   
+	 - HttpSendRequestA                 330bc               330bc               0                   
+	 - HttpOpenRequestA                 330d0               330d0               0                   
+	 - HttpAddRequestHeadersA           330e4               330e4               0                   
+
+
+Resources
+=========
+  [[36mDirectory[0m] ID: 06 - STRING
+    [[36mDirectory[0m] ID: 4090
+      [[33mData[0m] ID: 00 - NEUTRAL/DEFAULT
+    [[36mDirectory[0m] ID: 4091
+      [[33mData[0m] ID: 00 - NEUTRAL/DEFAULT
+    [[36mDirectory[0m] ID: 4092
+      [[33mData[0m] ID: 00 - NEUTRAL/DEFAULT
+    [[36mDirectory[0m] ID: 4093
+      [[33mData[0m] ID: 00 - NEUTRAL/DEFAULT
+    [[36mDirectory[0m] ID: 4094
+      [[33mData[0m] ID: 00 - NEUTRAL/DEFAULT
+    [[36mDirectory[0m] ID: 4095
+      [[33mData[0m] ID: 00 - NEUTRAL/DEFAULT
+    [[36mDirectory[0m] ID: 4096
+      [[33mData[0m] ID: 00 - NEUTRAL/DEFAULT
+  [[36mDirectory[0m] ID: 10 - RCDATA
+    [[36mDirectory[0m] [44mDVCLAL[0m
+      [[33mData[0m] ID: 00 - NEUTRAL/DEFAULT
+    [[36mDirectory[0m] [44mPACKAGEINFO[0m
+      [[33mData[0m] ID: 00 - NEUTRAL/DEFAULT
+
+Types: STRING - RCDATA
+
+Langs: NEUTRAL
+
+Sub-langs: DEFAULT
+
+
+
+Symbols
+=======
+
+

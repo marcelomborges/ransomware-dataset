@@ -1,0 +1,504 @@
+Dos Header
+==========
+Magic:                        5a4d
+Used Bytes In The LastPage:   90
+File Size In Pages:           3
+Number Of Relocation:         0
+Header Size In Paragraphs:    4
+Minimum Extra Paragraphs:     0
+Maximum Extra Paragraphs:     ffff
+Initial Relative SS:          0
+Initial SP:                   b8
+Checksum:                     0
+Initial IP:                   0
+Initial Relative CS:          0
+Address Of Relocation Table:  40
+Overlay Number:               0
+OEM id:                       0
+OEM info:                     0
+Address Of New Exe Header:    f0
+
+Rich Header
+===========
+Key: 1041cfa5
+  - ID: 0x9d00 Build ID: 0x766f Count: 1
+  - ID: 0x9a00 Build ID: 0x766f Count: 1
+  - ID: 0xaf00 Build ID: 0x766f Count: 1
+  - ID: 0x1000 Build ID: 0x0000 Count: 98
+  - ID: 0x9300 Build ID: 0x7809 Count: 5
+  - ID: 0xaa00 Build ID: 0x766f Count: 86
+  - ID: 0x9e00 Build ID: 0x766f Count: 24
+  - ID: 0xab00 Build ID: 0x766f Count: 20
+  - ID: 0x0000 Build ID: 0x0000 Count: 0
+
+
+Header
+======
+Signature:                    50 45 0 0 
+Machine:                      I386
+Number Of Sections:           4
+Pointer To Symbol Table:      0
+Number Of Symbols:            0
+Size Of Optional Header:      e0
+Characteristics:              RELOCS_STRIPPED - EXECUTABLE_IMAGE - CHARA_32BIT_MACHINE
+Time Date Stamp:              5dbe6462
+
+Optional Header
+===============
+Magic:                           10b
+Major Linker Version:            a
+Minor Linker Version:            0
+Size Of Code:                    c800
+Size Of Initialized Data:        2a6da00
+Size Of Uninitialized Data:      0
+Address Of Entry Point:          11c6
+Base Of Code:                    1000
+Base Of Data:                    e000
+Image Base:                      400000
+Section Alignment:               1000
+File Alignment:                  200
+Major Operating System Version:  5
+Minor Operating System Version:  1
+Major Image Version:             0
+Minor Image Version:             0
+Major Subsystem Version:         5
+Minor Subsystem Version:         1
+Win32 Version Value:             0
+Size Of Image:                   2a78000
+Size Of Headers:                 400
+CheckSum:                        ccf5d
+Subsystem:                       WINDOWS_GUI
+DLL Characteristics:             
+- TERMINAL_SERVER_AWARE
+Size Of Stack Reserve:           100000
+Size Of Stack Commit:            1000
+Size Of Heap Reserve:            100000
+Size Of Heap Commit:             1000
+Loader Flags:                    0
+Number Of RVA And Size:          10
+
+Data directories
+================
+Data directory "EXPORT_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "IMPORT_TABLE"
+RVA: 0x   1158c
+Size: 0x  3c
+Section:  .rdata
+
+Data directory "RESOURCE_TABLE"
+RVA: 0x   2a69000
+Size: 0x  eb60
+Section:  .rsrc
+
+Data directory "EXCEPTION_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "CERTIFICATE_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "BASE_RELOCATION_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "DEBUG"
+RVA: 0x   e160
+Size: 0x  1c
+Section:  .rdata
+
+Data directory "ARCHITECTURE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "GLOBAL_PTR"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "TLS_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "LOAD_CONFIG_TABLE"
+RVA: 0x   11300
+Size: 0x  40
+Section:  .rdata
+
+Data directory "BOUND_IMPORT"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "IAT"
+RVA: 0x   e000
+Size: 0x  11c
+Section:  .rdata
+
+Data directory "DELAY_IMPORT_DESCRIPTOR"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "CLR_RUNTIME_HEADER"
+RVA: 0x   0
+Size: 0x  0
+
+
+Sections
+========
+.text     c62c      1000      c800      400       0         6.85519   CNT_CODE - MEM_EXECUTE - MEM_READ
+.rdata    3c08      e000      3e00      cc00      0         6.30675   CNT_INITIALIZED_DATA - MEM_READ
+.data     2a56ffc   12000     a3800     10a00     0         7.59216   CNT_INITIALIZED_DATA - MEM_READ - MEM_WRITE
+.rsrc     eb60      2a69000   ec00      b4200     0         6.16267   CNT_INITIALIZED_DATA - MEM_READ
+
+Imports
+=======
+KERNEL32.dll        115dc     e014      0         0         
+	 - GetAtomNameW                     1176e               1176e               16e                 
+	 - WritePrivateProfileStringW       1177e               1177e               52b                 
+	 - GlobalUnfix                      1179c               1179c               2c4                 
+	 - GetLastError                     117aa               117aa               202                 
+	 - GetLocaleInfoW                   1175c               1175c               206                 
+	 - LocalAlloc                       117cc               117cc               344                 
+	 - GetModuleHandleA                 117da               117da               215                 
+	 - GetProcessShutdownParameters     117ee               117ee               251                 
+	 - LCMapStringW                     1180e               1180e               32d                 
+	 - GetTickCount                     1174c               1174c               293                 
+	 - FindFirstFileExW                 11738               11738               134                 
+	 - GetCurrentProcess                11724               11724               1c0                 
+	 - InterlockedIncrement             1170c               1170c               2ef                 
+	 - HeapAlloc                        11700               11700               2cb                 
+	 - lstrlenA                         116f4               116f4               54d                 
+	 - GetProcAddress                   117ba               117ba               245                 
+	 - FindResourceA                    116e4               116e4               14b                 
+	 - GetCommandLineW                  11882               11882               187                 
+	 - HeapSetInformation               11894               11894               2d3                 
+	 - GetStartupInfoW                  118aa               118aa               263                 
+	 - TerminateProcess                 118bc               118bc               4c0                 
+	 - UnhandledExceptionFilter         118d0               118d0               4d3                 
+	 - SetUnhandledExceptionFilter      118ec               118ec               4a5                 
+	 - IsDebuggerPresent                1190a               1190a               300                 
+	 - GetModuleHandleW                 1191e               1191e               218                 
+	 - ExitProcess                      11932               11932               119                 
+	 - DecodePointer                    11940               11940               ca                  
+	 - WriteFile                        11950               11950               525                 
+	 - GetStdHandle                     1195c               1195c               264                 
+	 - GetModuleFileNameW               1196c               1196c               214                 
+	 - FreeEnvironmentStringsW          11982               11982               161                 
+	 - GetEnvironmentStringsW           1199c               1199c               1da                 
+	 - SetHandleCount                   119b6               119b6               46f                 
+	 - InitializeCriticalSectionAndSpinCount119c8               119c8               2e3                 
+	 - GetFileType                      119f0               119f0               1f3                 
+	 - DeleteCriticalSection            119fe               119fe               d1                  
+	 - EncodePointer                    11a16               11a16               ea                  
+	 - TlsAlloc                         11a26               11a26               4c5                 
+	 - TlsGetValue                      11a32               11a32               4c7                 
+	 - TlsSetValue                      11a40               11a40               4c8                 
+	 - TlsFree                          11a4e               11a4e               4c6                 
+	 - SetLastError                     11a58               11a58               473                 
+	 - GetCurrentThreadId               11a68               11a68               1c5                 
+	 - InterlockedDecrement             11a7e               11a7e               2eb                 
+	 - HeapCreate                       11a96               11a96               2cd                 
+	 - QueryPerformanceCounter          11aa4               11aa4               3a7                 
+	 - GetCurrentProcessId              11abe               11abe               1c1                 
+	 - GetSystemTimeAsFileTime          11ad4               11ad4               279                 
+	 - GetCPInfo                        11aee               11aee               172                 
+	 - GetACP                           11afa               11afa               168                 
+	 - GetOEMCP                         11b04               11b04               237                 
+	 - IsValidCodePage                  11b10               11b10               30a                 
+	 - LeaveCriticalSection             11b22               11b22               339                 
+	 - EnterCriticalSection             11b3a               11b3a               ee                  
+	 - LoadLibraryW                     11b52               11b52               33f                 
+	 - HeapFree                         11b62               11b62               2cf                 
+	 - Sleep                            11b6e               11b6e               4b2                 
+	 - RtlUnwind                        11b76               11b76               418                 
+	 - WideCharToMultiByte              11b82               11b82               511                 
+	 - MultiByteToWideChar              11b98               11b98               367                 
+	 - GetStringTypeW                   11bae               11bae               269                 
+	 - HeapSize                         11bc0               11bc0               2d4                 
+	 - HeapReAlloc                      11bcc               11bcc               2d2                 
+	 - IsProcessorFeaturePresent        11bda               11bda               304                 
+	 - RaiseException                   11bf6               11bf6               3b1                 
+
+ADVAPI32.dll        115c8     e000      0         0         
+	 - CloseEventLog                    11864               11864               56                  
+	 - RegSetValueExW                   11852               11852               27e                 
+	 - SetSecurityDescriptorSacl        11836               11836               2ba                 
+	 - FreeSid                          1182c               1182c               120                 
+
+
+Debug
+=====
+Characteristics:    0
+Timestamp:          5cd0ece0
+Major version:      0
+Minor version:      0
+Type:               CODEVIEW
+Size of data:       7c
+Address of rawdata: 11360
+Pointer to rawdata: ff60
+
+Code View Signature:  PDB_70
+
+
+
+Resources
+=========
+  [[36mDirectory[0m] [44mAFX_DIALOG_LAYOUT[0m
+    [[36mDirectory[0m] ID: 316
+      [[33mData[0m] ID: 00 - NEUTRAL/DEFAULT
+  [[36mDirectory[0m] ID: 03 - ICON
+    [[36mDirectory[0m] ID: 01
+      [[33mData[0m] ID: 2058 - SPANISH/SPANISH_MEXICAN
+    [[36mDirectory[0m] ID: 02
+      [[33mData[0m] ID: 2058 - SPANISH/SPANISH_MEXICAN
+    [[36mDirectory[0m] ID: 03
+      [[33mData[0m] ID: 2058 - SPANISH/SPANISH_MEXICAN
+    [[36mDirectory[0m] ID: 04
+      [[33mData[0m] ID: 2058 - SPANISH/SPANISH_MEXICAN
+    [[36mDirectory[0m] ID: 05
+      [[33mData[0m] ID: 2058 - SPANISH/SPANISH_MEXICAN
+    [[36mDirectory[0m] ID: 06
+      [[33mData[0m] ID: 2058 - SPANISH/SPANISH_MEXICAN
+    [[36mDirectory[0m] ID: 07
+      [[33mData[0m] ID: 2058 - SPANISH/SPANISH_MEXICAN
+    [[36mDirectory[0m] ID: 08
+      [[33mData[0m] ID: 2058 - SPANISH/SPANISH_MEXICAN
+    [[36mDirectory[0m] ID: 09
+      [[33mData[0m] ID: 2058 - SPANISH/SPANISH_MEXICAN
+    [[36mDirectory[0m] ID: 10
+      [[33mData[0m] ID: 2058 - SPANISH/SPANISH_MEXICAN
+    [[36mDirectory[0m] ID: 11
+      [[33mData[0m] ID: 2058 - SPANISH/SPANISH_MEXICAN
+    [[36mDirectory[0m] ID: 12
+      [[33mData[0m] ID: 2058 - SPANISH/SPANISH_MEXICAN
+    [[36mDirectory[0m] ID: 13
+      [[33mData[0m] ID: 2058 - SPANISH/SPANISH_MEXICAN
+    [[36mDirectory[0m] ID: 14
+      [[33mData[0m] ID: 2058 - SPANISH/SPANISH_MEXICAN
+    [[36mDirectory[0m] ID: 15
+      [[33mData[0m] ID: 2058 - SPANISH/SPANISH_MEXICAN
+    [[36mDirectory[0m] ID: 16
+      [[33mData[0m] ID: 2058 - SPANISH/SPANISH_MEXICAN
+  [[36mDirectory[0m] ID: 05 - DIALOG
+    [[36mDirectory[0m] ID: 5678
+      [[33mData[0m] ID: 00 - NEUTRAL/DEFAULT
+  [[36mDirectory[0m] ID: 06 - STRING
+    [[36mDirectory[0m] ID: 11
+      [[33mData[0m] ID: 00 - NEUTRAL/DEFAULT
+    [[36mDirectory[0m] ID: 12
+      [[33mData[0m] ID: 00 - NEUTRAL/DEFAULT
+    [[36mDirectory[0m] ID: 13
+      [[33mData[0m] ID: 00 - NEUTRAL/DEFAULT
+    [[36mDirectory[0m] ID: 14
+      [[33mData[0m] ID: 00 - NEUTRAL/DEFAULT
+    [[36mDirectory[0m] ID: 15
+      [[33mData[0m] ID: 00 - NEUTRAL/DEFAULT
+    [[36mDirectory[0m] ID: 16
+      [[33mData[0m] ID: 00 - NEUTRAL/DEFAULT
+    [[36mDirectory[0m] ID: 18
+      [[33mData[0m] ID: 00 - NEUTRAL/DEFAULT
+    [[36mDirectory[0m] ID: 20
+      [[33mData[0m] ID: 00 - NEUTRAL/DEFAULT
+  [[36mDirectory[0m] ID: 09 - ACCELERATOR
+    [[36mDirectory[0m] ID: 656
+      [[33mData[0m] ID: 00 - NEUTRAL/DEFAULT
+  [[36mDirectory[0m] ID: 14 - GROUP_ICON
+    [[36mDirectory[0m] ID: 118
+      [[33mData[0m] ID: 2058 - SPANISH/SPANISH_MEXICAN
+    [[36mDirectory[0m] ID: 879
+      [[33mData[0m] ID: 2058 - SPANISH/SPANISH_MEXICAN
+
+Types: ICON - DIALOG - STRING - ACCELERATOR - GROUP_ICON
+
+Langs: NEUTRAL - SPANISH
+
+Sub-langs: DEFAULT - SPANISH_MEXICAN
+
+Icon #0 : 
+ID:                              9
+Size:                            48x48 pixels
+Color count:                     0
+Reserved:                        0
+Planes:                          1
+Bit count:                       8
+Hash:                            5a2d03dd
+
+Icon #1 : 
+ID:                              a
+Size:                            32x32 pixels
+Color count:                     0
+Reserved:                        0
+Planes:                          1
+Bit count:                       8
+Hash:                            286b6346
+
+Icon #2 : 
+ID:                              b
+Size:                            24x24 pixels
+Color count:                     0
+Reserved:                        0
+Planes:                          1
+Bit count:                       8
+Hash:                            fffffffff7d65e96
+
+Icon #3 : 
+ID:                              c
+Size:                            16x16 pixels
+Color count:                     0
+Reserved:                        0
+Planes:                          1
+Bit count:                       8
+Hash:                            6ab29d64
+
+Icon #4 : 
+ID:                              d
+Size:                            48x48 pixels
+Color count:                     0
+Reserved:                        0
+Planes:                          1
+Bit count:                       20
+Hash:                            ffffffffd04500cd
+
+Icon #5 : 
+ID:                              e
+Size:                            32x32 pixels
+Color count:                     0
+Reserved:                        0
+Planes:                          1
+Bit count:                       20
+Hash:                            38b51ada
+
+Icon #6 : 
+ID:                              f
+Size:                            24x24 pixels
+Color count:                     0
+Reserved:                        0
+Planes:                          1
+Bit count:                       20
+Hash:                            ffffffffc450cad5
+
+Icon #7 : 
+ID:                              10
+Size:                            16x16 pixels
+Color count:                     0
+Reserved:                        0
+Planes:                          1
+Bit count:                       20
+Hash:                            264a3474
+
+Icon #8 : 
+ID:                              1
+Size:                            48x48 pixels
+Color count:                     0
+Reserved:                        0
+Planes:                          1
+Bit count:                       8
+Hash:                            ffffffffbd791ca3
+
+Icon #9 : 
+ID:                              2
+Size:                            32x32 pixels
+Color count:                     0
+Reserved:                        0
+Planes:                          1
+Bit count:                       8
+Hash:                            ffffffffb87a080b
+
+Icon #10 : 
+ID:                              3
+Size:                            24x24 pixels
+Color count:                     0
+Reserved:                        0
+Planes:                          1
+Bit count:                       8
+Hash:                            ffffffff9b68e4a4
+
+Icon #11 : 
+ID:                              4
+Size:                            16x16 pixels
+Color count:                     0
+Reserved:                        0
+Planes:                          1
+Bit count:                       8
+Hash:                            ffffffffcc7bcfaf
+
+Icon #12 : 
+ID:                              5
+Size:                            48x48 pixels
+Color count:                     0
+Reserved:                        0
+Planes:                          1
+Bit count:                       20
+Hash:                            ffffffffbbf620bc
+
+Icon #13 : 
+ID:                              6
+Size:                            32x32 pixels
+Color count:                     0
+Reserved:                        0
+Planes:                          1
+Bit count:                       20
+Hash:                            c40f380
+
+Icon #14 : 
+ID:                              7
+Size:                            24x24 pixels
+Color count:                     0
+Reserved:                        0
+Planes:                          1
+Bit count:                       20
+Hash:                            144d0834
+
+Icon #15 : 
+ID:                              8
+Size:                            16x16 pixels
+Color count:                     0
+Reserved:                        0
+Planes:                          1
+Bit count:                       20
+Hash:                            1298e123
+
+Dialog #0 : 
+DIALOGEX 0, 0, 252, 149
+Version: 1
+Signature: ffff
+Styles: MAXIMIZEBOX, MINIMIZEBOX, THICKFRAME, SYSMENU, DLGFRAME, BORDER, CAPTION, VISIBLE, POPUP
+Dialog box styles: SETFONT, SHELLFONT, CENTER
+Extended styles: 
+Lang: NEUTRAL / DEFAULT
+Title: "Dialog Box: Modal"
+Font: "8 MS Sans Serif", false, 1
+{
+    "Cancel", 2, MAXIMIZEBOX, VISIBLE, CHILD, 34, 54, 65, 74
+}
+
+
+
+Symbols
+=======
+
+Load Configuration
+==================
+Version:                                     UNKNOWN
+Characteristics:                             0x48
+Timedatestamp:                               0
+Major version:                               0
+Minor version:                               0
+Global flags clear:                          0
+Global flags set:                            0
+Critical section default timeout:            0
+Decommit free block threshold:               0
+Decommit total free threshold:               0
+Lock prefix table:                           0
+Maximum allocation size:                     0
+Virtual memory threshold:                    0
+Process affinity mask:                       0
+Process heap flags:                          0
+CSD Version:                                 0
+Reserved 1:                                  0
+Edit list:                                   0
+Security cookie:                             0x412004
+
+

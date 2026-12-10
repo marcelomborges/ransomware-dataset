@@ -1,0 +1,444 @@
+{
+  "data_directories": [
+    {
+      "RVA": 0,
+      "size": 0,
+      "type": "EXPORT_TABLE"
+    },
+    {
+      "RVA": 421888,
+      "section": ".rsrc",
+      "size": 200,
+      "type": "IMPORT_TABLE"
+    },
+    {
+      "RVA": 401408,
+      "section": ".rsrc",
+      "size": 16,
+      "type": "RESOURCE_TABLE"
+    },
+    {
+      "RVA": 0,
+      "size": 0,
+      "type": "EXCEPTION_TABLE"
+    },
+    {
+      "RVA": 0,
+      "size": 0,
+      "type": "CERTIFICATE_TABLE"
+    },
+    {
+      "RVA": 0,
+      "size": 0,
+      "type": "BASE_RELOCATION_TABLE"
+    },
+    {
+      "RVA": 0,
+      "size": 0,
+      "type": "DEBUG"
+    },
+    {
+      "RVA": 0,
+      "size": 0,
+      "type": "ARCHITECTURE"
+    },
+    {
+      "RVA": 0,
+      "size": 0,
+      "type": "GLOBAL_PTR"
+    },
+    {
+      "RVA": 398336,
+      "section": ".data",
+      "size": 24,
+      "type": "TLS_TABLE"
+    },
+    {
+      "RVA": 0,
+      "size": 0,
+      "type": "LOAD_CONFIG_TABLE"
+    },
+    {
+      "RVA": 536,
+      "size": 128,
+      "type": "BOUND_IMPORT"
+    },
+    {
+      "RVA": 398848,
+      "section": ".data",
+      "size": 72,
+      "type": "IAT"
+    },
+    {
+      "RVA": 0,
+      "size": 0,
+      "type": "DELAY_IMPORT_DESCRIPTOR"
+    },
+    {
+      "RVA": 0,
+      "size": 0,
+      "type": "CLR_RUNTIME_HEADER"
+    }
+  ],
+  "dos_header": {
+    "addressof_new_exeheader": 128,
+    "addressof_relocation_table": 64,
+    "checksum": 0,
+    "file_size_in_pages": 3,
+    "header_size_in_paragraphs": 4,
+    "initial_ip": 0,
+    "initial_relative_cs": 0,
+    "initial_relative_ss": 0,
+    "initial_sp": 184,
+    "magic": 23117,
+    "maximum_extra_paragraphs": 65535,
+    "minimum_extra_paragraphs": 0,
+    "numberof_relocation": 0,
+    "oem_id": 0,
+    "oem_info": 0,
+    "overlay_number": 0,
+    "used_bytes_in_last_page": 144
+  },
+  "entrypoint": 4227495,
+  "header": {
+    "characteristics": 271,
+    "machine": "I386",
+    "numberof_sections": 4,
+    "numberof_symbols": 0,
+    "pointerto_symbol_table": 0,
+    "signature": [
+      80,
+      69,
+      0,
+      0
+    ],
+    "sizeof_optional_header": 224,
+    "time_date_stamp": 1569426614
+  },
+  "imports": [
+    {
+      "entries": [
+        {
+          "data": 399126,
+          "hint": 0,
+          "iat_value": 2111246882,
+          "name": "GetProcAddress"
+        },
+        {
+          "data": 399144,
+          "hint": 0,
+          "iat_value": 2111259655,
+          "name": "GetVersion"
+        },
+        {
+          "data": 399158,
+          "hint": 0,
+          "iat_value": 2111261047,
+          "name": "LoadLibraryA"
+        },
+        {
+          "data": 399174,
+          "hint": 0,
+          "iat_value": 2111248418,
+          "name": "VirtualAlloc"
+        },
+        {
+          "data": 399190,
+          "hint": 0,
+          "iat_value": 2111259391,
+          "name": "VirtualProtect"
+        },
+        {
+          "data": 399112,
+          "hint": 0,
+          "iat_value": 2111273392,
+          "name": "ExitProcess"
+        }
+      ],
+      "forwarder_chain": 4294967295,
+      "import_address_table_rva": 398864,
+      "import_lookup_table_rva": 399056,
+      "name": "kernel32.dll",
+      "timedatestamp": 4294967295
+    },
+    {
+      "entries": [
+        {
+          "data": 399222,
+          "hint": 0,
+          "iat_value": 1084299356,
+          "name": "OleUIBusyA"
+        },
+        {
+          "data": 399250,
+          "hint": 0,
+          "iat_value": 1084298851,
+          "name": "OleUIConvertA"
+        },
+        {
+          "data": 399236,
+          "hint": 0,
+          "iat_value": 1084248782,
+          "name": "OleUIBusyW"
+        },
+        {
+          "data": 399266,
+          "hint": 0,
+          "iat_value": 1084256625,
+          "name": "OleUIConvertW"
+        }
+      ],
+      "forwarder_chain": 4294967295,
+      "import_address_table_rva": 398900,
+      "import_lookup_table_rva": 399092,
+      "name": "oledlg.dll",
+      "timedatestamp": 4294967295
+    },
+    {
+      "entries": [
+        {
+          "data": 399294,
+          "hint": 0,
+          "iat_value": 1862837075,
+          "name": "GetSaveFileNameA"
+        }
+      ],
+      "forwarder_chain": 4294967295,
+      "import_address_table_rva": 398848,
+      "import_lookup_table_rva": 399040,
+      "name": "comdlg32.dll",
+      "timedatestamp": 4294967295
+    },
+    {
+      "entries": [
+        {
+          "data": 399328,
+          "hint": 0,
+          "iat_value": 1918167554,
+          "name": "CoResumeClassObjects"
+        }
+      ],
+      "forwarder_chain": 4294967295,
+      "import_address_table_rva": 398892,
+      "import_lookup_table_rva": 399084,
+      "name": "ole32.dll",
+      "timedatestamp": 4294967295
+    },
+    {
+      "entries": [
+        {
+          "data": 399362,
+          "hint": 0,
+          "iat_value": 1321775725,
+          "name": "GdipIsVisibleRect"
+        }
+      ],
+      "forwarder_chain": 4294967295,
+      "import_address_table_rva": 398856,
+      "import_lookup_table_rva": 399048,
+      "name": "gdiplus.dll",
+      "timedatestamp": 4294967295
+    },
+    {
+      "entries": [
+        {
+          "data": 405656,
+          "hint": 0,
+          "iat_value": 1075908854,
+          "name": "DllInitialize"
+        },
+        {
+          "data": 405672,
+          "hint": 0,
+          "iat_value": 1075909502,
+          "name": "vSetDdrawflag"
+        },
+        {
+          "data": 405688,
+          "hint": 0,
+          "iat_value": 1075909408,
+          "name": "TransparentBlt"
+        }
+      ],
+      "forwarder_chain": 4294967295,
+      "import_address_table_rva": 405705,
+      "import_lookup_table_rva": 405721,
+      "name": "msimg32.dll",
+      "timedatestamp": 4294967295
+    },
+    {
+      "entries": [
+        {
+          "data": 413868,
+          "hint": 0,
+          "iat_value": 1075909380,
+          "name": "GradientFill"
+        }
+      ],
+      "forwarder_chain": 4294967295,
+      "import_address_table_rva": 413883,
+      "import_lookup_table_rva": 413891,
+      "name": "msimg32.dll",
+      "timedatestamp": 4294967295
+    },
+    {
+      "entries": [
+        {
+          "data": 417984,
+          "hint": 0,
+          "iat_value": 1321722540,
+          "name": "GdipAddPathClosedCurve2"
+        },
+        {
+          "data": 418010,
+          "hint": 0,
+          "iat_value": 1321380664,
+          "name": "GdipAddPathBezier"
+        },
+        {
+          "data": 418030,
+          "hint": 0,
+          "iat_value": 1321721665,
+          "name": "GdipAddPathCurve2I"
+        }
+      ],
+      "forwarder_chain": 4294967295,
+      "import_address_table_rva": 418051,
+      "import_lookup_table_rva": 418067,
+      "name": "GdiPlus.dll",
+      "timedatestamp": 4294967295
+    },
+    {
+      "entries": [
+        {
+          "data": 422099,
+          "hint": 0,
+          "iat_value": 1084301307,
+          "name": "OleUIUpdateLinksA"
+        },
+        {
+          "data": 422119,
+          "hint": 0,
+          "iat_value": 1084297229,
+          "name": "OleUIInsertObjectA"
+        },
+        {
+          "data": 422140,
+          "hint": 0,
+          "iat_value": 1084301601,
+          "name": "OleUIObjectPropertiesA"
+        }
+      ],
+      "forwarder_chain": 4294967295,
+      "import_address_table_rva": 422165,
+      "import_lookup_table_rva": 422181,
+      "name": "oledlg.dll",
+      "timedatestamp": 4294967295
+    }
+  ],
+  "optional_header": {
+    "addressof_entrypoint": 33191,
+    "baseof_code": 397312,
+    "baseof_data": 397312,
+    "checksum": 504035,
+    "dll_characteristics": 0,
+    "file_alignment": 512,
+    "imagebase": 4194304,
+    "loader_flags": 0,
+    "magic": "PE32",
+    "major_image_version": 0,
+    "major_linker_version": 3,
+    "major_operating_system_version": 4,
+    "major_subsystem_version": 4,
+    "minor_image_version": 0,
+    "minor_linker_version": 10,
+    "minor_operating_system_version": 0,
+    "minor_subsystem_version": 0,
+    "numberof_rva_and_size": 16,
+    "section_alignment": 4096,
+    "sizeof_code": 393216,
+    "sizeof_headers": 1024,
+    "sizeof_heap_commit": 4096,
+    "sizeof_heap_reserve": 1048576,
+    "sizeof_image": 503808,
+    "sizeof_initialized_data": 3072,
+    "sizeof_stack_commit": 16384,
+    "sizeof_stack_reserve": 1048576,
+    "sizeof_uninitialized_data": 2560,
+    "subsystem": "WINDOWS_GUI",
+    "win32_version_value": 0
+  },
+  "resources_manager": {},
+  "resources_tree": {
+    "childs": []
+  },
+  "sections": [
+    {
+      "characteristics": [
+        "CNT_CODE",
+        "MEM_EXECUTE",
+        "MEM_READ"
+      ],
+      "entropy": 6.22638,
+      "name": ".text",
+      "offset": 1024,
+      "pointerto_relocation": 0,
+      "size": 390656,
+      "virtual_address": 4096,
+      "virtual_size": 390578
+    },
+    {
+      "characteristics": [
+        "CNT_CODE",
+        "CNT_INITIALIZED_DATA",
+        "CNT_UNINITIALIZED_DATA",
+        "MEM_READ",
+        "MEM_WRITE"
+      ],
+      "entropy": 3.84733,
+      "name": ".data",
+      "offset": 391680,
+      "pointerto_relocation": 0,
+      "size": 2560,
+      "virtual_address": 397312,
+      "virtual_size": 2082
+    },
+    {
+      "characteristics": [
+        "CNT_INITIALIZED_DATA",
+        "MEM_READ",
+        "MEM_WRITE"
+      ],
+      "entropy": 0.639334,
+      "name": ".rsrc",
+      "offset": 394240,
+      "pointerto_relocation": 0,
+      "size": 20992,
+      "virtual_address": 401408,
+      "virtual_size": 20789
+    },
+    {
+      "characteristics": [
+        "MEM_READ",
+        "MEM_WRITE"
+      ],
+      "entropy": -0.0,
+      "name": "",
+      "offset": 415232,
+      "pointerto_relocation": 0,
+      "size": 74752,
+      "virtual_address": 425984,
+      "virtual_size": 74566
+    }
+  ],
+  "tls": {
+    "addressof_callbacks": 0,
+    "addressof_index": 4592680,
+    "addressof_raw_data": [
+      4592664,
+      4592676
+    ],
+    "section": ".data",
+    "sizeof_zero_fill": 0
+  }
+}

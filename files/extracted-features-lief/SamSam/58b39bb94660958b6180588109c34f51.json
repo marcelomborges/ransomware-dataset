@@ -1,0 +1,347 @@
+{
+  "data_directories": [
+    {
+      "RVA": 0,
+      "size": 0,
+      "type": "EXPORT_TABLE"
+    },
+    {
+      "RVA": 51664,
+      "section": ".text",
+      "size": 79,
+      "type": "IMPORT_TABLE"
+    },
+    {
+      "RVA": 57344,
+      "section": ".rsrc",
+      "size": 1756,
+      "type": "RESOURCE_TABLE"
+    },
+    {
+      "RVA": 0,
+      "size": 0,
+      "type": "EXCEPTION_TABLE"
+    },
+    {
+      "RVA": 0,
+      "size": 0,
+      "type": "CERTIFICATE_TABLE"
+    },
+    {
+      "RVA": 65536,
+      "section": ".reloc",
+      "size": 12,
+      "type": "BASE_RELOCATION_TABLE"
+    },
+    {
+      "RVA": 0,
+      "size": 0,
+      "type": "DEBUG"
+    },
+    {
+      "RVA": 0,
+      "size": 0,
+      "type": "ARCHITECTURE"
+    },
+    {
+      "RVA": 0,
+      "size": 0,
+      "type": "GLOBAL_PTR"
+    },
+    {
+      "RVA": 0,
+      "size": 0,
+      "type": "TLS_TABLE"
+    },
+    {
+      "RVA": 0,
+      "size": 0,
+      "type": "LOAD_CONFIG_TABLE"
+    },
+    {
+      "RVA": 0,
+      "size": 0,
+      "type": "BOUND_IMPORT"
+    },
+    {
+      "RVA": 8192,
+      "section": ".text",
+      "size": 8,
+      "type": "IAT"
+    },
+    {
+      "RVA": 0,
+      "size": 0,
+      "type": "DELAY_IMPORT_DESCRIPTOR"
+    },
+    {
+      "RVA": 8200,
+      "section": ".text",
+      "size": 72,
+      "type": "CLR_RUNTIME_HEADER"
+    }
+  ],
+  "dos_header": {
+    "addressof_new_exeheader": 128,
+    "addressof_relocation_table": 64,
+    "checksum": 0,
+    "file_size_in_pages": 3,
+    "header_size_in_paragraphs": 4,
+    "initial_ip": 0,
+    "initial_relative_cs": 0,
+    "initial_relative_ss": 0,
+    "initial_sp": 184,
+    "magic": 23117,
+    "maximum_extra_paragraphs": 65535,
+    "minimum_extra_paragraphs": 0,
+    "numberof_relocation": 0,
+    "oem_id": 0,
+    "oem_info": 0,
+    "overlay_number": 0,
+    "used_bytes_in_last_page": 144
+  },
+  "entrypoint": 4246050,
+  "header": {
+    "characteristics": 34,
+    "machine": "I386",
+    "numberof_sections": 3,
+    "numberof_symbols": 0,
+    "pointerto_symbol_table": 0,
+    "signature": [
+      80,
+      69,
+      0,
+      0
+    ],
+    "sizeof_optional_header": 224,
+    "time_date_stamp": 1515344501
+  },
+  "imports": [
+    {
+      "entries": [
+        {
+          "data": 51716,
+          "hint": 0,
+          "iat_value": 51716,
+          "name": "_CorExeMain"
+        }
+      ],
+      "forwarder_chain": 0,
+      "import_address_table_rva": 8192,
+      "import_lookup_table_rva": 51704,
+      "name": "mscoree.dll",
+      "timedatestamp": 0
+    }
+  ],
+  "optional_header": {
+    "addressof_entrypoint": 51746,
+    "baseof_code": 8192,
+    "baseof_data": 57344,
+    "checksum": 0,
+    "dll_characteristics": 34144,
+    "file_alignment": 512,
+    "imagebase": 4194304,
+    "loader_flags": 0,
+    "magic": "PE32",
+    "major_image_version": 0,
+    "major_linker_version": 48,
+    "major_operating_system_version": 4,
+    "major_subsystem_version": 6,
+    "minor_image_version": 0,
+    "minor_linker_version": 0,
+    "minor_operating_system_version": 0,
+    "minor_subsystem_version": 0,
+    "numberof_rva_and_size": 16,
+    "section_alignment": 8192,
+    "sizeof_code": 44032,
+    "sizeof_headers": 512,
+    "sizeof_heap_commit": 4096,
+    "sizeof_heap_reserve": 1048576,
+    "sizeof_image": 73728,
+    "sizeof_initialized_data": 2560,
+    "sizeof_stack_commit": 4096,
+    "sizeof_stack_reserve": 1048576,
+    "sizeof_uninitialized_data": 0,
+    "subsystem": "WINDOWS_CUI",
+    "win32_version_value": 0
+  },
+  "relocations": [
+    {
+      "block_size": 12,
+      "entries": [
+        {
+          "data": 14884,
+          "position": 2596,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 0,
+          "position": 0,
+          "type": "ABSOLUTE"
+        }
+      ],
+      "virtual_address": 49152
+    }
+  ],
+  "resources_manager": {
+    "manifest": "\ufeff<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?>\n\n<assembly xmlns=\"urn:schemas-microsoft-com:asm.v1\" manifestVersion=\"1.0\">\n  <assemblyIdentity version=\"1.0.0.0\" name=\"MyApplication.app\"/>\n  <trustInfo xmlns=\"urn:schemas-microsoft-com:asm.v2\">\n    <security>\n      <requestedPrivileges xmlns=\"urn:schemas-microsoft-com:asm.v3\">\n        <requestedExecutionLevel level=\"asInvoker\" uiAccess=\"false\"/>\n      </requestedPrivileges>\n    </security>\n  </trustInfo>\n</assembly>",
+    "version": [
+      {
+        "file_info": {
+          "file_os": 4,
+          "file_type": 1,
+          "file_version_ls": 3604485,
+          "file_version_ms": 458758,
+          "product_version_ls": 3604485,
+          "product_version_ms": 458758,
+          "signature": 4277077181,
+          "struct_version": 65536
+        },
+        "key": "VS_VERSION_INFO",
+        "string_file_info": {
+          "items": [
+            {
+              "key": "000004b0",
+              "type": 1,
+              "values": [
+                [
+                  "Assembly Version",
+                  "9.8.8.8"
+                ],
+                [
+                  "Comments",
+                  "jsbggye984s76t5gwnekfqwurrtwiesyfg"
+                ],
+                [
+                  "CompanyName",
+                  "hy38h4we64trgfuqaioawidawfgfw56rr823frgwiue"
+                ],
+                [
+                  "FileDescription",
+                  "djysyfasfgjhkashfi8atwtfegs"
+                ],
+                [
+                  "FileVersion",
+                  "7.6.55.5"
+                ],
+                [
+                  "InternalName",
+                  "r45.exe"
+                ],
+                [
+                  "LegalCopyright",
+                  "un9woi6w3t3rbqc8nwoerufywt734rtfyuj"
+                ],
+                [
+                  "LegalTrademarks",
+                  "jei4tgvrcqbwaunkerki7fywetuyg"
+                ],
+                [
+                  "OriginalFilename",
+                  "r45.exe"
+                ],
+                [
+                  "ProductName",
+                  "w98ie4w5trfqxwjwnefuq8w7rtyh"
+                ],
+                [
+                  "ProductVersion",
+                  "7.6.55.5"
+                ]
+              ]
+            }
+          ],
+          "key": "StringFileInfo",
+          "type": 1
+        },
+        "type": 0,
+        "var_file_info": {
+          "key": "VarFileInfo",
+          "translations": [
+            "Out of range/Out of range/DEFAULT",
+            "Out of range/Out of range/DEFAULT",
+            "Out of range/Out of range/DEFAULT",
+            "Out of range/Out of range/DEFAULT",
+            "Out of range/Out of range/DEFAULT",
+            "Out of range/NEUTRAL/DEFAULT",
+            "UTF_16/NEUTRAL/DEFAULT"
+          ],
+          "type": 1
+        }
+      }
+    ]
+  },
+  "resources_tree": {
+    "childs": [
+      {
+        "childs": [
+          {
+            "childs": [
+              {
+                "id": 0
+              }
+            ],
+            "id": 1
+          }
+        ],
+        "id": 16
+      },
+      {
+        "childs": [
+          {
+            "childs": [
+              {
+                "id": 0
+              }
+            ],
+            "id": 1
+          }
+        ],
+        "id": 24
+      }
+    ]
+  },
+  "sections": [
+    {
+      "characteristics": [
+        "CNT_CODE",
+        "MEM_EXECUTE",
+        "MEM_READ"
+      ],
+      "entropy": 4.62944,
+      "name": ".text",
+      "offset": 512,
+      "pointerto_relocation": 0,
+      "size": 44032,
+      "virtual_address": 8192,
+      "virtual_size": 43576
+    },
+    {
+      "characteristics": [
+        "CNT_INITIALIZED_DATA",
+        "MEM_READ"
+      ],
+      "entropy": 4.27191,
+      "name": ".rsrc",
+      "offset": 44544,
+      "pointerto_relocation": 0,
+      "size": 2048,
+      "virtual_address": 57344,
+      "virtual_size": 1756
+    },
+    {
+      "characteristics": [
+        "CNT_INITIALIZED_DATA",
+        "MEM_DISCARDABLE",
+        "MEM_READ"
+      ],
+      "entropy": 1.58496,
+      "name": ".reloc",
+      "offset": 46592,
+      "pointerto_relocation": 0,
+      "size": 512,
+      "virtual_address": 65536,
+      "virtual_size": 12
+    }
+  ]
+}

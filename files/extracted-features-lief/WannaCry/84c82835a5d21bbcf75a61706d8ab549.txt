@@ -1,0 +1,381 @@
+Dos Header
+==========
+Magic:                        5a4d
+Used Bytes In The LastPage:   90
+File Size In Pages:           3
+Number Of Relocation:         0
+Header Size In Paragraphs:    4
+Minimum Extra Paragraphs:     0
+Maximum Extra Paragraphs:     ffff
+Initial Relative SS:          0
+Initial SP:                   b8
+Checksum:                     0
+Initial IP:                   0
+Initial Relative CS:          0
+Address Of Relocation Table:  40
+Overlay Number:               0
+OEM id:                       0
+OEM info:                     0
+Address Of New Exe Header:    f8
+
+Rich Header
+===========
+Key: 8254a4a4
+  - ID: 0x6000 Build ID: 0x6c70 Count: 1
+  - ID: 0xb000 Build ID: 0x2636 Count: 7
+  - ID: 0x1000 Build ID: 0x0000 Count: 163
+  - ID: 0x5d00 Build ID: 0xfc30 Count: 13
+  - ID: 0x4000 Build ID: 0x1f6f Count: 4
+  - ID: 0xa000 Build ID: 0x1f6f Count: 11
+  - ID: 0xe000 Build ID: 0x1c83 Count: 4
+  - ID: 0xb000 Build ID: 0x1f6f Count: 1
+  - ID: 0xc000 Build ID: 0x1c7b Count: 2
+  - ID: 0x0000 Build ID: 0x0000 Count: 0
+
+
+Header
+======
+Signature:                    50 45 0 0 
+Machine:                      I386
+Number Of Sections:           4
+Pointer To Symbol Table:      0
+Number Of Symbols:            0
+Size Of Optional Header:      e0
+Characteristics:              RELOCS_STRIPPED - EXECUTABLE_IMAGE - LINE_NUMS_STRIPPED - LOCAL_SYMS_STRIPPED - CHARA_32BIT_MACHINE
+Time Date Stamp:              4ce78f41
+
+Optional Header
+===============
+Magic:                           10b
+Major Linker Version:            6
+Minor Linker Version:            0
+Size Of Code:                    7000
+Size Of Initialized Data:        352000
+Size Of Uninitialized Data:      0
+Address Of Entry Point:          77ba
+Base Of Code:                    1000
+Base Of Data:                    8000
+Image Base:                      400000
+Section Alignment:               1000
+File Alignment:                  1000
+Major Operating System Version:  4
+Minor Operating System Version:  0
+Major Image Version:             0
+Minor Image Version:             0
+Major Subsystem Version:         4
+Minor Subsystem Version:         0
+Win32 Version Value:             0
+Size Of Image:                   35a000
+Size Of Headers:                 1000
+CheckSum:                        0
+Subsystem:                       WINDOWS_GUI
+DLL Characteristics:             
+Size Of Stack Reserve:           100000
+Size Of Stack Commit:            1000
+Size Of Heap Reserve:            100000
+Size Of Heap Commit:             1000
+Loader Flags:                    0
+Number Of RVA And Size:          10
+
+Data directories
+================
+Data directory "EXPORT_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "IMPORT_TABLE"
+RVA: 0x   d5a8
+Size: 0x  64
+Section:  .rdata
+
+Data directory "RESOURCE_TABLE"
+RVA: 0x   10000
+Size: 0x  349fa0
+Section:  .rsrc
+
+Data directory "EXCEPTION_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "CERTIFICATE_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "BASE_RELOCATION_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "DEBUG"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "ARCHITECTURE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "GLOBAL_PTR"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "TLS_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "LOAD_CONFIG_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "BOUND_IMPORT"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "IAT"
+RVA: 0x   8000
+Size: 0x  1d8
+Section:  .rdata
+
+Data directory "DELAY_IMPORT_DESCRIPTOR"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "CLR_RUNTIME_HEADER"
+RVA: 0x   0
+Size: 0x  0
+
+
+Sections
+========
+.text     69b0      1000      7000      1000      0         6.59876   CNT_CODE - MEM_EXECUTE - MEM_READ
+.rdata    5f70      8000      6000      8000      0         6.69136   CNT_INITIALIZED_DATA - MEM_READ
+.data     1958      e000      2000      e000      0         5.30123   CNT_INITIALIZED_DATA - MEM_READ - MEM_WRITE
+.rsrc     349fa0    10000     34a000    10000     0         7.99987   CNT_INITIALIZED_DATA - MEM_READ
+
+Imports
+=======
+KERNEL32.dll        d638      802c      0         0         
+	 - GetFileAttributesW               d8fc                d8fc                161                 
+	 - GetFileSizeEx                    d912                d912                164                 
+	 - CreateFileA                      d922                d922                53                  
+	 - InitializeCriticalSection        d930                d930                223                 
+	 - DeleteCriticalSection            d94c                d94c                81                  
+	 - ReadFile                         d964                d964                2b5                 
+	 - GetFileSize                      d970                d970                163                 
+	 - WriteFile                        d97e                d97e                3a4                 
+	 - LeaveCriticalSection             d98a                d98a                251                 
+	 - EnterCriticalSection             d9a2                d9a2                98                  
+	 - SetFileAttributesW               d9ba                d9ba                31a                 
+	 - SetCurrentDirectoryW             d9d0                d9d0                30b                 
+	 - CreateDirectoryW                 d9e8                d9e8                4e                  
+	 - GetTempPathW                     d9fc                d9fc                1d6                 
+	 - GetWindowsDirectoryW             da0c                da0c                1f4                 
+	 - GetFileAttributesA               da24                da24                15e                 
+	 - SizeofResource                   da3a                da3a                355                 
+	 - LockResource                     da4c                da4c                265                 
+	 - LoadResource                     da5c                da5c                257                 
+	 - MultiByteToWideChar              d8e6                d8e6                275                 
+	 - Sleep                            da7c                da7c                356                 
+	 - OpenMutexA                       da84                da84                284                 
+	 - GetFullPathNameA                 da92                da92                169                 
+	 - CopyFileA                        daa6                daa6                43                  
+	 - GetModuleFileNameA               dab2                dab2                17d                 
+	 - VirtualAlloc                     dac8                dac8                381                 
+	 - VirtualFree                      dad8                dad8                383                 
+	 - FreeLibrary                      dae6                dae6                f8                  
+	 - HeapAlloc                        daf4                daf4                210                 
+	 - GetProcessHeap                   db00                db00                1a3                 
+	 - GetModuleHandleA                 db12                db12                17f                 
+	 - SetLastError                     db26                db26                328                 
+	 - VirtualProtect                   db36                db36                386                 
+	 - IsBadReadPtr                     db48                db48                233                 
+	 - HeapFree                         db58                db58                216                 
+	 - SystemTimeToFileTime             db64                db64                35b                 
+	 - LocalFileTimeToFileTime          db7c                db7c                25a                 
+	 - CreateDirectoryA                 db96                db96                4b                  
+	 - GetStartupInfoA                  df5e                df5e                1b7                 
+	 - SetFilePointer                   d8d4                d8d4                31b                 
+	 - SetFileTime                      d8c6                d8c6                31f                 
+	 - GetComputerNameW                 d8b2                d8b2                117                 
+	 - GetCurrentDirectoryA             d89a                d89a                140                 
+	 - SetCurrentDirectoryA             d882                d882                30a                 
+	 - GlobalAlloc                      d874                d874                1f8                 
+	 - LoadLibraryA                     d864                d864                252                 
+	 - GetProcAddress                   d852                d852                1a0                 
+	 - GlobalFree                       d844                d844                1ff                 
+	 - CreateProcessA                   d832                d832                66                  
+	 - CloseHandle                      d7e4                d7e4                34                  
+	 - WaitForSingleObject              d81c                d81c                390                 
+	 - TerminateProcess                 d808                d808                35e                 
+	 - GetExitCodeProcess               d7f2                d7f2                15a                 
+	 - FindResourceA                    da6c                da6c                e3                  
+
+USER32.dll          d7dc      81d0      0         0         
+	 - wsprintfA                        dbb8                dbb8                2d7                 
+
+ADVAPI32.dll        d60c      8000      0         0         
+	 - CreateServiceA                   dc2a                dc2a                64                  
+	 - OpenServiceA                     dc62                dc62                1af                 
+	 - StartServiceA                    dc52                dc52                249                 
+	 - CloseServiceHandle               dc3c                dc3c                3e                  
+	 - CryptReleaseContext              dc14                dc14                a0                  
+	 - RegCreateKeyW                    dc04                dc04                1d3                 
+	 - RegSetValueExA                   dbf2                dbf2                204                 
+	 - RegQueryValueExA                 dbde                dbde                1f7                 
+	 - RegCloseKey                      dbd0                dbd0                1cb                 
+	 - OpenSCManagerA                   dc72                dc72                1ad                 
+
+MSVCRT.dll          d714      8108      0         0         
+	 - realloc                          dddc                dddc                2a7                 
+	 - fclose                           dcb8                dcb8                24c                 
+	 - fwrite                           dcc2                dcc2                266                 
+	 - fread                            dccc                dccc                25d                 
+	 - fopen                            dcd4                dcd4                257                 
+	 - sprintf                          dcdc                dcdc                2b2                 
+	 - rand                             dce6                dce6                2a6                 
+	 - srand                            dcee                dcee                2b4                 
+	 - strcpy                           dcf6                dcf6                2ba                 
+	 - memset                           dd00                dd00                299                 
+	 - strlen                           dd0a                dd0a                2be                 
+	 - wcscat                           dd14                dd14                2df                 
+	 - wcslen                           dd1e                dd1e                2e6                 
+	 - __CxxFrameHandler                dd28                dd28                49                  
+	 - ??3@YAXPAX@Z                     dd3c                dd3c                10                  
+	 - memcmp                           dd4c                dd4c                296                 
+	 - _except_handler3                 dd56                dd56                ca                  
+	 - _local_unwind2                   dd6a                dd6a                13c                 
+	 - wcsrchr                          dd7c                dd7c                2eb                 
+	 - swprintf                         dd86                dd86                2cb                 
+	 - ??2@YAPAXI@Z                     dd92                dd92                f                   
+	 - memcpy                           dda2                dda2                297                 
+	 - strcmp                           ddac                ddac                2b8                 
+	 - strrchr                          ddb6                ddb6                2c3                 
+	 - __p___argv                       ddc0                ddc0                63                  
+	 - __p___argc                       ddce                ddce                62                  
+	 - _stricmp                         dde6                dde6                1c1                 
+	 - free                             ddf2                ddf2                25e                 
+	 - malloc                           ddfa                ddfa                291                 
+	 - ??0exception@@QAE@ABV0@@Z        de04                de04                8                   
+	 - ??1exception@@UAE@XZ             de20                de20                d                   
+	 - ??0exception@@QAE@ABQBD@Z        de38                de38                7                   
+	 - _CxxThrowException               de54                de54                41                  
+	 - calloc                           de6a                de6a                240                 
+	 - strcat                           de74                de74                2b6                 
+	 - _mbsstr                          de7e                de7e                17c                 
+	 - ??1type_info@@UAE@XZ             de94                de94                e                   
+	 - _exit                            deac                deac                d3                  
+	 - _XcptFilter                      deb4                deb4                48                  
+	 - exit                             dec2                dec2                249                 
+	 - _acmdln                          deca                deca                8f                  
+	 - __getmainargs                    ded4                ded4                58                  
+	 - _initterm                        dee4                dee4                10f                 
+	 - __setusermatherr                 def0                def0                83                  
+	 - _adjust_fdiv                     df04                df04                9d                  
+	 - __p__commode                     df14                df14                6a                  
+	 - __p__fmode                       df24                df24                6f                  
+	 - __set_app_type                   df32                df32                81                  
+	 - _controlfp                       df44                df44                b7                  
+
+
+Resources
+=========
+  [[36mDirectory[0m] [44mXIA[0m
+    [[36mDirectory[0m] ID: 2058
+      [[33mData[0m] ID: 1033 - ENGLISH/ENGLISH_US
+  [[36mDirectory[0m] ID: 16 - VERSION
+    [[36mDirectory[0m] ID: 01
+      [[33mData[0m] ID: 1033 - ENGLISH/ENGLISH_US
+  [[36mDirectory[0m] ID: 24 - MANIFEST
+    [[36mDirectory[0m] ID: 01
+      [[33mData[0m] ID: 1033 - ENGLISH/ENGLISH_US
+
+Types: VERSION - MANIFEST
+
+Langs: ENGLISH
+
+Sub-langs: ENGLISH_US
+
+Manifest
+========
+
+<assembly xmlns="urn:schemas-microsoft-com:asm.v1" manifestVersion="1.0">
+  <trustInfo xmlns="urn:schemas-microsoft-com:asm.v2">
+    <security>
+      <requestedPrivileges>
+        <requestedExecutionLevel level="asInvoker" />
+      </requestedPrivileges>
+    </security>
+  </trustInfo>
+  <dependency>
+    <dependentAssembly>
+        <assemblyIdentity
+            type="win32"
+            name="Microsoft.Windows.Common-Controls"
+            version="6.0.0.0"
+            processorArchitecture="*"
+            publicKeyToken="6595b64144ccf1df"
+            language="*"
+        />
+    </dependentAssembly>
+  </dependency>
+  <compatibility xmlns="urn:schemas-microsoft-com:compatibility.v1">
+    <application> 
+       <!-- Windows 10 --> 
+       <supportedOS Id="{8e0f7a12-bfb3-4fe8-b9a5-48fd50a15a9a}"/>
+       <!-- Windows 8.1 -->
+       <supportedOS Id="{1f676c76-80e1-4239-95bb-83d0f6d0da78}"/>
+       <!-- Windows Vista -->
+       <supportedOS Id="{e2011457-1546-43c5-a5fe-008deee3d3f0}"/> 
+       <!-- Windows 7 -->
+       <supportedOS Id="{35138b9a-5d96-4fbd-8e2d-a2440225f93a}"/>
+       <!-- Windows 8 -->
+       <supportedOS Id="{4a2f28e3-53b9-4441-ba9c-d69d4a4a6e38}"/>
+    </application> 
+  </compatibility>
+</assembly>
+
+
+Version
+=======
+
+type: 0
+key:  VS_VERSION_INFO
+
+Fixed file info
+===============
+Signature:       feef04bd
+Struct version:  10000
+File version:    6 - 1 - 7601 - 17514
+Product version: 6 - 1 - 7601 - 17514
+File OS:         NT_WINDOWS32
+File type:       DLL
+
+String file info
+================
+type:  1
+key:   StringFileInfo
+
+type:   1
+key:    040904B0: (ENGLISH - ENGLISH_US - UTF_16)
+Items:  
+    'CompanyName': 'Microsoft Corporation'
+    'FileDescription': 'DiskPart'
+    'FileVersion': '6.1.7601.17514 (win7sp1_rtm.101119-1850)'
+    'InternalName': 'diskpart.exe'
+    'LegalCopyright': '© Microsoft Corporation. All rights reserved.'
+    'OriginalFilename': 'diskpart.exe'
+    'ProductName': 'Microsoft® Windows® Operating System'
+    'ProductVersion': '6.1.7601.17514'
+
+
+Var file info
+=============
+type:         1
+key:          VarFileInfo
+Translations: UTF_16/ENGLISH/ENGLISH_US
+
+
+
+
+Symbols
+=======
+
+

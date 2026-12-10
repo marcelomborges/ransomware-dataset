@@ -1,0 +1,235 @@
+Dos Header
+==========
+Magic:                        5a4d
+Used Bytes In The LastPage:   90  
+File Size In Pages:           3   
+Number Of Relocation:         0   
+Header Size In Paragraphs:    4
+Minimum Extra Paragraphs:     0
+Maximum Extra Paragraphs:     ffff
+Initial Relative SS:          0
+Initial SP:                   b8
+Checksum:                     0
+Initial IP:                   0
+Initial Relative CS:          0
+Address Of Relocation Table:  40
+Overlay Number:               0
+OEM id:                       0
+OEM info:                     0
+Address Of New Exe Header:    80
+
+Header
+======
+Signature:                    50 45 0 0
+Machine:                      I386
+Number Of Sections:           3
+Pointer To Symbol Table:      0
+Number Of Symbols:            0
+Size Of Optional Header:      e0
+Characteristics:              EXECUTABLE_IMAGE - LARGE_ADDRESS_AWARE
+Time Date Stamp:              5a3d2d17
+
+Optional Header
+===============
+Magic:                           10b
+Major Linker Version:            30
+Minor Linker Version:            0
+Size Of Code:                    aa00
+Size Of Initialized Data:        a00
+Size Of Uninitialized Data:      0
+Address Of Entry Point:          c916
+Base Of Code:                    2000
+Base Of Data:                    e000
+Image Base:                      400000
+Section Alignment:               2000
+File Alignment:                  200
+Major Operating System Version:  4
+Minor Operating System Version:  0
+Major Image Version:             0
+Minor Image Version:             0
+Major Subsystem Version:         4
+Minor Subsystem Version:         0
+Win32 Version Value:             0
+Size Of Image:                   12000
+Size Of Headers:                 200
+CheckSum:                        0
+Subsystem:                       WINDOWS_CUI
+DLL Characteristics:
+- DYNAMIC_BASE
+- NX_COMPAT
+- NO_SEH
+- TERMINAL_SERVER_AWARE
+Size Of Stack Reserve:           100000
+Size Of Stack Commit:            1000
+Size Of Heap Reserve:            100000
+Size Of Heap Commit:             1000
+Loader Flags:                    0
+Number Of RVA And Size:          10
+
+Data directories
+================
+Data directory "EXPORT_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "IMPORT_TABLE"
+RVA: 0x   c8c4
+Size: 0x  4f
+Section:  .text
+
+Data directory "RESOURCE_TABLE"
+RVA: 0x   e000
+Size: 0x  614
+Section:  .rsrc
+
+Data directory "EXCEPTION_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "CERTIFICATE_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "BASE_RELOCATION_TABLE"
+RVA: 0x   10000
+Size: 0x  c
+Section:  .reloc
+
+Data directory "DEBUG"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "ARCHITECTURE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "GLOBAL_PTR"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "TLS_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "LOAD_CONFIG_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "BOUND_IMPORT"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "IAT"
+RVA: 0x   2000
+Size: 0x  8
+Section:  .text
+
+Data directory "DELAY_IMPORT_DESCRIPTOR"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "CLR_RUNTIME_HEADER"
+RVA: 0x   2008
+Size: 0x  48
+Section:  .text
+
+
+Sections
+========
+.text     a92c      2000      aa00      200       0         4.60766   CNT_CODE - MEM_EXECUTE - MEM_READ
+.rsrc     614       e000      800       ac00      0         4.31906   CNT_INITIALIZED_DATA - MEM_READ
+.reloc    c         10000     200       b400      0         1.58496   CNT_INITIALIZED_DATA - MEM_DISCARDABLE - MEM_READ     
+
+Imports
+=======
+mscoree.dll         c8ec      2000      0         0
+         - _CorExeMain                      c8f8                c8f8                0
+
+
+Relocations
+===========
+c000      c
+    - HIGHLOW   918
+    - ABSOLUTE  0
+
+
+Resources
+=========
+  [Directory] ID: 16 - VERSION
+    [Directory] ID: 01
+      [Data] ID: 00 - NEUTRAL/DEFAULT
+  [Directory] ID: 24 - MANIFEST
+    [Directory] ID: 01
+      [Data] ID: 00 - NEUTRAL/DEFAULT
+
+Types: VERSION - MANIFEST
+
+Langs: NEUTRAL
+
+Sub-langs: DEFAULT
+
+Manifest
+========
+
+﻿<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+
+<assembly xmlns="urn:schemas-microsoft-com:asm.v1" manifestVersion="1.0">
+  <assemblyIdentity version="1.0.0.0" name="MyApplication.app"/>
+  <trustInfo xmlns="urn:schemas-microsoft-com:asm.v2">
+    <security>
+      <requestedPrivileges xmlns="urn:schemas-microsoft-com:asm.v3">
+        <requestedExecutionLevel level="asInvoker" uiAccess="false"/>
+      </requestedPrivileges>
+    </security>
+  </trustInfo>
+</assembly>
+
+Version
+=======
+
+type: 0
+key:  VS_VERSION_INFO
+
+Fixed file info
+===============
+Signature:       feef04bd
+Struct version:  10000
+File version:    9 - 6 - 9 - 3
+Product version: 9 - 6 - 9 - 3
+File OS:         WINDOWS32
+File type:       APP
+
+String file info
+================
+type:  1
+key:   StringFileInfo
+
+type:   1
+key:    000004b0: (NEUTRAL - DEFAULT - UTF_16)
+Items:
+    'Assembly Version': '1.7.8.0'
+    'Comments': 'dcghfhghg'
+    'CompanyName': 'hgfghfghgfhkjhj'
+    'FileDescription': 'sdhdgdgdfgf'
+    'FileVersion': '9.6.9.3'
+    'InternalName': 'r2.exe'
+    'LegalCopyright': '65etyfhgfh6rytfhg'
+    'LegalTrademarks': 'uyfhfjhthw64ruywgeghweywchygfejeg'
+    'OriginalFilename': 'r2.exe'
+    'ProductName': 'gjgjhhj7655rhgfh'
+    'ProductVersion': '9.6.9.3'
+
+
+Var file info
+=============
+type:         1
+key:          VarFileInfo
+Translations: Out of range/Out of range/DEFAULT - Out of range/Out of range/DEFAULT - Out of range/Out of range/DEFAULT - Out of range/Out of range/DEFAULT - Out of range/Out of range/DEFAULT - Out of range/NEUTRAL/DEFAULT - UTF_16/NEUTRAL/DEFAULT 
+- Out of range/Out of range/DEFAULT - Out of range/ARABIC/DEFAULT
+
+
+
+
+Symbols
+=======
+

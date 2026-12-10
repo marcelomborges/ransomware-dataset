@@ -1,0 +1,344 @@
+Dos Header
+==========
+Magic:                        5a4d
+Used Bytes In The LastPage:   90
+File Size In Pages:           3
+Number Of Relocation:         0
+Header Size In Paragraphs:    4
+Minimum Extra Paragraphs:     0
+Maximum Extra Paragraphs:     ffff
+Initial Relative SS:          0
+Initial SP:                   b8
+Checksum:                     0
+Initial IP:                   0
+Initial Relative CS:          0
+Address Of Relocation Table:  40
+Overlay Number:               0
+OEM id:                       0
+OEM info:                     0
+Address Of New Exe Header:    80
+
+Header
+======
+Signature:                    50 45 0 0 
+Machine:                      I386
+Number Of Sections:           9
+Pointer To Symbol Table:      0
+Number Of Symbols:            0
+Size Of Optional Header:      e0
+Characteristics:              RELOCS_STRIPPED - EXECUTABLE_IMAGE - LINE_NUMS_STRIPPED - LOCAL_SYMS_STRIPPED - CHARA_32BIT_MACHINE - DEBUG_STRIPPED
+Time Date Stamp:              0
+
+Optional Header
+===============
+Magic:                           10b
+Major Linker Version:            2
+Minor Linker Version:            18
+Size Of Code:                    9a00
+Size Of Initialized Data:        40200
+Size Of Uninitialized Data:      c00
+Address Of Entry Point:          12c0
+Base Of Code:                    1000
+Base Of Data:                    b000
+Image Base:                      400000
+Section Alignment:               1000
+File Alignment:                  200
+Major Operating System Version:  4
+Minor Operating System Version:  0
+Major Image Version:             1
+Minor Image Version:             0
+Major Subsystem Version:         4
+Minor Subsystem Version:         0
+Win32 Version Value:             0
+Size Of Image:                   47000
+Size Of Headers:                 400
+CheckSum:                        4148b
+Subsystem:                       WINDOWS_GUI
+DLL Characteristics:             
+Size Of Stack Reserve:           200000
+Size Of Stack Commit:            1000
+Size Of Heap Reserve:            100000
+Size Of Heap Commit:             1000
+Loader Flags:                    0
+Number Of RVA And Size:          10
+
+Data directories
+================
+Data directory "EXPORT_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "IMPORT_TABLE"
+RVA: 0x   14000
+Size: 0x  7f8
+Section:  .idata
+
+Data directory "RESOURCE_TABLE"
+RVA: 0x   17000
+Size: 0x  2f6d0
+Section:  .rsrc
+
+Data directory "EXCEPTION_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "CERTIFICATE_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "BASE_RELOCATION_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "DEBUG"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "ARCHITECTURE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "GLOBAL_PTR"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "TLS_TABLE"
+RVA: 0x   16004
+Size: 0x  18
+Section:  .tls
+
+Data directory "LOAD_CONFIG_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "BOUND_IMPORT"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "IAT"
+RVA: 0x   1418c
+Size: 0x  128
+Section:  .idata
+
+Data directory "DELAY_IMPORT_DESCRIPTOR"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "CLR_RUNTIME_HEADER"
+RVA: 0x   0
+Size: 0x  0
+
+
+Sections
+========
+.text     9914      1000      9a00      400       0         6.33959   CNT_CODE - CNT_INITIALIZED_DATA - ALIGN_1BYTES - ALIGN_4BYTES - ALIGN_8BYTES - ALIGN_16BYTES - ALIGN_32BYTES - ALIGN_64BYTES - ALIGN_256BYTES - ALIGN_1024BYTES - ALIGN_2048BYTES - ALIGN_4096BYTES - ALIGN_8192BYTES - MEM_EXECUTE - MEM_READ
+.data     30        b000      200       9e00      0         2.6563    CNT_INITIALIZED_DATA - ALIGN_1BYTES - ALIGN_2BYTES - ALIGN_4BYTES - ALIGN_16BYTES - ALIGN_32BYTES - ALIGN_64BYTES - ALIGN_256BYTES - ALIGN_512BYTES - ALIGN_1024BYTES - ALIGN_4096BYTES - ALIGN_8192BYTES - MEM_READ - MEM_WRITE
+.rdata    4488      c000      4600      a000      0         7.29978   CNT_INITIALIZED_DATA - ALIGN_2BYTES - ALIGN_4BYTES - ALIGN_8BYTES - ALIGN_16BYTES - ALIGN_32BYTES - ALIGN_64BYTES - ALIGN_512BYTES - ALIGN_1024BYTES - ALIGN_2048BYTES - ALIGN_4096BYTES - ALIGN_8192BYTES - MEM_READ
+.eh_fram  1a20      11000     1c00      e600      0         4.88879   CNT_INITIALIZED_DATA - ALIGN_1BYTES - ALIGN_2BYTES - ALIGN_4BYTES - ALIGN_16BYTES - ALIGN_32BYTES - ALIGN_64BYTES - ALIGN_256BYTES - ALIGN_512BYTES - ALIGN_1024BYTES - ALIGN_4096BYTES - ALIGN_8192BYTES - MEM_READ
+.bss      a70       13000     0         0         0         -0        CNT_UNINITIALIZED_DATA - ALIGN_2BYTES - ALIGN_4BYTES - ALIGN_8BYTES - ALIGN_16BYTES - ALIGN_32BYTES - ALIGN_64BYTES - ALIGN_512BYTES - ALIGN_1024BYTES - ALIGN_2048BYTES - ALIGN_4096BYTES - ALIGN_8192BYTES - MEM_READ - MEM_WRITE
+.idata    7f8       14000     800       10200     0         5.02741   CNT_INITIALIZED_DATA - ALIGN_1BYTES - ALIGN_2BYTES - ALIGN_4BYTES - ALIGN_16BYTES - ALIGN_32BYTES - ALIGN_64BYTES - ALIGN_256BYTES - ALIGN_512BYTES - ALIGN_1024BYTES - ALIGN_4096BYTES - ALIGN_8192BYTES - MEM_READ - MEM_WRITE
+.CRT      18        15000     200       10a00     0         1.29085   CNT_INITIALIZED_DATA - ALIGN_1BYTES - ALIGN_2BYTES - ALIGN_4BYTES - ALIGN_16BYTES - ALIGN_32BYTES - ALIGN_64BYTES - ALIGN_256BYTES - ALIGN_512BYTES - ALIGN_1024BYTES - ALIGN_4096BYTES - ALIGN_8192BYTES - MEM_READ - MEM_WRITE
+.tls      20        16000     200       10c00     0         1.98629   CNT_INITIALIZED_DATA - ALIGN_1BYTES - ALIGN_2BYTES - ALIGN_4BYTES - ALIGN_16BYTES - ALIGN_32BYTES - ALIGN_64BYTES - ALIGN_256BYTES - ALIGN_512BYTES - ALIGN_1024BYTES - ALIGN_4096BYTES - ALIGN_8192BYTES - MEM_READ - MEM_WRITE
+.rsrc     2f6d0     17000     2f800     10e00     0         7.15757   CNT_INITIALIZED_DATA - ALIGN_1BYTES - ALIGN_2BYTES - ALIGN_4BYTES - ALIGN_16BYTES - ALIGN_32BYTES - ALIGN_64BYTES - ALIGN_256BYTES - ALIGN_512BYTES - ALIGN_1024BYTES - ALIGN_4096BYTES - ALIGN_8192BYTES - MEM_READ - MEM_WRITE
+
+TLS
+===
+Address Of Index:                       413064
+Address Of Callbacks:                   415004
+	 - 4038f0
+	 - 4038a0
+Virtual Address of RawData (start):     416001
+Virtual Address of RawData (end):       41601c
+Size Of Zero Fill:                      0
+Associated section:                     .tls
+
+
+Imports
+=======
+KERNEL32.dll        14064     1418c     0         0         
+	 - CreateProcessW                   142b4               142b4               a6                  
+	 - DeleteCriticalSection            142c6               142c6               cf                  
+	 - EnterCriticalSection             142de               142de               ec                  
+	 - ExitProcess                      142f6               142f6               117                 
+	 - FindClose                        14304               14304               12c                 
+	 - FindFirstFileA                   14310               14310               130                 
+	 - FindNextFileA                    14322               14322               141                 
+	 - FindResourceW                    14332               14332               14c                 
+	 - GetCommandLineA                  14342               14342               184                 
+	 - GetCommandLineW                  14354               14354               185                 
+	 - GetLastError                     14366               14366               1fe                 
+	 - GetModuleHandleA                 14376               14376               211                 
+	 - GetProcAddress                   1438a               1438a               241                 
+	 - GetStartupInfoA                  1439c               1439c               25e                 
+	 - GetThreadContext                 143ae               143ae               282                 
+	 - InitializeCriticalSection        143c2               143c2               2de                 
+	 - InterlockedExchange              143de               143de               2e8                 
+	 - IsDBCSLeadByteEx                 143f4               143f4               2fb                 
+	 - LeaveCriticalSection             14408               14408               32e                 
+	 - LoadLibraryA                     14420               14420               331                 
+	 - LoadLibraryW                     14430               14430               334                 
+	 - LoadResource                     14440               14440               336                 
+	 - LockResource                     14450               14450               349                 
+	 - MultiByteToWideChar              14460               14460               35c                 
+	 - SetUnhandledExceptionFilter      14476               14476               474                 
+	 - SizeofResource                   14494               14494               47f                 
+	 - Sleep                            144a6               144a6               480                 
+	 - TlsGetValue                      144ae               144ae               495                 
+	 - VirtualProtect                   144bc               144bc               4bd                 
+	 - VirtualQuery                     144ce               144ce               4bf                 
+	 - WideCharToMultiByte              144de               144de               4df                 
+
+msvcrt.dll          140e4     1420c     0         0         
+	 - _strdup                          144f4               144f4               50                  
+	 - _stricoll                        144fe               144fe               52                  
+
+msvcrt.dll          140f0     14218     0         0         
+	 - __getmainargs                    1450a               1450a               37                  
+	 - __mb_cur_max                     1451a               1451a               41                  
+	 - __p__environ                     1452a               1452a               4d                  
+	 - __p__fmode                       1453a               1453a               4f                  
+	 - __set_app_type                   14548               14548               63                  
+	 - _cexit                           1455a               1455a               93                  
+	 - _errno                           14564               14564               b6                  
+	 - _fullpath                        1456e               1456e               e4                  
+	 - _iob                             1457a               1457a               10a                 
+	 - _onexit                          14582               14582               17f                 
+	 - _setmode                         1458c               1458c               1aa                 
+	 - abort                            14598               14598               247                 
+	 - atexit                           145a0               145a0               24e                 
+	 - atoi                             145aa               145aa               250                 
+	 - calloc                           145b2               145b2               253                 
+	 - exit                             145bc               145bc               25c                 
+	 - fputc                            145c4               145c4               26c                 
+	 - free                             145cc               145cc               271                 
+	 - fwrite                           145d4               145d4               279                 
+	 - getenv                           145de               145de               27d                 
+	 - isspace                          145e8               145e8               28c                 
+	 - localeconv                       145f2               145f2               29f                 
+	 - malloc                           14600               14600               2a4                 
+	 - mbstowcs                         1460a               1460a               2a6                 
+	 - memcpy                           14616               14616               2aa                 
+	 - realloc                          14620               14620               2ba                 
+	 - setlocale                        1462a               1462a               2c0                 
+	 - signal                           14636               14636               2c2                 
+	 - sprintf                          14640               14640               2c5                 
+	 - strchr                           1464a               1464a               2ca                 
+	 - strcoll                          14654               14654               2cc                 
+	 - strlen                           1465e               1465e               2d1                 
+	 - tolower                          14668               14668               2e6                 
+	 - vfprintf                         14672               14672               2ec                 
+	 - wcslen                           1467e               1467e               2f9                 
+	 - wcstombs                         14688               14688               304                 
+
+SHELL32.DLL         14184     142ac     0         0         
+	 - CommandLineToArgvW               14694               14694               2                   
+
+
+Resources
+=========
+  [[36mDirectory[0m] ID: 03 - ICON
+    [[36mDirectory[0m] ID: 01
+      [[33mData[0m] ID: 1033 - ENGLISH/ENGLISH_US
+    [[36mDirectory[0m] ID: 02
+      [[33mData[0m] ID: 1033 - ENGLISH/ENGLISH_US
+    [[36mDirectory[0m] ID: 03
+      [[33mData[0m] ID: 1033 - ENGLISH/ENGLISH_US
+    [[36mDirectory[0m] ID: 04
+      [[33mData[0m] ID: 1033 - ENGLISH/ENGLISH_US
+    [[36mDirectory[0m] ID: 05
+      [[33mData[0m] ID: 1033 - ENGLISH/ENGLISH_US
+    [[36mDirectory[0m] ID: 06
+      [[33mData[0m] ID: 1033 - ENGLISH/ENGLISH_US
+  [[36mDirectory[0m] ID: 14 - GROUP_ICON
+    [[36mDirectory[0m] [44mZ2[0m
+      [[33mData[0m] ID: 1033 - ENGLISH/ENGLISH_US
+  [[36mDirectory[0m] ID: 24 - MANIFEST
+    [[36mDirectory[0m] ID: 01
+      [[33mData[0m] ID: 1033 - ENGLISH/ENGLISH_US
+  [[36mDirectory[0m] ID: 899 - Out of range
+    [[36mDirectory[0m] [44mFGH57767[0m
+      [[33mData[0m] ID: 1033 - ENGLISH/ENGLISH_US
+
+Types: ICON - GROUP_ICON - MANIFEST
+
+Langs: ENGLISH
+
+Sub-langs: ENGLISH_US
+
+Manifest
+========
+
+<?xml version='1.0' encoding='UTF-8' standalone='yes'?>
+<assembly xmlns='urn:schemas-microsoft-com:asm.v1' manifestVersion='1.0'>  
+ <trustInfo xmlns="urn:schemas-microsoft-com:asm.v3">    
+ <security>
+	<requestedPrivileges>       
+		<requestedExecutionLevel level='asInvoker' uiAccess='false' />      
+	</requestedPrivileges>    
+  </security>
+</trustInfo>
+</assembly>
+
+
+
+
+Icon #0 : 
+ID:                              1
+Size:                            96x96 pixels
+Color count:                     0
+Reserved:                        0
+Planes:                          1
+Bit count:                       20
+Hash:                            ffffffffdc4c4db4
+
+Icon #1 : 
+ID:                              2
+Size:                            72x72 pixels
+Color count:                     0
+Reserved:                        0
+Planes:                          1
+Bit count:                       20
+Hash:                            ffffffff91aa5eed
+
+Icon #2 : 
+ID:                              3
+Size:                            48x48 pixels
+Color count:                     0
+Reserved:                        0
+Planes:                          1
+Bit count:                       20
+Hash:                            ffffffff82297972
+
+Icon #3 : 
+ID:                              4
+Size:                            32x32 pixels
+Color count:                     0
+Reserved:                        0
+Planes:                          1
+Bit count:                       20
+Hash:                            ffffffffe67746a7
+
+Icon #4 : 
+ID:                              5
+Size:                            24x24 pixels
+Color count:                     0
+Reserved:                        0
+Planes:                          1
+Bit count:                       20
+Hash:                            ffffffffa0c4a15b
+
+Icon #5 : 
+ID:                              6
+Size:                            16x16 pixels
+Color count:                     0
+Reserved:                        0
+Planes:                          1
+Bit count:                       20
+Hash:                            799ebdfd
+
+
+
+Symbols
+=======
+
+

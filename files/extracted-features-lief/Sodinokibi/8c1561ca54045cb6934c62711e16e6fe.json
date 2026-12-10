@@ -1,0 +1,454 @@
+{
+  "data_directories": [
+    {
+      "RVA": 0,
+      "size": 0,
+      "type": "EXPORT_TABLE"
+    },
+    {
+      "RVA": 72340,
+      "section": ".rdata",
+      "size": 40,
+      "type": "IMPORT_TABLE"
+    },
+    {
+      "RVA": 0,
+      "size": 0,
+      "type": "RESOURCE_TABLE"
+    },
+    {
+      "RVA": 0,
+      "size": 0,
+      "type": "EXCEPTION_TABLE"
+    },
+    {
+      "RVA": 0,
+      "size": 0,
+      "type": "CERTIFICATE_TABLE"
+    },
+    {
+      "RVA": 188416,
+      "section": ".reloc",
+      "size": 2560,
+      "type": "BASE_RELOCATION_TABLE"
+    },
+    {
+      "RVA": 72192,
+      "section": ".rdata",
+      "size": 56,
+      "type": "DEBUG"
+    },
+    {
+      "RVA": 0,
+      "size": 0,
+      "type": "ARCHITECTURE"
+    },
+    {
+      "RVA": 0,
+      "size": 0,
+      "type": "GLOBAL_PTR"
+    },
+    {
+      "RVA": 0,
+      "size": 0,
+      "type": "TLS_TABLE"
+    },
+    {
+      "RVA": 0,
+      "size": 0,
+      "type": "LOAD_CONFIG_TABLE"
+    },
+    {
+      "RVA": 0,
+      "size": 0,
+      "type": "BOUND_IMPORT"
+    },
+    {
+      "RVA": 57344,
+      "section": ".rdata",
+      "size": 112,
+      "type": "IAT"
+    },
+    {
+      "RVA": 0,
+      "size": 0,
+      "type": "DELAY_IMPORT_DESCRIPTOR"
+    },
+    {
+      "RVA": 0,
+      "size": 0,
+      "type": "CLR_RUNTIME_HEADER"
+    }
+  ],
+  "debug": [
+    {
+      "addressof_rawdata": 72248,
+      "characteristics": 0,
+      "code_view_signature": "PDB_70",
+      "major_version": 0,
+      "minor_version": 0,
+      "pointerto_rawdata": 69176,
+      "sizeof_data": 72,
+      "timestamp": 1567609955,
+      "type": "CODEVIEW"
+    },
+    {
+      "addressof_rawdata": 72320,
+      "characteristics": 0,
+      "major_version": 0,
+      "minor_version": 0,
+      "pointerto_rawdata": 69248,
+      "sizeof_data": 20,
+      "timestamp": 1567609955,
+      "type": "VC_FEATURE"
+    }
+  ],
+  "dos_header": {
+    "addressof_new_exeheader": 248,
+    "addressof_relocation_table": 64,
+    "checksum": 0,
+    "file_size_in_pages": 3,
+    "header_size_in_paragraphs": 4,
+    "initial_ip": 0,
+    "initial_relative_cs": 0,
+    "initial_relative_ss": 0,
+    "initial_sp": 184,
+    "magic": 23117,
+    "maximum_extra_paragraphs": 65535,
+    "minimum_extra_paragraphs": 0,
+    "numberof_relocation": 0,
+    "oem_id": 0,
+    "oem_info": 0,
+    "overlay_number": 0,
+    "used_bytes_in_last_page": 144
+  },
+  "entrypoint": 4212122,
+  "header": {
+    "characteristics": 258,
+    "machine": "I386",
+    "numberof_sections": 5,
+    "numberof_symbols": 0,
+    "pointerto_symbol_table": 0,
+    "signature": [
+      80,
+      69,
+      0,
+      0
+    ],
+    "sizeof_optional_header": 224,
+    "time_date_stamp": 1567609955
+  },
+  "imports": [
+    {
+      "entries": [
+        {
+          "data": 72480,
+          "hint": 293,
+          "iat_value": 72480,
+          "name": "EnterCriticalSection"
+        },
+        {
+          "data": 72504,
+          "hint": 930,
+          "iat_value": 72504,
+          "name": "LeaveCriticalSection"
+        },
+        {
+          "data": 72528,
+          "hint": 1263,
+          "iat_value": 72528,
+          "name": "SetErrorMode"
+        },
+        {
+          "data": 72544,
+          "hint": 704,
+          "iat_value": 72544,
+          "name": "GetStdHandle"
+        },
+        {
+          "data": 72560,
+          "hint": 194,
+          "iat_value": 72560,
+          "name": "CreateFileW"
+        },
+        {
+          "data": 72574,
+          "hint": 1505,
+          "iat_value": 72574,
+          "name": "WriteFile"
+        },
+        {
+          "data": 72586,
+          "hint": 1018,
+          "iat_value": 72586,
+          "name": "OutputDebugStringW"
+        },
+        {
+          "data": 72608,
+          "hint": 1069,
+          "iat_value": 72608,
+          "name": "QueryPerformanceCounter"
+        },
+        {
+          "data": 72634,
+          "hint": 1070,
+          "iat_value": 72634,
+          "name": "QueryPerformanceFrequency"
+        },
+        {
+          "data": 72662,
+          "hint": 815,
+          "iat_value": 72662,
+          "name": "HeapAlloc"
+        },
+        {
+          "data": 72674,
+          "hint": 819,
+          "iat_value": 72674,
+          "name": "HeapFree"
+        },
+        {
+          "data": 72686,
+          "hint": 674,
+          "iat_value": 72686,
+          "name": "GetProcessHeap"
+        },
+        {
+          "data": 72704,
+          "hint": 839,
+          "iat_value": 72704,
+          "name": "InitializeCriticalSection"
+        },
+        {
+          "data": 72732,
+          "hint": 261,
+          "iat_value": 72732,
+          "name": "DeleteCriticalSection"
+        },
+        {
+          "data": 72756,
+          "hint": 337,
+          "iat_value": 72756,
+          "name": "ExitProcess"
+        },
+        {
+          "data": 72770,
+          "hint": 525,
+          "iat_value": 72770,
+          "name": "GetCurrentThread"
+        },
+        {
+          "data": 72790,
+          "hint": 669,
+          "iat_value": 72790,
+          "name": "GetProcAddress"
+        },
+        {
+          "data": 72808,
+          "hint": 1323,
+          "iat_value": 72808,
+          "name": "SetThreadAffinityMask"
+        },
+        {
+          "data": 72832,
+          "hint": 1547,
+          "iat_value": 72832,
+          "name": "lstrlenW"
+        },
+        {
+          "data": 72844,
+          "hint": 933,
+          "iat_value": 72844,
+          "name": "LoadLibraryA"
+        },
+        {
+          "data": 72860,
+          "hint": 500,
+          "iat_value": 72860,
+          "name": "GetConsoleScreenBufferInfo"
+        },
+        {
+          "data": 72890,
+          "hint": 1244,
+          "iat_value": 72890,
+          "name": "SetConsoleTextAttribute"
+        },
+        {
+          "data": 72916,
+          "hint": 1504,
+          "iat_value": 72916,
+          "name": "WriteConsoleW"
+        },
+        {
+          "data": 72946,
+          "hint": 877,
+          "iat_value": 72946,
+          "name": "IsProcessorFeaturePresent"
+        }
+      ],
+      "forwarder_chain": 0,
+      "import_address_table_rva": 57344,
+      "import_lookup_table_rva": 72380,
+      "name": "KERNEL32.dll",
+      "timedatestamp": 0
+    }
+  ],
+  "optional_header": {
+    "addressof_entrypoint": 17818,
+    "baseof_code": 4096,
+    "baseof_data": 57344,
+    "checksum": 0,
+    "dll_characteristics": 32832,
+    "file_alignment": 512,
+    "imagebase": 4194304,
+    "loader_flags": 0,
+    "magic": "PE32",
+    "major_image_version": 0,
+    "major_linker_version": 14,
+    "major_operating_system_version": 5,
+    "major_subsystem_version": 5,
+    "minor_image_version": 0,
+    "minor_linker_version": 0,
+    "minor_operating_system_version": 1,
+    "minor_subsystem_version": 1,
+    "numberof_rva_and_size": 16,
+    "section_alignment": 4096,
+    "sizeof_code": 53248,
+    "sizeof_headers": 1024,
+    "sizeof_heap_commit": 4096,
+    "sizeof_heap_reserve": 1048576,
+    "sizeof_image": 192512,
+    "sizeof_initialized_data": 129536,
+    "sizeof_stack_commit": 4096,
+    "sizeof_stack_reserve": 1048576,
+    "sizeof_uninitialized_data": 0,
+    "subsystem": "WINDOWS_CUI",
+    "win32_version_value": 0
+  },
+  "rich_header": {
+    "entries": [
+      {
+        "build_id": 24215,
+        "count": 1,
+        "id": 4128
+      },
+      {
+        "build_id": 24215,
+        "count": 27,
+        "id": 4160
+      },
+      {
+        "build_id": 65501,
+        "count": 1,
+        "id": 53248
+      },
+      {
+        "build_id": 0,
+        "count": 24,
+        "id": 4096
+      },
+      {
+        "build_id": 65501,
+        "count": 3,
+        "id": 51968
+      },
+      {
+        "build_id": 65501,
+        "count": 1,
+        "id": 52736
+      },
+      {
+        "build_id": 24123,
+        "count": 1,
+        "id": 4160
+      },
+      {
+        "build_id": 24123,
+        "count": 3,
+        "id": 4144
+      },
+      {
+        "build_id": 24123,
+        "count": 1,
+        "id": 4176
+      },
+      {
+        "build_id": 0,
+        "count": 0,
+        "id": 0
+      }
+    ],
+    "key": 1479179875
+  },
+  "sections": [
+    {
+      "characteristics": [
+        "CNT_CODE",
+        "MEM_EXECUTE",
+        "MEM_READ"
+      ],
+      "entropy": 6.561,
+      "name": ".text",
+      "offset": 1024,
+      "pointerto_relocation": 0,
+      "size": 53248,
+      "virtual_address": 4096,
+      "virtual_size": 53060
+    },
+    {
+      "characteristics": [
+        "CNT_INITIALIZED_DATA",
+        "MEM_READ"
+      ],
+      "entropy": 7.36768,
+      "name": ".rdata",
+      "offset": 54272,
+      "pointerto_relocation": 0,
+      "size": 15872,
+      "virtual_address": 57344,
+      "virtual_size": 15630
+    },
+    {
+      "characteristics": [
+        "CNT_INITIALIZED_DATA",
+        "MEM_READ",
+        "MEM_WRITE"
+      ],
+      "entropy": 7.98964,
+      "name": ".data",
+      "offset": 70144,
+      "pointerto_relocation": 0,
+      "size": 58880,
+      "virtual_address": 73728,
+      "virtual_size": 59480
+    },
+    {
+      "characteristics": [
+        "CNT_INITIALIZED_DATA",
+        "MEM_READ",
+        "MEM_WRITE"
+      ],
+      "entropy": 5.08332,
+      "name": ".9v3o1",
+      "offset": 129024,
+      "pointerto_relocation": 0,
+      "size": 51200,
+      "virtual_address": 135168,
+      "virtual_size": 51200
+    },
+    {
+      "characteristics": [
+        "CNT_INITIALIZED_DATA",
+        "MEM_DISCARDABLE",
+        "MEM_READ"
+      ],
+      "entropy": 6.72897,
+      "name": ".reloc",
+      "offset": 180224,
+      "pointerto_relocation": 0,
+      "size": 2560,
+      "virtual_address": 188416,
+      "virtual_size": 2560
+    }
+  ]
+}

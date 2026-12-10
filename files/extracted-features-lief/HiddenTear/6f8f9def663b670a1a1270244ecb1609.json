@@ -1,0 +1,343 @@
+{
+  "data_directories": [
+    {
+      "RVA": 0,
+      "size": 0,
+      "type": "EXPORT_TABLE"
+    },
+    {
+      "RVA": 123248,
+      "section": ".text",
+      "size": 75,
+      "type": "IMPORT_TABLE"
+    },
+    {
+      "RVA": 131072,
+      "section": ".rsrc",
+      "size": 2048,
+      "type": "RESOURCE_TABLE"
+    },
+    {
+      "RVA": 0,
+      "size": 0,
+      "type": "EXCEPTION_TABLE"
+    },
+    {
+      "RVA": 0,
+      "size": 0,
+      "type": "CERTIFICATE_TABLE"
+    },
+    {
+      "RVA": 139264,
+      "section": ".reloc",
+      "size": 12,
+      "type": "BASE_RELOCATION_TABLE"
+    },
+    {
+      "RVA": 0,
+      "size": 0,
+      "type": "DEBUG"
+    },
+    {
+      "RVA": 0,
+      "size": 0,
+      "type": "ARCHITECTURE"
+    },
+    {
+      "RVA": 0,
+      "size": 0,
+      "type": "GLOBAL_PTR"
+    },
+    {
+      "RVA": 0,
+      "size": 0,
+      "type": "TLS_TABLE"
+    },
+    {
+      "RVA": 0,
+      "size": 0,
+      "type": "LOAD_CONFIG_TABLE"
+    },
+    {
+      "RVA": 0,
+      "size": 0,
+      "type": "BOUND_IMPORT"
+    },
+    {
+      "RVA": 8192,
+      "section": ".text",
+      "size": 8,
+      "type": "IAT"
+    },
+    {
+      "RVA": 0,
+      "size": 0,
+      "type": "DELAY_IMPORT_DESCRIPTOR"
+    },
+    {
+      "RVA": 8200,
+      "section": ".text",
+      "size": 72,
+      "type": "CLR_RUNTIME_HEADER"
+    }
+  ],
+  "dos_header": {
+    "addressof_new_exeheader": 128,
+    "addressof_relocation_table": 64,
+    "checksum": 0,
+    "file_size_in_pages": 3,
+    "header_size_in_paragraphs": 4,
+    "initial_ip": 0,
+    "initial_relative_cs": 0,
+    "initial_relative_ss": 0,
+    "initial_sp": 184,
+    "magic": 23117,
+    "maximum_extra_paragraphs": 65535,
+    "minimum_extra_paragraphs": 0,
+    "numberof_relocation": 0,
+    "oem_id": 0,
+    "oem_info": 0,
+    "overlay_number": 0,
+    "used_bytes_in_last_page": 144
+  },
+  "entrypoint": 4317630,
+  "header": {
+    "characteristics": 258,
+    "machine": "I386",
+    "numberof_sections": 3,
+    "numberof_symbols": 0,
+    "pointerto_symbol_table": 0,
+    "signature": [
+      80,
+      69,
+      0,
+      0
+    ],
+    "sizeof_optional_header": 224,
+    "time_date_stamp": 1572525015
+  },
+  "imports": [
+    {
+      "entries": [
+        {
+          "data": 123296,
+          "hint": 0,
+          "iat_value": 123296,
+          "name": "_CorExeMain"
+        }
+      ],
+      "forwarder_chain": 0,
+      "import_address_table_rva": 8192,
+      "import_lookup_table_rva": 123288,
+      "name": "mscoree.dll",
+      "timedatestamp": 0
+    }
+  ],
+  "optional_header": {
+    "addressof_entrypoint": 123326,
+    "baseof_code": 8192,
+    "baseof_data": 0,
+    "checksum": 0,
+    "dll_characteristics": 34112,
+    "file_alignment": 512,
+    "imagebase": 4194304,
+    "loader_flags": 0,
+    "magic": "PE32",
+    "major_image_version": 0,
+    "major_linker_version": 8,
+    "major_operating_system_version": 4,
+    "major_subsystem_version": 4,
+    "minor_image_version": 0,
+    "minor_linker_version": 0,
+    "minor_operating_system_version": 0,
+    "minor_subsystem_version": 0,
+    "numberof_rva_and_size": 16,
+    "section_alignment": 8192,
+    "sizeof_code": 115200,
+    "sizeof_headers": 512,
+    "sizeof_heap_commit": 4096,
+    "sizeof_heap_reserve": 1048576,
+    "sizeof_image": 147456,
+    "sizeof_initialized_data": 2560,
+    "sizeof_stack_commit": 4096,
+    "sizeof_stack_reserve": 1048576,
+    "sizeof_uninitialized_data": 0,
+    "subsystem": "WINDOWS_GUI",
+    "win32_version_value": 0
+  },
+  "relocations": [
+    {
+      "block_size": 12,
+      "entries": [
+        {
+          "data": 12736,
+          "position": 448,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 0,
+          "position": 0,
+          "type": "ABSOLUTE"
+        }
+      ],
+      "virtual_address": 122880
+    }
+  ],
+  "resources_manager": {
+    "manifest": "\ufeff<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?>\n<assembly xmlns=\"urn:schemas-microsoft-com:asm.v1\" manifestVersion=\"1.0\">\n  <assemblyIdentity version=\"1.0.0.0\" name=\"MyApplication.app\"/>\n  <trustInfo xmlns=\"urn:schemas-microsoft-com:asm.v2\">\n    <security>\n      <requestedPrivileges xmlns=\"urn:schemas-microsoft-com:asm.v3\">\n        <requestedExecutionLevel level=\"asInvoker\" uiAccess=\"false\"/>\n      </requestedPrivileges>\n    </security>\n  </trustInfo>\n</assembly>",
+    "version": [
+      {
+        "file_info": {
+          "file_os": 4,
+          "file_type": 1,
+          "file_version_ls": 1122893825,
+          "file_version_ms": 655360,
+          "product_version_ls": 1122893825,
+          "product_version_ms": 655360,
+          "signature": 4277077181,
+          "struct_version": 65536
+        },
+        "key": "VS_VERSION_INFO",
+        "string_file_info": {
+          "items": [
+            {
+              "key": "000004b0",
+              "type": 1,
+              "values": [
+                [
+                  "Assembly Version",
+                  "10.0.17134.1"
+                ],
+                [
+                  "Comments",
+                  "help keep all Windows systems file secure and to provide the latest features and improvements."
+                ],
+                [
+                  "CompanyName",
+                  "Microsoft Corporation."
+                ],
+                [
+                  "FileDescription",
+                  "Windows Update Assistant"
+                ],
+                [
+                  "FileVersion",
+                  "10.0.17134.1"
+                ],
+                [
+                  "InternalName",
+                  "WindowsUpdate.exe"
+                ],
+                [
+                  "LegalCopyright",
+                  "Microsoft Corporation. All rights reserved \u00a9"
+                ],
+                [
+                  "OriginalFilename",
+                  "WindowsUpdate.exe"
+                ],
+                [
+                  "ProductName",
+                  "Microsoft\u00ae Windows\u00ae Operating System"
+                ],
+                [
+                  "ProductVersion",
+                  "10.0.17134.1"
+                ]
+              ]
+            }
+          ],
+          "key": "StringFileInfo",
+          "type": 1
+        },
+        "type": 0,
+        "var_file_info": {
+          "key": "VarFileInfo",
+          "translations": [
+            "Out of range/Out of range/DEFAULT",
+            "Out of range/Out of range/DEFAULT",
+            "Out of range/Out of range/DEFAULT",
+            "Out of range/Out of range/DEFAULT",
+            "Out of range/Out of range/DEFAULT",
+            "Out of range/NEUTRAL/DEFAULT",
+            "UTF_16/NEUTRAL/DEFAULT"
+          ],
+          "type": 1
+        }
+      }
+    ]
+  },
+  "resources_tree": {
+    "childs": [
+      {
+        "childs": [
+          {
+            "childs": [
+              {
+                "id": 0
+              }
+            ],
+            "id": 1
+          }
+        ],
+        "id": 16
+      },
+      {
+        "childs": [
+          {
+            "childs": [
+              {
+                "id": 0
+              }
+            ],
+            "id": 1
+          }
+        ],
+        "id": 24
+      }
+    ]
+  },
+  "sections": [
+    {
+      "characteristics": [
+        "CNT_CODE",
+        "MEM_EXECUTE",
+        "MEM_READ"
+      ],
+      "entropy": 5.56034,
+      "name": ".text",
+      "offset": 512,
+      "pointerto_relocation": 0,
+      "size": 115200,
+      "virtual_address": 8192,
+      "virtual_size": 115140
+    },
+    {
+      "characteristics": [
+        "CNT_INITIALIZED_DATA",
+        "MEM_READ"
+      ],
+      "entropy": 3.8147,
+      "name": ".rsrc",
+      "offset": 115712,
+      "pointerto_relocation": 0,
+      "size": 2048,
+      "virtual_address": 131072,
+      "virtual_size": 2048
+    },
+    {
+      "characteristics": [
+        "CNT_INITIALIZED_DATA",
+        "MEM_DISCARDABLE",
+        "MEM_READ"
+      ],
+      "entropy": 1.94734,
+      "name": ".reloc",
+      "offset": 117760,
+      "pointerto_relocation": 0,
+      "size": 512,
+      "virtual_address": 139264,
+      "virtual_size": 12
+    }
+  ]
+}

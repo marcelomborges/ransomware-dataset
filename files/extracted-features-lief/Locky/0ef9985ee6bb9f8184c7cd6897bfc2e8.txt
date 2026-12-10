@@ -1,0 +1,269 @@
+Dos Header
+==========
+Magic:                        5a4d
+Used Bytes In The LastPage:   90
+File Size In Pages:           3
+Number Of Relocation:         0
+Header Size In Paragraphs:    4
+Minimum Extra Paragraphs:     0
+Maximum Extra Paragraphs:     ffff
+Initial Relative SS:          0
+Initial SP:                   b8
+Checksum:                     0
+Initial IP:                   0
+Initial Relative CS:          0
+Address Of Relocation Table:  40
+Overlay Number:               0
+OEM id:                       0
+OEM info:                     0
+Address Of New Exe Header:    f0
+
+Rich Header
+===========
+Key: 4162d6e0
+  - ID: 0x9100 Build ID: 0x7809 Count: 1
+  - ID: 0x9400 Build ID: 0x7809 Count: 1
+  - ID: 0x1000 Build ID: 0x0000 Count: 795
+  - ID: 0x9300 Build ID: 0x7809 Count: 31
+  - ID: 0x7e00 Build ID: 0xc627 Count: 1
+  - ID: 0x8400 Build ID: 0x7809 Count: 49
+  - ID: 0x8300 Build ID: 0x7809 Count: 93
+  - ID: 0x9500 Build ID: 0x7809 Count: 6
+  - ID: 0x0000 Build ID: 0x0000 Count: 0
+
+
+Header
+======
+Signature:                    50 45 0 0 
+Machine:                      I386
+Number Of Sections:           3
+Pointer To Symbol Table:      0
+Number Of Symbols:            0
+Size Of Optional Header:      e0
+Characteristics:              RELOCS_STRIPPED - EXECUTABLE_IMAGE - CHARA_32BIT_MACHINE
+Time Date Stamp:              56c5aed0
+
+Optional Header
+===============
+Magic:                           10b
+Major Linker Version:            9
+Minor Linker Version:            0
+Size Of Code:                    19000
+Size Of Initialized Data:        7000
+Size Of Uninitialized Data:      15000
+Address Of Entry Point:          2ec10
+Base Of Code:                    16000
+Base Of Data:                    2f000
+Image Base:                      400000
+Section Alignment:               1000
+File Alignment:                  200
+Major Operating System Version:  5
+Minor Operating System Version:  1
+Major Image Version:             0
+Minor Image Version:             0
+Major Subsystem Version:         5
+Minor Subsystem Version:         1
+Win32 Version Value:             0
+Size Of Image:                   36000
+Size Of Headers:                 1000
+CheckSum:                        0
+Subsystem:                       WINDOWS_GUI
+DLL Characteristics:             
+- TERMINAL_SERVER_AWARE
+Size Of Stack Reserve:           100000
+Size Of Stack Commit:            1000
+Size Of Heap Reserve:            100000
+Size Of Heap Commit:             1000
+Loader Flags:                    0
+Number Of RVA And Size:          10
+
+Data directories
+================
+Data directory "EXPORT_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "IMPORT_TABLE"
+RVA: 0x   35d8c
+Size: 0x  258
+Section:  .rsrc
+
+Data directory "RESOURCE_TABLE"
+RVA: 0x   2f000
+Size: 0x  6d8c
+Section:  .rsrc
+
+Data directory "EXCEPTION_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "CERTIFICATE_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "BASE_RELOCATION_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "DEBUG"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "ARCHITECTURE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "GLOBAL_PTR"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "TLS_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "LOAD_CONFIG_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "BOUND_IMPORT"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "IAT"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "DELAY_IMPORT_DESCRIPTOR"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "CLR_RUNTIME_HEADER"
+RVA: 0x   0
+Size: 0x  0
+
+
+Sections
+========
+UPX0      15000     1000      0         400       0         -0        CNT_UNINITIALIZED_DATA - MEM_EXECUTE - MEM_READ - MEM_WRITE
+UPX1      19000     16000     18e00     400       0         7.8467    CNT_INITIALIZED_DATA - MEM_EXECUTE - MEM_READ - MEM_WRITE
+.rsrc     7000      2f000     7000      19200     0         6.06927   CNT_INITIALIZED_DATA - MEM_READ - MEM_WRITE
+
+Imports
+=======
+ADVAPI32.dll        0         35e68     0         0         
+	 - FreeSid                          35f38               35f38               0                   
+
+COMCTL32.dll        0         35e70     0         0         
+	 - _TrackMouseEvent                 35f42               35f42               0                   
+
+GDI32.dll           0         35e78     0         0         
+	 - LPtoDP                           35f54               35f54               0                   
+
+KERNEL32.DLL        0         35e80     0         0         
+	 - LoadLibraryA                     35f7a               35f7a               0                   
+	 - ExitProcess                      35f5c               35f5c               0                   
+	 - GetProcAddress                   35f6a               35f6a               0                   
+	 - VirtualProtect                   35f88               35f88               0                   
+
+msvcrt.dll          0         35e94     0         0         
+	 - free                             35f98               35f98               0                   
+
+ole32.dll           0         35e9c     0         0         
+	 - CoInitialize                     35f9e               35f9e               0                   
+
+oledlg.dll          0         35ea4     0         0         
+	 - OleUIBusyW                       35fac               35fac               0                   
+
+SHELL32.dll         0         35eac     0         0         
+	 - SHGetMalloc                      35fb8               35fb8               0                   
+
+USER32.dll          0         35eb4     0         0         
+	 - SetRect                          35fc6               35fc6               0                   
+
+VERSION.dll         0         35ebc     0         0         
+	 - VerQueryValueA                   35fd0               35fd0               0                   
+
+
+Resources
+=========
+  [[36mDirectory[0m] ID: 02 - BITMAP
+    [[36mDirectory[0m] [44m2178+111[0m
+      [[33mData[0m] ID: 1033 - ENGLISH/ENGLISH_US
+    [[36mDirectory[0m] ID: 2178
+      [[33mData[0m] ID: 1033 - ENGLISH/ENGLISH_US
+  [[36mDirectory[0m] ID: 03 - ICON
+    [[36mDirectory[0m] ID: 01
+      [[33mData[0m] ID: 1033 - ENGLISH/ENGLISH_US
+    [[36mDirectory[0m] ID: 02
+      [[33mData[0m] ID: 1033 - ENGLISH/ENGLISH_US
+    [[36mDirectory[0m] ID: 03
+      [[33mData[0m] ID: 1033 - ENGLISH/ENGLISH_US
+    [[36mDirectory[0m] ID: 04
+      [[33mData[0m] ID: 1033 - ENGLISH/ENGLISH_US
+    [[36mDirectory[0m] ID: 05
+      [[33mData[0m] ID: 1033 - ENGLISH/ENGLISH_US
+    [[36mDirectory[0m] ID: 06
+      [[33mData[0m] ID: 1033 - ENGLISH/ENGLISH_US
+    [[36mDirectory[0m] ID: 07
+      [[33mData[0m] ID: 1033 - ENGLISH/ENGLISH_US
+  [[36mDirectory[0m] ID: 14 - GROUP_ICON
+    [[36mDirectory[0m] [44mIDI_ICON3[0m
+      [[33mData[0m] ID: 1033 - ENGLISH/ENGLISH_US
+    [[36mDirectory[0m] [44mIDI_ICON4[0m
+      [[33mData[0m] ID: 1033 - ENGLISH/ENGLISH_US
+  [[36mDirectory[0m] ID: 16 - VERSION
+    [[36mDirectory[0m] ID: 01
+      [[33mData[0m] ID: 1033 - ENGLISH/ENGLISH_US
+
+Types: BITMAP - ICON - GROUP_ICON - VERSION
+
+Langs: ENGLISH
+
+Sub-langs: ENGLISH_US
+
+Version
+=======
+
+type: 0
+key:  VS_VERSION_INFO
+
+Fixed file info
+===============
+Signature:       feef04bd
+Struct version:  10000
+File version:    5 - 0 - 5 - 0
+Product version: 5 - 0 - 6 - 0
+File OS:         WINDOWS32
+File type:       APP
+
+String file info
+================
+type:  1
+key:   StringFileInfo
+
+type:   1
+key:    040904E4: (ENGLISH - ENGLISH_US - WINDOWS_1252)
+Items:  
+    'CompanyName': 'Info-ZIP'
+    'FileDescription': 'Info-2Ij 2ij for 1inme 2qnjole'
+    'FileVersion': '5.2'
+    'InternalName': '!2z'
+    'LegalCopyright': 'Copyright © Info-ZIP 1997 - 2008'
+    'OriginalFilename': 'm1c2.dll'
+    'ProductName': 'Zip'
+    'ProductVersion': '5.5'
+
+
+Var file info
+=============
+type:         1
+key:          VarFileInfo
+Translations: WINDOWS_1252/ENGLISH/ENGLISH_US
+
+
+
+
+Symbols
+=======
+
+

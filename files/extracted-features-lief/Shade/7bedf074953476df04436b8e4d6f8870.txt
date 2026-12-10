@@ -1,0 +1,432 @@
+Dos Header
+==========
+Magic:                        5a4d
+Used Bytes In The LastPage:   90
+File Size In Pages:           3
+Number Of Relocation:         0
+Header Size In Paragraphs:    4
+Minimum Extra Paragraphs:     0
+Maximum Extra Paragraphs:     ffff
+Initial Relative SS:          0
+Initial SP:                   b8
+Checksum:                     0
+Initial IP:                   0
+Initial Relative CS:          0
+Address Of Relocation Table:  40
+Overlay Number:               0
+OEM id:                       0
+OEM info:                     0
+Address Of New Exe Header:    f8
+
+Rich Header
+===========
+Key: 9b05e0e4
+  - ID: 0xde00 Build ID: 0x9eb5 Count: 1
+  - ID: 0x9700 Build ID: 0x0000 Count: 1
+  - ID: 0xdb00 Build ID: 0x520d Count: 1
+  - ID: 0xe100 Build ID: 0x9eb5 Count: 4
+  - ID: 0xe000 Build ID: 0x9eb5 Count: 1
+  - ID: 0x1000 Build ID: 0x0000 Count: 224
+  - ID: 0xcb00 Build ID: 0xffdd Count: 35
+  - ID: 0xe100 Build ID: 0x520d Count: 52
+  - ID: 0xe000 Build ID: 0x520d Count: 156
+  - ID: 0xdf00 Build ID: 0x520d Count: 35
+  - ID: 0x0000 Build ID: 0x0000 Count: 0
+
+
+Header
+======
+Signature:                    50 45 0 0 
+Machine:                      I386
+Number Of Sections:           3
+Pointer To Symbol Table:      0
+Number Of Symbols:            0
+Size Of Optional Header:      e0
+Characteristics:              RELOCS_STRIPPED - EXECUTABLE_IMAGE - CHARA_32BIT_MACHINE
+Time Date Stamp:              5dd71f03
+
+Optional Header
+===============
+Magic:                           10b
+Major Linker Version:            c
+Minor Linker Version:            0
+Size Of Code:                    163000
+Size Of Initialized Data:        7000
+Size Of Uninitialized Data:      27000
+Address Of Entry Point:          18a430
+Base Of Code:                    28000
+Base Of Data:                    18b000
+Image Base:                      400000
+Section Alignment:               1000
+File Alignment:                  200
+Major Operating System Version:  6
+Minor Operating System Version:  0
+Major Image Version:             0
+Minor Image Version:             0
+Major Subsystem Version:         6
+Minor Subsystem Version:         0
+Win32 Version Value:             0
+Size Of Image:                   213000
+Size Of Headers:                 1000
+CheckSum:                        1755bb
+Subsystem:                       WINDOWS_GUI
+DLL Characteristics:             
+- NX_COMPAT
+- TERMINAL_SERVER_AWARE
+Size Of Stack Reserve:           100000
+Size Of Stack Commit:            1000
+Size Of Heap Reserve:            100000
+Size Of Heap Commit:             1000
+Loader Flags:                    0
+Number Of RVA And Size:          10
+
+Data directories
+================
+Data directory "EXPORT_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "IMPORT_TABLE"
+RVA: 0x   191968
+Size: 0x  408
+Section:  .rsrc
+
+Data directory "RESOURCE_TABLE"
+RVA: 0x   18b000
+Size: 0x  6968
+Section:  .rsrc
+
+Data directory "EXCEPTION_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "CERTIFICATE_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "BASE_RELOCATION_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "DEBUG"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "ARCHITECTURE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "GLOBAL_PTR"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "TLS_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "LOAD_CONFIG_TABLE"
+RVA: 0x   18a5e4
+Size: 0x  48
+Section:  UPX1
+
+Data directory "BOUND_IMPORT"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "IAT"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "DELAY_IMPORT_DESCRIPTOR"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "CLR_RUNTIME_HEADER"
+RVA: 0x   0
+Size: 0x  0
+
+
+Sections
+========
+UPX0      27000     1000      0         400       0         -0        CNT_UNINITIALIZED_DATA - MEM_EXECUTE - MEM_READ - MEM_WRITE
+UPX1      163000    28000     162800    400       0         7.77244   CNT_INITIALIZED_DATA - MEM_EXECUTE - MEM_READ - MEM_WRITE
+.rsrc     88000     18b000    6e00      162c00    0         4.93883   CNT_INITIALIZED_DATA - MEM_READ - MEM_WRITE
+
+Imports
+=======
+KERNEL32.DLL        0         191ad0    0         0         
+	 - LoadLibraryA                     191c32              191c32              0                   
+	 - GetProcAddress                   191c40              191c40              0                   
+	 - VirtualProtect                   191c50              191c50              0                   
+	 - VirtualAlloc                     191c60              191c60              0                   
+	 - VirtualFree                      191c6e              191c6e              0                   
+	 - ExitProcess                      191c7c              191c7c              0                   
+
+ADVAPI32.dll        0         191aec    0         0         
+	 - FreeSid                          191c8a              191c8a              0                   
+
+AVIFIL32.dll        0         191af4    0         0         
+	 - AVIStreamStart                   191c94              191c94              0                   
+
+COMCTL32.dll        0         191afc    0         0         
+	 - ImageList_Add                    191ca4              191ca4              0                   
+
+COMDLG32.dll        0         191b04    0         0         
+	 - PrintDlgA                        191cb4              191cb4              0                   
+
+GDI32.dll           0         191b0c    0         0         
+	 - EndDoc                           191cc0              191cc0              0                   
+
+gdiplus.dll         0         191b14    0         0         
+	 - GdiplusStartup                   191cc8              191cc8              0                   
+
+MSACM32.dll         0         191b1c    0         0         
+	 - acmDriverOpen                    191cd8              191cd8              0                   
+
+msi.dll             0         191b24    0         0         
+	 - 800000e6            800000e6            0                   
+
+NETAPI32.dll        0         191b2c    0         0         
+	 - NetAuditClear                    191ce8              191ce8              0                   
+
+ole32.dll           0         191b34    0         0         
+	 - CoUninitialize                   191cf8              191cf8              0                   
+
+RPCRT4.dll          0         191b3c    0         0         
+	 - UuidToStringA                    191d08              191d08              0                   
+
+SETUPAPI.dll        0         191b44    0         0         
+	 - CM_Free_Log_Conf                 191d18              191d18              0                   
+
+USER32.dll          0         191b4c    0         0         
+	 - GetDC                            191d2a              191d2a              0                   
+
+UxTheme.dll         0         191b54    0         0         
+	 - SetThemeAppProperties            191d32              191d32              0                   
+
+WINMM.dll           0         191b5c    0         0         
+	 - timeEndPeriod                    191d4a              191d4a              0                   
+
+WS2_32.dll          0         191b64    0         0         
+	 - WSALookupServiceEnd              191d5a              191d5a              0                   
+
+
+Resources
+=========
+  [[36mDirectory[0m] [44mAFX[0m
+    [[36mDirectory[0m] [44m834[0m
+      [[33mData[0m] ID: 1033 - ENGLISH/ENGLISH_US
+    [[36mDirectory[0m] [44m835[0m
+      [[33mData[0m] ID: 1033 - ENGLISH/ENGLISH_US
+  [[36mDirectory[0m] [44mSCID[0m
+    [[36mDirectory[0m] [44m951[0m
+      [[33mData[0m] ID: 1033 - ENGLISH/ENGLISH_US
+    [[36mDirectory[0m] [44m952[0m
+      [[33mData[0m] ID: 1033 - ENGLISH/ENGLISH_US
+    [[36mDirectory[0m] [44m953[0m
+      [[33mData[0m] ID: 1033 - ENGLISH/ENGLISH_US
+    [[36mDirectory[0m] [44m954[0m
+      [[33mData[0m] ID: 1033 - ENGLISH/ENGLISH_US
+    [[36mDirectory[0m] [44m955[0m
+      [[33mData[0m] ID: 1033 - ENGLISH/ENGLISH_US
+    [[36mDirectory[0m] [44m956[0m
+      [[33mData[0m] ID: 1033 - ENGLISH/ENGLISH_US
+  [[36mDirectory[0m] [44mSTYLE[0m
+    [[36mDirectory[0m] [44m261[0m
+      [[33mData[0m] ID: 1033 - ENGLISH/ENGLISH_US
+    [[36mDirectory[0m] [44m262[0m
+      [[33mData[0m] ID: 1033 - ENGLISH/ENGLISH_US
+    [[36mDirectory[0m] [44m263[0m
+      [[33mData[0m] ID: 1033 - ENGLISH/ENGLISH_US
+    [[36mDirectory[0m] [44m264[0m
+      [[33mData[0m] ID: 1033 - ENGLISH/ENGLISH_US
+  [[36mDirectory[0m] ID: 01 - CURSOR
+    [[36mDirectory[0m] ID: 1369
+      [[33mData[0m] ID: 1033 - ENGLISH/ENGLISH_US
+    [[36mDirectory[0m] ID: 3839
+      [[33mData[0m] ID: 1033 - ENGLISH/ENGLISH_US
+    [[36mDirectory[0m] ID: 7107
+      [[33mData[0m] ID: 1033 - ENGLISH/ENGLISH_US
+    [[36mDirectory[0m] ID: 10060
+      [[33mData[0m] ID: 1033 - ENGLISH/ENGLISH_US
+    [[36mDirectory[0m] ID: 10241
+      [[33mData[0m] ID: 1033 - ENGLISH/ENGLISH_US
+    [[36mDirectory[0m] ID: 11438
+      [[33mData[0m] ID: 1033 - ENGLISH/ENGLISH_US
+  [[36mDirectory[0m] ID: 03 - ICON
+    [[36mDirectory[0m] ID: 01
+      [[33mData[0m] ID: 1033 - ENGLISH/ENGLISH_US
+    [[36mDirectory[0m] ID: 02
+      [[33mData[0m] ID: 1033 - ENGLISH/ENGLISH_US
+    [[36mDirectory[0m] ID: 03
+      [[33mData[0m] ID: 1033 - ENGLISH/ENGLISH_US
+  [[36mDirectory[0m] ID: 12 - GROUP_CURSOR
+    [[36mDirectory[0m] [44mCX_RIGHTSCROLLCURSOR[0m
+      [[33mData[0m] ID: 1033 - ENGLISH/ENGLISH_US
+    [[36mDirectory[0m] [44mSAILBOAT[0m
+      [[33mData[0m] ID: 1033 - ENGLISH/ENGLISH_US
+    [[36mDirectory[0m] ID: 565
+      [[33mData[0m] ID: 1033 - ENGLISH/ENGLISH_US
+    [[36mDirectory[0m] ID: 3795
+      [[33mData[0m] ID: 1033 - ENGLISH/ENGLISH_US
+    [[36mDirectory[0m] ID: 5206
+      [[33mData[0m] ID: 1033 - ENGLISH/ENGLISH_US
+    [[36mDirectory[0m] ID: 6533
+      [[33mData[0m] ID: 1033 - ENGLISH/ENGLISH_US
+    [[36mDirectory[0m] ID: 7491
+      [[33mData[0m] ID: 1033 - ENGLISH/ENGLISH_US
+    [[36mDirectory[0m] ID: 11956
+      [[33mData[0m] ID: 1033 - ENGLISH/ENGLISH_US
+  [[36mDirectory[0m] ID: 14 - GROUP_ICON
+    [[36mDirectory[0m] ID: 101
+      [[33mData[0m] ID: 1033 - ENGLISH/ENGLISH_US
+  [[36mDirectory[0m] ID: 16 - VERSION
+    [[36mDirectory[0m] ID: 01
+      [[33mData[0m] ID: 1033 - ENGLISH/ENGLISH_US
+  [[36mDirectory[0m] ID: 24 - MANIFEST
+    [[36mDirectory[0m] ID: 01
+      [[33mData[0m] ID: 1033 - ENGLISH/ENGLISH_US
+
+Types: CURSOR - ICON - GROUP_CURSOR - GROUP_ICON - VERSION - MANIFEST
+
+Langs: ENGLISH
+
+Sub-langs: ENGLISH_US
+
+Manifest
+========
+
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<assembly xmlns="urn:schemas-microsoft-com:asm.v1" manifestVersion="1.0">
+ <assemblyIdentity
+    version="5.0.0.0"
+    name="Enthusiasm"
+    processorArchitecture="X86"
+    type="win32"/>
+ <compatibility xmlns="urn:schemas-microsoft-com:compatibility.v1">
+    <application>
+            <!--This Id value indicates the application supports Windows Vista/Server 2008 functionality -->
+            <supportedOS Id="{e2011457-1546-43c5-a5fe-008deee3d3f0}"/> 
+            <!--This Id value indicates the application supports Windows 7/Server 2008 R2 functionality-->
+            <supportedOS Id="{35138b9a-5d96-4fbd-8e2d-a2440225f93a}"/>
+            <!--This Id value indicates the application supports Windows 8/Server 2012 functionality-->
+            <supportedOS Id="{4a2f28e3-53b9-4441-ba9c-d69d4a4a6e38}"/>
+            <!-- This Id value indicates the application supports Windows Blue/Server 2012 R2 functionality-->            
+            <supportedOS Id="{1f676c76-80e1-4239-95bb-83d0f6d0da78}"/>
+			<!-- Windows 10 -->
+			<supportedOS Id="{8e0f7a12-bfb3-4fe8-b9a5-48fd50a15a9a}"/>
+    </application>
+ </compatibility>
+  <!-- Programmatically change this setting -->
+ <trustInfo xmlns="urn:schemas-microsoft-com:asm.v3">
+  <security>
+   <requestedPrivileges>
+    <requestedExecutionLevel
+     level="AsInvoker"
+     uiAccess="false"/>
+   </requestedPrivileges>
+  </security>
+ </trustInfo>
+</assembly>
+
+Version
+=======
+
+type: 0
+key:  VS_VERSION_INFO
+
+Fixed file info
+===============
+Signature:       feef04bd
+Struct version:  10000
+File version:    6 - 4 - 2 - 2
+Product version: 6 - 4 - 2 - 2
+File OS:         NT_WINDOWS32
+File type:       APP
+
+String file info
+================
+type:  1
+key:   StringFileInfo
+
+type:   1
+key:    040904b0: (ENGLISH - ENGLISH_US - UTF_16)
+Items:  
+    'Comments': 'Adcs Cancels'
+    'CompanyName': 'Hyperionics Technology LLC'
+    'FileDescription': 'Adcs Cancels'
+    'FileVersion': '6.4.2.2'
+    'InternalName': 'SecondFdder'
+    'Languages': 'English'
+    'LegalCopyright': 'Copyright © 2013. All rights reserved. Hyperionics Technology LLC'
+    'LegalTrademarks': 'Copyright © 2013. All rights reserved. Hyperionics Technology LLC'
+    'OriginalFilename': 'SecondFdder'
+    'PrivateBuild': '6.4.2.2'
+    'ProductName': 'SecondFdder'
+    'ProductVersion': '6.4.2.2'
+
+
+Var file info
+=============
+type:         1
+key:          VarFileInfo
+Translations: UTF_16/ENGLISH/ENGLISH_US
+
+
+Icon #0 : 
+ID:                              1
+Size:                            64x64 pixels
+Color count:                     0
+Reserved:                        0
+Planes:                          1
+Bit count:                       20
+Hash:                            fffffffff822f042
+
+Icon #1 : 
+ID:                              2
+Size:                            32x32 pixels
+Color count:                     0
+Reserved:                        0
+Planes:                          1
+Bit count:                       20
+Hash:                            2e0cc7e5
+
+Icon #2 : 
+ID:                              3
+Size:                            16x16 pixels
+Color count:                     0
+Reserved:                        0
+Planes:                          1
+Bit count:                       20
+Hash:                            ffffffffe9fd5bc2
+
+
+
+Symbols
+=======
+
+Load Configuration
+==================
+Version:                                     SEH
+Characteristics:                             0x48
+Timedatestamp:                               0
+Major version:                               0
+Minor version:                               0
+Global flags clear:                          0
+Global flags set:                            0
+Critical section default timeout:            0
+Decommit free block threshold:               0
+Decommit total free threshold:               0
+Lock prefix table:                           0
+Maximum allocation size:                     0
+Virtual memory threshold:                    0
+Process affinity mask:                       0
+Process heap flags:                          0
+CSD Version:                                 0
+Reserved 1:                                  0
+Edit list:                                   0
+Security cookie:                             0x43e110
+SE handler table:                            0x439fe0
+SE handler count:                            27
+
+

@@ -1,0 +1,724 @@
+{
+  "data_directories": [
+    {
+      "RVA": 0,
+      "size": 0,
+      "type": "EXPORT_TABLE"
+    },
+    {
+      "RVA": 379916,
+      "section": ".rsrc",
+      "size": 832,
+      "type": "IMPORT_TABLE"
+    },
+    {
+      "RVA": 372736,
+      "section": ".rsrc",
+      "size": 7180,
+      "type": "RESOURCE_TABLE"
+    },
+    {
+      "RVA": 0,
+      "size": 0,
+      "type": "EXCEPTION_TABLE"
+    },
+    {
+      "RVA": 0,
+      "size": 0,
+      "type": "CERTIFICATE_TABLE"
+    },
+    {
+      "RVA": 380748,
+      "section": ".rsrc",
+      "size": 12,
+      "type": "BASE_RELOCATION_TABLE"
+    },
+    {
+      "RVA": 0,
+      "size": 0,
+      "type": "DEBUG"
+    },
+    {
+      "RVA": 0,
+      "size": 0,
+      "type": "ARCHITECTURE"
+    },
+    {
+      "RVA": 0,
+      "size": 0,
+      "type": "GLOBAL_PTR"
+    },
+    {
+      "RVA": 0,
+      "size": 0,
+      "type": "TLS_TABLE"
+    },
+    {
+      "RVA": 0,
+      "size": 0,
+      "type": "LOAD_CONFIG_TABLE"
+    },
+    {
+      "RVA": 0,
+      "size": 0,
+      "type": "BOUND_IMPORT"
+    },
+    {
+      "RVA": 0,
+      "size": 0,
+      "type": "IAT"
+    },
+    {
+      "RVA": 0,
+      "size": 0,
+      "type": "DELAY_IMPORT_DESCRIPTOR"
+    },
+    {
+      "RVA": 0,
+      "size": 0,
+      "type": "CLR_RUNTIME_HEADER"
+    }
+  ],
+  "dos_header": {
+    "addressof_new_exeheader": 240,
+    "addressof_relocation_table": 64,
+    "checksum": 0,
+    "file_size_in_pages": 3,
+    "header_size_in_paragraphs": 4,
+    "initial_ip": 0,
+    "initial_relative_cs": 0,
+    "initial_relative_ss": 0,
+    "initial_sp": 184,
+    "magic": 23117,
+    "maximum_extra_paragraphs": 65535,
+    "minimum_extra_paragraphs": 0,
+    "numberof_relocation": 0,
+    "oem_id": 0,
+    "oem_info": 0,
+    "overlay_number": 0,
+    "used_bytes_in_last_page": 144
+  },
+  "entrypoint": 4563168,
+  "header": {
+    "characteristics": 258,
+    "machine": "I386",
+    "numberof_sections": 3,
+    "numberof_symbols": 0,
+    "pointerto_symbol_table": 0,
+    "signature": [
+      80,
+      69,
+      0,
+      0
+    ],
+    "sizeof_optional_header": 224,
+    "time_date_stamp": 1378565877
+  },
+  "imports": [
+    {
+      "entries": [
+        {
+          "data": 380512,
+          "hint": 0,
+          "iat_value": 380512,
+          "name": "LoadLibraryA"
+        },
+        {
+          "data": 380526,
+          "hint": 0,
+          "iat_value": 380526,
+          "name": "GetProcAddress"
+        },
+        {
+          "data": 380542,
+          "hint": 0,
+          "iat_value": 380542,
+          "name": "VirtualProtect"
+        },
+        {
+          "data": 380558,
+          "hint": 0,
+          "iat_value": 380558,
+          "name": "VirtualAlloc"
+        },
+        {
+          "data": 380572,
+          "hint": 0,
+          "iat_value": 380572,
+          "name": "VirtualFree"
+        },
+        {
+          "data": 380586,
+          "hint": 0,
+          "iat_value": 380586,
+          "name": "ExitProcess"
+        }
+      ],
+      "forwarder_chain": 0,
+      "import_address_table_rva": 380216,
+      "import_lookup_table_rva": 0,
+      "name": "KERNEL32.DLL",
+      "timedatestamp": 0
+    },
+    {
+      "entries": [
+        {
+          "data": 380600,
+          "hint": 0,
+          "iat_value": 380600,
+          "name": "RegFlushKey"
+        }
+      ],
+      "forwarder_chain": 0,
+      "import_address_table_rva": 380244,
+      "import_lookup_table_rva": 0,
+      "name": "ADVAPI32.dll",
+      "timedatestamp": 0
+    },
+    {
+      "entries": [
+        {
+          "data": 2147484058,
+          "hint": 0,
+          "iat_value": 2147484058,
+          "name": "",
+          "ordinal": 410
+        }
+      ],
+      "forwarder_chain": 0,
+      "import_address_table_rva": 380252,
+      "import_lookup_table_rva": 0,
+      "name": "COMCTL32.dll",
+      "timedatestamp": 0
+    },
+    {
+      "entries": [
+        {
+          "data": 380614,
+          "hint": 0,
+          "iat_value": 380614,
+          "name": "CryptDecodeObjectEx"
+        }
+      ],
+      "forwarder_chain": 0,
+      "import_address_table_rva": 380260,
+      "import_lookup_table_rva": 0,
+      "name": "CRYPT32.dll",
+      "timedatestamp": 0
+    },
+    {
+      "entries": [
+        {
+          "data": 380636,
+          "hint": 0,
+          "iat_value": 380636,
+          "name": "DeleteDC"
+        }
+      ],
+      "forwarder_chain": 0,
+      "import_address_table_rva": 380268,
+      "import_lookup_table_rva": 0,
+      "name": "GDI32.dll",
+      "timedatestamp": 0
+    },
+    {
+      "entries": [
+        {
+          "data": 380646,
+          "hint": 0,
+          "iat_value": 380646,
+          "name": "GdipFree"
+        }
+      ],
+      "forwarder_chain": 0,
+      "import_address_table_rva": 380276,
+      "import_lookup_table_rva": 0,
+      "name": "gdiplus.dll",
+      "timedatestamp": 0
+    },
+    {
+      "entries": [
+        {
+          "data": 380656,
+          "hint": 0,
+          "iat_value": 380656,
+          "name": "AlphaBlend"
+        }
+      ],
+      "forwarder_chain": 0,
+      "import_address_table_rva": 380284,
+      "import_lookup_table_rva": 0,
+      "name": "MSIMG32.dll",
+      "timedatestamp": 0
+    },
+    {
+      "entries": [
+        {
+          "data": 380668,
+          "hint": 0,
+          "iat_value": 380668,
+          "name": "memcpy"
+        }
+      ],
+      "forwarder_chain": 0,
+      "import_address_table_rva": 380292,
+      "import_lookup_table_rva": 0,
+      "name": "msvcrt.dll",
+      "timedatestamp": 0
+    },
+    {
+      "entries": [
+        {
+          "data": 380676,
+          "hint": 0,
+          "iat_value": 380676,
+          "name": "CoTaskMemFree"
+        }
+      ],
+      "forwarder_chain": 0,
+      "import_address_table_rva": 380300,
+      "import_lookup_table_rva": 0,
+      "name": "ole32.dll",
+      "timedatestamp": 0
+    },
+    {
+      "entries": [
+        {
+          "data": 380692,
+          "hint": 0,
+          "iat_value": 380692,
+          "name": "SHGetFileInfoW"
+        }
+      ],
+      "forwarder_chain": 0,
+      "import_address_table_rva": 380308,
+      "import_lookup_table_rva": 0,
+      "name": "SHELL32.dll",
+      "timedatestamp": 0
+    },
+    {
+      "entries": [
+        {
+          "data": 2147483660,
+          "hint": 0,
+          "iat_value": 2147483660,
+          "name": "",
+          "ordinal": 12
+        }
+      ],
+      "forwarder_chain": 0,
+      "import_address_table_rva": 380316,
+      "import_lookup_table_rva": 0,
+      "name": "SHLWAPI.dll",
+      "timedatestamp": 0
+    },
+    {
+      "entries": [
+        {
+          "data": 380708,
+          "hint": 0,
+          "iat_value": 380708,
+          "name": "GetDC"
+        }
+      ],
+      "forwarder_chain": 0,
+      "import_address_table_rva": 380324,
+      "import_lookup_table_rva": 0,
+      "name": "USER32.dll",
+      "timedatestamp": 0
+    },
+    {
+      "entries": [
+        {
+          "data": 380716,
+          "hint": 0,
+          "iat_value": 380716,
+          "name": "SetWindowTheme"
+        }
+      ],
+      "forwarder_chain": 0,
+      "import_address_table_rva": 380332,
+      "import_lookup_table_rva": 0,
+      "name": "UxTheme.dll",
+      "timedatestamp": 0
+    },
+    {
+      "entries": [
+        {
+          "data": 380732,
+          "hint": 0,
+          "iat_value": 380732,
+          "name": "WinHttpOpen"
+        }
+      ],
+      "forwarder_chain": 0,
+      "import_address_table_rva": 380340,
+      "import_lookup_table_rva": 0,
+      "name": "WINHTTP.dll",
+      "timedatestamp": 0
+    }
+  ],
+  "optional_header": {
+    "addressof_entrypoint": 368864,
+    "baseof_code": 65536,
+    "baseof_data": 372736,
+    "checksum": 0,
+    "dll_characteristics": 33088,
+    "file_alignment": 512,
+    "imagebase": 4194304,
+    "loader_flags": 0,
+    "magic": "PE32",
+    "major_image_version": 0,
+    "major_linker_version": 11,
+    "major_operating_system_version": 5,
+    "major_subsystem_version": 5,
+    "minor_image_version": 0,
+    "minor_linker_version": 0,
+    "minor_operating_system_version": 1,
+    "minor_subsystem_version": 1,
+    "numberof_rva_and_size": 16,
+    "section_alignment": 4096,
+    "sizeof_code": 307200,
+    "sizeof_headers": 4096,
+    "sizeof_heap_commit": 4096,
+    "sizeof_heap_reserve": 1048576,
+    "sizeof_image": 380928,
+    "sizeof_initialized_data": 8192,
+    "sizeof_stack_commit": 4096,
+    "sizeof_stack_reserve": 1048576,
+    "sizeof_uninitialized_data": 61440,
+    "subsystem": "WINDOWS_GUI",
+    "win32_version_value": 0
+  },
+  "relocations": [
+    {
+      "block_size": 12,
+      "entries": [
+        {
+          "data": 12514,
+          "position": 226,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 0,
+          "position": 0,
+          "type": "ABSOLUTE"
+        }
+      ],
+      "virtual_address": 368640
+    }
+  ],
+  "resources_manager": {
+    "icons": [
+      {
+        "bit_count": 32,
+        "color_count": 0,
+        "height": 32,
+        "id": 1,
+        "planes": 1,
+        "reserved": 0,
+        "width": 32
+      },
+      {
+        "bit_count": 32,
+        "color_count": 0,
+        "height": 16,
+        "id": 2,
+        "planes": 1,
+        "reserved": 0,
+        "width": 16
+      }
+    ],
+    "manifest": "<?xml version='1.0' encoding='UTF-8' standalone='yes'?>\n\n<assembly xmlns='urn:schemas-microsoft-com:asm.v1' manifestVersion='1.0'>\n\n  <trustInfo xmlns=\"urn:schemas-microsoft-com:asm.v3\">\n\n    <security>\n\n      <requestedPrivileges>\n\n        <requestedExecutionLevel level='asInvoker' uiAccess='false' />\n\n      </requestedPrivileges>\n\n    </security>\n\n  </trustInfo>\n\n  <dependency>\n\n    <dependentAssembly>\n\n      <assemblyIdentity type='win32' name='Microsoft.Windows.Common-Controls' version='6.0.0.0' processorArchitecture='x86' publicKeyToken='6595b64144ccf1df' language='*' />\n\n    </dependentAssembly>\n\n  </dependency>\n\n</assembly>"
+  },
+  "resources_tree": {
+    "childs": [
+      {
+        "childs": [
+          {
+            "childs": [
+              {
+                "id": 0
+              }
+            ],
+            "id": 1
+          },
+          {
+            "childs": [
+              {
+                "id": 0
+              }
+            ],
+            "id": 2
+          }
+        ],
+        "id": 3
+      },
+      {
+        "childs": [
+          {
+            "childs": [
+              {
+                "id": 0
+              }
+            ],
+            "id": 101
+          },
+          {
+            "childs": [
+              {
+                "id": 0
+              }
+            ],
+            "id": 102
+          },
+          {
+            "childs": [
+              {
+                "id": 0
+              }
+            ],
+            "id": 103
+          },
+          {
+            "childs": [
+              {
+                "id": 0
+              }
+            ],
+            "id": 104
+          },
+          {
+            "childs": [
+              {
+                "id": 0
+              }
+            ],
+            "id": 105
+          }
+        ],
+        "id": 5
+      },
+      {
+        "childs": [
+          {
+            "childs": [
+              {
+                "id": 0
+              }
+            ],
+            "id": 101
+          },
+          {
+            "childs": [
+              {
+                "id": 0
+              }
+            ],
+            "id": 102
+          },
+          {
+            "childs": [
+              {
+                "id": 0
+              }
+            ],
+            "id": 103
+          },
+          {
+            "childs": [
+              {
+                "id": 0
+              }
+            ],
+            "id": 2000
+          },
+          {
+            "childs": [
+              {
+                "id": 0
+              }
+            ],
+            "id": 2002
+          },
+          {
+            "childs": [
+              {
+                "id": 0
+              }
+            ],
+            "id": 2003
+          },
+          {
+            "childs": [
+              {
+                "id": 0
+              }
+            ],
+            "id": 2004
+          },
+          {
+            "childs": [
+              {
+                "id": 0
+              }
+            ],
+            "id": 2010
+          },
+          {
+            "childs": [
+              {
+                "id": 0
+              }
+            ],
+            "id": 2012
+          },
+          {
+            "childs": [
+              {
+                "id": 0
+              }
+            ],
+            "id": 2013
+          },
+          {
+            "childs": [
+              {
+                "id": 0
+              }
+            ],
+            "id": 2014
+          }
+        ],
+        "id": 10
+      },
+      {
+        "childs": [
+          {
+            "childs": [
+              {
+                "id": 0
+              }
+            ],
+            "id": 101
+          }
+        ],
+        "id": 14
+      },
+      {
+        "childs": [
+          {
+            "childs": [
+              {
+                "id": 1033
+              }
+            ],
+            "id": 1
+          }
+        ],
+        "id": 24
+      }
+    ]
+  },
+  "rich_header": {
+    "entries": [
+      {
+        "build_id": 60610,
+        "count": 1,
+        "id": 52224
+      },
+      {
+        "build_id": 0,
+        "count": 1,
+        "id": 38656
+      },
+      {
+        "build_id": 60610,
+        "count": 1,
+        "id": 51456
+      },
+      {
+        "build_id": 60610,
+        "count": 67,
+        "id": 54016
+      },
+      {
+        "build_id": 30729,
+        "count": 33,
+        "id": 37632
+      },
+      {
+        "build_id": 0,
+        "count": 316,
+        "id": 4096
+      },
+      {
+        "build_id": 30729,
+        "count": 3,
+        "id": 38144
+      },
+      {
+        "build_id": 30729,
+        "count": 1,
+        "id": 33536
+      },
+      {
+        "build_id": 30729,
+        "count": 1,
+        "id": 33792
+      },
+      {
+        "build_id": 0,
+        "count": 0,
+        "id": 0
+      }
+    ],
+    "key": 2603412919
+  },
+  "sections": [
+    {
+      "characteristics": [
+        "CNT_UNINITIALIZED_DATA",
+        "MEM_EXECUTE",
+        "MEM_READ",
+        "MEM_WRITE"
+      ],
+      "entropy": -0.0,
+      "name": "UPX0",
+      "offset": 1024,
+      "pointerto_relocation": 0,
+      "size": 0,
+      "virtual_address": 4096,
+      "virtual_size": 61440
+    },
+    {
+      "characteristics": [
+        "CNT_INITIALIZED_DATA",
+        "MEM_EXECUTE",
+        "MEM_READ",
+        "MEM_WRITE"
+      ],
+      "entropy": 7.7854,
+      "name": "UPX1",
+      "offset": 1024,
+      "pointerto_relocation": 0,
+      "size": 304128,
+      "virtual_address": 65536,
+      "virtual_size": 307200
+    },
+    {
+      "characteristics": [
+        "CNT_INITIALIZED_DATA",
+        "MEM_READ",
+        "MEM_WRITE"
+      ],
+      "entropy": 5.14744,
+      "name": ".rsrc",
+      "offset": 305152,
+      "pointerto_relocation": 0,
+      "size": 8192,
+      "virtual_address": 372736,
+      "virtual_size": 8192
+    }
+  ]
+}

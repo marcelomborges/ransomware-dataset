@@ -1,0 +1,245 @@
+Dos Header
+==========
+Magic:                        5a4d
+Used Bytes In The LastPage:   90
+File Size In Pages:           3
+Number Of Relocation:         0
+Header Size In Paragraphs:    4
+Minimum Extra Paragraphs:     0
+Maximum Extra Paragraphs:     ffff
+Initial Relative SS:          0
+Initial SP:                   b8
+Checksum:                     0
+Initial IP:                   0
+Initial Relative CS:          0
+Address Of Relocation Table:  40
+Overlay Number:               0
+OEM id:                       0
+OEM info:                     0
+Address Of New Exe Header:    80
+
+Header
+======
+Signature:                    50 45 0 0 
+Machine:                      I386
+Number Of Sections:           4
+Pointer To Symbol Table:      0
+Number Of Symbols:            0
+Size Of Optional Header:      e0
+Characteristics:              RELOCS_STRIPPED - EXECUTABLE_IMAGE - LINE_NUMS_STRIPPED - LOCAL_SYMS_STRIPPED - CHARA_32BIT_MACHINE
+Time Date Stamp:              4f25949f
+
+Optional Header
+===============
+Magic:                           10b
+Major Linker Version:            5
+Minor Linker Version:            c
+Size Of Code:                    1800
+Size Of Initialized Data:        1800
+Size Of Uninitialized Data:      0
+Address Of Entry Point:          21d1
+Base Of Code:                    1000
+Base Of Data:                    3000
+Image Base:                      400000
+Section Alignment:               1000
+File Alignment:                  200
+Major Operating System Version:  4
+Minor Operating System Version:  0
+Major Image Version:             0
+Minor Image Version:             0
+Major Subsystem Version:         4
+Minor Subsystem Version:         0
+Win32 Version Value:             0
+Size Of Image:                   9000
+Size Of Headers:                 1000
+CheckSum:                        0
+Subsystem:                       WINDOWS_GUI
+DLL Characteristics:             
+Size Of Stack Reserve:           100000
+Size Of Stack Commit:            1000
+Size Of Heap Reserve:            100000
+Size Of Heap Commit:             1000
+Loader Flags:                    0
+Number Of RVA And Size:          10
+
+Data directories
+================
+Data directory "EXPORT_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "IMPORT_TABLE"
+RVA: 0x   3138
+Size: 0x  a0
+Section:  .rdata
+
+Data directory "RESOURCE_TABLE"
+RVA: 0x   8000
+Size: 0x  7f8
+Section:  .rsrc
+
+Data directory "EXCEPTION_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "CERTIFICATE_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "BASE_RELOCATION_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "DEBUG"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "ARCHITECTURE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "GLOBAL_PTR"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "TLS_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "LOAD_CONFIG_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "BOUND_IMPORT"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "IAT"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "DELAY_IMPORT_DESCRIPTOR"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "CLR_RUNTIME_HEADER"
+RVA: 0x   0
+Size: 0x  0
+
+
+Sections
+========
+.text     1688      1000      1800      400       0         5.76395   CNT_CODE - MEM_EXECUTE - MEM_READ
+.rdata    820       3000      a00       1c00      0         4.06789   CNT_INITIALIZED_DATA - MEM_READ
+.data     38bb      4000      600       2600      0         4.89562   CNT_INITIALIZED_DATA - MEM_READ - MEM_WRITE
+.rsrc     7f8       8000      800       2c00      0         7.25245   CNT_INITIALIZED_DATA - MEM_READ - MEM_WRITE
+
+Imports
+=======
+KERNEL32.DLL        0         303c      0         0         
+	 - lstrlenA                         3364                3364                0                   
+	 - CloseHandle                      336e                336e                0                   
+	 - CopyFileA                        337c                337c                0                   
+	 - CreateFileA                      3388                3388                0                   
+	 - ExitProcess                      3396                3396                0                   
+	 - FindClose                        33a4                33a4                0                   
+	 - FindFirstFileA                   33b0                33b0                0                   
+	 - FindNextFileA                    33c0                33c0                0                   
+	 - FindResourceA                    33d0                33d0                0                   
+	 - FreeResource                     33e0                33e0                0                   
+	 - GetCommandLineA                  33ee                33ee                0                   
+	 - GetEnvironmentVariableA          3400                3400                0                   
+	 - GetFileAttributesA               341a                341a                0                   
+	 - GetFileSize                      342e                342e                0                   
+	 - GetFileTime                      343c                343c                0                   
+	 - GetLogicalDrives                 344a                344a                0                   
+	 - GetModuleFileNameA               345c                345c                0                   
+	 - GetModuleHandleA                 3470                3470                0                   
+	 - GetProcessHeap                   3482                3482                0                   
+	 - GetTempPathA                     3492                3492                0                   
+	 - GetWindowsDirectoryA             34a0                34a0                0                   
+	 - GlobalFree                       34b6                34b6                0                   
+	 - HeapAlloc                        34c2                34c2                0                   
+	 - LoadResource                     34ce                34ce                0                   
+	 - LockResource                     34dc                34dc                0                   
+	 - MoveFileA                        34ea                34ea                0                   
+	 - ReadFile                         34f6                34f6                0                   
+	 - RtlMoveMemory                    3500                3500                0                   
+	 - SetErrorMode                     3510                3510                0                   
+	 - SetFilePointer                   351e                351e                0                   
+	 - SetFileTime                      352e                352e                0                   
+	 - SizeofResource                   353c                353c                0                   
+	 - WriteFile                        354c                354c                0                   
+	 - lstrcatA                         3558                3558                0                   
+	 - lstrcmpA                         3562                3562                0                   
+	 - lstrcmpiA                        356c                356c                0                   
+	 - lstrcpyA                         3578                3578                0                   
+
+advapi32.dll        0         3000      0         0         
+	 - RegCreateKeyExA                  3582                3582                0                   
+	 - CryptCreateHash                  3594                3594                0                   
+	 - CryptDestroyHash                 35a6                35a6                0                   
+	 - CryptGetHashParam                35b8                35b8                0                   
+	 - RegSetValueExA                   35cc                35cc                0                   
+	 - RegDeleteKeyA                    35dc                35dc                0                   
+	 - CryptAcquireContextA             35ec                35ec                0                   
+	 - RegCloseKey                      3602                3602                0                   
+	 - CryptReleaseContext              3610                3610                0                   
+	 - CryptHashData                    3626                3626                0                   
+
+comctl32.dll        0         302c      0         0         
+	 - InitCommonControls               3636                3636                0                   
+
+gdi32.dll           0         3034      0         0         
+	 - CreateFontIndirectA              364a                364a                0                   
+
+shell32.dll         0         30d4      0         0         
+	 - ShellExecuteA                    3660                3660                0                   
+	 - SHGetSpecialFolderPathA          3670                3670                0                   
+
+shlwapi.dll         0         30e0      0         0         
+	 - PathFindFileNameA                368a                368a                0                   
+	 - PathFindExtensionA               369e                369e                0                   
+	 - PathAddBackslashA                36b2                36b2                0                   
+	 - PathMatchSpecA                   36c6                36c6                0                   
+
+user32.dll          0         30f4      0         0         
+	 - RegisterClassExA                 36d6                36d6                0                   
+	 - PeekMessageA                     36e8                36e8                0                   
+	 - SendMessageA                     36f6                36f6                0                   
+	 - LoadCursorA                      3704                3704                0                   
+	 - GetSystemMetrics                 3712                3712                0                   
+	 - GetMessageA                      3724                3724                0                   
+	 - GetDlgItemTextA                  3732                3732                0                   
+	 - EndPaint                         3744                3744                0                   
+	 - SystemParametersInfoA            374e                374e                0                   
+	 - TranslateMessage                 3766                3766                0                   
+	 - UpdateWindow                     3778                3778                0                   
+	 - MessageBoxA                      3786                3786                0                   
+	 - DispatchMessageA                 3794                3794                0                   
+	 - DefWindowProcA                   37a6                37a6                0                   
+	 - CreateWindowExA                  37b6                37b6                0                   
+	 - BeginPaint                       37c8                37c8                0                   
+
+
+Resources
+=========
+  [[36mDirectory[0m] [44mIMAGE[0m
+    [[36mDirectory[0m] ID: 2000
+      [[33mData[0m] ID: 1033 - ENGLISH/ENGLISH_US
+  [[36mDirectory[0m] ID: 02 - BITMAP
+    [[36mDirectory[0m] ID: 14
+      [[33mData[0m] ID: 00 - NEUTRAL/DEFAULT
+
+Types: BITMAP
+
+Langs: NEUTRAL - ENGLISH
+
+Sub-langs: DEFAULT - ENGLISH_US
+
+
+
+Symbols
+=======
+
+

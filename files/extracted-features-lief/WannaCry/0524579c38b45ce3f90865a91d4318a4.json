@@ -1,0 +1,769 @@
+{
+  "data_directories": [
+    {
+      "RVA": 0,
+      "size": 0,
+      "type": "EXPORT_TABLE"
+    },
+    {
+      "RVA": 25168,
+      "section": ".rdata",
+      "size": 140,
+      "type": "IMPORT_TABLE"
+    },
+    {
+      "RVA": 327680,
+      "section": ".rsrc",
+      "size": 4621736,
+      "type": "RESOURCE_TABLE"
+    },
+    {
+      "RVA": 0,
+      "size": 0,
+      "type": "EXCEPTION_TABLE"
+    },
+    {
+      "RVA": 0,
+      "size": 0,
+      "type": "CERTIFICATE_TABLE"
+    },
+    {
+      "RVA": 0,
+      "size": 0,
+      "type": "BASE_RELOCATION_TABLE"
+    },
+    {
+      "RVA": 0,
+      "size": 0,
+      "type": "DEBUG"
+    },
+    {
+      "RVA": 0,
+      "size": 0,
+      "type": "ARCHITECTURE"
+    },
+    {
+      "RVA": 0,
+      "size": 0,
+      "type": "GLOBAL_PTR"
+    },
+    {
+      "RVA": 0,
+      "size": 0,
+      "type": "TLS_TABLE"
+    },
+    {
+      "RVA": 0,
+      "size": 0,
+      "type": "LOAD_CONFIG_TABLE"
+    },
+    {
+      "RVA": 0,
+      "size": 0,
+      "type": "BOUND_IMPORT"
+    },
+    {
+      "RVA": 24576,
+      "section": ".rdata",
+      "size": 324,
+      "type": "IAT"
+    },
+    {
+      "RVA": 0,
+      "size": 0,
+      "type": "DELAY_IMPORT_DESCRIPTOR"
+    },
+    {
+      "RVA": 0,
+      "size": 0,
+      "type": "CLR_RUNTIME_HEADER"
+    }
+  ],
+  "dos_header": {
+    "addressof_new_exeheader": 232,
+    "addressof_relocation_table": 64,
+    "checksum": 0,
+    "file_size_in_pages": 3,
+    "header_size_in_paragraphs": 4,
+    "initial_ip": 0,
+    "initial_relative_cs": 0,
+    "initial_relative_ss": 0,
+    "initial_sp": 184,
+    "magic": 23117,
+    "maximum_extra_paragraphs": 65535,
+    "minimum_extra_paragraphs": 0,
+    "numberof_relocation": 0,
+    "oem_id": 0,
+    "oem_info": 0,
+    "overlay_number": 0,
+    "used_bytes_in_last_page": 144
+  },
+  "entrypoint": 4214720,
+  "header": {
+    "characteristics": 271,
+    "machine": "I386",
+    "numberof_sections": 4,
+    "numberof_symbols": 0,
+    "pointerto_symbol_table": 0,
+    "signature": [
+      80,
+      69,
+      0,
+      0
+    ],
+    "sizeof_optional_header": 224,
+    "time_date_stamp": 1493368429
+  },
+  "imports": [
+    {
+      "entries": [
+        {
+          "data": 25818,
+          "hint": 912,
+          "iat_value": 25818,
+          "name": "WaitForSingleObject"
+        },
+        {
+          "data": 25840,
+          "hint": 479,
+          "iat_value": 25840,
+          "name": "GetTickCount"
+        },
+        {
+          "data": 25856,
+          "hint": 185,
+          "iat_value": 25856,
+          "name": "ExitProcess"
+        },
+        {
+          "data": 25870,
+          "hint": 916,
+          "iat_value": 25870,
+          "name": "WideCharToMultiByte"
+        },
+        {
+          "data": 25892,
+          "hint": 629,
+          "iat_value": 25892,
+          "name": "MultiByteToWideChar"
+        },
+        {
+          "data": 25800,
+          "hint": 863,
+          "iat_value": 25800,
+          "name": "TerminateThread"
+        },
+        {
+          "data": 25932,
+          "hint": 369,
+          "iat_value": 25932,
+          "name": "GetLastError"
+        },
+        {
+          "data": 25948,
+          "hint": 594,
+          "iat_value": 25948,
+          "name": "LoadLibraryA"
+        },
+        {
+          "data": 25964,
+          "hint": 67,
+          "iat_value": 25964,
+          "name": "CopyFileA"
+        },
+        {
+          "data": 25976,
+          "hint": 350,
+          "iat_value": 25976,
+          "name": "GetFileAttributesA"
+        },
+        {
+          "data": 25998,
+          "hint": 75,
+          "iat_value": 25998,
+          "name": "CreateDirectoryA"
+        },
+        {
+          "data": 25792,
+          "hint": 854,
+          "iat_value": 25792,
+          "name": "Sleep"
+        },
+        {
+          "data": 25774,
+          "hint": 102,
+          "iat_value": 25774,
+          "name": "CreateProcessA"
+        },
+        {
+          "data": 25760,
+          "hint": 623,
+          "iat_value": 25760,
+          "name": "MoveFileExA"
+        },
+        {
+          "data": 25744,
+          "hint": 227,
+          "iat_value": 25744,
+          "name": "FindResourceA"
+        },
+        {
+          "data": 25728,
+          "hint": 599,
+          "iat_value": 25728,
+          "name": "LoadResource"
+        },
+        {
+          "data": 25712,
+          "hint": 613,
+          "iat_value": 25712,
+          "name": "LockResource"
+        },
+        {
+          "data": 25694,
+          "hint": 853,
+          "iat_value": 25694,
+          "name": "SizeofResource"
+        },
+        {
+          "data": 25680,
+          "hint": 83,
+          "iat_value": 25680,
+          "name": "CreateFileA"
+        },
+        {
+          "data": 25668,
+          "hint": 932,
+          "iat_value": 25668,
+          "name": "WriteFile"
+        },
+        {
+          "data": 25654,
+          "hint": 52,
+          "iat_value": 25654,
+          "name": "CloseHandle"
+        },
+        {
+          "data": 25914,
+          "hint": 416,
+          "iat_value": 25914,
+          "name": "GetProcAddress"
+        },
+        {
+          "data": 25632,
+          "hint": 381,
+          "iat_value": 25632,
+          "name": "GetModuleFileNameA"
+        },
+        {
+          "data": 26696,
+          "hint": 383,
+          "iat_value": 26696,
+          "name": "GetModuleHandleA"
+        },
+        {
+          "data": 26716,
+          "hint": 439,
+          "iat_value": 26716,
+          "name": "GetStartupInfoA"
+        }
+      ],
+      "forwarder_chain": 0,
+      "import_address_table_rva": 24624,
+      "import_lookup_table_rva": 25356,
+      "name": "KERNEL32.dll",
+      "timedatestamp": 0
+    },
+    {
+      "entries": [
+        {
+          "data": 26224,
+          "hint": 66,
+          "iat_value": 26224,
+          "name": "ControlService"
+        },
+        {
+          "data": 26208,
+          "hint": 585,
+          "iat_value": 26208,
+          "name": "StartServiceA"
+        },
+        {
+          "data": 26192,
+          "hint": 175,
+          "iat_value": 26192,
+          "name": "DeleteService"
+        },
+        {
+          "data": 26174,
+          "hint": 429,
+          "iat_value": 26174,
+          "name": "OpenSCManagerA"
+        },
+        {
+          "data": 26158,
+          "hint": 431,
+          "iat_value": 26158,
+          "name": "OpenServiceA"
+        },
+        {
+          "data": 26136,
+          "hint": 62,
+          "iat_value": 26136,
+          "name": "CloseServiceHandle"
+        },
+        {
+          "data": 26106,
+          "hint": 586,
+          "iat_value": 26106,
+          "name": "StartServiceCtrlDispatcherA"
+        },
+        {
+          "data": 26076,
+          "hint": 524,
+          "iat_value": 26076,
+          "name": "RegisterServiceCtrlHandlerA"
+        },
+        {
+          "data": 26052,
+          "hint": 52,
+          "iat_value": 26052,
+          "name": "ChangeServiceConfig2A"
+        },
+        {
+          "data": 26032,
+          "hint": 580,
+          "iat_value": 26032,
+          "name": "SetServiceStatus"
+        },
+        {
+          "data": 26242,
+          "hint": 100,
+          "iat_value": 26242,
+          "name": "CreateServiceA"
+        }
+      ],
+      "forwarder_chain": 0,
+      "import_address_table_rva": 24576,
+      "import_lookup_table_rva": 25308,
+      "name": "ADVAPI32.dll",
+      "timedatestamp": 0
+    },
+    {
+      "entries": [
+        {
+          "data": 2147483667,
+          "hint": 0,
+          "iat_value": 2147483667,
+          "name": "",
+          "ordinal": 19
+        },
+        {
+          "data": 2147483664,
+          "hint": 0,
+          "iat_value": 2147483664,
+          "name": "",
+          "ordinal": 16
+        },
+        {
+          "data": 2147483759,
+          "hint": 0,
+          "iat_value": 2147483759,
+          "name": "",
+          "ordinal": 111
+        },
+        {
+          "data": 2147483663,
+          "hint": 0,
+          "iat_value": 2147483663,
+          "name": "",
+          "ordinal": 15
+        },
+        {
+          "data": 2147483659,
+          "hint": 0,
+          "iat_value": 2147483659,
+          "name": "",
+          "ordinal": 11
+        },
+        {
+          "data": 2147483660,
+          "hint": 0,
+          "iat_value": 2147483660,
+          "name": "",
+          "ordinal": 12
+        },
+        {
+          "data": 2147483657,
+          "hint": 0,
+          "iat_value": 2147483657,
+          "name": "",
+          "ordinal": 9
+        },
+        {
+          "data": 2147483651,
+          "hint": 0,
+          "iat_value": 2147483651,
+          "name": "",
+          "ordinal": 3
+        },
+        {
+          "data": 2147483658,
+          "hint": 0,
+          "iat_value": 2147483658,
+          "name": "",
+          "ordinal": 10
+        },
+        {
+          "data": 2147483652,
+          "hint": 0,
+          "iat_value": 2147483652,
+          "name": "",
+          "ordinal": 4
+        },
+        {
+          "data": 2147483666,
+          "hint": 0,
+          "iat_value": 2147483666,
+          "name": "",
+          "ordinal": 18
+        },
+        {
+          "data": 2147483763,
+          "hint": 0,
+          "iat_value": 2147483763,
+          "name": "",
+          "ordinal": 115
+        },
+        {
+          "data": 2147483671,
+          "hint": 0,
+          "iat_value": 2147483671,
+          "name": "",
+          "ordinal": 23
+        }
+      ],
+      "forwarder_chain": 0,
+      "import_address_table_rva": 24844,
+      "import_lookup_table_rva": 25576,
+      "name": "WS2_32.dll",
+      "timedatestamp": 0
+    },
+    {
+      "entries": [
+        {
+          "data": 26306,
+          "hint": 244,
+          "iat_value": 26306,
+          "name": "NetUserEnum"
+        },
+        {
+          "data": 26286,
+          "hint": 105,
+          "iat_value": 26286,
+          "name": "NetApiBufferFree"
+        }
+      ],
+      "forwarder_chain": 0,
+      "import_address_table_rva": 24832,
+      "import_lookup_table_rva": 25564,
+      "name": "NETAPI32.dll",
+      "timedatestamp": 0
+    },
+    {
+      "entries": [
+        {
+          "data": 26334,
+          "hint": 12,
+          "iat_value": 26334,
+          "name": "WNetCancelConnection2A"
+        },
+        {
+          "data": 26360,
+          "hint": 6,
+          "iat_value": 26360,
+          "name": "WNetAddConnection2A"
+        }
+      ],
+      "forwarder_chain": 0,
+      "import_address_table_rva": 24728,
+      "import_lookup_table_rva": 25460,
+      "name": "MPR.dll",
+      "timedatestamp": 0
+    },
+    {
+      "entries": [
+        {
+          "data": 26662,
+          "hint": 202,
+          "iat_value": 26662,
+          "name": "_except_handler3"
+        },
+        {
+          "data": 26644,
+          "hint": 129,
+          "iat_value": 26644,
+          "name": "__set_app_type"
+        },
+        {
+          "data": 26630,
+          "hint": 111,
+          "iat_value": 26630,
+          "name": "__p__fmode"
+        },
+        {
+          "data": 26614,
+          "hint": 106,
+          "iat_value": 26614,
+          "name": "__p__commode"
+        },
+        {
+          "data": 26682,
+          "hint": 183,
+          "iat_value": 26682,
+          "name": "_controlfp"
+        },
+        {
+          "data": 26578,
+          "hint": 131,
+          "iat_value": 26578,
+          "name": "__setusermatherr"
+        },
+        {
+          "data": 26566,
+          "hint": 271,
+          "iat_value": 26566,
+          "name": "_initterm"
+        },
+        {
+          "data": 26550,
+          "hint": 88,
+          "iat_value": 26550,
+          "name": "__getmainargs"
+        },
+        {
+          "data": 26540,
+          "hint": 143,
+          "iat_value": 26540,
+          "name": "_acmdln"
+        },
+        {
+          "data": 26532,
+          "hint": 585,
+          "iat_value": 26532,
+          "name": "exit"
+        },
+        {
+          "data": 26518,
+          "hint": 72,
+          "iat_value": 26518,
+          "name": "_XcptFilter"
+        },
+        {
+          "data": 26598,
+          "hint": 157,
+          "iat_value": 26598,
+          "name": "_adjust_fdiv"
+        },
+        {
+          "data": 26444,
+          "hint": 678,
+          "iat_value": 26444,
+          "name": "rand"
+        },
+        {
+          "data": 26390,
+          "hint": 197,
+          "iat_value": 26390,
+          "name": "_endthreadex"
+        },
+        {
+          "data": 26406,
+          "hint": 705,
+          "iat_value": 26406,
+          "name": "strncpy"
+        },
+        {
+          "data": 26416,
+          "hint": 690,
+          "iat_value": 26416,
+          "name": "sprintf"
+        },
+        {
+          "data": 26426,
+          "hint": 166,
+          "iat_value": 26426,
+          "name": "_beginthreadex"
+        },
+        {
+          "data": 26510,
+          "hint": 211,
+          "iat_value": 26510,
+          "name": "_exit"
+        },
+        {
+          "data": 26452,
+          "hint": 692,
+          "iat_value": 26452,
+          "name": "srand"
+        },
+        {
+          "data": 26460,
+          "hint": 720,
+          "iat_value": 26460,
+          "name": "time"
+        },
+        {
+          "data": 26468,
+          "hint": 73,
+          "iat_value": 26468,
+          "name": "__CxxFrameHandler"
+        },
+        {
+          "data": 26488,
+          "hint": 670,
+          "iat_value": 26488,
+          "name": "printf"
+        }
+      ],
+      "forwarder_chain": 0,
+      "import_address_table_rva": 24740,
+      "import_lookup_table_rva": 25472,
+      "name": "MSVCRT.dll",
+      "timedatestamp": 0
+    }
+  ],
+  "optional_header": {
+    "addressof_entrypoint": 20416,
+    "baseof_code": 4096,
+    "baseof_data": 24576,
+    "checksum": 0,
+    "dll_characteristics": 0,
+    "file_alignment": 4096,
+    "imagebase": 4194304,
+    "loader_flags": 0,
+    "magic": "PE32",
+    "major_image_version": 0,
+    "major_linker_version": 6,
+    "major_operating_system_version": 4,
+    "major_subsystem_version": 4,
+    "minor_image_version": 0,
+    "minor_linker_version": 0,
+    "minor_operating_system_version": 0,
+    "minor_subsystem_version": 0,
+    "numberof_rva_and_size": 16,
+    "section_alignment": 4096,
+    "sizeof_code": 20480,
+    "sizeof_headers": 4096,
+    "sizeof_heap_commit": 4096,
+    "sizeof_heap_reserve": 1048576,
+    "sizeof_image": 4952064,
+    "sizeof_initialized_data": 4927488,
+    "sizeof_stack_commit": 4096,
+    "sizeof_stack_reserve": 1048576,
+    "sizeof_uninitialized_data": 0,
+    "subsystem": "WINDOWS_GUI",
+    "win32_version_value": 0
+  },
+  "rich_header": {
+    "entries": [
+      {
+        "build_id": 27760,
+        "count": 1,
+        "id": 24576
+      },
+      {
+        "build_id": 9782,
+        "count": 2,
+        "id": 45056
+      },
+      {
+        "build_id": 0,
+        "count": 77,
+        "id": 4096
+      },
+      {
+        "build_id": 64560,
+        "count": 11,
+        "id": 23808
+      },
+      {
+        "build_id": 8047,
+        "count": 2,
+        "id": 16384
+      },
+      {
+        "build_id": 8047,
+        "count": 11,
+        "id": 40960
+      },
+      {
+        "build_id": 7299,
+        "count": 2,
+        "id": 57344
+      },
+      {
+        "build_id": 0,
+        "count": 0,
+        "id": 0
+      }
+    ],
+    "key": 3796523601
+  },
+  "sections": [
+    {
+      "characteristics": [
+        "CNT_CODE",
+        "MEM_EXECUTE",
+        "MEM_READ"
+      ],
+      "entropy": 6.63789,
+      "name": ".text",
+      "offset": 4096,
+      "pointerto_relocation": 0,
+      "size": 20480,
+      "virtual_address": 4096,
+      "virtual_size": 16746
+    },
+    {
+      "characteristics": [
+        "CNT_INITIALIZED_DATA",
+        "MEM_READ"
+      ],
+      "entropy": 4.75284,
+      "name": ".rdata",
+      "offset": 24576,
+      "pointerto_relocation": 0,
+      "size": 4096,
+      "virtual_address": 24576,
+      "virtual_size": 2158
+    },
+    {
+      "characteristics": [
+        "CNT_INITIALIZED_DATA",
+        "MEM_READ",
+        "MEM_WRITE"
+      ],
+      "entropy": 7.31365,
+      "name": ".data",
+      "offset": 28672,
+      "pointerto_relocation": 0,
+      "size": 299008,
+      "virtual_address": 28672,
+      "virtual_size": 298376
+    },
+    {
+      "characteristics": [
+        "CNT_INITIALIZED_DATA",
+        "MEM_READ"
+      ],
+      "entropy": -0.0,
+      "name": ".rsrc",
+      "offset": 327680,
+      "pointerto_relocation": 0,
+      "size": 4624384,
+      "virtual_address": 327680,
+      "virtual_size": 4621736
+    }
+  ]
+}

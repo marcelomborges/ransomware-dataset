@@ -1,0 +1,334 @@
+Dos Header
+==========
+Magic:                        5a4d
+Used Bytes In The LastPage:   90
+File Size In Pages:           3
+Number Of Relocation:         0
+Header Size In Paragraphs:    4
+Minimum Extra Paragraphs:     0
+Maximum Extra Paragraphs:     ffff
+Initial Relative SS:          0
+Initial SP:                   b8
+Checksum:                     0
+Initial IP:                   0
+Initial Relative CS:          0
+Address Of Relocation Table:  40
+Overlay Number:               0
+OEM id:                       0
+OEM info:                     0
+Address Of New Exe Header:    d0
+
+Rich Header
+===========
+Key: bbae5ea5
+  - ID: 0x7800 Build ID: 0xc627 Count: 1
+  - ID: 0xdb00 Build ID: 0x520d Count: 1
+  - ID: 0x0000 Build ID: 0x0000 Count: 1
+  - ID: 0x1000 Build ID: 0x0000 Count: 6
+  - ID: 0x5d00 Build ID: 0xfc30 Count: 7
+  - ID: 0x7b00 Build ID: 0xc627 Count: 2
+  - ID: 0x0000 Build ID: 0x0000 Count: 0
+
+
+Header
+======
+Signature:                    50 45 0 0 
+Machine:                      I386
+Number Of Sections:           8
+Pointer To Symbol Table:      0
+Number Of Symbols:            0
+Size Of Optional Header:      e0
+Characteristics:              RELOCS_STRIPPED - EXECUTABLE_IMAGE - LINE_NUMS_STRIPPED - CHARA_32BIT_MACHINE - DEBUG_STRIPPED
+Time Date Stamp:              56d33ddf
+
+Optional Header
+===============
+Magic:                           10b
+Major Linker Version:            8
+Minor Linker Version:            0
+Size Of Code:                    4000
+Size Of Initialized Data:        99000
+Size Of Uninitialized Data:      0
+Address Of Entry Point:          3620
+Base Of Code:                    1000
+Base Of Data:                    5000
+Image Base:                      400000
+Section Alignment:               1000
+File Alignment:                  1000
+Major Operating System Version:  4
+Minor Operating System Version:  0
+Major Image Version:             0
+Minor Image Version:             0
+Major Subsystem Version:         4
+Minor Subsystem Version:         0
+Win32 Version Value:             0
+Size Of Image:                   9e000
+Size Of Headers:                 1000
+CheckSum:                        3400
+Subsystem:                       WINDOWS_GUI
+DLL Characteristics:             
+Size Of Stack Reserve:           100000
+Size Of Stack Commit:            1000
+Size Of Heap Reserve:            100000
+Size Of Heap Commit:             1000
+Loader Flags:                    0
+Number Of RVA And Size:          10
+
+Data directories
+================
+Data directory "EXPORT_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "IMPORT_TABLE"
+RVA: 0x   5180
+Size: 0x  64
+Section:  .rdata
+
+Data directory "RESOURCE_TABLE"
+RVA: 0x   95000
+Size: 0x  8960
+Section:  .rsrc
+
+Data directory "EXCEPTION_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "CERTIFICATE_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "BASE_RELOCATION_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "DEBUG"
+RVA: 0x   5030
+Size: 0x  1c
+Section:  .rdata
+
+Data directory "ARCHITECTURE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "GLOBAL_PTR"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "TLS_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "LOAD_CONFIG_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "BOUND_IMPORT"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "IAT"
+RVA: 0x   5000
+Size: 0x  28
+Section:  .rdata
+
+Data directory "DELAY_IMPORT_DESCRIPTOR"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "CLR_RUNTIME_HEADER"
+RVA: 0x   0
+Size: 0x  0
+
+
+Sections
+========
+.text     2651      1000      3000      1000      0         6.05979   CNT_CODE - MEM_EXECUTE - MEM_READ
+para      382       4000      1000      4000      0         5.52104   CNT_CODE - MEM_EXECUTE - MEM_READ
+.rdata    31f       5000      1000      5000      0         3.9803    CNT_CODE - MEM_EXECUTE - MEM_READ
+.data     5239c     6000      f000      6000      0         7.86586   CNT_INITIALIZED_DATA - MEM_READ - MEM_WRITE
+.crt      186b9     59000     19000     15000     0         7.89531   CNT_INITIALIZED_DATA - MEM_READ - MEM_WRITE
+CODE      186b6     72000     19000     2e000     0         7.84462   CNT_INITIALIZED_DATA - MEM_READ - MEM_WRITE
+.erloc    9c44      8b000     a000      47000     0         7.38269   CNT_INITIALIZED_DATA - MEM_READ - MEM_WRITE
+.rsrc     8960      95000     9000      51000     0         5.75246   CNT_INITIALIZED_DATA - MEM_READ
+
+Imports
+=======
+USER32.dll          51f8      5014      0         0         
+	 - RemovePropA                      520c                520c                22e                 
+
+KERNEL32.dll        51ec      5008      0         0         
+	 - CreateEventW                     523c                523c                4c                  
+	 - GlobalMemoryStatus               5226                5226                1f6                 
+
+msvcrt.dll          5200      501c      0         0         
+	 - memcpy                           5264                5264                4ea                 
+	 - memset                           525a                525a                4ee                 
+
+CLUSAPI.dll         51e4      5000      0         0         
+	 - GetClusterResourceKey            527a                527a                55                  
+
+
+Debug
+=====
+Characteristics:    0
+Timestamp:          56d33ddf
+Major version:      0
+Minor version:      0
+Type:               CODEVIEW
+Size of data:       7f
+Address of rawdata: 52a0
+Pointer to rawdata: 52a0
+
+Code View Signature:  PDB_70
+
+
+
+Resources
+=========
+  [[36mDirectory[0m] ID: 03 - ICON
+    [[36mDirectory[0m] ID: 01
+      [[33mData[0m] ID: 00 - NEUTRAL/DEFAULT
+    [[36mDirectory[0m] ID: 02
+      [[33mData[0m] ID: 00 - NEUTRAL/DEFAULT
+    [[36mDirectory[0m] ID: 03
+      [[33mData[0m] ID: 00 - NEUTRAL/DEFAULT
+    [[36mDirectory[0m] ID: 04
+      [[33mData[0m] ID: 00 - NEUTRAL/DEFAULT
+    [[36mDirectory[0m] ID: 05
+      [[33mData[0m] ID: 00 - NEUTRAL/DEFAULT
+    [[36mDirectory[0m] ID: 06
+      [[33mData[0m] ID: 00 - NEUTRAL/DEFAULT
+    [[36mDirectory[0m] ID: 07
+      [[33mData[0m] ID: 00 - NEUTRAL/DEFAULT
+  [[36mDirectory[0m] ID: 06 - STRING
+    [[36mDirectory[0m] ID: 01
+      [[33mData[0m] ID: 1033 - ENGLISH/ENGLISH_US
+    [[36mDirectory[0m] ID: 07
+      [[33mData[0m] ID: 1033 - ENGLISH/ENGLISH_US
+    [[36mDirectory[0m] ID: 63
+      [[33mData[0m] ID: 1033 - ENGLISH/ENGLISH_US
+    [[36mDirectory[0m] ID: 64
+      [[33mData[0m] ID: 1033 - ENGLISH/ENGLISH_US
+  [[36mDirectory[0m] ID: 14 - GROUP_ICON
+    [[36mDirectory[0m] [44mKHU[0m
+      [[33mData[0m] ID: 00 - NEUTRAL/DEFAULT
+  [[36mDirectory[0m] ID: 16 - VERSION
+    [[36mDirectory[0m] ID: 01
+      [[33mData[0m] ID: 1033 - ENGLISH/ENGLISH_US
+
+Types: ICON - STRING - GROUP_ICON - VERSION
+
+Langs: NEUTRAL - ENGLISH
+
+Sub-langs: DEFAULT - ENGLISH_US
+
+Version
+=======
+
+type: 0
+key:  VS_VERSION_INFO
+
+Fixed file info
+===============
+Signature:       feef04bd
+Struct version:  10000
+File version:    5 - 1 - 2600 - 5512
+Product version: 5 - 1 - 2600 - 5512
+File OS:         NT_WINDOWS32
+File type:       APP
+
+String file info
+================
+type:  0
+key:   StringFileInfo
+
+type:   0
+key:    040904B0: (ENGLISH - ENGLISH_US - UTF_16)
+Items:  
+    'CompanyName': 'nah nah Corporation'
+    'FileDescription': 'nah  nahApp'
+    'FileVersion': '1.600.5512'
+    'InternalName': 'nah nah'
+    'LegalCopyright': '©nah nah Corporation. All rights reserved.'
+    'OriginalFilename': 'nah nah'
+    'ProductName': 'nah nah® '
+    'ProductVersion': '1.9.0'
+
+
+Var file info
+=============
+type:         0
+key:          VarFileInfo
+Translations: UTF_16/ENGLISH/ENGLISH_US
+
+
+Icon #0 : 
+ID:                              1
+Size:                            48x48 pixels
+Color count:                     0
+Reserved:                        0
+Planes:                          1
+Bit count:                       8
+Hash:                            ffffffffbf749bc4
+
+Icon #1 : 
+ID:                              2
+Size:                            32x32 pixels
+Color count:                     0
+Reserved:                        0
+Planes:                          1
+Bit count:                       8
+Hash:                            11a3974c
+
+Icon #2 : 
+ID:                              3
+Size:                            16x16 pixels
+Color count:                     0
+Reserved:                        0
+Planes:                          1
+Bit count:                       8
+Hash:                            fffffffff6cff3d1
+
+Icon #3 : 
+ID:                              4
+Size:                            0x0 pixels
+Color count:                     0
+Reserved:                        0
+Planes:                          1
+Bit count:                       20
+Hash:                            44440c84
+
+Icon #4 : 
+ID:                              5
+Size:                            48x48 pixels
+Color count:                     0
+Reserved:                        0
+Planes:                          1
+Bit count:                       20
+Hash:                            9d674a9
+
+Icon #5 : 
+ID:                              6
+Size:                            32x32 pixels
+Color count:                     0
+Reserved:                        0
+Planes:                          1
+Bit count:                       20
+Hash:                            ffffffff8d2f874f
+
+Icon #6 : 
+ID:                              7
+Size:                            16x16 pixels
+Color count:                     0
+Reserved:                        0
+Planes:                          1
+Bit count:                       20
+Hash:                            1d9eec58
+
+
+
+Symbols
+=======
+
+

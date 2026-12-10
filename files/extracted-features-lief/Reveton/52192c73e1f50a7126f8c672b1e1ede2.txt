@@ -1,0 +1,520 @@
+Dos Header
+==========
+Magic:                        5a4d
+Used Bytes In The LastPage:   90
+File Size In Pages:           3
+Number Of Relocation:         0
+Header Size In Paragraphs:    4
+Minimum Extra Paragraphs:     0
+Maximum Extra Paragraphs:     ffff
+Initial Relative SS:          0
+Initial SP:                   b8
+Checksum:                     0
+Initial IP:                   0
+Initial Relative CS:          0
+Address Of Relocation Table:  40
+Overlay Number:               0
+OEM id:                       0
+OEM info:                     0
+Address Of New Exe Header:    d8
+
+Rich Header
+===========
+Key: 888180cb
+  - ID: 0x1300 Build ID: 0x1f8e Count: 1
+  - ID: 0x6000 Build ID: 0x6c70 Count: 1
+  - ID: 0x0000 Build ID: 0x0000 Count: 162
+  - ID: 0x0000 Build ID: 0x0000 Count: 0
+
+
+Header
+======
+Signature:                    50 45 0 0 
+Machine:                      I386
+Number Of Sections:           4
+Pointer To Symbol Table:      0
+Number Of Symbols:            0
+Size Of Optional Header:      e0
+Characteristics:              EXECUTABLE_IMAGE - CHARA_32BIT_MACHINE - DLL
+Time Date Stamp:              3ff2b959
+
+Optional Header
+===============
+Magic:                           10b
+Major Linker Version:            5
+Minor Linker Version:            c
+Size Of Code:                    c000
+Size Of Initialized Data:        55000
+Size Of Uninitialized Data:      0
+Address Of Entry Point:          5e1f
+Base Of Code:                    1000
+Base Of Data:                    d000
+Image Base:                      400000
+Section Alignment:               1000
+File Alignment:                  1000
+Major Operating System Version:  4
+Minor Operating System Version:  0
+Major Image Version:             0
+Minor Image Version:             0
+Major Subsystem Version:         4
+Minor Subsystem Version:         0
+Win32 Version Value:             0
+Size Of Image:                   62000
+Size Of Headers:                 1000
+CheckSum:                        403b9
+Subsystem:                       WINDOWS_GUI
+DLL Characteristics:             
+Size Of Stack Reserve:           100000
+Size Of Stack Commit:            1000
+Size Of Heap Reserve:            100000
+Size Of Heap Commit:             1000
+Loader Flags:                    0
+Number Of RVA And Size:          10
+
+Data directories
+================
+Data directory "EXPORT_TABLE"
+RVA: 0x   11c90
+Size: 0x  1ed
+Section:  .rdata
+
+Data directory "IMPORT_TABLE"
+RVA: 0x   10b80
+Size: 0x  b4
+Section:  .rdata
+
+Data directory "RESOURCE_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "EXCEPTION_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "CERTIFICATE_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "BASE_RELOCATION_TABLE"
+RVA: 0x   61000
+Size: 0x  154
+Section:  .reloc
+
+Data directory "DEBUG"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "ARCHITECTURE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "GLOBAL_PTR"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "TLS_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "LOAD_CONFIG_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "BOUND_IMPORT"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "IAT"
+RVA: 0x   d000
+Size: 0x  2b4
+Section:  .rdata
+
+Data directory "DELAY_IMPORT_DESCRIPTOR"
+RVA: 0x   10924
+Size: 0x  40
+Section:  .rdata
+
+Data directory "CLR_RUNTIME_HEADER"
+RVA: 0x   0
+Size: 0x  0
+
+
+Sections
+========
+.text     bb41      1000      c000      1000      0         7.33494   CNT_CODE - MEM_EXECUTE - MEM_READ
+.rdata    4e7d      d000      5000      d000      0         6.62434   CNT_INITIALIZED_DATA - MEM_READ
+.data     4e700     12000     25000     12000     0         6.91769   CNT_INITIALIZED_DATA - MEM_READ - MEM_WRITE
+.reloc    678       61000     1000      37000     0         1.82899   CNT_INITIALIZED_DATA - MEM_DISCARDABLE - MEM_READ
+
+Imports
+=======
+KERNEL32.dll        10d3c     d108      0         0         
+	 - GetDiskFreeSpaceExW              112c8               112c8               147                 
+	 - GetModuleFileNameW               112b2               112b2               174                 
+	 - DisableThreadLibraryCalls        11296               11296               89                  
+	 - CreateFileW                      11288               11288               52                  
+	 - lstrcpynW                        1127c               1127c               3b1                 
+	 - GetDriveTypeW                    1126c               1126c               14c                 
+	 - LocalFree                        11260               11260               24b                 
+	 - FreeLibrary                      11252               11252               f0                  
+	 - CreateEventW                     11242               11242               4c                  
+	 - SetEvent                         11236               11236               301                 
+	 - GetModuleHandleW                 11222               11222               178                 
+	 - GetVersionExW                    11212               11212               1dc                 
+	 - GetSystemTimeAsFileTime          111f8               111f8               1bd                 
+	 - SetFileAttributesW               111e2               111e2               305                 
+	 - FindNextFileW                    111d2               111d2               da                  
+	 - FindClose                        111c6               111c6               cc                  
+	 - CreateThread                     111b6               111b6               6c                  
+	 - ExpandEnvironmentStringsW        1119a               1119a               ba                  
+	 - GetLastError                     1118a               1118a               168                 
+	 - GetFileAttributesW               11174               11174               159                 
+	 - WaitForSingleObject              10ee8               10ee8               37a                 
+	 - lstrlenA                         11168               11168               3b3                 
+	 - GetWindowsDirectoryW             11150               11150               1e6                 
+	 - LockResource                     11140               11140               254                 
+	 - GetSystemDefaultLangID           11126               11126               1b4                 
+	 - MultiByteToWideChar              11110               11110               264                 
+	 - GlobalAlloc                      11102               11102               1ea                 
+	 - GetFileSize                      112de               112de               15b                 
+	 - GetFileAttributesA               110de               110de               156                 
+	 - ExpandEnvironmentStringsA        110c2               110c2               b9                  
+	 - GetSystemDirectoryA              110ac               110ac               1b6                 
+	 - Sleep                            110a4               110a4               33e                 
+	 - CreateDirectoryW                 11090               11090               4a                  
+	 - GetLocaleInfoW                   1107e               1107e               16c                 
+	 - GetCurrentProcess                1106a               1106a               13b                 
+	 - GetTempPathW                     1105a               1105a               1c9                 
+	 - lstrlenW                         1104e               1104e               3b4                 
+	 - LocalAlloc                       11040               11040               247                 
+	 - VirtualFree                      11032               11032               36d                 
+	 - GetSystemTime                    11022               11022               1bb                 
+	 - DeleteCriticalSection            1100a               1100a               7f                  
+	 - GetComputerNameExW               10ff4               10ff4               10f                 
+	 - CloseHandle                      10fe6               10fe6               31                  
+	 - LeaveCriticalSection             10fce               10fce               240                 
+	 - SystemTimeToFileTime             10fb6               10fb6               343                 
+	 - InitializeCriticalSection        10f9a               10f9a               215                 
+	 - EnterCriticalSection             10f82               10f82               96                  
+	 - InitializeCriticalSectionAndSpinCount10f5a               10f5a               216                 
+	 - CompareStringW                   10f48               10f48               38                  
+	 - PulseEvent                       10f3a               10f3a               289                 
+	 - GetCurrentThread                 10f26               10f26               13d                 
+	 - lstrcmpiA                        10f1a               10f1a               3aa                 
+	 - FreeLibraryAndExitThread         10efe               10efe               f1                  
+	 - LoadLibraryA                     11c64               11c64               241                 
+	 - InterlockedExchange              11c4e               11c4e               21a                 
+	 - GetProcAddress                   11c3c               11c3c               197                 
+	 - SetFilePointer                   113a6               113a6               306                 
+	 - HeapAlloc                        1139a               1139a               202                 
+	 - GetProcessHeap                   11388               11388               19a                 
+	 - SetUnhandledExceptionFilter      1136a               1136a               332                 
+	 - UnhandledExceptionFilter         1134e               1134e               357                 
+	 - TerminateProcess                 1133a               1133a               346                 
+	 - QueryPerformanceCounter          11320               11320               291                 
+	 - GetTickCount                     11310               11310               1d1                 
+	 - ResetEvent                       11302               11302               2bc                 
+	 - GlobalFree                       110f4               110f4               1f1                 
+	 - WideCharToMultiByte              112ec               112ec               37e                 
+	 - RaiseException                   11c74               11c74               296                 
+
+ADVAPI32.dll        10c34     d000      0         0         
+	 - IsValidSecurityDescriptor        115ba               115ba               13d                 
+	 - RegisterEventSourceW             11848               11848               200                 
+	 - RevertToSelf                     11838               11838               20c                 
+	 - ImpersonateLoggedOnUser          1181e               1181e               12e                 
+	 - DeregisterEventSource            11806               11806               b0                  
+	 - RegCloseKey                      117f8               117f8               1ca                 
+	 - RegQueryValueExW                 117e4               117e4               1ee                 
+	 - RegOpenKeyExW                    117d4               117d4               1e4                 
+	 - AllocateAndInitializeSid         117b8               117b8               1d                  
+	 - FreeSid                          117ae               117ae               e1                  
+	 - RegDeleteValueW                  1179c               1179c               1d4                 
+	 - LookupAccountSidW                11788               11788               148                 
+	 - OpenProcessToken                 11774               11774               1aa                 
+	 - LookupPrivilegeValueW            1175c               1175c               14e                 
+	 - AdjustTokenPrivileges            11744               11744               1c                  
+	 - InitializeSecurityDescriptor     11724               11724               132                 
+	 - SetFileSecurityW                 11710               11710               225                 
+	 - InitializeAcl                    11700               11700               131                 
+	 - GetAce                           116f6               116f6               e4                  
+	 - AddAccessAllowedAce              116e0               116e0               10                  
+	 - RegSetValueExA                   116ce               116ce               1fa                 
+	 - RegCreateKeyExA                  116bc               116bc               1ce                 
+	 - RegQueryValueExA                 116a8               116a8               1ed                 
+	 - RegSetValueExW                   11696               11696               1fb                 
+	 - ImpersonateAnonymousToken        1167a               1167a               12d                 
+	 - ImpersonateSelf                  11668               11668               130                 
+	 - MakeAbsoluteSD                   11656               11656               196                 
+	 - SetSecurityDescriptorControl     11636               11636               22f                 
+	 - AddAccessDeniedAce               11620               11620               13                  
+	 - FindFirstFreeAce                 1160c               1160c               db                  
+	 - AddAccessAllowedObjectAce        115f0               115f0               12                  
+	 - AddAuditAccessObjectAce          115d6               115d6               19                  
+	 - GetSecurityDescriptorControl     1159a               1159a               107                 
+	 - SetSecurityDescriptorOwner       1157c               1157c               232                 
+	 - GetSecurityDescriptorGroup       1155e               1155e               109                 
+	 - SetSecurityDescriptorGroup       11540               11540               231                 
+	 - SetSecurityDescriptorSacl        11524               11524               234                 
+	 - AddAuditAccessAce                11510               11510               17                  
+	 - CopySid                          11506               11506               5a                  
+	 - GetSecurityDescriptorSacl        114ea               114ea               10d                 
+	 - AccessCheckByTypeResultList      114cc               114cc               b                   
+	 - AccessCheckAndAuditAlarmW        114b0               114b0               7                   
+	 - ObjectCloseAuditAlarmW           11496               11496               19d                 
+	 - AreAllAccessesGranted            1147e               1147e               1f                  
+	 - AccessCheck                      11470               11470               5                   
+	 - OpenThreadToken                  1145e               1145e               1af                 
+	 - GetSecurityDescriptorDacl        11442               11442               108                 
+	 - AddAccessDeniedAceEx             1142a               1142a               14                  
+	 - SetSecurityDescriptorDacl        1140e               1140e               230                 
+	 - GetLengthSid                     113fe               113fe               f6                  
+	 - OpenServiceW                     113ee               113ee               1ae                 
+	 - CloseServiceHandle               113d8               113d8               3e                  
+	 - RegCreateKeyExW                  113c6               113c6               1cf                 
+
+ole32.dll           10ecc     d298      0         0         
+	 - StringFromIID                    118c4               118c4               179                 
+	 - IIDFromString                    11892               11892               107                 
+	 - CoUninitialize                   11880               11880               6a                  
+	 - CoInitializeEx                   1186e               1186e               3d                  
+	 - CoTaskMemFree                    118b4               118b4               66                  
+	 - StringFromGUID2                  118a2               118a2               178                 
+
+msvcrt.dll          10e98     d264      0         0         
+	 - wcslen                           1191c               1191c               558                 
+	 - wcscat                           11912               11912               54f                 
+	 - swprintf                         118fc               118fc               52d                 
+	 - wcscmp                           11908               11908               552                 
+	 - wcsncpy                          118e8               118e8               55c                 
+	 - wcschr                           118f2               118f2               551                 
+	 - sprintf                          11926               11926               50b                 
+	 - wcscpy                           11930               11930               554                 
+	 - _chdir                           1194c               1194c               119                 
+	 - malloc                           11942               11942               4de                 
+	 - free                             1193a               1193a               4a6                 
+	 - wcsncmp                          118de               118de               55b                 
+
+Secur32.dll         10e88     d254      0         0         
+	 - InitSecurityInterfaceW           11994               11994               1e                  
+	 - QueryContextAttributesW          1197a               1197a               2e                  
+	 - DeleteSecurityContext            11962               11962               c                   
+
+CRYPT32.dll         10d0c     d0d8      0         0         
+	 - CertFreeCertificateContext       119ba               119ba               3c                  
+	 - CertVerifySubjectCertificateContext119ee               119ee               6d                  
+	 - CertVerifyTimeValidity           11a14               11a14               6e                  
+	 - CertAddEncodedCertificateToStore 11a2e               11a2e               8                   
+	 - CertCreateCertificateContext     11a52               11a52               19                  
+	 - CertOpenSystemStoreW             11a72               11a72               52                  
+	 - CertFindCertificateInStore       11a8a               11a8a               32                  
+	 - CertDeleteCertificateFromStore   11aa8               11aa8               1e                  
+	 - CertSetCertificateContextProperty11aca               11aca               61                  
+	 - CertCloseStore                   11aee               11aee               f                   
+	 - CertRDNValueToStrW               119d8               119d8               54                  
+
+SHLWAPI.dll         10e80     d24c      0         0         
+	 - PathFindExtensionW               11b0c               11b0c               2f                  
+
+RPCRT4.dll          10e50     d21c      0         0         
+	 - RpcStringBindingComposeW         11bd0               11bd0               1d4                 
+	 - RpcBindingFromStringBindingW     11bb0               11bb0               147                 
+	 - RpcBindingSetAuthInfoExW         11b94               11b94               156                 
+	 - RpcBindingFree                   11b82               11b82               145                 
+	 - RpcRevertToSelf                  11b70               11b70               19a                 
+	 - RpcCancelThread                  11b5e               11b5e               15e                 
+	 - RpcMgmtInqServerPrincNameW       11b40               11b40               183                 
+	 - UuidFromStringW                  11b2e               11b2e               1e6                 
+	 - RpcImpersonateClient             11c06               11c06               177                 
+	 - RpcStringFreeW                   11c1e               11c1e               1d8                 
+	 - RpcServerUseProtseqEpW           11bec               11bec               1b3                 
+
+
+Relocations
+===========
+5000      80        
+    - HIGHLOW   91f   
+    - HIGHLOW   928   
+    - HIGHLOW   936   
+    - HIGHLOW   960   
+    - HIGHLOW   967   
+    - HIGHLOW   96f   
+    - HIGHLOW   980   
+    - HIGHLOW   98e   
+    - HIGHLOW   99e   
+    - HIGHLOW   9a4   
+    - HIGHLOW   9ac   
+    - HIGHLOW   9bf   
+    - HIGHLOW   9c5   
+    - HIGHLOW   9cd   
+    - HIGHLOW   9ef   
+    - HIGHLOW   9f6   
+    - HIGHLOW   a09   
+    - HIGHLOW   a2e   
+    - HIGHLOW   a34   
+    - HIGHLOW   a52   
+    - HIGHLOW   a5f   
+    - HIGHLOW   a67   
+    - HIGHLOW   a6f   
+    - HIGHLOW   a76   
+    - HIGHLOW   a7f   
+    - HIGHLOW   a86   
+    - HIGHLOW   a92   
+    - HIGHLOW   a98   
+    - HIGHLOW   aa6   
+    - HIGHLOW   ac8   
+    - HIGHLOW   ad2   
+    - HIGHLOW   b03   
+    - HIGHLOW   b29   
+    - HIGHLOW   b60   
+    - HIGHLOW   b67   
+    - HIGHLOW   b6f   
+    - HIGHLOW   b7f   
+    - HIGHLOW   b89   
+    - HIGHLOW   b91   
+    - HIGHLOW   bb5   
+    - HIGHLOW   be2   
+    - HIGHLOW   bed   
+    - HIGHLOW   bf3   
+    - HIGHLOW   c02   
+    - HIGHLOW   c11   
+    - HIGHLOW   c18   
+    - HIGHLOW   c3c   
+    - HIGHLOW   c4c   
+    - HIGHLOW   c71   
+    - HIGHLOW   c77   
+    - HIGHLOW   c88   
+    - HIGHLOW   c8e   
+    - HIGHLOW   c95   
+    - HIGHLOW   ca2   
+    - HIGHLOW   d5f   
+    - HIGHLOW   d6b   
+    - HIGHLOW   d71   
+    - HIGHLOW   d76   
+    - HIGHLOW   e10   
+    - ABSOLUTE  0     
+
+6000      2c        
+    - HIGHLOW   ce    
+    - HIGHLOW   16d   
+    - HIGHLOW   18f   
+    - HIGHLOW   19b   
+    - HIGHLOW   21f   
+    - HIGHLOW   255   
+    - HIGHLOW   25b   
+    - HIGHLOW   7c3   
+    - HIGHLOW   7ce   
+    - HIGHLOW   7f7   
+    - HIGHLOW   811   
+    - HIGHLOW   837   
+    - HIGHLOW   865   
+    - HIGHLOW   870   
+    - HIGHLOW   8a2   
+    - HIGHLOW   8ad   
+    - HIGHLOW   8d5   
+    - ABSOLUTE  0     
+
+7000      74        
+    - HIGHLOW   343   
+    - HIGHLOW   350   
+    - HIGHLOW   35e   
+    - HIGHLOW   368   
+    - HIGHLOW   372   
+    - HIGHLOW   37c   
+    - HIGHLOW   386   
+    - HIGHLOW   390   
+    - HIGHLOW   39a   
+    - HIGHLOW   3a4   
+    - HIGHLOW   3ae   
+    - HIGHLOW   3b8   
+    - HIGHLOW   3c2   
+    - HIGHLOW   3cc   
+    - HIGHLOW   3d6   
+    - HIGHLOW   3e0   
+    - HIGHLOW   3ea   
+    - HIGHLOW   3f4   
+    - HIGHLOW   3fe   
+    - HIGHLOW   408   
+    - HIGHLOW   412   
+    - HIGHLOW   41e   
+    - HIGHLOW   424   
+    - HIGHLOW   42a   
+    - HIGHLOW   430   
+    - HIGHLOW   436   
+    - HIGHLOW   43c   
+    - HIGHLOW   442   
+    - HIGHLOW   448   
+    - HIGHLOW   44e   
+    - HIGHLOW   454   
+    - HIGHLOW   45a   
+    - HIGHLOW   460   
+    - HIGHLOW   46e   
+    - HIGHLOW   4df   
+    - HIGHLOW   510   
+    - HIGHLOW   51d   
+    - HIGHLOW   541   
+    - HIGHLOW   55c   
+    - HIGHLOW   568   
+    - HIGHLOW   570   
+    - HIGHLOW   59b   
+    - HIGHLOW   5ad   
+    - HIGHLOW   5c1   
+    - HIGHLOW   5ce   
+    - HIGHLOW   5d5   
+    - HIGHLOW   5de   
+    - HIGHLOW   5e3   
+    - HIGHLOW   633   
+    - HIGHLOW   63f   
+    - HIGHLOW   647   
+    - HIGHLOW   671   
+    - HIGHLOW   67e   
+    - ABSOLUTE  0     
+
+18000     34        
+    - HIGHLOW   d58   
+    - HIGHLOW   d5c   
+    - HIGHLOW   d60   
+    - HIGHLOW   d64   
+    - HIGHLOW   d68   
+    - HIGHLOW   d6c   
+    - HIGHLOW   d70   
+    - HIGHLOW   d74   
+    - HIGHLOW   d78   
+    - HIGHLOW   d7c   
+    - HIGHLOW   d80   
+    - HIGHLOW   d84   
+    - HIGHLOW   d88   
+    - HIGHLOW   d8c   
+    - HIGHLOW   d90   
+    - HIGHLOW   d94   
+    - HIGHLOW   d98   
+    - HIGHLOW   d9c   
+    - HIGHLOW   da0   
+    - HIGHLOW   da4   
+    - HIGHLOW   da8   
+    - HIGHLOW   dac   
+
+
+Export
+======
+preserved.dll
+  AAreAsAnIs             1    18d3c     
+  BrokenValuesThat       2    18d4c     
+  ConfigurationTheR...   3    18d40     
+  ContinuationsWhit...   4    18d50     
+  InExceptionNamesF...   5    18d20     
+  NameValue              6    18d38     
+  OfLine                 7    18d30     
+  OfParticularNotAr...   8    18d44     
+  OptionButWhich         9    18d28     
+  SWhatA                 a    18d34     
+  TimeNameStartOpti...   b    18d2c     
+  TrimmedBothFirstP...   c    18d48     
+  ValueFormatContin...   d    18d24     
+  ValueWhitespaceIs...   e    18d1c     
+
+
+Symbols
+=======
+
+

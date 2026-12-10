@@ -1,0 +1,652 @@
+{
+  "data_directories": [
+    {
+      "RVA": 0,
+      "size": 0,
+      "type": "EXPORT_TABLE"
+    },
+    {
+      "RVA": 20864,
+      "section": ".rdata",
+      "size": 100,
+      "type": "IMPORT_TABLE"
+    },
+    {
+      "RVA": 610304,
+      "section": ".rsrc",
+      "size": 35168,
+      "type": "RESOURCE_TABLE"
+    },
+    {
+      "RVA": 0,
+      "size": 0,
+      "type": "EXCEPTION_TABLE"
+    },
+    {
+      "RVA": 0,
+      "size": 0,
+      "type": "CERTIFICATE_TABLE"
+    },
+    {
+      "RVA": 0,
+      "size": 0,
+      "type": "BASE_RELOCATION_TABLE"
+    },
+    {
+      "RVA": 20528,
+      "section": ".rdata",
+      "size": 28,
+      "type": "DEBUG"
+    },
+    {
+      "RVA": 0,
+      "size": 0,
+      "type": "ARCHITECTURE"
+    },
+    {
+      "RVA": 0,
+      "size": 0,
+      "type": "GLOBAL_PTR"
+    },
+    {
+      "RVA": 0,
+      "size": 0,
+      "type": "TLS_TABLE"
+    },
+    {
+      "RVA": 0,
+      "size": 0,
+      "type": "LOAD_CONFIG_TABLE"
+    },
+    {
+      "RVA": 0,
+      "size": 0,
+      "type": "BOUND_IMPORT"
+    },
+    {
+      "RVA": 20480,
+      "section": ".rdata",
+      "size": 40,
+      "type": "IAT"
+    },
+    {
+      "RVA": 0,
+      "size": 0,
+      "type": "DELAY_IMPORT_DESCRIPTOR"
+    },
+    {
+      "RVA": 0,
+      "size": 0,
+      "type": "CLR_RUNTIME_HEADER"
+    }
+  ],
+  "debug": [
+    {
+      "addressof_rawdata": 21152,
+      "characteristics": 0,
+      "code_view_signature": "PDB_70",
+      "major_version": 0,
+      "minor_version": 0,
+      "pointerto_rawdata": 21152,
+      "sizeof_data": 127,
+      "timestamp": 1456684511,
+      "type": "CODEVIEW"
+    }
+  ],
+  "dos_header": {
+    "addressof_new_exeheader": 208,
+    "addressof_relocation_table": 64,
+    "checksum": 0,
+    "file_size_in_pages": 3,
+    "header_size_in_paragraphs": 4,
+    "initial_ip": 0,
+    "initial_relative_cs": 0,
+    "initial_relative_ss": 0,
+    "initial_sp": 184,
+    "magic": 23117,
+    "maximum_extra_paragraphs": 65535,
+    "minimum_extra_paragraphs": 0,
+    "numberof_relocation": 0,
+    "oem_id": 0,
+    "oem_info": 0,
+    "overlay_number": 0,
+    "used_bytes_in_last_page": 144
+  },
+  "entrypoint": 4208160,
+  "header": {
+    "characteristics": 775,
+    "machine": "I386",
+    "numberof_sections": 8,
+    "numberof_symbols": 0,
+    "pointerto_symbol_table": 0,
+    "signature": [
+      80,
+      69,
+      0,
+      0
+    ],
+    "sizeof_optional_header": 224,
+    "time_date_stamp": 1456684511
+  },
+  "imports": [
+    {
+      "entries": [
+        {
+          "data": 21004,
+          "hint": 558,
+          "iat_value": 21004,
+          "name": "RemovePropA"
+        }
+      ],
+      "forwarder_chain": 0,
+      "import_address_table_rva": 20500,
+      "import_lookup_table_rva": 20984,
+      "name": "USER32.dll",
+      "timedatestamp": 0
+    },
+    {
+      "entries": [
+        {
+          "data": 21052,
+          "hint": 76,
+          "iat_value": 21052,
+          "name": "CreateEventW"
+        },
+        {
+          "data": 21030,
+          "hint": 502,
+          "iat_value": 21030,
+          "name": "GlobalMemoryStatus"
+        }
+      ],
+      "forwarder_chain": 0,
+      "import_address_table_rva": 20488,
+      "import_lookup_table_rva": 20972,
+      "name": "KERNEL32.dll",
+      "timedatestamp": 0
+    },
+    {
+      "entries": [
+        {
+          "data": 21092,
+          "hint": 1258,
+          "iat_value": 21092,
+          "name": "memcpy"
+        },
+        {
+          "data": 21082,
+          "hint": 1262,
+          "iat_value": 21082,
+          "name": "memset"
+        }
+      ],
+      "forwarder_chain": 0,
+      "import_address_table_rva": 20508,
+      "import_lookup_table_rva": 20992,
+      "name": "msvcrt.dll",
+      "timedatestamp": 0
+    },
+    {
+      "entries": [
+        {
+          "data": 21114,
+          "hint": 85,
+          "iat_value": 21114,
+          "name": "GetClusterResourceKey"
+        }
+      ],
+      "forwarder_chain": 0,
+      "import_address_table_rva": 20480,
+      "import_lookup_table_rva": 20964,
+      "name": "CLUSAPI.dll",
+      "timedatestamp": 0
+    }
+  ],
+  "optional_header": {
+    "addressof_entrypoint": 13856,
+    "baseof_code": 4096,
+    "baseof_data": 20480,
+    "checksum": 13312,
+    "dll_characteristics": 0,
+    "file_alignment": 4096,
+    "imagebase": 4194304,
+    "loader_flags": 0,
+    "magic": "PE32",
+    "major_image_version": 0,
+    "major_linker_version": 8,
+    "major_operating_system_version": 4,
+    "major_subsystem_version": 4,
+    "minor_image_version": 0,
+    "minor_linker_version": 0,
+    "minor_operating_system_version": 0,
+    "minor_subsystem_version": 0,
+    "numberof_rva_and_size": 16,
+    "section_alignment": 4096,
+    "sizeof_code": 16384,
+    "sizeof_headers": 4096,
+    "sizeof_heap_commit": 4096,
+    "sizeof_heap_reserve": 1048576,
+    "sizeof_image": 647168,
+    "sizeof_initialized_data": 626688,
+    "sizeof_stack_commit": 4096,
+    "sizeof_stack_reserve": 1048576,
+    "sizeof_uninitialized_data": 0,
+    "subsystem": "WINDOWS_GUI",
+    "win32_version_value": 0
+  },
+  "resources_manager": {
+    "icons": [
+      {
+        "bit_count": 8,
+        "color_count": 0,
+        "height": 48,
+        "id": 1,
+        "planes": 1,
+        "reserved": 0,
+        "width": 48
+      },
+      {
+        "bit_count": 8,
+        "color_count": 0,
+        "height": 32,
+        "id": 2,
+        "planes": 1,
+        "reserved": 0,
+        "width": 32
+      },
+      {
+        "bit_count": 8,
+        "color_count": 0,
+        "height": 16,
+        "id": 3,
+        "planes": 1,
+        "reserved": 0,
+        "width": 16
+      },
+      {
+        "bit_count": 32,
+        "color_count": 0,
+        "height": 0,
+        "id": 4,
+        "planes": 1,
+        "reserved": 0,
+        "width": 0
+      },
+      {
+        "bit_count": 32,
+        "color_count": 0,
+        "height": 48,
+        "id": 5,
+        "planes": 1,
+        "reserved": 0,
+        "width": 48
+      },
+      {
+        "bit_count": 32,
+        "color_count": 0,
+        "height": 32,
+        "id": 6,
+        "planes": 1,
+        "reserved": 0,
+        "width": 32
+      },
+      {
+        "bit_count": 32,
+        "color_count": 0,
+        "height": 16,
+        "id": 7,
+        "planes": 1,
+        "reserved": 0,
+        "width": 16
+      }
+    ],
+    "version": [
+      {
+        "file_info": {
+          "file_os": 262148,
+          "file_type": 1,
+          "file_version_ls": 170399112,
+          "file_version_ms": 327681,
+          "product_version_ls": 170399112,
+          "product_version_ms": 327681,
+          "signature": 4277077181,
+          "struct_version": 65536
+        },
+        "key": "VS_VERSION_INFO",
+        "string_file_info": {
+          "items": [
+            {
+              "key": "040904B0",
+              "type": 0,
+              "values": [
+                [
+                  "CompanyName",
+                  "nah nah Corporation"
+                ],
+                [
+                  "FileDescription",
+                  "nah  nahApp"
+                ],
+                [
+                  "FileVersion",
+                  "1.600.5512"
+                ],
+                [
+                  "InternalName",
+                  "nah nah"
+                ],
+                [
+                  "LegalCopyright",
+                  "\ufffdnah nah Corporation. All rights reserved."
+                ],
+                [
+                  "OriginalFilename",
+                  "nah nah"
+                ],
+                [
+                  "ProductName",
+                  "nah nah\ufffd "
+                ],
+                [
+                  "ProductVersion",
+                  "1.9.0"
+                ]
+              ]
+            }
+          ],
+          "key": "StringFileInfo",
+          "type": 0
+        },
+        "type": 0,
+        "var_file_info": {
+          "key": "VarFileInfo",
+          "translations": [
+            "UTF_16/ENGLISH/ENGLISH_US"
+          ],
+          "type": 0
+        }
+      }
+    ]
+  },
+  "resources_tree": {
+    "childs": [
+      {
+        "childs": [
+          {
+            "childs": [
+              {
+                "id": 0
+              }
+            ],
+            "id": 1
+          },
+          {
+            "childs": [
+              {
+                "id": 0
+              }
+            ],
+            "id": 2
+          },
+          {
+            "childs": [
+              {
+                "id": 0
+              }
+            ],
+            "id": 3
+          },
+          {
+            "childs": [
+              {
+                "id": 0
+              }
+            ],
+            "id": 4
+          },
+          {
+            "childs": [
+              {
+                "id": 0
+              }
+            ],
+            "id": 5
+          },
+          {
+            "childs": [
+              {
+                "id": 0
+              }
+            ],
+            "id": 6
+          },
+          {
+            "childs": [
+              {
+                "id": 0
+              }
+            ],
+            "id": 7
+          }
+        ],
+        "id": 3
+      },
+      {
+        "childs": [
+          {
+            "childs": [
+              {
+                "id": 1033
+              }
+            ],
+            "id": 1
+          },
+          {
+            "childs": [
+              {
+                "id": 1033
+              }
+            ],
+            "id": 7
+          },
+          {
+            "childs": [
+              {
+                "id": 1033
+              }
+            ],
+            "id": 63
+          },
+          {
+            "childs": [
+              {
+                "id": 1033
+              }
+            ],
+            "id": 64
+          }
+        ],
+        "id": 6
+      },
+      {
+        "childs": [
+          {
+            "childs": [
+              {
+                "id": 0
+              }
+            ],
+            "name": "KHU"
+          }
+        ],
+        "id": 14
+      },
+      {
+        "childs": [
+          {
+            "childs": [
+              {
+                "id": 1033
+              }
+            ],
+            "id": 1
+          }
+        ],
+        "id": 16
+      }
+    ]
+  },
+  "rich_header": {
+    "entries": [
+      {
+        "build_id": 50727,
+        "count": 1,
+        "id": 30720
+      },
+      {
+        "build_id": 21005,
+        "count": 1,
+        "id": 56064
+      },
+      {
+        "build_id": 0,
+        "count": 1,
+        "id": 0
+      },
+      {
+        "build_id": 0,
+        "count": 6,
+        "id": 4096
+      },
+      {
+        "build_id": 64560,
+        "count": 7,
+        "id": 23808
+      },
+      {
+        "build_id": 50727,
+        "count": 2,
+        "id": 31488
+      },
+      {
+        "build_id": 0,
+        "count": 0,
+        "id": 0
+      }
+    ],
+    "key": 3148766885
+  },
+  "sections": [
+    {
+      "characteristics": [
+        "CNT_CODE",
+        "MEM_EXECUTE",
+        "MEM_READ"
+      ],
+      "entropy": 6.05979,
+      "name": ".text",
+      "offset": 4096,
+      "pointerto_relocation": 0,
+      "size": 12288,
+      "virtual_address": 4096,
+      "virtual_size": 9809
+    },
+    {
+      "characteristics": [
+        "CNT_CODE",
+        "MEM_EXECUTE",
+        "MEM_READ"
+      ],
+      "entropy": 5.52104,
+      "name": "para",
+      "offset": 16384,
+      "pointerto_relocation": 0,
+      "size": 4096,
+      "virtual_address": 16384,
+      "virtual_size": 898
+    },
+    {
+      "characteristics": [
+        "CNT_CODE",
+        "MEM_EXECUTE",
+        "MEM_READ"
+      ],
+      "entropy": 3.9803,
+      "name": ".rdata",
+      "offset": 20480,
+      "pointerto_relocation": 0,
+      "size": 4096,
+      "virtual_address": 20480,
+      "virtual_size": 799
+    },
+    {
+      "characteristics": [
+        "CNT_INITIALIZED_DATA",
+        "MEM_READ",
+        "MEM_WRITE"
+      ],
+      "entropy": 7.86586,
+      "name": ".data",
+      "offset": 24576,
+      "pointerto_relocation": 0,
+      "size": 61440,
+      "virtual_address": 24576,
+      "virtual_size": 336796
+    },
+    {
+      "characteristics": [
+        "CNT_INITIALIZED_DATA",
+        "MEM_READ",
+        "MEM_WRITE"
+      ],
+      "entropy": 7.89531,
+      "name": ".crt",
+      "offset": 86016,
+      "pointerto_relocation": 0,
+      "size": 102400,
+      "virtual_address": 364544,
+      "virtual_size": 100025
+    },
+    {
+      "characteristics": [
+        "CNT_INITIALIZED_DATA",
+        "MEM_READ",
+        "MEM_WRITE"
+      ],
+      "entropy": 7.84462,
+      "name": "CODE",
+      "offset": 188416,
+      "pointerto_relocation": 0,
+      "size": 102400,
+      "virtual_address": 466944,
+      "virtual_size": 100022
+    },
+    {
+      "characteristics": [
+        "CNT_INITIALIZED_DATA",
+        "MEM_READ",
+        "MEM_WRITE"
+      ],
+      "entropy": 7.38269,
+      "name": ".erloc",
+      "offset": 290816,
+      "pointerto_relocation": 0,
+      "size": 40960,
+      "virtual_address": 569344,
+      "virtual_size": 40004
+    },
+    {
+      "characteristics": [
+        "CNT_INITIALIZED_DATA",
+        "MEM_READ"
+      ],
+      "entropy": 5.75246,
+      "name": ".rsrc",
+      "offset": 331776,
+      "pointerto_relocation": 0,
+      "size": 36864,
+      "virtual_address": 610304,
+      "virtual_size": 35168
+    }
+  ]
+}

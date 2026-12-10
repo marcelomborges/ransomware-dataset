@@ -1,0 +1,335 @@
+Dos Header
+==========
+Magic:                        5a4d
+Used Bytes In The LastPage:   90
+File Size In Pages:           3
+Number Of Relocation:         0
+Header Size In Paragraphs:    4
+Minimum Extra Paragraphs:     0
+Maximum Extra Paragraphs:     ffff
+Initial Relative SS:          0
+Initial SP:                   b8
+Checksum:                     0
+Initial IP:                   0
+Initial Relative CS:          0
+Address Of Relocation Table:  40
+Overlay Number:               0
+OEM id:                       0
+OEM info:                     0
+Address Of New Exe Header:    80
+
+Header
+======
+Signature:                    50 45 0 0 
+Machine:                      I386
+Number Of Sections:           4
+Pointer To Symbol Table:      0
+Number Of Symbols:            0
+Size Of Optional Header:      e0
+Characteristics:              RELOCS_STRIPPED - EXECUTABLE_IMAGE - LINE_NUMS_STRIPPED - LOCAL_SYMS_STRIPPED - CHARA_32BIT_MACHINE
+Time Date Stamp:              52309d08
+
+Optional Header
+===============
+Magic:                           10b
+Major Linker Version:            7
+Minor Linker Version:            a
+Size Of Code:                    12200
+Size Of Initialized Data:        a2c00
+Size Of Uninitialized Data:      0
+Address Of Entry Point:          7c91
+Base Of Code:                    1000
+Base Of Data:                    14000
+Image Base:                      400000
+Section Alignment:               1000
+File Alignment:                  200
+Major Operating System Version:  4
+Minor Operating System Version:  0
+Major Image Version:             0
+Minor Image Version:             0
+Major Subsystem Version:         4
+Minor Subsystem Version:         0
+Win32 Version Value:             0
+Size Of Image:                   b9000
+Size Of Headers:                 400
+CheckSum:                        0
+Subsystem:                       WINDOWS_GUI
+DLL Characteristics:             
+Size Of Stack Reserve:           100000
+Size Of Stack Commit:            1000
+Size Of Heap Reserve:            100000
+Size Of Heap Commit:             1000
+Loader Flags:                    0
+Number Of RVA And Size:          10
+
+Data directories
+================
+Data directory "EXPORT_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "IMPORT_TABLE"
+RVA: 0x   47b0c
+Size: 0x  3c
+Section:  .rdata
+
+Data directory "RESOURCE_TABLE"
+RVA: 0x   95000
+Size: 0x  23030
+Section:  .rsrc
+
+Data directory "EXCEPTION_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "CERTIFICATE_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "BASE_RELOCATION_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "DEBUG"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "ARCHITECTURE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "GLOBAL_PTR"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "TLS_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "LOAD_CONFIG_TABLE"
+RVA: 0x   46c90
+Size: 0x  48
+Section:  .rdata
+
+Data directory "BOUND_IMPORT"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "IAT"
+RVA: 0x   14000
+Size: 0x  150
+Section:  .rdata
+
+Data directory "DELAY_IMPORT_DESCRIPTOR"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "CLR_RUNTIME_HEADER"
+RVA: 0x   0
+Size: 0x  0
+
+
+Sections
+========
+.text     1203d     1000      12200     400       0         6.66448   CNT_CODE - MEM_EXECUTE - MEM_READ
+.rdata    3426c     14000     34400     12600     0         6.98785   CNT_INITIALIZED_DATA - MEM_READ
+.data     4b418     49000     3a000     46a00     0         6.15662   CNT_INITIALIZED_DATA - MEM_READ - MEM_WRITE
+.rsrc     23030     95000     23200     80a00     0         6.69506   CNT_INITIALIZED_DATA - MEM_READ
+
+Imports
+=======
+WS2_32.dll          47c84     1413c     0         0         
+	 - 80000073            80000073            0                   
+	 - WSAConnect                       47ca6               47ca6               22                  
+	 - 80000074            80000074            0                   
+	 - WSASocketA                       47c98               47c98               8a                  
+
+KERNEL32.dll        47b48     14000     0         0         
+	 - FreeEnvironmentStringsA          47fae               47fae               10c                 
+	 - ReadFile                         48252               48252               2d1                 
+	 - VirtualProtectEx                 47cc0               47cc0               384                 
+	 - PrepareTape                      47cd4               47cd4               2a4                 
+	 - FindNextChangeNotification       47ce2               47ce2               120                 
+	 - GetSystemInfo                    47d00               47d00               217                 
+	 - FindFirstChangeNotificationA     47d10               47d10               113                 
+	 - WideCharToMultiByte              47d30               47d30               3cf                 
+	 - InterlockedDecrement             47d46               47d46               22a                 
+	 - InterlockedIncrement             47d5e               47d5e               249                 
+	 - InterlockedExchange              47d76               47d76               26d                 
+	 - InitializeCriticalSection        47d8c               47d8c               262                 
+	 - DeleteCriticalSection            47da8               47da8               d7                  
+	 - EnterCriticalSection             47dc0               47dc0               b2                  
+	 - LeaveCriticalSection             47dd8               47dd8               250                 
+	 - HeapAlloc                        47df0               47df0               226                 
+	 - GetModuleHandleA                 47dfc               47dfc               192                 
+	 - GetStartupInfoA                  47e10               47e10               20a                 
+	 - GetCommandLineA                  47e22               47e22               159                 
+	 - GetVersionExA                    47e34               47e34               1ff                 
+	 - GetCPInfo                        47e44               47e44               13c                 
+	 - ExitProcess                      47e50               47e50               bd                  
+	 - RtlUnwind                        47e5e               47e5e               310                 
+	 - HeapFree                         47e6a               47e6a               214                 
+	 - RaiseException                   47e76               47e76               2d3                 
+	 - LCMapStringA                     47e88               47e88               257                 
+	 - MultiByteToWideChar              47e98               47e98               274                 
+	 - GetLastError                     47eae               47eae               1c1                 
+	 - LCMapStringW                     47ebe               47ebe               299                 
+	 - HeapDestroy                      47ece               47ece               25b                 
+	 - HeapCreate                       47edc               47edc               234                 
+	 - VirtualFree                      47eea               47eea               390                 
+	 - VirtualAlloc                     47ef8               47ef8               3bf                 
+	 - HeapReAlloc                      47f08               47f08               246                 
+	 - IsBadWritePtr                    47f16               47f16               25d                 
+	 - GetProcAddress                   47f26               47f26               1f2                 
+	 - TerminateProcess                 47f38               47f38               34f                 
+	 - GetCurrentProcess                47f4c               47f4c               19b                 
+	 - WriteFile                        47f60               47f60               395                 
+	 - GetStdHandle                     47f6c               47f6c               1c8                 
+	 - GetModuleFileNameA               47f7c               47f7c               1a1                 
+	 - UnhandledExceptionFilter         47f92               47f92               3c0                 
+	 - GetEnvironmentStrings            47fc8               47fc8               166                 
+	 - FreeEnvironmentStringsW          47fe0               47fe0               11b                 
+	 - GetEnvironmentStringsW           47ffa               47ffa               16e                 
+	 - SetHandleCount                   48014               48014               374                 
+	 - GetFileType                      48026               48026               167                 
+	 - TlsAlloc                         48034               48034               3b7                 
+	 - SetLastError                     48040               48040               341                 
+	 - GetCurrentThreadId               48050               48050               18b                 
+	 - TlsFree                          48066               48066               3ae                 
+	 - TlsSetValue                      48070               48070               375                 
+	 - TlsGetValue                      4807e               4807e               381                 
+	 - GetStringTypeA                   4808c               4808c               1e1                 
+	 - GetStringTypeW                   4809e               4809e               1c4                 
+	 - GetUserDefaultLCID               480b0               480b0               22b                 
+	 - GetLocaleInfoA                   480c6               480c6               1b1                 
+	 - EnumSystemLocalesA               480d8               480d8               102                 
+	 - IsValidLocale                    480ee               480ee               28e                 
+	 - IsValidCodePage                  480fe               480fe               241                 
+	 - VirtualQuery                     48110               48110               39c                 
+	 - QueryPerformanceCounter          48120               48120               2d9                 
+	 - GetTickCount                     4813a               4813a               22b                 
+	 - GetCurrentProcessId              4814a               4814a               141                 
+	 - GetSystemTimeAsFileTime          48160               48160               1e9                 
+	 - SetUnhandledExceptionFilter      4817a               4817a               341                 
+	 - FlushFileBuffers                 48198               48198               131                 
+	 - SetFilePointer                   481ac               481ac               360                 
+	 - CloseHandle                      481be               481be               5a                  
+	 - HeapSize                         481cc               481cc               26a                 
+	 - IsBadReadPtr                     481d8               481d8               233                 
+	 - IsBadCodePtr                     481e8               481e8               285                 
+	 - VirtualProtect                   481f8               481f8               3d8                 
+	 - LoadLibraryA                     4820a               4820a               27b                 
+	 - GetACP                           4821a               4821a               101                 
+	 - GetOEMCP                         48224               48224               1eb                 
+	 - GetLocaleInfoW                   48230               48230               188                 
+	 - SetStdHandle                     48242               48242               385                 
+
+
+Resources
+=========
+  [[36mDirectory[0m] [44mBIN[0m
+    [[36mDirectory[0m] ID: 80
+      [[33mData[0m] ID: 1033 - ENGLISH/ENGLISH_US
+  [[36mDirectory[0m] ID: 16 - VERSION
+    [[36mDirectory[0m] ID: 01
+      [[33mData[0m] ID: 1033 - ENGLISH/ENGLISH_US
+  [[36mDirectory[0m] ID: 24 - MANIFEST
+    [[36mDirectory[0m] ID: 01
+      [[33mData[0m] ID: 1033 - ENGLISH/ENGLISH_US
+
+Types: VERSION - MANIFEST
+
+Langs: ENGLISH
+
+Sub-langs: ENGLISH_US
+
+Manifest
+========
+
+<?xml version='1.0' encoding='UTF-8' standalone='yes'?>
+<assembly xmlns='urn:schemas-microsoft-com:asm.v1' manifestVersion='1.0'>
+  <trustInfo xmlns="urn:schemas-microsoft-com:asm.v3">
+    <security>
+      <requestedPrivileges>
+        <requestedExecutionLevel level='asInvoker' uiAccess='false' />
+      </requestedPrivileges>
+    </security>
+  </trustInfo>
+  <dependency>
+    <dependentAssembly>
+      <assemblyIdentity type='win32' name='Microsoft.Windows.Common-Controls' version='6.0.0.0' processorArchitecture='x86' publicKeyToken='6595b64144ccf1df' language='*' />
+    </dependentAssembly>
+  </dependency>
+</assembly>
+
+Version
+=======
+
+type: 0
+key:  VS_VERSION_INFO
+
+Fixed file info
+===============
+Signature:       feef04bd
+Struct version:  10000
+File version:    0 - 0 - 604 - 306
+Product version: 0 - 0 - 604 - 306
+File OS:         UNKNOWN
+File type:       UNKNOWN
+
+String file info
+================
+type:  1
+key:   StringFileInfo
+
+type:   1
+key:    040904B0: (ENGLISH - ENGLISH_US - UTF_16)
+Items:  
+    'CompanyName': 'Horse Corp.'
+    'FileDescription': 'Horse Letter'
+    'FileVersion': '0.0.604.306'
+    'InternalName': 'arriveplain.exe'
+    'LegalCopyright': '(c) 2002 Horse Corporation. All rights reserved.'
+    'LegalTrademarks': ''
+    'OriginalFilename': 'arriveplain.exe'
+    'ProductName': 'Horse Letter'
+    'ProductVersion': '0.0.604.306'
+
+
+Var file info
+=============
+type:         1
+key:          VarFileInfo
+Translations: UTF_16/ENGLISH/ENGLISH_US
+
+
+
+
+Symbols
+=======
+
+Load Configuration
+==================
+Version:                                     SEH
+Characteristics:                             0x48
+Timedatestamp:                               0
+Major version:                               0
+Minor version:                               0
+Global flags clear:                          0
+Global flags set:                            0
+Critical section default timeout:            0
+Decommit free block threshold:               0
+Decommit total free threshold:               0
+Lock prefix table:                           0
+Maximum allocation size:                     0
+Virtual memory threshold:                    0
+Process affinity mask:                       0
+Process heap flags:                          0
+CSD Version:                                 0
+Reserved 1:                                  0
+Edit list:                                   0
+Security cookie:                             0x4497f8
+SE handler table:                            0x447290
+SE handler count:                            36
+
+

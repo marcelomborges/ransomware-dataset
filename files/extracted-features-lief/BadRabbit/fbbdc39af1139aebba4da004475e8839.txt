@@ -1,0 +1,614 @@
+Dos Header
+==========
+Magic:                        5a4d
+Used Bytes In The LastPage:   90
+File Size In Pages:           3
+Number Of Relocation:         0
+Header Size In Paragraphs:    4
+Minimum Extra Paragraphs:     0
+Maximum Extra Paragraphs:     ffff
+Initial Relative SS:          0
+Initial SP:                   b8
+Checksum:                     0
+Initial IP:                   0
+Initial Relative CS:          0
+Address Of Relocation Table:  40
+Overlay Number:               0
+OEM id:                       0
+OEM info:                     0
+Address Of New Exe Header:    f0
+
+Rich Header
+===========
+Key: f23247a4
+  - ID: 0x9d00 Build ID: 0x9d1b Count: 1
+  - ID: 0xaf00 Build ID: 0x9d1b Count: 1
+  - ID: 0x1000 Build ID: 0x0000 Count: 25
+  - ID: 0x9300 Build ID: 0x7809 Count: 9
+  - ID: 0xdf00 Build ID: 0x9eb5 Count: 1
+  - ID: 0xe000 Build ID: 0x9eb5 Count: 6
+  - ID: 0x9500 Build ID: 0x7809 Count: 2
+  - ID: 0x8300 Build ID: 0x7809 Count: 3
+  - ID: 0x0000 Build ID: 0x0000 Count: 0
+
+
+Header
+======
+Signature:                    50 45 0 0 
+Machine:                      I386
+Number Of Sections:           5
+Pointer To Symbol Table:      0
+Number Of Symbols:            0
+Size Of Optional Header:      e0
+Characteristics:              EXECUTABLE_IMAGE - CHARA_32BIT_MACHINE
+Time Date Stamp:              59ec0396
+
+Optional Header
+===============
+Magic:                           10b
+Major Linker Version:            a
+Minor Linker Version:            0
+Size Of Code:                    3000
+Size Of Initialized Data:        aa00
+Size Of Uninitialized Data:      0
+Address Of Entry Point:          12c0
+Base Of Code:                    1000
+Base Of Data:                    4000
+Image Base:                      400000
+Section Alignment:               1000
+File Alignment:                  200
+Major Operating System Version:  5
+Minor Operating System Version:  1
+Major Image Version:             0
+Minor Image Version:             0
+Major Subsystem Version:         5
+Minor Subsystem Version:         1
+Win32 Version Value:             0
+Size Of Image:                   12000
+Size Of Headers:                 400
+CheckSum:                        79289
+Subsystem:                       WINDOWS_CUI
+DLL Characteristics:             
+- DYNAMIC_BASE
+- NX_COMPAT
+- TERMINAL_SERVER_AWARE
+Size Of Stack Reserve:           100000
+Size Of Stack Commit:            1000
+Size Of Heap Reserve:            100000
+Size Of Heap Commit:             1000
+Loader Flags:                    0
+Number Of RVA And Size:          10
+
+Data directories
+================
+Data directory "EXPORT_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "IMPORT_TABLE"
+RVA: 0x   6d8c
+Size: 0x  64
+Section:  .rdata
+
+Data directory "RESOURCE_TABLE"
+RVA: 0x   9000
+Size: 0x  7088
+Section:  .rsrc
+
+Data directory "EXCEPTION_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "CERTIFICATE_TABLE"
+RVA: 0x   689a3
+Size: 0x  3488
+
+Data directory "BASE_RELOCATION_TABLE"
+RVA: 0x   11000
+Size: 0x  1a8
+Section:  .reloc
+
+Data directory "DEBUG"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "ARCHITECTURE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "GLOBAL_PTR"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "TLS_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "LOAD_CONFIG_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "BOUND_IMPORT"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "IAT"
+RVA: 0x   4000
+Size: 0x  74
+Section:  .rdata
+
+Data directory "DELAY_IMPORT_DESCRIPTOR"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "CLR_RUNTIME_HEADER"
+RVA: 0x   0
+Size: 0x  0
+
+
+Sections
+========
+.text     2ed3      1000      3000      400       0         6.66707   CNT_CODE - MEM_EXECUTE - MEM_READ
+.rdata    302a      4000      3200      3400      0         7.34408   CNT_INITIALIZED_DATA - MEM_READ
+.data     33c       8000      200       6600      0         0.183339  CNT_INITIALIZED_DATA - MEM_READ - MEM_WRITE
+.rsrc     7088      9000      7200      6800      0         4.13061   CNT_INITIALIZED_DATA - MEM_READ
+.reloc    24e       11000     400       da00      0         4.96991   CNT_INITIALIZED_DATA - MEM_DISCARDABLE - MEM_READ
+
+Signature
+=========
+Version:                      1
+Digest Algorithm:             SHA1
+Content Info
+============
+Content Type:                 SPC_INDIRECT_DATA_CONTEXT
+Type:                         SPC_PE_IMAGE_DATA
+Digest Algorithm:             SHA1
+
+
+Certificates
+============
+Version:                      3
+Serial Number:                7e:93:eb:fb:7c:c6:4e:59:ea:4b:9a:77:d4:06:fc:3b
+Signature Algorithm:          SHA1_WITH_RSA_ENCRYPTION
+Valid from:                   2012-12-21 0:0:0
+Valid to:                     2020-12-30 23:59:59
+Issuer:                       C=ZA, ST=Western Cape, L=Durbanville, O=Thawte, OU=Thawte Certification, CN=Thawte Timestamping CA
+Subject:                      C=US, O=Symantec Corporation, CN=Symantec Time Stamping Services CA - G2
+
+Version:                      3
+Serial Number:                0e:cf:f4:38:c8:fe:bf:35:6e:04:d8:6a:98:1b:1a:50
+Signature Algorithm:          SHA1_WITH_RSA_ENCRYPTION
+Valid from:                   2012-10-18 0:0:0
+Valid to:                     2020-12-29 23:59:59
+Issuer:                       C=US, O=Symantec Corporation, CN=Symantec Time Stamping Services CA - G2
+Subject:                      C=US, O=Symantec Corporation, CN=Symantec Time Stamping Services Signer - G4
+
+Version:                      3
+Serial Number:                0e:bf:ea:68:d6:77:b3:e2:6c:ab:41:c3:3f:3e:69:de
+Signature Algorithm:          SHA1_WITH_RSA_ENCRYPTION
+Valid from:                   2016-12-16 0:0:0
+Valid to:                     2017-12-17 23:59:59
+Issuer:                       C=US, O=VeriSign, Inc., OU=VeriSign Trust Network, OU=Terms of use at https://www.verisign.com/rpa (c)10, CN=VeriSign Class 3 Code Signing 2010 CA
+Subject:                      C=US, ST=California, L=Mountain View, O=Symantec Corporation, OU=STAR Security Engines, CN=Symantec Corporation
+
+Version:                      3
+Serial Number:                52:00:e5:aa:25:56:fc:1a:86:ed:96:c9:d4:4b:33:c7
+Signature Algorithm:          SHA1_WITH_RSA_ENCRYPTION
+Valid from:                   2010-2-8 0:0:0
+Valid to:                     2020-2-7 23:59:59
+Issuer:                       C=US, O=VeriSign, Inc., OU=VeriSign Trust Network, OU=(c) 2006 VeriSign, Inc. - For authorized use only, CN=VeriSign Class 3 Public Primary Certification Authority - G5
+Subject:                      C=US, O=VeriSign, Inc., OU=VeriSign Trust Network, OU=Terms of use at https://www.verisign.com/rpa (c)10, CN=VeriSign Class 3 Code Signing 2010 CA
+
+
+Signer Info
+===========
+Version:                      1
+Serial Number:                0e:bf:ea:68:d6:77:b3:e2:6c:ab:41:c3:3f:3e:69:de
+Issuer DN:                    C=US, O=VeriSign, Inc., OU=VeriSign Trust Network, OU=Terms of use at https://www.verisign.com/rpa (c)10, CN=VeriSign Class 3 Code Signing 2010 CA
+Digest Algorithm:             SHA1
+Signature algorithm:          RSA_ENCRYPTION
+Content type:                 1.3.6.1.4.1.311.2.1.4
+Program name:                 N/A
+URL :                         N/A
+
+
+
+
+
+Imports
+=======
+KERNEL32.dll        6df0      4000      0         0         
+	 - ExitProcess                      6e64                6e64                119                 
+	 - GetCommandLineW                  6e72                6e72                187                 
+	 - GetFileSize                      6e84                6e84                1f0                 
+	 - CreateProcessW                   6e92                6e92                a8                  
+	 - HeapAlloc                        6ea4                6ea4                2cb                 
+	 - HeapFree                         6eb0                6eb0                2cf                 
+	 - GetModuleHandleW                 6ebc                6ebc                218                 
+	 - GetProcessHeap                   6ed0                6ed0                24a                 
+	 - WriteFile                        6ee2                6ee2                525                 
+	 - GetSystemDirectoryW              6eee                6eee                270                 
+	 - ReadFile                         6f04                6f04                3c0                 
+	 - GetModuleFileNameW               6f10                6f10                214                 
+	 - CreateFileW                      6f26                6f26                8f                  
+	 - lstrcatW                         6f34                6f34                53f                 
+	 - CloseHandle                      6f40                6f40                52                  
+	 - UnhandledExceptionFilter         6ff0                6ff0                4d3                 
+	 - GetCurrentProcess                6fdc                6fdc                1c0                 
+	 - TerminateProcess                 6fc8                6fc8                4c0                 
+	 - SetUnhandledExceptionFilter      700c                700c                4a5                 
+
+USER32.dll          6e48      4058      0         0         
+	 - wsprintfW                        6f5c                6f5c                333                 
+
+SHELL32.dll         6e40      4050      0         0         
+	 - CommandLineToArgvW               6f74                6f74                6                   
+
+msvcrt.dll          6e50      4060      0         0         
+	 - wcsstr                           6f96                6f96                564                 
+	 - memcpy                           6fac                6fac                4ea                 
+	 - free                             6fb6                6fb6                4a6                 
+	 - malloc                           6fbe                6fbe                4de                 
+
+
+Relocations
+===========
+1000      a4        
+    - HIGHLOW   1c    
+    - HIGHLOW   2f    
+    - HIGHLOW   3f    
+    - HIGHLOW   46    
+    - HIGHLOW   62    
+    - HIGHLOW   73    
+    - HIGHLOW   7a    
+    - HIGHLOW   82    
+    - HIGHLOW   a6    
+    - HIGHLOW   ca    
+    - HIGHLOW   fa    
+    - HIGHLOW   101   
+    - HIGHLOW   174   
+    - HIGHLOW   17b   
+    - HIGHLOW   1ae   
+    - HIGHLOW   1c0   
+    - HIGHLOW   20c   
+    - HIGHLOW   273   
+    - HIGHLOW   279   
+    - HIGHLOW   291   
+    - HIGHLOW   2a6   
+    - HIGHLOW   2ce   
+    - HIGHLOW   2da   
+    - HIGHLOW   301   
+    - HIGHLOW   323   
+    - HIGHLOW   33f   
+    - HIGHLOW   39d   
+    - HIGHLOW   3aa   
+    - HIGHLOW   3b7   
+    - HIGHLOW   401   
+    - HIGHLOW   413   
+    - HIGHLOW   41a   
+    - HIGHLOW   47b   
+    - HIGHLOW   483   
+    - HIGHLOW   49b   
+    - HIGHLOW   4b5   
+    - HIGHLOW   4bb   
+    - HIGHLOW   4c1   
+    - HIGHLOW   4c7   
+    - HIGHLOW   4cd   
+    - HIGHLOW   4d3   
+    - HIGHLOW   4da   
+    - HIGHLOW   4e1   
+    - HIGHLOW   4e8   
+    - HIGHLOW   4ef   
+    - HIGHLOW   4f6   
+    - HIGHLOW   4fd   
+    - HIGHLOW   504   
+    - HIGHLOW   50c   
+    - HIGHLOW   514   
+    - HIGHLOW   51c   
+    - HIGHLOW   528   
+    - HIGHLOW   531   
+    - HIGHLOW   536   
+    - HIGHLOW   53c   
+    - HIGHLOW   546   
+    - HIGHLOW   54f   
+    - HIGHLOW   55a   
+    - HIGHLOW   568   
+    - HIGHLOW   56d   
+    - HIGHLOW   573   
+    - HIGHLOW   57e   
+    - HIGHLOW   585   
+    - HIGHLOW   58e   
+    - HIGHLOW   654   
+    - HIGHLOW   65a   
+    - HIGHLOW   6bf   
+    - HIGHLOW   721   
+    - HIGHLOW   72f   
+    - HIGHLOW   7c1   
+    - HIGHLOW   895   
+    - HIGHLOW   8fe   
+    - HIGHLOW   907   
+    - HIGHLOW   94f   
+    - HIGHLOW   969   
+    - HIGHLOW   d77   
+    - HIGHLOW   ef4   
+    - HIGHLOW   f95   
+
+2000      68        
+    - HIGHLOW   9f    
+    - HIGHLOW   ec    
+    - HIGHLOW   114   
+    - HIGHLOW   160   
+    - HIGHLOW   348   
+    - HIGHLOW   354   
+    - HIGHLOW   375   
+    - HIGHLOW   3b9   
+    - HIGHLOW   3fd   
+    - HIGHLOW   601   
+    - HIGHLOW   7b7   
+    - HIGHLOW   85c   
+    - HIGHLOW   9af   
+    - HIGHLOW   a0f   
+    - HIGHLOW   b54   
+    - HIGHLOW   b58   
+    - HIGHLOW   b5c   
+    - HIGHLOW   b60   
+    - HIGHLOW   b64   
+    - HIGHLOW   b68   
+    - HIGHLOW   b6c   
+    - HIGHLOW   b70   
+    - HIGHLOW   b74   
+    - HIGHLOW   b78   
+    - HIGHLOW   b7c   
+    - HIGHLOW   b80   
+    - HIGHLOW   b84   
+    - HIGHLOW   b88   
+    - HIGHLOW   b8c   
+    - HIGHLOW   b90   
+    - HIGHLOW   b94   
+    - HIGHLOW   b98   
+    - HIGHLOW   b9c   
+    - HIGHLOW   ba0   
+    - HIGHLOW   ba4   
+    - HIGHLOW   ba8   
+    - HIGHLOW   bac   
+    - HIGHLOW   bb0   
+    - HIGHLOW   bb4   
+    - HIGHLOW   bb8   
+    - HIGHLOW   bbc   
+    - HIGHLOW   bc0   
+    - HIGHLOW   bc4   
+    - HIGHLOW   bc8   
+    - HIGHLOW   bcc   
+    - HIGHLOW   c44   
+    - HIGHLOW   c53   
+    - ABSOLUTE  0     
+
+3000      74        
+    - HIGHLOW   112   
+    - HIGHLOW   151   
+    - HIGHLOW   158   
+    - HIGHLOW   164   
+    - HIGHLOW   173   
+    - HIGHLOW   18a   
+    - HIGHLOW   191   
+    - HIGHLOW   19d   
+    - HIGHLOW   1ac   
+    - HIGHLOW   1c4   
+    - HIGHLOW   1cb   
+    - HIGHLOW   1d7   
+    - HIGHLOW   1e6   
+    - HIGHLOW   1fe   
+    - HIGHLOW   205   
+    - HIGHLOW   211   
+    - HIGHLOW   220   
+    - HIGHLOW   238   
+    - HIGHLOW   23f   
+    - HIGHLOW   24b   
+    - HIGHLOW   25a   
+    - HIGHLOW   275   
+    - HIGHLOW   27c   
+    - HIGHLOW   288   
+    - HIGHLOW   297   
+    - HIGHLOW   2af   
+    - HIGHLOW   2b6   
+    - HIGHLOW   2c2   
+    - HIGHLOW   2d1   
+    - HIGHLOW   2ef   
+    - HIGHLOW   2f6   
+    - HIGHLOW   302   
+    - HIGHLOW   30c   
+    - HIGHLOW   348   
+    - HIGHLOW   34f   
+    - HIGHLOW   35b   
+    - HIGHLOW   365   
+    - HIGHLOW   382   
+    - HIGHLOW   4ea   
+    - HIGHLOW   4f1   
+    - HIGHLOW   507   
+    - HIGHLOW   511   
+    - HIGHLOW   918   
+    - HIGHLOW   975   
+    - HIGHLOW   981   
+    - HIGHLOW   c37   
+    - HIGHLOW   c8f   
+    - HIGHLOW   d18   
+    - HIGHLOW   d3c   
+    - HIGHLOW   ddf   
+    - HIGHLOW   dfb   
+    - HIGHLOW   e0b   
+    - HIGHLOW   e2a   
+    - HIGHLOW   e78   
+
+4000      c         
+    - HIGHLOW   80    
+    - HIGHLOW   84    
+
+6000      1c        
+    - HIGHLOW   b18   
+    - HIGHLOW   b1c   
+    - HIGHLOW   b20   
+    - HIGHLOW   b24   
+    - HIGHLOW   b28   
+    - HIGHLOW   b2c   
+    - HIGHLOW   b30   
+    - HIGHLOW   b34   
+    - HIGHLOW   b38   
+    - HIGHLOW   b3c   
+
+
+Resources
+=========
+  [[36mDirectory[0m] ID: 03 - ICON
+    [[36mDirectory[0m] ID: 01
+      [[33mData[0m] ID: 1033 - ENGLISH/ENGLISH_US
+    [[36mDirectory[0m] ID: 02
+      [[33mData[0m] ID: 1033 - ENGLISH/ENGLISH_US
+    [[36mDirectory[0m] ID: 03
+      [[33mData[0m] ID: 1033 - ENGLISH/ENGLISH_US
+    [[36mDirectory[0m] ID: 04
+      [[33mData[0m] ID: 1033 - ENGLISH/ENGLISH_US
+    [[36mDirectory[0m] ID: 05
+      [[33mData[0m] ID: 1033 - ENGLISH/ENGLISH_US
+    [[36mDirectory[0m] ID: 06
+      [[33mData[0m] ID: 1033 - ENGLISH/ENGLISH_US
+    [[36mDirectory[0m] ID: 07
+      [[33mData[0m] ID: 1033 - ENGLISH/ENGLISH_US
+  [[36mDirectory[0m] ID: 14 - GROUP_ICON
+    [[36mDirectory[0m] [44m0[0m
+      [[33mData[0m] ID: 1033 - ENGLISH/ENGLISH_US
+  [[36mDirectory[0m] ID: 16 - VERSION
+    [[36mDirectory[0m] ID: 01
+      [[33mData[0m] ID: 1033 - ENGLISH/ENGLISH_US
+  [[36mDirectory[0m] ID: 24 - MANIFEST
+    [[36mDirectory[0m] ID: 01
+      [[33mData[0m] ID: 1033 - ENGLISH/ENGLISH_US
+
+Types: ICON - GROUP_ICON - VERSION - MANIFEST
+
+Langs: ENGLISH
+
+Sub-langs: ENGLISH_US
+
+Manifest
+========
+
+<assembly xmlns="urn:schemas-microsoft-com:asm.v1" manifestVersion="1.0">
+  <trustInfo xmlns="urn:schemas-microsoft-com:asm.v3">
+    <security>
+      <requestedPrivileges>
+        <requestedExecutionLevel level="highestAvailable" uiAccess="false"></requestedExecutionLevel>
+      </requestedPrivileges>
+    </security>
+  </trustInfo>
+</assembly>
+
+Version
+=======
+
+type: 0
+key:  VS_VERSION_INFO
+
+Fixed file info
+===============
+Signature:       feef04bd
+Struct version:  10000
+File version:    27 - 0 - 0 - 170
+Product version: 27 - 0 - 0 - 170
+File OS:         WINDOWS32
+File type:       DLL
+
+String file info
+================
+type:  1
+key:   StringFileInfo
+
+type:   1
+key:    040904b0: (ENGLISH - ENGLISH_US - UTF_16)
+Items:  
+    'CompanyName': 'Adobe Systems Incorporated'
+    'FileDescription': 'Adobe® Flash® Player Installer/Uninstaller 27.0 r0'
+    'FileVersion': '27,0,0,170'
+    'InternalName': 'Adobe® Flash® Player Installer/Uninstaller 27.0'
+    'LegalCopyright': 'Copyright © 1996-2017 Adobe Systems Incorporated'
+    'LegalTrademarks': 'Adobe® Flash® Player'
+    'OriginalFilename': 'FlashUtil.exe'
+    'ProductName': 'Adobe® Flash® Player Installer/Uninstaller'
+    'ProductVersion': '27,0,0,170'
+
+
+Var file info
+=============
+type:         1
+key:          VarFileInfo
+Translations: UTF_16/ENGLISH/ENGLISH_US
+
+
+Icon #0 : 
+ID:                              1
+Size:                            48x48 pixels
+Color count:                     0
+Reserved:                        0
+Planes:                          1
+Bit count:                       8
+Hash:                            66be2391
+
+Icon #1 : 
+ID:                              2
+Size:                            32x32 pixels
+Color count:                     0
+Reserved:                        0
+Planes:                          1
+Bit count:                       8
+Hash:                            ffffffffe29ac2d1
+
+Icon #2 : 
+ID:                              3
+Size:                            16x16 pixels
+Color count:                     0
+Reserved:                        0
+Planes:                          1
+Bit count:                       8
+Hash:                            ffffffffc46ec76b
+
+Icon #3 : 
+ID:                              4
+Size:                            0x0 pixels
+Color count:                     0
+Reserved:                        0
+Planes:                          1
+Bit count:                       20
+Hash:                            ffffffff8d2f874f
+
+Icon #4 : 
+ID:                              5
+Size:                            48x48 pixels
+Color count:                     0
+Reserved:                        0
+Planes:                          1
+Bit count:                       20
+Hash:                            ffffffffe1904c7c
+
+Icon #5 : 
+ID:                              6
+Size:                            32x32 pixels
+Color count:                     0
+Reserved:                        0
+Planes:                          1
+Bit count:                       20
+Hash:                            ffffffff8d2f874f
+
+Icon #6 : 
+ID:                              7
+Size:                            16x16 pixels
+Color count:                     0
+Reserved:                        0
+Planes:                          1
+Bit count:                       20
+Hash:                            ffffffffaeed88a7
+
+
+
+Symbols
+=======
+
+

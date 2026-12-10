@@ -1,0 +1,340 @@
+Dos Header
+==========
+Magic:                        5a4d
+Used Bytes In The LastPage:   90
+File Size In Pages:           3
+Number Of Relocation:         0
+Header Size In Paragraphs:    4
+Minimum Extra Paragraphs:     0
+Maximum Extra Paragraphs:     ffff
+Initial Relative SS:          0
+Initial SP:                   b8
+Checksum:                     0
+Initial IP:                   0
+Initial Relative CS:          0
+Address Of Relocation Table:  40
+Overlay Number:               0
+OEM id:                       0
+OEM info:                     0
+Address Of New Exe Header:    e0
+
+Rich Header
+===========
+Key: a9fb3d2e
+  - ID: 0x7800 Build ID: 0xc627 Count: 1
+  - ID: 0x7c00 Build ID: 0xc627 Count: 1
+  - ID: 0x6d00 Build ID: 0xc627 Count: 34
+  - ID: 0x7a00 Build ID: 0xc627 Count: 1
+  - ID: 0x7b00 Build ID: 0xc627 Count: 11
+  - ID: 0x1000 Build ID: 0x0000 Count: 178
+  - ID: 0x7d00 Build ID: 0xc627 Count: 7
+  - ID: 0x0000 Build ID: 0x0000 Count: 0
+
+
+Header
+======
+Signature:                    50 45 0 0 
+Machine:                      I386
+Number Of Sections:           5
+Pointer To Symbol Table:      0
+Number Of Symbols:            0
+Size Of Optional Header:      e0
+Characteristics:              EXECUTABLE_IMAGE - CHARA_32BIT_MACHINE - DLL
+Time Date Stamp:              531aaf0d
+
+Optional Header
+===============
+Magic:                           10b
+Major Linker Version:            8
+Minor Linker Version:            0
+Size Of Code:                    9600
+Size Of Initialized Data:        1ac00
+Size Of Uninitialized Data:      0
+Address Of Entry Point:          1037
+Base Of Code:                    1000
+Base Of Data:                    b000
+Image Base:                      b000000
+Section Alignment:               1000
+File Alignment:                  200
+Major Operating System Version:  4
+Minor Operating System Version:  0
+Major Image Version:             0
+Minor Image Version:             0
+Major Subsystem Version:         4
+Minor Subsystem Version:         0
+Win32 Version Value:             0
+Size Of Image:                   31000
+Size Of Headers:                 400
+CheckSum:                        0
+Subsystem:                       WINDOWS_CUI
+DLL Characteristics:             
+Size Of Stack Reserve:           100000
+Size Of Stack Commit:            1000
+Size Of Heap Reserve:            100000
+Size Of Heap Commit:             1000
+Loader Flags:                    0
+Number Of RVA And Size:          10
+
+Data directories
+================
+Data directory "EXPORT_TABLE"
+RVA: 0x   9470
+Size: 0x  1118
+Section:  .text
+
+Data directory "IMPORT_TABLE"
+RVA: 0x   e000
+Size: 0x  50
+Section:  .idata
+
+Data directory "RESOURCE_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "EXCEPTION_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "CERTIFICATE_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "BASE_RELOCATION_TABLE"
+RVA: 0x   27000
+Size: 0x  118
+Section:  .reloc
+
+Data directory "DEBUG"
+RVA: 0x   1230
+Size: 0x  1c
+Section:  .text
+
+Data directory "ARCHITECTURE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "GLOBAL_PTR"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "TLS_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "LOAD_CONFIG_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "BOUND_IMPORT"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "IAT"
+RVA: 0x   e130
+Size: 0x  e0
+Section:  .idata
+
+Data directory "DELAY_IMPORT_DESCRIPTOR"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "CLR_RUNTIME_HEADER"
+RVA: 0x   0
+Size: 0x  0
+
+
+Sections
+========
+.text     9588      1000      9600      400       0         4.02992   CNT_CODE - MEM_EXECUTE - MEM_READ
+.data     23a3      b000      2400      9a00      0         2.37196   CNT_INITIALIZED_DATA - MEM_READ - MEM_WRITE
+.idata    4db       e000      600       be00      0         2.97783   CNT_INITIALIZED_DATA - MEM_READ - MEM_WRITE
+.edata    17cc4     f000      17e00     c400      0         6.28102   CNT_INITIALIZED_DATA - MEM_READ - MEM_WRITE
+.reloc    92f1      27000     400       24200     0         2.05674   CNT_INITIALIZED_DATA - MEM_DISCARDABLE - MEM_READ
+
+Imports
+=======
+KERNEL32.dll        e050      e130      0         0         
+	 - SleepEx                          e210                e210                218                 
+	 - GetCurrencyFormatW               e22e                e22e                136                 
+	 - EnumCalendarInfoW                e244                e244                9a                  
+	 - CompareFileTime                  e258                e258                36                  
+	 - FindVolumeMountPointClose        e26a                e26a                e4                  
+	 - lstrcpyA                         e286                e286                3ad                 
+	 - FillConsoleOutputCharacterW      e292                e292                c6                  
+	 - CreateThread                     e2b0                e2b0                6c                  
+	 - FindNextVolumeMountPointA        e2c0                e2c0                dc                  
+	 - CreateSemaphoreA                 e2dc                e2dc                68                  
+	 - SleepEx                          e2f0                e2f0                33f                 
+	 - AssignProcessToJobObject         e2fa                e2fa                c                   
+	 - lstrcmpW                         e316                e316                3a8                 
+	 - GetWindowsDirectoryA             e322                e322                1e5                 
+	 - GlobalFlags                      e33a                e33a                1f0                 
+	 - lstrcatA                         e348                e348                3a4                 
+	 - GetLocaleInfoW                   e354                e354                16c                 
+
+MSVCRT.dll          e0cc      e1ac      0         0         
+	 - strlen                           e37e                e37e                2be                 
+	 - memcpy                           e374                e374                297                 
+
+WINMM.dll           e100      e1e0      0         0         
+	 - waveOutGetVolume                 e394                e394                c1                  
+
+
+Debug
+=====
+Characteristics:    0
+Timestamp:          531aaf68
+Major version:      0
+Minor version:      0
+Type:               CODEVIEW
+Size of data:       27
+Address of rawdata: 2a6c
+Pointer to rawdata: 1e6c
+
+Code View Signature:  PDB_70
+
+
+
+Relocations
+===========
+3000      c         
+    - HIGHLOW   ef2   
+    - ABSOLUTE  0     
+
+4000      c         
+    - HIGHLOW   b17   
+    - HIGHLOW   e3f   
+
+5000      20        
+    - HIGHLOW   117   
+    - HIGHLOW   131   
+    - HIGHLOW   14b   
+    - HIGHLOW   169   
+    - HIGHLOW   182   
+    - HIGHLOW   19c   
+    - HIGHLOW   2a8   
+    - HIGHLOW   2b4   
+    - HIGHLOW   2c0   
+    - HIGHLOW   481   
+    - HIGHLOW   609   
+    - ABSOLUTE  0     
+
+6000      2c        
+    - HIGHLOW   d90   
+    - HIGHLOW   da4   
+    - HIGHLOW   e7c   
+    - HIGHLOW   f5e   
+    - HIGHLOW   f69   
+    - HIGHLOW   f74   
+    - HIGHLOW   f7f   
+    - HIGHLOW   f8a   
+    - HIGHLOW   f95   
+    - HIGHLOW   fa0   
+    - HIGHLOW   fab   
+    - HIGHLOW   fb6   
+    - HIGHLOW   fc1   
+    - HIGHLOW   fcc   
+    - HIGHLOW   fd7   
+    - HIGHLOW   ff0   
+    - HIGHLOW   ffb   
+    - ABSOLUTE  0     
+
+7000      2c        
+    - HIGHLOW   6     
+    - HIGHLOW   11    
+    - HIGHLOW   1c    
+    - HIGHLOW   234   
+    - HIGHLOW   28a   
+    - HIGHLOW   2ac   
+    - HIGHLOW   2b2   
+    - HIGHLOW   2d9   
+    - HIGHLOW   2e0   
+    - HIGHLOW   31d   
+    - HIGHLOW   354   
+    - HIGHLOW   35b   
+    - HIGHLOW   4bc   
+    - HIGHLOW   4d4   
+    - HIGHLOW   518   
+    - HIGHLOW   51e   
+    - HIGHLOW   524   
+    - ABSOLUTE  0     
+
+8000      30        
+    - HIGHLOW   3dc   
+    - HIGHLOW   3e2   
+    - HIGHLOW   3e8   
+    - HIGHLOW   3ee   
+    - HIGHLOW   3f4   
+    - HIGHLOW   3fa   
+    - HIGHLOW   400   
+    - HIGHLOW   406   
+    - HIGHLOW   40c   
+    - HIGHLOW   412   
+    - HIGHLOW   418   
+    - HIGHLOW   41e   
+    - HIGHLOW   424   
+    - HIGHLOW   42a   
+    - HIGHLOW   430   
+    - HIGHLOW   436   
+    - HIGHLOW   43c   
+    - HIGHLOW   442   
+    - HIGHLOW   448   
+    - HIGHLOW   44e   
+
+b000      58        
+    - HIGHLOW   5f4   
+    - HIGHLOW   610   
+    - HIGHLOW   62c   
+    - HIGHLOW   648   
+    - HIGHLOW   664   
+    - HIGHLOW   680   
+    - HIGHLOW   69c   
+    - HIGHLOW   6b8   
+    - HIGHLOW   6d4   
+    - HIGHLOW   6f0   
+    - HIGHLOW   70c   
+    - HIGHLOW   728   
+    - HIGHLOW   744   
+    - HIGHLOW   760   
+    - HIGHLOW   77c   
+    - HIGHLOW   798   
+    - HIGHLOW   7b4   
+    - HIGHLOW   7d0   
+    - HIGHLOW   7ec   
+    - HIGHLOW   808   
+    - HIGHLOW   824   
+    - HIGHLOW   840   
+    - HIGHLOW   85c   
+    - HIGHLOW   878   
+    - HIGHLOW   a0c   
+    - HIGHLOW   a10   
+    - HIGHLOW   a14   
+    - HIGHLOW   a18   
+    - HIGHLOW   a1c   
+    - HIGHLOW   a20   
+    - HIGHLOW   ac8   
+    - HIGHLOW   acc   
+    - HIGHLOW   ad0   
+    - HIGHLOW   ad4   
+    - HIGHLOW   ad8   
+    - HIGHLOW   adc   
+    - HIGHLOW   ae0   
+    - HIGHLOW   ae4   
+    - HIGHLOW   ae8   
+    - ABSOLUTE  0     
+
+
+Export
+======
+PSEUDOCODEN.dll
+  PseudocodeEncodin...   1    b984      
+  PseudocodeKeyboard     2    b980      
+  PseudocodeProgram...   3    ba0c      
+  PseudocodeVersion...   4    bac8      
+  PseudocodeWidgetS...   5    b97c      
+
+
+Symbols
+=======
+
+

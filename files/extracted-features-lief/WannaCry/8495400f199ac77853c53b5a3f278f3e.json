@@ -1,0 +1,483 @@
+{
+  "data_directories": [
+    {
+      "RVA": 0,
+      "size": 0,
+      "type": "EXPORT_TABLE"
+    },
+    {
+      "RVA": 8316,
+      "section": ".rdata",
+      "size": 60,
+      "type": "IMPORT_TABLE"
+    },
+    {
+      "RVA": 16384,
+      "section": ".rsrc",
+      "size": 1044,
+      "type": "RESOURCE_TABLE"
+    },
+    {
+      "RVA": 0,
+      "size": 0,
+      "type": "EXCEPTION_TABLE"
+    },
+    {
+      "RVA": 0,
+      "size": 0,
+      "type": "CERTIFICATE_TABLE"
+    },
+    {
+      "RVA": 0,
+      "size": 0,
+      "type": "BASE_RELOCATION_TABLE"
+    },
+    {
+      "RVA": 0,
+      "size": 0,
+      "type": "DEBUG"
+    },
+    {
+      "RVA": 0,
+      "size": 0,
+      "type": "ARCHITECTURE"
+    },
+    {
+      "RVA": 0,
+      "size": 0,
+      "type": "GLOBAL_PTR"
+    },
+    {
+      "RVA": 0,
+      "size": 0,
+      "type": "TLS_TABLE"
+    },
+    {
+      "RVA": 0,
+      "size": 0,
+      "type": "LOAD_CONFIG_TABLE"
+    },
+    {
+      "RVA": 0,
+      "size": 0,
+      "type": "BOUND_IMPORT"
+    },
+    {
+      "RVA": 8192,
+      "section": ".rdata",
+      "size": 96,
+      "type": "IAT"
+    },
+    {
+      "RVA": 0,
+      "size": 0,
+      "type": "DELAY_IMPORT_DESCRIPTOR"
+    },
+    {
+      "RVA": 0,
+      "size": 0,
+      "type": "CLR_RUNTIME_HEADER"
+    }
+  ],
+  "dos_header": {
+    "addressof_new_exeheader": 208,
+    "addressof_relocation_table": 64,
+    "checksum": 0,
+    "file_size_in_pages": 3,
+    "header_size_in_paragraphs": 4,
+    "initial_ip": 0,
+    "initial_relative_cs": 0,
+    "initial_relative_ss": 0,
+    "initial_sp": 184,
+    "magic": 23117,
+    "maximum_extra_paragraphs": 65535,
+    "minimum_extra_paragraphs": 0,
+    "numberof_relocation": 0,
+    "oem_id": 0,
+    "oem_info": 0,
+    "overlay_number": 0,
+    "used_bytes_in_last_page": 144
+  },
+  "entrypoint": 4199756,
+  "header": {
+    "characteristics": 271,
+    "machine": "I386",
+    "numberof_sections": 4,
+    "numberof_symbols": 0,
+    "pointerto_symbol_table": 0,
+    "signature": [
+      80,
+      69,
+      0,
+      0
+    ],
+    "sizeof_optional_header": 224,
+    "time_date_stamp": 1247526928
+  },
+  "imports": [
+    {
+      "entries": [
+        {
+          "data": 8472,
+          "hint": 912,
+          "iat_value": 8472,
+          "name": "WaitForSingleObject"
+        },
+        {
+          "data": 8494,
+          "hint": 416,
+          "iat_value": 8494,
+          "name": "GetProcAddress"
+        },
+        {
+          "data": 8512,
+          "hint": 594,
+          "iat_value": 8512,
+          "name": "LoadLibraryA"
+        },
+        {
+          "data": 8528,
+          "hint": 383,
+          "iat_value": 8528,
+          "name": "GetModuleHandleA"
+        },
+        {
+          "data": 8548,
+          "hint": 854,
+          "iat_value": 8548,
+          "name": "Sleep"
+        },
+        {
+          "data": 8814,
+          "hint": 439,
+          "iat_value": 8814,
+          "name": "GetStartupInfoA"
+        }
+      ],
+      "forwarder_chain": 0,
+      "import_address_table_rva": 8192,
+      "import_lookup_table_rva": 8376,
+      "name": "KERNEL32.dll",
+      "timedatestamp": 0
+    },
+    {
+      "entries": [
+        {
+          "data": 8590,
+          "hint": 316,
+          "iat_value": 8590,
+          "name": "_local_unwind2"
+        },
+        {
+          "data": 8608,
+          "hint": 99,
+          "iat_value": 8608,
+          "name": "__p___argv"
+        },
+        {
+          "data": 8622,
+          "hint": 98,
+          "iat_value": 8622,
+          "name": "__p___argc"
+        },
+        {
+          "data": 8648,
+          "hint": 211,
+          "iat_value": 8648,
+          "name": "_exit"
+        },
+        {
+          "data": 8656,
+          "hint": 72,
+          "iat_value": 8656,
+          "name": "_XcptFilter"
+        },
+        {
+          "data": 8670,
+          "hint": 585,
+          "iat_value": 8670,
+          "name": "exit"
+        },
+        {
+          "data": 8570,
+          "hint": 202,
+          "iat_value": 8570,
+          "name": "_except_handler3"
+        },
+        {
+          "data": 8688,
+          "hint": 88,
+          "iat_value": 8688,
+          "name": "__getmainargs"
+        },
+        {
+          "data": 8704,
+          "hint": 271,
+          "iat_value": 8704,
+          "name": "_initterm"
+        },
+        {
+          "data": 8716,
+          "hint": 131,
+          "iat_value": 8716,
+          "name": "__setusermatherr"
+        },
+        {
+          "data": 8736,
+          "hint": 157,
+          "iat_value": 8736,
+          "name": "_adjust_fdiv"
+        },
+        {
+          "data": 8752,
+          "hint": 106,
+          "iat_value": 8752,
+          "name": "__p__commode"
+        },
+        {
+          "data": 8768,
+          "hint": 111,
+          "iat_value": 8768,
+          "name": "__p__fmode"
+        },
+        {
+          "data": 8782,
+          "hint": 129,
+          "iat_value": 8782,
+          "name": "__set_app_type"
+        },
+        {
+          "data": 8800,
+          "hint": 183,
+          "iat_value": 8800,
+          "name": "_controlfp"
+        },
+        {
+          "data": 8678,
+          "hint": 143,
+          "iat_value": 8678,
+          "name": "_acmdln"
+        }
+      ],
+      "forwarder_chain": 0,
+      "import_address_table_rva": 8220,
+      "import_lookup_table_rva": 8404,
+      "name": "MSVCRT.dll",
+      "timedatestamp": 0
+    }
+  ],
+  "optional_header": {
+    "addressof_entrypoint": 5452,
+    "baseof_code": 4096,
+    "baseof_data": 8192,
+    "checksum": 0,
+    "dll_characteristics": 0,
+    "file_alignment": 4096,
+    "imagebase": 4194304,
+    "loader_flags": 0,
+    "magic": "PE32",
+    "major_image_version": 0,
+    "major_linker_version": 6,
+    "major_operating_system_version": 4,
+    "major_subsystem_version": 4,
+    "minor_image_version": 0,
+    "minor_linker_version": 0,
+    "minor_operating_system_version": 0,
+    "minor_subsystem_version": 0,
+    "numberof_rva_and_size": 16,
+    "section_alignment": 4096,
+    "sizeof_code": 4096,
+    "sizeof_headers": 4096,
+    "sizeof_heap_commit": 4096,
+    "sizeof_heap_reserve": 1048576,
+    "sizeof_image": 20480,
+    "sizeof_initialized_data": 12288,
+    "sizeof_stack_commit": 4096,
+    "sizeof_stack_reserve": 1048576,
+    "sizeof_uninitialized_data": 0,
+    "subsystem": "WINDOWS_GUI",
+    "win32_version_value": 0
+  },
+  "resources_manager": {
+    "version": [
+      {
+        "file_info": {
+          "file_os": 262148,
+          "file_type": 1,
+          "file_version_ls": 498089985,
+          "file_version_ms": 393217,
+          "product_version_ls": 498089985,
+          "product_version_ms": 393217,
+          "signature": 4277077181,
+          "struct_version": 65536
+        },
+        "key": "VS_VERSION_INFO",
+        "string_file_info": {
+          "items": [
+            {
+              "key": "040904B0",
+              "type": 1,
+              "values": [
+                [
+                  "CompanyName",
+                  "Microsoft Corporation"
+                ],
+                [
+                  "FileDescription",
+                  "waitfor - wait/send a signal over a network"
+                ],
+                [
+                  "FileVersion",
+                  "6.1.7600.16385 (win7_rtm.090713-1255)"
+                ],
+                [
+                  "InternalName",
+                  "waitfor.exe"
+                ],
+                [
+                  "LegalCopyright",
+                  "\ufffd Microsoft Corporation. All rights reserved."
+                ],
+                [
+                  "OriginalFilename",
+                  "waitfor.exe"
+                ],
+                [
+                  "ProductName",
+                  "Microsoft\ufffd Windows\ufffd Operating System"
+                ],
+                [
+                  "ProductVersion",
+                  "6.1.7600.16385"
+                ]
+              ]
+            }
+          ],
+          "key": "StringFileInfo",
+          "type": 1
+        },
+        "type": 0,
+        "var_file_info": {
+          "key": "VarFileInfo",
+          "translations": [
+            "UTF_16/ENGLISH/ENGLISH_US"
+          ],
+          "type": 1
+        }
+      }
+    ]
+  },
+  "resources_tree": {
+    "childs": [
+      {
+        "childs": [
+          {
+            "childs": [
+              {
+                "id": 1033
+              }
+            ],
+            "id": 1
+          }
+        ],
+        "id": 16
+      }
+    ]
+  },
+  "rich_header": {
+    "entries": [
+      {
+        "build_id": 9782,
+        "count": 1,
+        "id": 45056
+      },
+      {
+        "build_id": 0,
+        "count": 24,
+        "id": 4096
+      },
+      {
+        "build_id": 64560,
+        "count": 3,
+        "id": 23808
+      },
+      {
+        "build_id": 8047,
+        "count": 2,
+        "id": 16384
+      },
+      {
+        "build_id": 8047,
+        "count": 11,
+        "id": 40960
+      },
+      {
+        "build_id": 7299,
+        "count": 1,
+        "id": 57344
+      },
+      {
+        "build_id": 0,
+        "count": 0,
+        "id": 0
+      }
+    ],
+    "key": 3698732647
+  },
+  "sections": [
+    {
+      "characteristics": [
+        "CNT_CODE",
+        "MEM_EXECUTE",
+        "MEM_READ"
+      ],
+      "entropy": 6.01969,
+      "name": ".text",
+      "offset": 4096,
+      "pointerto_relocation": 0,
+      "size": 4096,
+      "virtual_address": 4096,
+      "virtual_size": 1746
+    },
+    {
+      "characteristics": [
+        "CNT_INITIALIZED_DATA",
+        "MEM_READ"
+      ],
+      "entropy": 4.596,
+      "name": ".rdata",
+      "offset": 8192,
+      "pointerto_relocation": 0,
+      "size": 4096,
+      "virtual_address": 8192,
+      "virtual_size": 640
+    },
+    {
+      "characteristics": [
+        "CNT_INITIALIZED_DATA",
+        "MEM_READ",
+        "MEM_WRITE"
+      ],
+      "entropy": 4.39252,
+      "name": ".data",
+      "offset": 12288,
+      "pointerto_relocation": 0,
+      "size": 4096,
+      "virtual_address": 12288,
+      "virtual_size": 448
+    },
+    {
+      "characteristics": [
+        "CNT_INITIALIZED_DATA",
+        "MEM_READ"
+      ],
+      "entropy": 3.47892,
+      "name": ".rsrc",
+      "offset": 16384,
+      "pointerto_relocation": 0,
+      "size": 4096,
+      "virtual_address": 16384,
+      "virtual_size": 1044
+    }
+  ]
+}

@@ -1,0 +1,381 @@
+Dos Header
+==========
+Magic:                        5a4d
+Used Bytes In The LastPage:   90
+File Size In Pages:           3
+Number Of Relocation:         0
+Header Size In Paragraphs:    4
+Minimum Extra Paragraphs:     0
+Maximum Extra Paragraphs:     ffff
+Initial Relative SS:          0
+Initial SP:                   b8
+Checksum:                     0
+Initial IP:                   0
+Initial Relative CS:          0
+Address Of Relocation Table:  40
+Overlay Number:               0
+OEM id:                       0
+OEM info:                     0
+Address Of New Exe Header:    b0
+
+Header
+======
+Signature:                    50 45 0 0 
+Machine:                      I386
+Number Of Sections:           6
+Pointer To Symbol Table:      0
+Number Of Symbols:            0
+Size Of Optional Header:      e0
+Characteristics:              EXECUTABLE_IMAGE - LOCAL_SYMS_STRIPPED - CHARA_32BIT_MACHINE
+Time Date Stamp:              5cc0204f
+
+Optional Header
+===============
+Magic:                           10b
+Major Linker Version:            6
+Minor Linker Version:            6
+Size Of Code:                    10e00
+Size Of Initialized Data:        4400
+Size Of Uninitialized Data:      0
+Address Of Entry Point:          1000
+Base Of Code:                    17000
+Base Of Data:                    12000
+Image Base:                      400000
+Section Alignment:               1000
+File Alignment:                  200
+Major Operating System Version:  4
+Minor Operating System Version:  0
+Major Image Version:             0
+Minor Image Version:             0
+Major Subsystem Version:         4
+Minor Subsystem Version:         0
+Win32 Version Value:             0
+Size Of Image:                   1e000
+Size Of Headers:                 400
+CheckSum:                        0
+Subsystem:                       WINDOWS_GUI
+DLL Characteristics:             
+Size Of Stack Reserve:           100000
+Size Of Stack Commit:            1000
+Size Of Heap Reserve:            100000
+Size Of Heap Commit:             1000
+Loader Flags:                    0
+Number Of RVA And Size:          10
+
+Data directories
+================
+Data directory "EXPORT_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "IMPORT_TABLE"
+RVA: 0x   17000
+Size: 0x  c8
+Section:  .newit
+
+Data directory "RESOURCE_TABLE"
+RVA: 0x   13000
+Size: 0x  3754
+Section:  .rsrc
+
+Data directory "EXCEPTION_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "CERTIFICATE_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "BASE_RELOCATION_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "DEBUG"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "ARCHITECTURE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "GLOBAL_PTR"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "TLS_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "LOAD_CONFIG_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "BOUND_IMPORT"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "IAT"
+RVA: 0x   12800
+Size: 0x  70
+Section:  .data
+
+Data directory "DELAY_IMPORT_DESCRIPTOR"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "CLR_RUNTIME_HEADER"
+RVA: 0x   0
+Size: 0x  0
+
+
+Sections
+========
+.text     10bae     1000      10c00     400       0         5.92561   CNT_CODE - MEM_EXECUTE - MEM_READ
+.data     b66       12000     c00       11000     0         3.45123   CNT_INITIALIZED_DATA - MEM_READ - MEM_WRITE
+.rsrc     3754      13000     3800      11c00     0         5.94752   CNT_INITIALIZED_DATA - MEM_READ
+.newit    c8        17000     200       15400     0         2.4512    CNT_CODE - MEM_EXECUTE - MEM_READ
+          5000      18000     5000      15600     0         -0        MEM_READ - MEM_WRITE
+          100       1d000     200       1a600     0         -0        MEM_READ - MEM_WRITE
+
+Imports
+=======
+kernel32.dll        12958     12820     0         0         
+	 - CreateThread                     129a8               129a8               0                   
+	 - ExitThread                       129b8               129b8               0                   
+	 - GetACP                           129c6               129c6               0                   
+	 - GetModuleHandleA                 129d0               129d0               0                   
+	 - GetProcAddress                   129e4               129e4               0                   
+	 - GetVersion                       129f6               129f6               0                   
+	 - LoadLibraryA                     12a04               12a04               0                   
+	 - Sleep                            12a20               12a20               0                   
+	 - VirtualAlloc                     12a28               12a28               0                   
+	 - VirtualProtect                   12a38               12a38               0                   
+	 - lstrcmpA                         12a14               12a14               0                   
+
+comctl32.dll        12938     12800     0         0         
+	 - ImageList_AddMasked              12a58               12a58               0                   
+
+gdiplus.dll         12950     12818     0         0         
+	 - GdipPathIterIsValid              12a7c               12a7c               0                   
+
+comdlg32.dll        12940     12808     0         0         
+	 - CommDlgExtendedError             12a9e               12a9e               0                   
+
+oleaut32.dll        12990     12858     0         0         
+	 - VarUI8FromBool                   12ac4               12ac4               0                   
+
+gdi32.dll           12948     12810     0         0         
+	 - GetViewportExtEx                 12ae4               12ae4               0                   
+
+oleacc.dll          12988     12850     0         0         
+	 - AccessibleObjectFromPoint        12b02               12b02               0                   
+
+oledlg.dll          12998     12860     0         0         
+	 - OleUIUpdateLinksA                12b2a               12b2a               0                   
+
+shell32.dll         129a0     12868     0         0         
+	 - IsUserAnAdmin                    12b4a               12b4a               0                   
+
+
+Resources
+=========
+  [[36mDirectory[0m] ID: 04 - MENU
+    [[36mDirectory[0m] ID: 01
+      [[33mData[0m] ID: 1041 - JAPANESE/DEFAULT
+    [[36mDirectory[0m] ID: 02
+      [[33mData[0m] ID: 1041 - JAPANESE/DEFAULT
+    [[36mDirectory[0m] ID: 03
+      [[33mData[0m] ID: 1041 - JAPANESE/DEFAULT
+    [[36mDirectory[0m] ID: 04
+      [[33mData[0m] ID: 1041 - JAPANESE/DEFAULT
+    [[36mDirectory[0m] ID: 05
+      [[33mData[0m] ID: 1041 - JAPANESE/DEFAULT
+    [[36mDirectory[0m] ID: 06
+      [[33mData[0m] ID: 1041 - JAPANESE/DEFAULT
+  [[36mDirectory[0m] ID: 05 - DIALOG
+    [[36mDirectory[0m] ID: 01
+      [[33mData[0m] ID: 1041 - JAPANESE/DEFAULT
+    [[36mDirectory[0m] ID: 02
+      [[33mData[0m] ID: 1041 - JAPANESE/DEFAULT
+    [[36mDirectory[0m] ID: 03
+      [[33mData[0m] ID: 1041 - JAPANESE/DEFAULT
+    [[36mDirectory[0m] ID: 04
+      [[33mData[0m] ID: 1041 - JAPANESE/DEFAULT
+    [[36mDirectory[0m] ID: 05
+      [[33mData[0m] ID: 1041 - JAPANESE/DEFAULT
+    [[36mDirectory[0m] ID: 06
+      [[33mData[0m] ID: 1041 - JAPANESE/DEFAULT
+    [[36mDirectory[0m] ID: 07
+      [[33mData[0m] ID: 1041 - JAPANESE/DEFAULT
+  [[36mDirectory[0m] ID: 06 - STRING
+    [[36mDirectory[0m] ID: 01
+      [[33mData[0m] ID: 1041 - JAPANESE/DEFAULT
+    [[36mDirectory[0m] ID: 02
+      [[33mData[0m] ID: 1041 - JAPANESE/DEFAULT
+    [[36mDirectory[0m] ID: 03
+      [[33mData[0m] ID: 1041 - JAPANESE/DEFAULT
+    [[36mDirectory[0m] ID: 04
+      [[33mData[0m] ID: 1041 - JAPANESE/DEFAULT
+    [[36mDirectory[0m] ID: 05
+      [[33mData[0m] ID: 1041 - JAPANESE/DEFAULT
+    [[36mDirectory[0m] ID: 06
+      [[33mData[0m] ID: 1041 - JAPANESE/DEFAULT
+  [[36mDirectory[0m] ID: 10 - RCDATA
+    [[36mDirectory[0m] ID: 01
+      [[33mData[0m] ID: 1041 - JAPANESE/DEFAULT
+    [[36mDirectory[0m] ID: 02
+      [[33mData[0m] ID: 1041 - JAPANESE/DEFAULT
+    [[36mDirectory[0m] ID: 03
+      [[33mData[0m] ID: 1041 - JAPANESE/DEFAULT
+    [[36mDirectory[0m] ID: 04
+      [[33mData[0m] ID: 1041 - JAPANESE/DEFAULT
+  [[36mDirectory[0m] ID: 24 - MANIFEST
+    [[36mDirectory[0m] ID: 02
+      [[33mData[0m] ID: 1033 - ENGLISH/ENGLISH_US
+
+Types: MENU - DIALOG - STRING - RCDATA - MANIFEST
+
+Langs: ENGLISH - JAPANESE
+
+Sub-langs: DEFAULT - ENGLISH_US
+
+Manifest
+========
+
+<assembly xmlns="urn:schemas-microsoft-com:asm.v1" manifestVersion="1.0">
+  <trustInfo xmlns="urn:schemas-microsoft-com:asm.v3">
+    <security>
+      <requestedPrivileges>
+        <requestedExecutionLevel level="asInvoker" uiAccess="false"></requestedExecutionLevel>
+      </requestedPrivileges>
+    </security>
+  </trustInfo>
+</assembly>
+
+Dialog #0 : 
+DIALOGEX 0, 0, 109, 26
+Version: 1
+Signature: ffff
+Styles: CLIPCHILDREN, CLIPSIBLINGS, CHILD
+Dialog box styles: FIXEDSYS, SETFONT, SHELLFONT, CONTROL
+Extended styles: 
+Lang: JAPANESE / DEFAULT
+Title: ""
+Font: "8 MS Shell Dlg", false, 0
+{
+    "Recurse subdirectories", 1222, MAXIMIZEBOX, VISIBLE, CHILD, 5, 4, 95, 10
+}
+
+Dialog #1 : 
+DIALOGEX 0, 0, 241, 62
+Version: 1
+Signature: ffff
+Styles: SYSMENU, DLGFRAME, BORDER, CAPTION, POPUP
+Dialog box styles: FIXEDSYS, SETFONT, SHELLFONT, MODALFRAME
+Extended styles: 
+Lang: JAPANESE / DEFAULT
+Title: "Rename Skin"
+Font: "8 MS Shell Dlg", false, 0
+{
+    "Old", 4294967295, MINIMIZEBOX, VISIBLE, CHILD, 9, 9, 12, 8
+    "", 1167, BORDER, CAPTION, VISIBLE, CHILD, 28, 7, 206, 14
+    "New", 4294967295, MINIMIZEBOX, VISIBLE, CHILD, 9, 24, 16, 8
+    "", 1168, MAXIMIZEBOX, BORDER, CAPTION, VISIBLE, CHILD, 28, 22, 206, 14
+    "&OK", 1, MAXIMIZEBOX, VISIBLE, CHILD, 7, 41, 50, 14
+    "&Cancel", 2, MAXIMIZEBOX, VISIBLE, CHILD, 65, 41, 50, 14
+}
+
+Dialog #2 : 
+DIALOGEX 0, 0, 258, 207
+Version: 1
+Signature: ffff
+Styles: SYSMENU, DLGFRAME, BORDER, CAPTION
+Dialog box styles: FIXEDSYS, SETFONT, SHELLFONT, MODALFRAME
+Extended styles: 
+Lang: JAPANESE / DEFAULT
+Title: "Jump to file"
+Font: "8 MS Shell Dlg", false, 0
+{
+    "", 1206, MAXIMIZEBOX, BORDER, CAPTION, VISIBLE, CHILD, 13, 17, 231, 14
+    "", 1122, MAXIMIZEBOX, HSCROLL, VSCROLL, BORDER, CAPTION, VISIBLE, CHILD, 7, 43, 244, 139
+    "&Cancel", 2, MAXIMIZEBOX, VISIBLE, CHILD, 7, 186, 244, 14
+    "Search for text", 4294967295, VISIBLE, CHILD, 7, 7, 244, 30
+}
+
+Dialog #3 : 
+DIALOGEX 0, 0, 313, 230
+Version: 1
+Signature: ffff
+Styles: SYSMENU, DLGFRAME, BORDER, CAPTION, POPUP
+Dialog box styles: FIXEDSYS, SETFONT, SHELLFONT, MODALFRAME, CENTER
+Extended styles: 
+Lang: JAPANESE / DEFAULT
+Title: "About Winamp"
+Font: "8 MS Shell Dlg", false, 0
+{
+    "Winamp", 1212, MAXIMIZEBOX, VISIBLE, CHILD, 5, 4, 75, 14
+    "Credits", 1163, MAXIMIZEBOX, VISIBLE, CHILD, 81, 4, 75, 14
+    "Keyboard shortcuts", 1164, MAXIMIZEBOX, VISIBLE, CHILD, 157, 4, 75, 14
+    "Version history", 1215, MAXIMIZEBOX, VISIBLE, CHILD, 233, 4, 74, 14
+    "", 1186, CHILD, 5, 19, 302, 205
+}
+
+Dialog #4 : 
+DIALOGEX 0, 0, 202, 111
+Version: 1
+Signature: ffff
+Styles: VISIBLE, POPUP
+Dialog box styles: SYSMODAL, FIXEDSYS, SETFONT, SHELLFONT, SETFOREGROUND, CENTER
+Extended styles: 
+Lang: JAPANESE / DEFAULT
+Title: ""
+Font: "8 MS Shell Dlg", false, 0
+{
+    "", 1103, VISIBLE, CHILD, 0, 0, 267, 144
+}
+
+Dialog #5 : 
+DIALOGEX 0, 0, 272, 246
+Version: 1
+Signature: ffff
+Styles: CHILD
+Dialog box styles: FIXEDSYS, SETFONT, SHELLFONT
+Extended styles: CONTROLPARENT
+Lang: JAPANESE / DEFAULT
+Title: ""
+Font: "8 MS Shell Dlg", false, 1
+{
+    "General purpose plug-ins", 4294967295, VISIBLE, CHILD, 0, 0, 272, 246
+    "Installed general purpose plug-ins (loaded at startup):", 4294967295, MINIMIZEBOX, VISIBLE, CHILD, 6, 12, 251, 8
+    "", 1121, MAXIMIZEBOX, VSCROLL, BORDER, CAPTION, VISIBLE, CHILD, 5, 26, 259, 198
+    "&Configure selected plug-in", 1122, MAXIMIZEBOX, DISABLED, VISIBLE, CHILD, 5, 228, 96, 13
+    "Uninstall selected plug-in", 1252, MAXIMIZEBOX, DISABLED, VISIBLE, CHILD, 105, 228, 90, 13
+    "Get plug-ins", 1229, MAXIMIZEBOX, VISIBLE, CHILD, 224, 230, 41, 9
+}
+
+Dialog #6 : 
+DIALOGEX 0, 0, 369, 214
+Version: 1
+Signature: ffff
+Styles: SYSMENU, DLGFRAME, BORDER, CAPTION, CLIPCHILDREN, CLIPSIBLINGS
+Dialog box styles: FIXEDSYS, NOFAILCREATE, SETFONT, SHELLFONT, NOIDLEMSG, SETFOREGROUND, CENTER
+Extended styles: NOPARENTNOTIFY, CONTROLPARENT, APPWINDOW
+Lang: JAPANESE / DEFAULT
+Title: "Winamp Setup"
+Font: "8 MS Shell Dlg", false, 1
+{
+    "", 1004, BORDER, CAPTION, DISABLED, VISIBLE, CHILD, 7, 6, 355, 180
+    "", 1003, MAXIMIZEBOX, DISABLED, VISIBLE, CHILD, 7, 6, 96, 180
+    "&Cancel", 2, MAXIMIZEBOX, VISIBLE, CHILD, 7, 194, 50, 14
+    "&Back", 1002, MAXIMIZEBOX, VISIBLE, CHILD, 197, 194, 50, 14
+    "&Next", 1001, MAXIMIZEBOX, VISIBLE, CHILD, 255, 194, 50, 14
+    "Fini&sh", 1, MAXIMIZEBOX, VISIBLE, CHILD, 312, 194, 50, 14
+    "", 1007, VISIBLE, CHILD, 129, 8, 233, 28
+}
+
+
+
+Symbols
+=======
+
+

@@ -1,0 +1,2412 @@
+{
+  "data_directories": [
+    {
+      "RVA": 0,
+      "size": 0,
+      "type": "EXPORT_TABLE"
+    },
+    {
+      "RVA": 29452,
+      "section": ".rdata",
+      "size": 80,
+      "type": "IMPORT_TABLE"
+    },
+    {
+      "RVA": 0,
+      "size": 0,
+      "type": "RESOURCE_TABLE"
+    },
+    {
+      "RVA": 0,
+      "size": 0,
+      "type": "EXCEPTION_TABLE"
+    },
+    {
+      "RVA": 0,
+      "size": 0,
+      "type": "CERTIFICATE_TABLE"
+    },
+    {
+      "RVA": 110592,
+      "section": ".reloc",
+      "size": 768,
+      "type": "BASE_RELOCATION_TABLE"
+    },
+    {
+      "RVA": 0,
+      "size": 0,
+      "type": "DEBUG"
+    },
+    {
+      "RVA": 0,
+      "size": 0,
+      "type": "ARCHITECTURE"
+    },
+    {
+      "RVA": 0,
+      "size": 0,
+      "type": "GLOBAL_PTR"
+    },
+    {
+      "RVA": 0,
+      "size": 0,
+      "type": "TLS_TABLE"
+    },
+    {
+      "RVA": 29288,
+      "section": ".rdata",
+      "size": 64,
+      "type": "LOAD_CONFIG_TABLE"
+    },
+    {
+      "RVA": 0,
+      "size": 0,
+      "type": "BOUND_IMPORT"
+    },
+    {
+      "RVA": 24576,
+      "section": ".rdata",
+      "size": 184,
+      "type": "IAT"
+    },
+    {
+      "RVA": 0,
+      "size": 0,
+      "type": "DELAY_IMPORT_DESCRIPTOR"
+    },
+    {
+      "RVA": 0,
+      "size": 0,
+      "type": "CLR_RUNTIME_HEADER"
+    }
+  ],
+  "dos_header": {
+    "addressof_new_exeheader": 216,
+    "addressof_relocation_table": 64,
+    "checksum": 0,
+    "file_size_in_pages": 3,
+    "header_size_in_paragraphs": 4,
+    "initial_ip": 0,
+    "initial_relative_cs": 0,
+    "initial_relative_ss": 0,
+    "initial_sp": 184,
+    "magic": 23117,
+    "maximum_extra_paragraphs": 65535,
+    "minimum_extra_paragraphs": 0,
+    "numberof_relocation": 0,
+    "oem_id": 0,
+    "oem_info": 0,
+    "overlay_number": 0,
+    "used_bytes_in_last_page": 144
+  },
+  "entrypoint": 4199353,
+  "header": {
+    "characteristics": 258,
+    "machine": "I386",
+    "numberof_sections": 4,
+    "numberof_symbols": 0,
+    "pointerto_symbol_table": 0,
+    "signature": [
+      80,
+      69,
+      0,
+      0
+    ],
+    "sizeof_optional_header": 224,
+    "time_date_stamp": 1487287127
+  },
+  "imports": [
+    {
+      "entries": [
+        {
+          "data": 30102,
+          "hint": 920,
+          "iat_value": 30102,
+          "name": "Process32NextW"
+        },
+        {
+          "data": 30120,
+          "hint": 190,
+          "iat_value": 30120,
+          "name": "CreateToolhelp32Snapshot"
+        },
+        {
+          "data": 30148,
+          "hint": 646,
+          "iat_value": 30148,
+          "name": "GetThreadContext"
+        },
+        {
+          "data": 30168,
+          "hint": 1032,
+          "iat_value": 30168,
+          "name": "RemoveVectoredExceptionHandler"
+        },
+        {
+          "data": 30202,
+          "hint": 1189,
+          "iat_value": 30202,
+          "name": "SetUnhandledExceptionFilter"
+        },
+        {
+          "data": 30232,
+          "hint": 831,
+          "iat_value": 30232,
+          "name": "LoadLibraryW"
+        },
+        {
+          "data": 30248,
+          "hint": 14,
+          "iat_value": 30248,
+          "name": "AddVectoredExceptionHandler"
+        },
+        {
+          "data": 30084,
+          "hint": 918,
+          "iat_value": 30084,
+          "name": "Process32FirstW"
+        },
+        {
+          "data": 30064,
+          "hint": 1216,
+          "iat_value": 30064,
+          "name": "TerminateProcess"
+        },
+        {
+          "data": 30050,
+          "hint": 896,
+          "iat_value": 30050,
+          "name": "OpenProcess"
+        },
+        {
+          "data": 30032,
+          "hint": 168,
+          "iat_value": 30032,
+          "name": "CreateProcessW"
+        },
+        {
+          "data": 30016,
+          "hint": 1265,
+          "iat_value": 30016,
+          "name": "VirtualQuery"
+        },
+        {
+          "data": 29996,
+          "hint": 536,
+          "iat_value": 29996,
+          "name": "GetModuleHandleW"
+        },
+        {
+          "data": 29976,
+          "hint": 448,
+          "iat_value": 29976,
+          "name": "GetCurrentProcess"
+        },
+        {
+          "data": 29958,
+          "hint": 586,
+          "iat_value": 29958,
+          "name": "GetProcessHeap"
+        },
+        {
+          "data": 29946,
+          "hint": 719,
+          "iat_value": 29946,
+          "name": "HeapFree"
+        },
+        {
+          "data": 29934,
+          "hint": 715,
+          "iat_value": 29934,
+          "name": "HeapAlloc"
+        },
+        {
+          "data": 29914,
+          "hint": 533,
+          "iat_value": 29914,
+          "name": "GetModuleHandleA"
+        },
+        {
+          "data": 29896,
+          "hint": 581,
+          "iat_value": 29896,
+          "name": "GetProcAddress"
+        },
+        {
+          "data": 29874,
+          "hint": 532,
+          "iat_value": 29874,
+          "name": "GetModuleFileNameW"
+        },
+        {
+          "data": 29866,
+          "hint": 1202,
+          "iat_value": 29866,
+          "name": "Sleep"
+        },
+        {
+          "data": 29848,
+          "hint": 391,
+          "iat_value": 29848,
+          "name": "GetCommandLineW"
+        },
+        {
+          "data": 29834,
+          "hint": 281,
+          "iat_value": 29834,
+          "name": "ExitProcess"
+        },
+        {
+          "data": 29820,
+          "hint": 214,
+          "iat_value": 29820,
+          "name": "DeleteFileW"
+        },
+        {
+          "data": 29806,
+          "hint": 82,
+          "iat_value": 29806,
+          "name": "CloseHandle"
+        },
+        {
+          "data": 29790,
+          "hint": 1257,
+          "iat_value": 29790,
+          "name": "VirtualAlloc"
+        },
+        {
+          "data": 29776,
+          "hint": 143,
+          "iat_value": 29776,
+          "name": "CreateFileW"
+        },
+        {
+          "data": 29764,
+          "hint": 960,
+          "iat_value": 29764,
+          "name": "ReadFile"
+        },
+        {
+          "data": 29750,
+          "hint": 1260,
+          "iat_value": 29750,
+          "name": "VirtualFree"
+        },
+        {
+          "data": 29730,
+          "hint": 452,
+          "iat_value": 29730,
+          "name": "GetCurrentThread"
+        },
+        {
+          "data": 29716,
+          "hint": 496,
+          "iat_value": 29716,
+          "name": "GetFileSize"
+        },
+        {
+          "data": 30528,
+          "hint": 1235,
+          "iat_value": 30528,
+          "name": "UnhandledExceptionFilter"
+        },
+        {
+          "data": 30500,
+          "hint": 772,
+          "iat_value": 30500,
+          "name": "IsProcessorFeaturePresent"
+        },
+        {
+          "data": 30480,
+          "hint": 768,
+          "iat_value": 30480,
+          "name": "IsDebuggerPresent"
+        },
+        {
+          "data": 30468,
+          "hint": 1048,
+          "iat_value": 30468,
+          "name": "RtlUnwind"
+        }
+      ],
+      "forwarder_chain": 0,
+      "import_address_table_rva": 24608,
+      "import_lookup_table_rva": 29564,
+      "name": "KERNEL32.dll",
+      "timedatestamp": 0
+    },
+    {
+      "entries": [
+        {
+          "data": 30292,
+          "hint": 250,
+          "iat_value": 30292,
+          "name": "FindWindowW"
+        }
+      ],
+      "forwarder_chain": 0,
+      "import_address_table_rva": 24752,
+      "import_lookup_table_rva": 29708,
+      "name": "USER32.dll",
+      "timedatestamp": 0
+    },
+    {
+      "entries": [
+        {
+          "data": 30338,
+          "hint": 177,
+          "iat_value": 30338,
+          "name": "CryptAcquireContextW"
+        },
+        {
+          "data": 30438,
+          "hint": 357,
+          "iat_value": 30438,
+          "name": "GetUserNameW"
+        },
+        {
+          "data": 30422,
+          "hint": 200,
+          "iat_value": 30422,
+          "name": "CryptHashData"
+        },
+        {
+          "data": 30402,
+          "hint": 182,
+          "iat_value": 30402,
+          "name": "CryptDestroyHash"
+        },
+        {
+          "data": 30384,
+          "hint": 179,
+          "iat_value": 30384,
+          "name": "CryptCreateHash"
+        },
+        {
+          "data": 30362,
+          "hint": 203,
+          "iat_value": 30362,
+          "name": "CryptReleaseContext"
+        },
+        {
+          "data": 30318,
+          "hint": 196,
+          "iat_value": 30318,
+          "name": "CryptGetHashParam"
+        }
+      ],
+      "forwarder_chain": 0,
+      "import_address_table_rva": 24576,
+      "import_lookup_table_rva": 29532,
+      "name": "ADVAPI32.dll",
+      "timedatestamp": 0
+    }
+  ],
+  "load_configuration": {
+    "characteristics": 72,
+    "critical_section_default_timeout": 0,
+    "csd_version": 0,
+    "decommit_free_block_threshold": 0,
+    "decommit_total_free_threshold": 0,
+    "editlist": 0,
+    "global_flags_clear": 0,
+    "global_flags_set": 0,
+    "lock_prefix_table": 0,
+    "major_version": 0,
+    "maximum_allocation_size": 0,
+    "minor_version": 0,
+    "process_affinity_mask": 0,
+    "process_heap_flags": 0,
+    "reserved1": 0,
+    "security_cookie": 4302800,
+    "timedatestamp": 0,
+    "version": "UNKNOWN",
+    "virtual_memory_threshold": 0
+  },
+  "optional_header": {
+    "addressof_entrypoint": 5049,
+    "baseof_code": 4096,
+    "baseof_data": 24576,
+    "checksum": 0,
+    "dll_characteristics": 33024,
+    "file_alignment": 512,
+    "imagebase": 4194304,
+    "loader_flags": 0,
+    "magic": "PE32",
+    "major_image_version": 1,
+    "major_linker_version": 12,
+    "major_operating_system_version": 5,
+    "major_subsystem_version": 5,
+    "minor_image_version": 0,
+    "minor_linker_version": 0,
+    "minor_operating_system_version": 1,
+    "minor_subsystem_version": 1,
+    "numberof_rva_and_size": 16,
+    "section_alignment": 4096,
+    "sizeof_code": 18432,
+    "sizeof_headers": 1024,
+    "sizeof_heap_commit": 4096,
+    "sizeof_heap_reserve": 1048576,
+    "sizeof_image": 114688,
+    "sizeof_initialized_data": 84992,
+    "sizeof_stack_commit": 4096,
+    "sizeof_stack_reserve": 1048576,
+    "sizeof_uninitialized_data": 0,
+    "subsystem": "WINDOWS_GUI",
+    "win32_version_value": 0
+  },
+  "relocations": [
+    {
+      "block_size": 192,
+      "entries": [
+        {
+          "data": 12335,
+          "position": 47,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 12361,
+          "position": 73,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 12381,
+          "position": 93,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 12404,
+          "position": 116,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 12426,
+          "position": 138,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 12437,
+          "position": 149,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 12464,
+          "position": 176,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 12474,
+          "position": 186,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 12517,
+          "position": 229,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 12550,
+          "position": 262,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 12705,
+          "position": 417,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 12721,
+          "position": 433,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 12755,
+          "position": 467,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 12779,
+          "position": 491,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 12805,
+          "position": 517,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 12814,
+          "position": 526,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 12864,
+          "position": 576,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 12875,
+          "position": 587,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 12891,
+          "position": 603,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 12980,
+          "position": 692,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 12990,
+          "position": 702,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 12997,
+          "position": 709,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 13007,
+          "position": 719,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 13014,
+          "position": 726,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 13024,
+          "position": 736,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 13031,
+          "position": 743,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 13041,
+          "position": 753,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 13048,
+          "position": 760,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 13058,
+          "position": 770,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 13065,
+          "position": 777,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 13075,
+          "position": 787,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 13082,
+          "position": 794,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 13092,
+          "position": 804,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 13099,
+          "position": 811,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 13109,
+          "position": 821,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 13121,
+          "position": 833,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 13148,
+          "position": 860,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 13155,
+          "position": 867,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 13165,
+          "position": 877,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 13172,
+          "position": 884,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 13232,
+          "position": 944,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 13249,
+          "position": 961,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 13255,
+          "position": 967,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 13266,
+          "position": 978,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 13275,
+          "position": 987,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 13291,
+          "position": 1003,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 13340,
+          "position": 1052,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 13373,
+          "position": 1085,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 13469,
+          "position": 1181,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 13486,
+          "position": 1198,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 13601,
+          "position": 1313,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 13700,
+          "position": 1412,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 13729,
+          "position": 1441,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 13753,
+          "position": 1465,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 13780,
+          "position": 1492,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 13813,
+          "position": 1525,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 13887,
+          "position": 1599,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 13945,
+          "position": 1657,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 13964,
+          "position": 1676,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 13979,
+          "position": 1691,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 13995,
+          "position": 1707,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14007,
+          "position": 1719,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14017,
+          "position": 1729,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14036,
+          "position": 1748,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14091,
+          "position": 1803,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14108,
+          "position": 1820,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14114,
+          "position": 1826,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14124,
+          "position": 1836,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14130,
+          "position": 1842,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14215,
+          "position": 1927,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14220,
+          "position": 1932,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14226,
+          "position": 1938,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14233,
+          "position": 1945,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14766,
+          "position": 2478,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14788,
+          "position": 2500,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14831,
+          "position": 2543,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14847,
+          "position": 2559,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14881,
+          "position": 2593,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14903,
+          "position": 2615,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14938,
+          "position": 2650,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14954,
+          "position": 2666,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 15126,
+          "position": 2838,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 15772,
+          "position": 3484,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 15779,
+          "position": 3491,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 15854,
+          "position": 3566,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 15861,
+          "position": 3573,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 15939,
+          "position": 3651,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 16020,
+          "position": 3732,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 16110,
+          "position": 3822,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 16116,
+          "position": 3828,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 16135,
+          "position": 3847,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 16211,
+          "position": 3923,
+          "type": "HIGHLOW"
+        }
+      ],
+      "virtual_address": 4096
+    },
+    {
+      "block_size": 120,
+      "entries": [
+        {
+          "data": 12353,
+          "position": 65,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 12610,
+          "position": 322,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 12617,
+          "position": 329,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 12817,
+          "position": 529,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 12824,
+          "position": 536,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 12908,
+          "position": 620,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 12934,
+          "position": 646,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 12974,
+          "position": 686,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 12993,
+          "position": 705,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 13009,
+          "position": 721,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 13049,
+          "position": 761,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 13073,
+          "position": 785,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 13114,
+          "position": 826,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 13121,
+          "position": 833,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 13174,
+          "position": 886,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 13211,
+          "position": 923,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 13231,
+          "position": 943,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 13303,
+          "position": 1015,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 13322,
+          "position": 1034,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 13362,
+          "position": 1074,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 13413,
+          "position": 1125,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 13702,
+          "position": 1414,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 13729,
+          "position": 1441,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 13736,
+          "position": 1448,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 13742,
+          "position": 1454,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 13750,
+          "position": 1462,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 13756,
+          "position": 1468,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 13765,
+          "position": 1477,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 13786,
+          "position": 1498,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 13863,
+          "position": 1575,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 13869,
+          "position": 1581,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14612,
+          "position": 2324,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14621,
+          "position": 2333,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14691,
+          "position": 2403,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14700,
+          "position": 2412,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14713,
+          "position": 2425,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14727,
+          "position": 2439,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14737,
+          "position": 2449,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14764,
+          "position": 2476,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14773,
+          "position": 2485,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14800,
+          "position": 2512,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14816,
+          "position": 2528,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14826,
+          "position": 2538,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 15281,
+          "position": 2993,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 15666,
+          "position": 3378,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 15674,
+          "position": 3386,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 15694,
+          "position": 3406,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 15724,
+          "position": 3436,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 15825,
+          "position": 3537,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 15837,
+          "position": 3549,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 15957,
+          "position": 3669,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 15983,
+          "position": 3695,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 15992,
+          "position": 3704,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 16230,
+          "position": 3942,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 16235,
+          "position": 3947,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 16253,
+          "position": 3965,
+          "type": "HIGHLOW"
+        }
+      ],
+      "virtual_address": 8192
+    },
+    {
+      "block_size": 156,
+      "entries": [
+        {
+          "data": 12332,
+          "position": 44,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 12347,
+          "position": 59,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 12357,
+          "position": 69,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 12463,
+          "position": 175,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 12480,
+          "position": 192,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 12487,
+          "position": 199,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 12501,
+          "position": 213,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 12524,
+          "position": 236,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 12536,
+          "position": 248,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 12543,
+          "position": 255,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 12561,
+          "position": 273,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 12587,
+          "position": 299,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 12675,
+          "position": 387,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 12834,
+          "position": 546,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 12850,
+          "position": 562,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 12863,
+          "position": 575,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 12898,
+          "position": 610,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 12934,
+          "position": 646,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 12939,
+          "position": 651,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 12951,
+          "position": 663,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 12963,
+          "position": 675,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 13094,
+          "position": 806,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 13099,
+          "position": 811,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 13117,
+          "position": 829,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 13147,
+          "position": 859,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 13167,
+          "position": 879,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 13173,
+          "position": 885,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 13331,
+          "position": 1043,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 13368,
+          "position": 1080,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 13515,
+          "position": 1227,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 13523,
+          "position": 1235,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 13546,
+          "position": 1258,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 13576,
+          "position": 1288,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 13642,
+          "position": 1354,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 13753,
+          "position": 1465,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 13760,
+          "position": 1472,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 13779,
+          "position": 1491,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 13835,
+          "position": 1547,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 13841,
+          "position": 1553,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 13847,
+          "position": 1559,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 13853,
+          "position": 1565,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 13859,
+          "position": 1571,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 13865,
+          "position": 1577,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 13872,
+          "position": 1584,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 13879,
+          "position": 1591,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 13886,
+          "position": 1598,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 13893,
+          "position": 1605,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 13900,
+          "position": 1612,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 13907,
+          "position": 1619,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 13914,
+          "position": 1626,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 13922,
+          "position": 1634,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 13930,
+          "position": 1642,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 13938,
+          "position": 1650,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 13950,
+          "position": 1662,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 13959,
+          "position": 1671,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 13964,
+          "position": 1676,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 13970,
+          "position": 1682,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 13980,
+          "position": 1692,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 13990,
+          "position": 1702,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14006,
+          "position": 1718,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14022,
+          "position": 1734,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14038,
+          "position": 1750,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14047,
+          "position": 1759,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14085,
+          "position": 1797,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14097,
+          "position": 1809,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14364,
+          "position": 2076,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14404,
+          "position": 2116,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14418,
+          "position": 2130,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14425,
+          "position": 2137,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14438,
+          "position": 2150,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14447,
+          "position": 2159,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14456,
+          "position": 2168,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14462,
+          "position": 2174,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 0,
+          "position": 0,
+          "type": "ABSOLUTE"
+        }
+      ],
+      "virtual_address": 12288
+    },
+    {
+      "block_size": 268,
+      "entries": [
+        {
+          "data": 12832,
+          "position": 544,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 12844,
+          "position": 556,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 12856,
+          "position": 568,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 12868,
+          "position": 580,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 12880,
+          "position": 592,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 12892,
+          "position": 604,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 13700,
+          "position": 1412,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 13708,
+          "position": 1420,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 13716,
+          "position": 1428,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 13724,
+          "position": 1436,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 13732,
+          "position": 1444,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 13748,
+          "position": 1460,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 13756,
+          "position": 1468,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 13764,
+          "position": 1476,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 13772,
+          "position": 1484,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 13780,
+          "position": 1492,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 13788,
+          "position": 1500,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 13796,
+          "position": 1508,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 13804,
+          "position": 1516,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 13812,
+          "position": 1524,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 13820,
+          "position": 1532,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 13828,
+          "position": 1540,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 13836,
+          "position": 1548,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 13844,
+          "position": 1556,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 13852,
+          "position": 1564,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 13860,
+          "position": 1572,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 13868,
+          "position": 1580,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 13876,
+          "position": 1588,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 13884,
+          "position": 1596,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 13892,
+          "position": 1604,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 13900,
+          "position": 1612,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 13908,
+          "position": 1620,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 13916,
+          "position": 1628,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 13924,
+          "position": 1636,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 13932,
+          "position": 1644,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 13940,
+          "position": 1652,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 13948,
+          "position": 1660,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 13956,
+          "position": 1668,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 13964,
+          "position": 1676,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 13972,
+          "position": 1684,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 13980,
+          "position": 1692,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 13988,
+          "position": 1700,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 13996,
+          "position": 1708,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14004,
+          "position": 1716,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14012,
+          "position": 1724,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14020,
+          "position": 1732,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14028,
+          "position": 1740,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14036,
+          "position": 1748,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14044,
+          "position": 1756,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14052,
+          "position": 1764,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14060,
+          "position": 1772,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14068,
+          "position": 1780,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14076,
+          "position": 1788,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14084,
+          "position": 1796,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14092,
+          "position": 1804,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14100,
+          "position": 1812,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14108,
+          "position": 1820,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14116,
+          "position": 1828,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14124,
+          "position": 1836,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14132,
+          "position": 1844,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14140,
+          "position": 1852,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14148,
+          "position": 1860,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14156,
+          "position": 1868,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14164,
+          "position": 1876,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14172,
+          "position": 1884,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14180,
+          "position": 1892,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14188,
+          "position": 1900,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14196,
+          "position": 1908,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14204,
+          "position": 1916,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14212,
+          "position": 1924,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14220,
+          "position": 1932,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14228,
+          "position": 1940,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14236,
+          "position": 1948,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14244,
+          "position": 1956,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14252,
+          "position": 1964,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14260,
+          "position": 1972,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14268,
+          "position": 1980,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14276,
+          "position": 1988,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14284,
+          "position": 1996,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14292,
+          "position": 2004,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14300,
+          "position": 2012,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14308,
+          "position": 2020,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14316,
+          "position": 2028,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14324,
+          "position": 2036,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14332,
+          "position": 2044,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14340,
+          "position": 2052,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14348,
+          "position": 2060,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14356,
+          "position": 2068,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14364,
+          "position": 2076,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14372,
+          "position": 2084,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14380,
+          "position": 2092,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14388,
+          "position": 2100,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14396,
+          "position": 2108,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14404,
+          "position": 2116,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14412,
+          "position": 2124,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14420,
+          "position": 2132,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14428,
+          "position": 2140,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14436,
+          "position": 2148,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14444,
+          "position": 2156,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14452,
+          "position": 2164,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14460,
+          "position": 2172,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14468,
+          "position": 2180,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14476,
+          "position": 2188,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14484,
+          "position": 2196,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14492,
+          "position": 2204,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14500,
+          "position": 2212,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14508,
+          "position": 2220,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14516,
+          "position": 2228,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14524,
+          "position": 2236,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14532,
+          "position": 2244,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14540,
+          "position": 2252,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14548,
+          "position": 2260,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14556,
+          "position": 2268,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14564,
+          "position": 2276,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14572,
+          "position": 2284,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14580,
+          "position": 2292,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14588,
+          "position": 2300,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14596,
+          "position": 2308,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14604,
+          "position": 2316,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14612,
+          "position": 2324,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14620,
+          "position": 2332,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14628,
+          "position": 2340,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14636,
+          "position": 2348,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14644,
+          "position": 2356,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14652,
+          "position": 2364,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14660,
+          "position": 2372,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14668,
+          "position": 2380,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14676,
+          "position": 2388,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14684,
+          "position": 2396,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14692,
+          "position": 2404,
+          "type": "HIGHLOW"
+        }
+      ],
+      "virtual_address": 24576
+    },
+    {
+      "block_size": 32,
+      "entries": [
+        {
+          "data": 12896,
+          "position": 608,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 12900,
+          "position": 612,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 12964,
+          "position": 676,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 12980,
+          "position": 692,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 12984,
+          "position": 696,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 12996,
+          "position": 708,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 13000,
+          "position": 712,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 13028,
+          "position": 740,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 13032,
+          "position": 744,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 13060,
+          "position": 772,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 13064,
+          "position": 776,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 0,
+          "position": 0,
+          "type": "ABSOLUTE"
+        }
+      ],
+      "virtual_address": 28672
+    }
+  ],
+  "rich_header": {
+    "entries": [
+      {
+        "build_id": 21005,
+        "count": 1,
+        "id": 56832
+      },
+      {
+        "build_id": 21005,
+        "count": 17,
+        "id": 58624
+      },
+      {
+        "build_id": 20806,
+        "count": 10,
+        "id": 57344
+      },
+      {
+        "build_id": 20806,
+        "count": 4,
+        "id": 57088
+      },
+      {
+        "build_id": 0,
+        "count": 123,
+        "id": 4096
+      },
+      {
+        "build_id": 30729,
+        "count": 11,
+        "id": 37632
+      },
+      {
+        "build_id": 0,
+        "count": 1,
+        "id": 0
+      },
+      {
+        "build_id": 0,
+        "count": 0,
+        "id": 0
+      }
+    ],
+    "key": 1495291500
+  },
+  "sections": [
+    {
+      "characteristics": [
+        "CNT_CODE",
+        "MEM_EXECUTE",
+        "MEM_READ"
+      ],
+      "entropy": 6.27537,
+      "name": ".text",
+      "offset": 1024,
+      "pointerto_relocation": 0,
+      "size": 18432,
+      "virtual_address": 4096,
+      "virtual_size": 18129
+    },
+    {
+      "characteristics": [
+        "CNT_INITIALIZED_DATA",
+        "MEM_READ"
+      ],
+      "entropy": 6.16846,
+      "name": ".rdata",
+      "offset": 19456,
+      "pointerto_relocation": 0,
+      "size": 6144,
+      "virtual_address": 24576,
+      "virtual_size": 5980
+    },
+    {
+      "characteristics": [
+        "CNT_INITIALIZED_DATA",
+        "MEM_READ",
+        "MEM_WRITE"
+      ],
+      "entropy": 4.06315,
+      "name": ".data",
+      "offset": 25600,
+      "pointerto_relocation": 0,
+      "size": 75776,
+      "virtual_address": 32768,
+      "virtual_size": 77808
+    },
+    {
+      "characteristics": [
+        "CNT_INITIALIZED_DATA",
+        "MEM_DISCARDABLE",
+        "MEM_READ"
+      ],
+      "entropy": 6.13035,
+      "name": ".reloc",
+      "offset": 101376,
+      "pointerto_relocation": 0,
+      "size": 1024,
+      "virtual_address": 110592,
+      "virtual_size": 768
+    }
+  ]
+}

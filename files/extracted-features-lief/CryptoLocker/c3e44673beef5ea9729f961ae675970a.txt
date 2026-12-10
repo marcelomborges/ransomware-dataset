@@ -1,0 +1,309 @@
+Dos Header
+==========
+Magic:                        5a4d
+Used Bytes In The LastPage:   90
+File Size In Pages:           3
+Number Of Relocation:         0
+Header Size In Paragraphs:    4
+Minimum Extra Paragraphs:     0
+Maximum Extra Paragraphs:     ffff
+Initial Relative SS:          0
+Initial SP:                   b8
+Checksum:                     0
+Initial IP:                   0
+Initial Relative CS:          0
+Address Of Relocation Table:  40
+Overlay Number:               0
+OEM id:                       0
+OEM info:                     0
+Address Of New Exe Header:    f0
+
+Rich Header
+===========
+Key: 9b2cedb7
+  - ID: 0xcc00 Build ID: 0xecc2 Count: 1
+  - ID: 0x9700 Build ID: 0x0000 Count: 1
+  - ID: 0xc900 Build ID: 0xecc2 Count: 1
+  - ID: 0xd300 Build ID: 0xecc2 Count: 67
+  - ID: 0x9300 Build ID: 0x7809 Count: 33
+  - ID: 0x1000 Build ID: 0x0000 Count: 316
+  - ID: 0x9500 Build ID: 0x7809 Count: 3
+  - ID: 0x8300 Build ID: 0x7809 Count: 1
+  - ID: 0x8400 Build ID: 0x7809 Count: 1
+  - ID: 0x0000 Build ID: 0x0000 Count: 0
+
+
+Header
+======
+Signature:                    50 45 0 0 
+Machine:                      I386
+Number Of Sections:           3
+Pointer To Symbol Table:      0
+Number Of Symbols:            0
+Size Of Optional Header:      e0
+Characteristics:              EXECUTABLE_IMAGE - CHARA_32BIT_MACHINE
+Time Date Stamp:              522b3ef5
+
+Optional Header
+===============
+Magic:                           10b
+Major Linker Version:            b
+Minor Linker Version:            0
+Size Of Code:                    4b000
+Size Of Initialized Data:        2000
+Size Of Uninitialized Data:      f000
+Address Of Entry Point:          5a0e0
+Base Of Code:                    10000
+Base Of Data:                    5b000
+Image Base:                      400000
+Section Alignment:               1000
+File Alignment:                  200
+Major Operating System Version:  5
+Minor Operating System Version:  1
+Major Image Version:             0
+Minor Image Version:             0
+Major Subsystem Version:         5
+Minor Subsystem Version:         1
+Win32 Version Value:             0
+Size Of Image:                   5d000
+Size Of Headers:                 1000
+CheckSum:                        0
+Subsystem:                       WINDOWS_GUI
+DLL Characteristics:             
+- DYNAMIC_BASE
+- NX_COMPAT
+- TERMINAL_SERVER_AWARE
+Size Of Stack Reserve:           100000
+Size Of Stack Commit:            1000
+Size Of Heap Reserve:            100000
+Size Of Heap Commit:             1000
+Loader Flags:                    0
+Number Of RVA And Size:          10
+
+Data directories
+================
+Data directory "EXPORT_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "IMPORT_TABLE"
+RVA: 0x   5cc0c
+Size: 0x  340
+Section:  .rsrc
+
+Data directory "RESOURCE_TABLE"
+RVA: 0x   5b000
+Size: 0x  1c0c
+Section:  .rsrc
+
+Data directory "EXCEPTION_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "CERTIFICATE_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "BASE_RELOCATION_TABLE"
+RVA: 0x   5cf4c
+Size: 0x  c
+Section:  .rsrc
+
+Data directory "DEBUG"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "ARCHITECTURE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "GLOBAL_PTR"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "TLS_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "LOAD_CONFIG_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "BOUND_IMPORT"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "IAT"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "DELAY_IMPORT_DESCRIPTOR"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "CLR_RUNTIME_HEADER"
+RVA: 0x   0
+Size: 0x  0
+
+
+Sections
+========
+UPX0      f000      1000      0         400       0         -0        CNT_UNINITIALIZED_DATA - MEM_EXECUTE - MEM_READ - MEM_WRITE
+UPX1      4b000     10000     4a400     400       0         7.7854    CNT_INITIALIZED_DATA - MEM_EXECUTE - MEM_READ - MEM_WRITE
+.rsrc     2000      5b000     2000      4a800     0         5.14744   CNT_INITIALIZED_DATA - MEM_READ - MEM_WRITE
+
+Imports
+=======
+KERNEL32.DLL        0         5cd38     0         0         
+	 - LoadLibraryA                     5ce60               5ce60               0                   
+	 - GetProcAddress                   5ce6e               5ce6e               0                   
+	 - VirtualProtect                   5ce7e               5ce7e               0                   
+	 - VirtualAlloc                     5ce8e               5ce8e               0                   
+	 - VirtualFree                      5ce9c               5ce9c               0                   
+	 - ExitProcess                      5ceaa               5ceaa               0                   
+
+ADVAPI32.dll        0         5cd54     0         0         
+	 - RegFlushKey                      5ceb8               5ceb8               0                   
+
+COMCTL32.dll        0         5cd5c     0         0         
+	 - 8000019a            8000019a            0                   
+
+CRYPT32.dll         0         5cd64     0         0         
+	 - CryptDecodeObjectEx              5cec6               5cec6               0                   
+
+GDI32.dll           0         5cd6c     0         0         
+	 - DeleteDC                         5cedc               5cedc               0                   
+
+gdiplus.dll         0         5cd74     0         0         
+	 - GdipFree                         5cee6               5cee6               0                   
+
+MSIMG32.dll         0         5cd7c     0         0         
+	 - AlphaBlend                       5cef0               5cef0               0                   
+
+msvcrt.dll          0         5cd84     0         0         
+	 - memcpy                           5cefc               5cefc               0                   
+
+ole32.dll           0         5cd8c     0         0         
+	 - CoTaskMemFree                    5cf04               5cf04               0                   
+
+SHELL32.dll         0         5cd94     0         0         
+	 - SHGetFileInfoW                   5cf14               5cf14               0                   
+
+SHLWAPI.dll         0         5cd9c     0         0         
+	 - 8000000c            8000000c            0                   
+
+USER32.dll          0         5cda4     0         0         
+	 - GetDC                            5cf24               5cf24               0                   
+
+UxTheme.dll         0         5cdac     0         0         
+	 - SetWindowTheme                   5cf2c               5cf2c               0                   
+
+WINHTTP.dll         0         5cdb4     0         0         
+	 - WinHttpOpen                      5cf3c               5cf3c               0                   
+
+
+Relocations
+===========
+5a000     c         
+    - HIGHLOW   e2    
+    - ABSOLUTE  0     
+
+
+Resources
+=========
+  [[36mDirectory[0m] ID: 03 - ICON
+    [[36mDirectory[0m] ID: 01
+      [[33mData[0m] ID: 00 - NEUTRAL/DEFAULT
+    [[36mDirectory[0m] ID: 02
+      [[33mData[0m] ID: 00 - NEUTRAL/DEFAULT
+  [[36mDirectory[0m] ID: 05 - DIALOG
+    [[36mDirectory[0m] ID: 101
+      [[33mData[0m] ID: 00 - NEUTRAL/DEFAULT
+    [[36mDirectory[0m] ID: 102
+      [[33mData[0m] ID: 00 - NEUTRAL/DEFAULT
+    [[36mDirectory[0m] ID: 103
+      [[33mData[0m] ID: 00 - NEUTRAL/DEFAULT
+    [[36mDirectory[0m] ID: 104
+      [[33mData[0m] ID: 00 - NEUTRAL/DEFAULT
+    [[36mDirectory[0m] ID: 105
+      [[33mData[0m] ID: 00 - NEUTRAL/DEFAULT
+  [[36mDirectory[0m] ID: 10 - RCDATA
+    [[36mDirectory[0m] ID: 101
+      [[33mData[0m] ID: 00 - NEUTRAL/DEFAULT
+    [[36mDirectory[0m] ID: 102
+      [[33mData[0m] ID: 00 - NEUTRAL/DEFAULT
+    [[36mDirectory[0m] ID: 103
+      [[33mData[0m] ID: 00 - NEUTRAL/DEFAULT
+    [[36mDirectory[0m] ID: 2000
+      [[33mData[0m] ID: 00 - NEUTRAL/DEFAULT
+    [[36mDirectory[0m] ID: 2002
+      [[33mData[0m] ID: 00 - NEUTRAL/DEFAULT
+    [[36mDirectory[0m] ID: 2003
+      [[33mData[0m] ID: 00 - NEUTRAL/DEFAULT
+    [[36mDirectory[0m] ID: 2004
+      [[33mData[0m] ID: 00 - NEUTRAL/DEFAULT
+    [[36mDirectory[0m] ID: 2010
+      [[33mData[0m] ID: 00 - NEUTRAL/DEFAULT
+    [[36mDirectory[0m] ID: 2012
+      [[33mData[0m] ID: 00 - NEUTRAL/DEFAULT
+    [[36mDirectory[0m] ID: 2013
+      [[33mData[0m] ID: 00 - NEUTRAL/DEFAULT
+    [[36mDirectory[0m] ID: 2014
+      [[33mData[0m] ID: 00 - NEUTRAL/DEFAULT
+  [[36mDirectory[0m] ID: 14 - GROUP_ICON
+    [[36mDirectory[0m] ID: 101
+      [[33mData[0m] ID: 00 - NEUTRAL/DEFAULT
+  [[36mDirectory[0m] ID: 24 - MANIFEST
+    [[36mDirectory[0m] ID: 01
+      [[33mData[0m] ID: 1033 - ENGLISH/ENGLISH_US
+
+Types: ICON - DIALOG - RCDATA - GROUP_ICON - MANIFEST
+
+Langs: NEUTRAL - ENGLISH
+
+Sub-langs: DEFAULT - ENGLISH_US
+
+Manifest
+========
+
+<?xml version='1.0' encoding='UTF-8' standalone='yes'?>
+<assembly xmlns='urn:schemas-microsoft-com:asm.v1' manifestVersion='1.0'>
+  <trustInfo xmlns="urn:schemas-microsoft-com:asm.v3">
+    <security>
+      <requestedPrivileges>
+        <requestedExecutionLevel level='asInvoker' uiAccess='false' />
+      </requestedPrivileges>
+    </security>
+  </trustInfo>
+  <dependency>
+    <dependentAssembly>
+      <assemblyIdentity type='win32' name='Microsoft.Windows.Common-Controls' version='6.0.0.0' processorArchitecture='x86' publicKeyToken='6595b64144ccf1df' language='*' />
+    </dependentAssembly>
+  </dependency>
+</assembly>
+
+
+Icon #0 : 
+ID:                              1
+Size:                            32x32 pixels
+Color count:                     0
+Reserved:                        0
+Planes:                          1
+Bit count:                       20
+Hash:                            ffffffffd035b97f
+
+Icon #1 : 
+ID:                              2
+Size:                            16x16 pixels
+Color count:                     0
+Reserved:                        0
+Planes:                          1
+Bit count:                       20
+Hash:                            5db59d56
+
+
+
+Symbols
+=======
+
+

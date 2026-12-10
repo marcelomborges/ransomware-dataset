@@ -1,0 +1,338 @@
+Dos Header
+==========
+Magic:                        5a4d
+Used Bytes In The LastPage:   90
+File Size In Pages:           3
+Number Of Relocation:         0
+Header Size In Paragraphs:    4
+Minimum Extra Paragraphs:     0
+Maximum Extra Paragraphs:     ffff
+Initial Relative SS:          0
+Initial SP:                   b8
+Checksum:                     0
+Initial IP:                   0
+Initial Relative CS:          0
+Address Of Relocation Table:  40
+Overlay Number:               0
+OEM id:                       0
+OEM info:                     0
+Address Of New Exe Header:    80
+
+Header
+======
+Signature:                    50 45 0 0
+Machine:                      I386
+Number Of Sections:           3
+Pointer To Symbol Table:      0
+Number Of Symbols:            0
+Size Of Optional Header:      e0
+Characteristics:              EXECUTABLE_IMAGE - CHARA_32BIT_MACHINE
+Time Date Stamp:              5952842e
+
+Optional Header
+===============
+Magic:                           10b
+Major Linker Version:            8
+Minor Linker Version:            0
+Size Of Code:                    92e00
+Size Of Initialized Data:        1d000
+Size Of Uninitialized Data:      0
+Address Of Entry Point:          94dca
+Base Of Code:                    2000
+Base Of Data:                    96000
+Image Base:                      400000
+Section Alignment:               2000
+File Alignment:                  200
+Major Operating System Version:  4
+Minor Operating System Version:  0
+Major Image Version:             0
+Minor Image Version:             0
+Major Subsystem Version:         4
+Minor Subsystem Version:         0
+Win32 Version Value:             0
+Size Of Image:                   b6000
+Size Of Headers:                 200
+CheckSum:                        0
+Subsystem:                       WINDOWS_GUI
+DLL Characteristics:
+- DYNAMIC_BASE
+- NX_COMPAT
+- NO_SEH
+- TERMINAL_SERVER_AWARE
+Size Of Stack Reserve:           100000
+Size Of Stack Commit:            1000
+Size Of Heap Reserve:            100000
+Size Of Heap Commit:             1000
+Loader Flags:                    0
+Number Of RVA And Size:          10
+
+Data directories
+================
+Data directory "EXPORT_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "IMPORT_TABLE"
+RVA: 0x   94d80
+Size: 0x  4a
+Section:  .text
+
+Data directory "RESOURCE_TABLE"
+RVA: 0x   96000
+Size: 0x  1cd61
+Section:  .rsrc
+
+Data directory "EXCEPTION_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "CERTIFICATE_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "BASE_RELOCATION_TABLE"
+RVA: 0x   b4000
+Size: 0x  c
+Section:  .reloc
+
+Data directory "DEBUG"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "ARCHITECTURE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "GLOBAL_PTR"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "TLS_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "LOAD_CONFIG_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "BOUND_IMPORT"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "IAT"
+RVA: 0x   2000
+Size: 0x  8
+Section:  .text
+
+Data directory "DELAY_IMPORT_DESCRIPTOR"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "CLR_RUNTIME_HEADER"
+RVA: 0x   2008
+Size: 0x  48
+Section:  .text
+
+
+Sections
+========
+.text     92dd0     2000      92e00     200       0         7.09075   CNT_CODE - MEM_EXECUTE - MEM_READ
+.rsrc     1cd61     96000     1ce00     93000     0         7.56032   CNT_INITIALIZED_DATA - MEM_READ
+.reloc    c         b4000     200       afe00     0         1.94734   CNT_INITIALIZED_DATA - MEM_DISCARDABLE - MEM_READ     
+
+Imports
+=======
+mscoree.dll         94da8     2000      0         0
+         - _CorExeMain                      94db0               94db0               0
+
+
+Relocations
+===========
+94000     c
+    - HIGHLOW   dcc
+    - ABSOLUTE  0
+
+
+Resources
+=========
+  [Directory] ID: 03 - ICON
+    [Directory] ID: 01
+      [Data] ID: 00 - NEUTRAL/DEFAULT
+    [Directory] ID: 02
+      [Data] ID: 00 - NEUTRAL/DEFAULT
+    [Directory] ID: 03
+      [Data] ID: 00 - NEUTRAL/DEFAULT
+    [Directory] ID: 04
+      [Data] ID: 00 - NEUTRAL/DEFAULT
+    [Directory] ID: 05
+      [Data] ID: 00 - NEUTRAL/DEFAULT
+    [Directory] ID: 06
+      [Data] ID: 00 - NEUTRAL/DEFAULT
+    [Directory] ID: 07
+      [Data] ID: 00 - NEUTRAL/DEFAULT
+    [Directory] ID: 08
+      [Data] ID: 00 - NEUTRAL/DEFAULT
+    [Directory] ID: 09
+      [Data] ID: 00 - NEUTRAL/DEFAULT
+  [Directory] ID: 14 - GROUP_ICON
+    [Directory] ID: 32512
+      [Data] ID: 00 - NEUTRAL/DEFAULT
+  [Directory] ID: 16 - VERSION
+    [Directory] ID: 01
+      [Data] ID: 00 - NEUTRAL/DEFAULT
+  [Directory] ID: 24 - MANIFEST
+    [Directory] ID: 01
+      [Data] ID: 00 - NEUTRAL/DEFAULT
+
+Types: ICON - GROUP_ICON - VERSION - MANIFEST
+
+Langs: NEUTRAL
+
+Sub-langs: DEFAULT
+
+Manifest
+========
+
+﻿<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+
+<assembly xmlns="urn:schemas-microsoft-com:asm.v1" manifestVersion="1.0">
+  <assemblyIdentity version="1.0.0.0" name="MyApplication.app"/>
+  <trustInfo xmlns="urn:schemas-microsoft-com:asm.v2">
+    <security>
+      <requestedPrivileges xmlns="urn:schemas-microsoft-com:asm.v3">
+        <requestedExecutionLevel level="asInvoker" uiAccess="false"/>
+      </requestedPrivileges>
+    </security>
+  </trustInfo>
+</assembly>
+
+Version
+=======
+
+type: 0
+key:  VS_VERSION_INFO
+
+Fixed file info
+===============
+Signature:       feef04bd
+Struct version:  10000
+File version:    1 - 0 - 0 - 0
+Product version: 1 - 0 - 0 - 0
+File OS:         WINDOWS32
+File type:       APP
+
+String file info
+================
+type:  1
+key:   StringFileInfo
+
+type:   1
+key:    000004b0: (NEUTRAL - DEFAULT - UTF_16)
+Items:
+    'Assembly Version': '1.0.0.0'
+    'Comments': ''
+    'CompanyName': ''
+    'FileDescription': ''
+    'FileVersion': '1.0.0.0'
+    'InternalName': 'karo.exe'
+    'LegalCopyright': ''
+    'LegalTrademarks': ''
+    'OriginalFilename': 'karo.exe'
+    'ProductName': ''
+    'ProductVersion': '1.0.0.0'
+
+
+Var file info
+=============
+type:         1
+key:          VarFileInfo
+Translations: Out of range/Out of range/DEFAULT - Out of range/Out of range/DEFAULT - Out of range/Out of range/DEFAULT - Out of range/Out of range/DEFAULT - Out of range/Out of range/DEFAULT - Out of range/NEUTRAL/DEFAULT - UTF_16/NEUTRAL/DEFAULT 
+- Out of range/Out of range/DEFAULT - Out of range/ARABIC/DEFAULT
+
+
+Icon #0 :
+ID:                              1
+Size:                            48x48 pixels
+Color count:                     0
+Reserved:                        0
+Planes:                          1
+Bit count:                       8
+Hash:                            ffffffffc6dadc0d
+
+Icon #1 :
+ID:                              2
+Size:                            32x32 pixels
+Color count:                     0
+Reserved:                        0
+Planes:                          1
+Bit count:                       8
+Hash:                            ffffffff87356ed0
+
+Icon #2 :
+ID:                              3
+Size:                            24x24 pixels
+Color count:                     0
+Reserved:                        0
+Planes:                          1
+Bit count:                       8
+Hash:                            43ec6ee3
+
+Icon #3 :
+ID:                              4
+Size:                            16x16 pixels
+Color count:                     0
+Reserved:                        0
+Planes:                          1
+Bit count:                       8
+Hash:                            fffffffff4ed4b3c
+
+Icon #4 :
+ID:                              5
+Size:                            0x0 pixels
+Color count:                     0
+Reserved:                        0
+Planes:                          1
+Bit count:                       20
+Hash:                            ffffffffa40edcb4
+
+Icon #5 :
+ID:                              6
+Size:                            48x48 pixels
+Color count:                     0
+Reserved:                        0
+Planes:                          1
+Bit count:                       20
+Hash:                            ffffffff80fe6c89
+
+Icon #6 :
+ID:                              7
+Size:                            32x32 pixels
+Color count:                     0
+Reserved:                        0
+Planes:                          1
+Bit count:                       20
+Hash:                            40836abd
+
+Icon #7 :
+ID:                              8
+Size:                            24x24 pixels
+Color count:                     0
+Reserved:                        0
+Planes:                          1
+Bit count:                       20
+Hash:                            30d0bbf9
+
+Icon #8 :
+ID:                              9
+Size:                            16x16 pixels
+Color count:                     0
+Reserved:                        0
+Planes:                          1
+Bit count:                       20
+Hash:                            ffffffffdd7573c6
+
+
+
+Symbols
+=======
+

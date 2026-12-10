@@ -1,0 +1,2295 @@
+{
+  "data_directories": [
+    {
+      "RVA": 174912,
+      "section": ".rdata",
+      "size": 108,
+      "type": "EXPORT_TABLE"
+    },
+    {
+      "RVA": 172432,
+      "section": ".rdata",
+      "size": 120,
+      "type": "IMPORT_TABLE"
+    },
+    {
+      "RVA": 180224,
+      "section": ".rsrc",
+      "size": 8020,
+      "type": "RESOURCE_TABLE"
+    },
+    {
+      "RVA": 0,
+      "size": 0,
+      "type": "EXCEPTION_TABLE"
+    },
+    {
+      "RVA": 0,
+      "size": 0,
+      "type": "CERTIFICATE_TABLE"
+    },
+    {
+      "RVA": 192512,
+      "section": ".reloc",
+      "size": 568,
+      "type": "BASE_RELOCATION_TABLE"
+    },
+    {
+      "RVA": 0,
+      "size": 0,
+      "type": "DEBUG"
+    },
+    {
+      "RVA": 0,
+      "size": 0,
+      "type": "ARCHITECTURE"
+    },
+    {
+      "RVA": 0,
+      "size": 0,
+      "type": "GLOBAL_PTR"
+    },
+    {
+      "RVA": 0,
+      "size": 0,
+      "type": "TLS_TABLE"
+    },
+    {
+      "RVA": 0,
+      "size": 0,
+      "type": "LOAD_CONFIG_TABLE"
+    },
+    {
+      "RVA": 0,
+      "size": 0,
+      "type": "BOUND_IMPORT"
+    },
+    {
+      "RVA": 172032,
+      "section": ".rdata",
+      "size": 364,
+      "type": "IAT"
+    },
+    {
+      "RVA": 0,
+      "size": 0,
+      "type": "DELAY_IMPORT_DESCRIPTOR"
+    },
+    {
+      "RVA": 0,
+      "size": 0,
+      "type": "CLR_RUNTIME_HEADER"
+    }
+  ],
+  "dos_header": {
+    "addressof_new_exeheader": 200,
+    "addressof_relocation_table": 64,
+    "checksum": 0,
+    "file_size_in_pages": 3,
+    "header_size_in_paragraphs": 4,
+    "initial_ip": 0,
+    "initial_relative_cs": 0,
+    "initial_relative_ss": 0,
+    "initial_sp": 184,
+    "magic": 23117,
+    "maximum_extra_paragraphs": 65535,
+    "minimum_extra_paragraphs": 0,
+    "numberof_relocation": 0,
+    "oem_id": 0,
+    "oem_info": 0,
+    "overlay_number": 0,
+    "used_bytes_in_last_page": 144
+  },
+  "entrypoint": 184570976,
+  "export": {
+    "entries": [
+      {
+        "address": 176836,
+        "name": "MoveEnhHook",
+        "ordinal": 1
+      },
+      {
+        "address": 176840,
+        "name": "RestoreCPStorageSacl",
+        "ordinal": 2
+      }
+    ],
+    "name": "CHOOSECLIP.dll"
+  },
+  "header": {
+    "characteristics": 8454,
+    "machine": "I386",
+    "numberof_sections": 5,
+    "numberof_symbols": 0,
+    "pointerto_symbol_table": 0,
+    "signature": [
+      80,
+      69,
+      0,
+      0
+    ],
+    "sizeof_optional_header": 224,
+    "time_date_stamp": 1422539764
+  },
+  "imports": [
+    {
+      "entries": [
+        {
+          "data": 172946,
+          "hint": 554,
+          "iat_value": 172946,
+          "name": "IsDebuggerPresent"
+        },
+        {
+          "data": 172966,
+          "hint": 118,
+          "iat_value": 172966,
+          "name": "DebugBreak"
+        },
+        {
+          "data": 172916,
+          "hint": 536,
+          "iat_value": 172916,
+          "name": "InterlockedExchange"
+        }
+      ],
+      "forwarder_chain": 0,
+      "import_address_table_rva": 172188,
+      "import_lookup_table_rva": 172708,
+      "name": "KERNEL32.dll",
+      "timedatestamp": 0
+    },
+    {
+      "entries": [
+        {
+          "data": 173176,
+          "hint": 7,
+          "iat_value": 173176,
+          "name": "GetFileTitleA"
+        },
+        {
+          "data": 173164,
+          "hint": 19,
+          "iat_value": 173164,
+          "name": "PrintDlgW"
+        },
+        {
+          "data": 173148,
+          "hint": 20,
+          "iat_value": 173148,
+          "name": "ReplaceTextA"
+        },
+        {
+          "data": 173132,
+          "hint": 8,
+          "iat_value": 173132,
+          "name": "GetFileTitleW"
+        },
+        {
+          "data": 173112,
+          "hint": 10,
+          "iat_value": 173112,
+          "name": "GetOpenFileNameW"
+        },
+        {
+          "data": 173092,
+          "hint": 9,
+          "iat_value": 173092,
+          "name": "GetOpenFileNameA"
+        },
+        {
+          "data": 173078,
+          "hint": 3,
+          "iat_value": 173078,
+          "name": "ChooseFontW"
+        },
+        {
+          "data": 173062,
+          "hint": 14,
+          "iat_value": 173062,
+          "name": "PageSetupDlgA"
+        },
+        {
+          "data": 173050,
+          "hint": 16,
+          "iat_value": 173050,
+          "name": "PrintDlgA"
+        },
+        {
+          "data": 173034,
+          "hint": 1,
+          "iat_value": 173034,
+          "name": "ChooseColorW"
+        },
+        {
+          "data": 173022,
+          "hint": 5,
+          "iat_value": 173022,
+          "name": "FindTextA"
+        },
+        {
+          "data": 173010,
+          "hint": 6,
+          "iat_value": 173010,
+          "name": "FindTextW"
+        },
+        {
+          "data": 172994,
+          "hint": 15,
+          "iat_value": 172994,
+          "name": "PageSetupDlgW"
+        }
+      ],
+      "forwarder_chain": 0,
+      "import_address_table_rva": 172340,
+      "import_lookup_table_rva": 172860,
+      "name": "comdlg32.dll",
+      "timedatestamp": 0
+    },
+    {
+      "entries": [
+        {
+          "data": 173940,
+          "hint": 39,
+          "iat_value": 173940,
+          "name": "MprAdminMIBEntrySet"
+        },
+        {
+          "data": 173962,
+          "hint": 33,
+          "iat_value": 173962,
+          "name": "MprAdminMIBBufferFree"
+        },
+        {
+          "data": 173912,
+          "hint": 85,
+          "iat_value": 173912,
+          "name": "MprConfigServerDisconnect"
+        },
+        {
+          "data": 174002,
+          "hint": 106,
+          "iat_value": 174002,
+          "name": "MprInfoCreate"
+        },
+        {
+          "data": 174018,
+          "hint": 30,
+          "iat_value": 174018,
+          "name": "MprAdminInterfaceUpdateRoutes"
+        },
+        {
+          "data": 174050,
+          "hint": 54,
+          "iat_value": 174050,
+          "name": "MprAdminTransportCreate"
+        },
+        {
+          "data": 174076,
+          "hint": 101,
+          "iat_value": 174076,
+          "name": "MprInfoBlockAdd"
+        },
+        {
+          "data": 174094,
+          "hint": 87,
+          "iat_value": 174094,
+          "name": "MprConfigServerInstall"
+        },
+        {
+          "data": 173872,
+          "hint": 29,
+          "iat_value": 173872,
+          "name": "MprAdminInterfaceUpdatePhonebookInfo"
+        },
+        {
+          "data": 173836,
+          "hint": 7,
+          "iat_value": 173836,
+          "name": "MprAdminEstablishDomainRasServer"
+        },
+        {
+          "data": 173814,
+          "hint": 45,
+          "iat_value": 173814,
+          "name": "MprAdminPortGetInfo"
+        },
+        {
+          "data": 173780,
+          "hint": 14,
+          "iat_value": 173780,
+          "name": "MprAdminInterfaceDeviceSetInfo"
+        },
+        {
+          "data": 173754,
+          "hint": 92,
+          "iat_value": 173754,
+          "name": "MprConfigTransportEnum"
+        },
+        {
+          "data": 173712,
+          "hint": 47,
+          "iat_value": 173712,
+          "name": "MprAdminRegisterConnectionNotification"
+        },
+        {
+          "data": 173680,
+          "hint": 25,
+          "iat_value": 173680,
+          "name": "MprAdminInterfaceTransportAdd"
+        },
+        {
+          "data": 173652,
+          "hint": 10,
+          "iat_value": 173652,
+          "name": "MprAdminInterfaceConnect"
+        },
+        {
+          "data": 173634,
+          "hint": 105,
+          "iat_value": 173634,
+          "name": "MprInfoBlockSet"
+        },
+        {
+          "data": 173606,
+          "hint": 90,
+          "iat_value": 173606,
+          "name": "MprConfigTransportCreate"
+        },
+        {
+          "data": 173578,
+          "hint": 20,
+          "iat_value": 173578,
+          "name": "MprAdminInterfaceGetInfo"
+        },
+        {
+          "data": 173550,
+          "hint": 37,
+          "iat_value": 173550,
+          "name": "MprAdminMIBEntryGetFirst"
+        },
+        {
+          "data": 173522,
+          "hint": 72,
+          "iat_value": 173522,
+          "name": "MprConfigInterfaceDelete"
+        },
+        {
+          "data": 173496,
+          "hint": 89,
+          "iat_value": 173496,
+          "name": "MprConfigServerRestore"
+        },
+        {
+          "data": 173456,
+          "hint": 79,
+          "iat_value": 173456,
+          "name": "MprConfigInterfaceTransportGetHandle"
+        },
+        {
+          "data": 173418,
+          "hint": 21,
+          "iat_value": 173418,
+          "name": "MprAdminInterfaceQueryUpdateResult"
+        },
+        {
+          "data": 173398,
+          "hint": 102,
+          "iat_value": 173398,
+          "name": "MprInfoBlockFind"
+        },
+        {
+          "data": 173370,
+          "hint": 50,
+          "iat_value": 173370,
+          "name": "MprAdminServerDisconnect"
+        },
+        {
+          "data": 173342,
+          "hint": 91,
+          "iat_value": 173342,
+          "name": "MprConfigTransportDelete"
+        },
+        {
+          "data": 173314,
+          "hint": 31,
+          "iat_value": 173314,
+          "name": "MprAdminIsDomainRasServer"
+        },
+        {
+          "data": 173278,
+          "hint": 28,
+          "iat_value": 173278,
+          "name": "MprAdminInterfaceTransportSetInfo"
+        },
+        {
+          "data": 173252,
+          "hint": 12,
+          "iat_value": 173252,
+          "name": "MprAdminInterfaceDelete"
+        },
+        {
+          "data": 173228,
+          "hint": 70,
+          "iat_value": 173228,
+          "name": "MprConfigGetGuidName"
+        },
+        {
+          "data": 173206,
+          "hint": 1,
+          "iat_value": 173206,
+          "name": "MprAdminBufferFree"
+        },
+        {
+          "data": 173986,
+          "hint": 107,
+          "iat_value": 173986,
+          "name": "MprInfoDelete"
+        }
+      ],
+      "forwarder_chain": 0,
+      "import_address_table_rva": 172204,
+      "import_lookup_table_rva": 172724,
+      "name": "MPRAPI.dll",
+      "timedatestamp": 0
+    },
+    {
+      "entries": [
+        {
+          "data": 174132,
+          "hint": 13,
+          "iat_value": 174132,
+          "name": "ClusterControl"
+        },
+        {
+          "data": 174150,
+          "hint": 16,
+          "iat_value": 174150,
+          "name": "ClusterGroupCloseEnum"
+        },
+        {
+          "data": 174174,
+          "hint": 31,
+          "iat_value": 174174,
+          "name": "ClusterNodeOpenEnum"
+        },
+        {
+          "data": 174196,
+          "hint": 14,
+          "iat_value": 174196,
+          "name": "ClusterEnum"
+        },
+        {
+          "data": 174234,
+          "hint": 45,
+          "iat_value": 174234,
+          "name": "ClusterResourceCloseEnum"
+        },
+        {
+          "data": 174262,
+          "hint": 39,
+          "iat_value": 174262,
+          "name": "ClusterRegGetKeySecurity"
+        },
+        {
+          "data": 174290,
+          "hint": 65,
+          "iat_value": 174290,
+          "name": "GetClusterFromGroup"
+        },
+        {
+          "data": 174312,
+          "hint": 61,
+          "iat_value": 174312,
+          "name": "DeleteClusterResourceType"
+        },
+        {
+          "data": 174340,
+          "hint": 100,
+          "iat_value": 174340,
+          "name": "OpenClusterResource"
+        },
+        {
+          "data": 174210,
+          "hint": 78,
+          "iat_value": 174210,
+          "name": "GetClusterNetworkKey"
+        }
+      ],
+      "forwarder_chain": 0,
+      "import_address_table_rva": 172032,
+      "import_lookup_table_rva": 172552,
+      "name": "CLUSAPI.dll",
+      "timedatestamp": 0
+    },
+    {
+      "entries": [
+        {
+          "data": 174744,
+          "hint": 95,
+          "iat_value": 174744,
+          "name": "JetOpenTable"
+        },
+        {
+          "data": 174724,
+          "hint": 37,
+          "iat_value": 174724,
+          "name": "JetDetachDatabase"
+        },
+        {
+          "data": 174712,
+          "hint": 142,
+          "iat_value": 174712,
+          "name": "JetUpdate"
+        },
+        {
+          "data": 174698,
+          "hint": 86,
+          "iat_value": 174698,
+          "name": "JetMakeKey"
+        },
+        {
+          "data": 174680,
+          "hint": 22,
+          "iat_value": 174680,
+          "name": "JetCreateIndex"
+        },
+        {
+          "data": 174652,
+          "hint": 27,
+          "iat_value": 174652,
+          "name": "JetCreateTableColumnIndex"
+        },
+        {
+          "data": 174628,
+          "hint": 128,
+          "iat_value": 174628,
+          "name": "JetSetSessionContext"
+        },
+        {
+          "data": 174606,
+          "hint": 125,
+          "iat_value": 174606,
+          "name": "JetSetDatabaseSize"
+        },
+        {
+          "data": 174760,
+          "hint": 53,
+          "iat_value": 174760,
+          "name": "JetGetBookmark"
+        },
+        {
+          "data": 174570,
+          "hint": 0,
+          "iat_value": 174570,
+          "name": "JetAddColumn"
+        },
+        {
+          "data": 174552,
+          "hint": 105,
+          "iat_value": 174552,
+          "name": "JetRenameTable"
+        },
+        {
+          "data": 174532,
+          "hint": 67,
+          "iat_value": 174532,
+          "name": "JetGetObjectInfo"
+        },
+        {
+          "data": 174510,
+          "hint": 59,
+          "iat_value": 174510,
+          "name": "JetGetDatabaseInfo"
+        },
+        {
+          "data": 174484,
+          "hint": 58,
+          "iat_value": 174484,
+          "name": "JetGetDatabaseFileInfo"
+        },
+        {
+          "data": 174466,
+          "hint": 76,
+          "iat_value": 174466,
+          "name": "JetGotoBookmark"
+        },
+        {
+          "data": 174448,
+          "hint": 139,
+          "iat_value": 174448,
+          "name": "JetTruncateLog"
+        },
+        {
+          "data": 174426,
+          "hint": 113,
+          "iat_value": 174426,
+          "name": "JetRetrieveColumns"
+        },
+        {
+          "data": 174408,
+          "hint": 17,
+          "iat_value": 174408,
+          "name": "JetComputeStats"
+        },
+        {
+          "data": 174390,
+          "hint": 60,
+          "iat_value": 174390,
+          "name": "JetGetIndexInfo"
+        },
+        {
+          "data": 174374,
+          "hint": 64,
+          "iat_value": 174374,
+          "name": "JetGetLogInfo"
+        },
+        {
+          "data": 174778,
+          "hint": 63,
+          "iat_value": 174778,
+          "name": "JetGetLock"
+        },
+        {
+          "data": 174792,
+          "hint": 135,
+          "iat_value": 174792,
+          "name": "JetStopService"
+        },
+        {
+          "data": 174810,
+          "hint": 48,
+          "iat_value": 174810,
+          "name": "JetExternalRestore"
+        },
+        {
+          "data": 174832,
+          "hint": 2,
+          "iat_value": 174832,
+          "name": "JetAttachDatabase2"
+        },
+        {
+          "data": 174854,
+          "hint": 4,
+          "iat_value": 174854,
+          "name": "JetBackup"
+        },
+        {
+          "data": 174866,
+          "hint": 71,
+          "iat_value": 174866,
+          "name": "JetGetTableColumnInfo"
+        },
+        {
+          "data": 174586,
+          "hint": 100,
+          "iat_value": 174586,
+          "name": "JetPrepareUpdate"
+        }
+      ],
+      "forwarder_chain": 0,
+      "import_address_table_rva": 172076,
+      "import_lookup_table_rva": 172596,
+      "name": "ESENT.dll",
+      "timedatestamp": 0
+    }
+  ],
+  "optional_header": {
+    "addressof_entrypoint": 21600,
+    "baseof_code": 4096,
+    "baseof_data": 172032,
+    "checksum": 0,
+    "dll_characteristics": 33088,
+    "file_alignment": 2048,
+    "imagebase": 184549376,
+    "loader_flags": 0,
+    "magic": "PE32",
+    "major_image_version": 0,
+    "major_linker_version": 10,
+    "major_operating_system_version": 4,
+    "major_subsystem_version": 4,
+    "minor_image_version": 0,
+    "minor_linker_version": 0,
+    "minor_operating_system_version": 0,
+    "minor_subsystem_version": 0,
+    "numberof_rva_and_size": 16,
+    "section_alignment": 4096,
+    "sizeof_code": 167936,
+    "sizeof_headers": 2048,
+    "sizeof_heap_commit": 4096,
+    "sizeof_heap_reserve": 1048576,
+    "sizeof_image": 208896,
+    "sizeof_initialized_data": 8192,
+    "sizeof_stack_commit": 4096,
+    "sizeof_stack_reserve": 1048576,
+    "sizeof_uninitialized_data": 0,
+    "subsystem": "WINDOWS_GUI",
+    "win32_version_value": 0
+  },
+  "relocations": [
+    {
+      "block_size": 20,
+      "entries": [
+        {
+          "data": 13330,
+          "position": 1042,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 15704,
+          "position": 3416,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 15759,
+          "position": 3471,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 15930,
+          "position": 3642,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 16023,
+          "position": 3735,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 0,
+          "position": 0,
+          "type": "ABSOLUTE"
+        }
+      ],
+      "virtual_address": 4096
+    },
+    {
+      "block_size": 52,
+      "entries": [
+        {
+          "data": 12980,
+          "position": 692,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 13203,
+          "position": 915,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 13410,
+          "position": 1122,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 13535,
+          "position": 1247,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 13647,
+          "position": 1359,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14111,
+          "position": 1823,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14146,
+          "position": 1858,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14193,
+          "position": 1905,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14206,
+          "position": 1918,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14248,
+          "position": 1960,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14261,
+          "position": 1973,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14298,
+          "position": 2010,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14358,
+          "position": 2070,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14401,
+          "position": 2113,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14474,
+          "position": 2186,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14605,
+          "position": 2317,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14618,
+          "position": 2330,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14626,
+          "position": 2338,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 15274,
+          "position": 2986,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 15358,
+          "position": 3070,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 15461,
+          "position": 3173,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 15953,
+          "position": 3665,
+          "type": "HIGHLOW"
+        }
+      ],
+      "virtual_address": 8192
+    },
+    {
+      "block_size": 12,
+      "entries": [
+        {
+          "data": 12359,
+          "position": 71,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 12380,
+          "position": 92,
+          "type": "HIGHLOW"
+        }
+      ],
+      "virtual_address": 12288
+    },
+    {
+      "block_size": 200,
+      "entries": [
+        {
+          "data": 14039,
+          "position": 1751,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14098,
+          "position": 1810,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14122,
+          "position": 1834,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14383,
+          "position": 2095,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14883,
+          "position": 2595,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14899,
+          "position": 2611,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14915,
+          "position": 2627,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14928,
+          "position": 2640,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14941,
+          "position": 2653,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14957,
+          "position": 2669,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14973,
+          "position": 2685,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14989,
+          "position": 2701,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 15005,
+          "position": 2717,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 15018,
+          "position": 2730,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 15031,
+          "position": 2743,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 15047,
+          "position": 2759,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 15063,
+          "position": 2775,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 15079,
+          "position": 2791,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 15092,
+          "position": 2804,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 15105,
+          "position": 2817,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 15118,
+          "position": 2830,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 15131,
+          "position": 2843,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 15147,
+          "position": 2859,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 15170,
+          "position": 2882,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 15186,
+          "position": 2898,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 15202,
+          "position": 2914,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 15215,
+          "position": 2927,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 15228,
+          "position": 2940,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 15244,
+          "position": 2956,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 15267,
+          "position": 2979,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 15280,
+          "position": 2992,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 15296,
+          "position": 3008,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 15312,
+          "position": 3024,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 15328,
+          "position": 3040,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 15344,
+          "position": 3056,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 15357,
+          "position": 3069,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 15370,
+          "position": 3082,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 15386,
+          "position": 3098,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 15402,
+          "position": 3114,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 15418,
+          "position": 3130,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 15434,
+          "position": 3146,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 15447,
+          "position": 3159,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 15460,
+          "position": 3172,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 15476,
+          "position": 3188,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 15492,
+          "position": 3204,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 15508,
+          "position": 3220,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 15521,
+          "position": 3233,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 15534,
+          "position": 3246,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 15547,
+          "position": 3259,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 15557,
+          "position": 3269,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 15570,
+          "position": 3282,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 15587,
+          "position": 3299,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 15597,
+          "position": 3309,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 15610,
+          "position": 3322,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 15626,
+          "position": 3338,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 15642,
+          "position": 3354,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 15658,
+          "position": 3370,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 15674,
+          "position": 3386,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 15690,
+          "position": 3402,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 15706,
+          "position": 3418,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 15722,
+          "position": 3434,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 15738,
+          "position": 3450,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 15754,
+          "position": 3466,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 15770,
+          "position": 3482,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 15786,
+          "position": 3498,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 15799,
+          "position": 3511,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 15812,
+          "position": 3524,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 15828,
+          "position": 3540,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 15841,
+          "position": 3553,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 15851,
+          "position": 3563,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 15864,
+          "position": 3576,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 15880,
+          "position": 3592,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 15893,
+          "position": 3605,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 15913,
+          "position": 3625,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 15926,
+          "position": 3638,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 15939,
+          "position": 3651,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 15955,
+          "position": 3667,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 15971,
+          "position": 3683,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 15984,
+          "position": 3696,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 15997,
+          "position": 3709,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 16013,
+          "position": 3725,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 16029,
+          "position": 3741,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 16041,
+          "position": 3753,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 16053,
+          "position": 3765,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 16064,
+          "position": 3776,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 16082,
+          "position": 3794,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 16099,
+          "position": 3811,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 16111,
+          "position": 3823,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 16141,
+          "position": 3853,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 16159,
+          "position": 3871,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 16171,
+          "position": 3883,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 16213,
+          "position": 3925,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 16231,
+          "position": 3943,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 16255,
+          "position": 3967,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 16288,
+          "position": 4000,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 0,
+          "position": 0,
+          "type": "ABSOLUTE"
+        }
+      ],
+      "virtual_address": 16384
+    },
+    {
+      "block_size": 40,
+      "entries": [
+        {
+          "data": 12326,
+          "position": 38,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 12664,
+          "position": 376,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 12769,
+          "position": 481,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 12780,
+          "position": 492,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 12821,
+          "position": 533,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 13298,
+          "position": 1010,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 13305,
+          "position": 1017,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 13447,
+          "position": 1159,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 13451,
+          "position": 1163,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 13459,
+          "position": 1171,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 13467,
+          "position": 1179,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 13475,
+          "position": 1187,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 13489,
+          "position": 1201,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 13495,
+          "position": 1207,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 13501,
+          "position": 1213,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 0,
+          "position": 0,
+          "type": "ABSOLUTE"
+        }
+      ],
+      "virtual_address": 20480
+    },
+    {
+      "block_size": 148,
+      "entries": [
+        {
+          "data": 14372,
+          "position": 2084,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14378,
+          "position": 2090,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14384,
+          "position": 2096,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14390,
+          "position": 2102,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14396,
+          "position": 2108,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14402,
+          "position": 2114,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14408,
+          "position": 2120,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14414,
+          "position": 2126,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14420,
+          "position": 2132,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14426,
+          "position": 2138,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14432,
+          "position": 2144,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14438,
+          "position": 2150,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14444,
+          "position": 2156,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14450,
+          "position": 2162,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14456,
+          "position": 2168,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14462,
+          "position": 2174,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14468,
+          "position": 2180,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14474,
+          "position": 2186,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14480,
+          "position": 2192,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14486,
+          "position": 2198,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14492,
+          "position": 2204,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14498,
+          "position": 2210,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14504,
+          "position": 2216,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14510,
+          "position": 2222,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14516,
+          "position": 2228,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14522,
+          "position": 2234,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14528,
+          "position": 2240,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14534,
+          "position": 2246,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14540,
+          "position": 2252,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14546,
+          "position": 2258,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14552,
+          "position": 2264,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14558,
+          "position": 2270,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14564,
+          "position": 2276,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14570,
+          "position": 2282,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14576,
+          "position": 2288,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14582,
+          "position": 2294,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14588,
+          "position": 2300,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14594,
+          "position": 2306,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14600,
+          "position": 2312,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14606,
+          "position": 2318,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14612,
+          "position": 2324,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14618,
+          "position": 2330,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14624,
+          "position": 2336,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14630,
+          "position": 2342,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14636,
+          "position": 2348,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14642,
+          "position": 2354,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14648,
+          "position": 2360,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14654,
+          "position": 2366,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14660,
+          "position": 2372,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14666,
+          "position": 2378,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14672,
+          "position": 2384,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14678,
+          "position": 2390,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14684,
+          "position": 2396,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14690,
+          "position": 2402,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14696,
+          "position": 2408,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14702,
+          "position": 2414,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14708,
+          "position": 2420,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14714,
+          "position": 2426,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14720,
+          "position": 2432,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14726,
+          "position": 2438,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14732,
+          "position": 2444,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14738,
+          "position": 2450,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14744,
+          "position": 2456,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14750,
+          "position": 2462,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14756,
+          "position": 2468,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14762,
+          "position": 2474,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14768,
+          "position": 2480,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14774,
+          "position": 2486,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14780,
+          "position": 2492,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14786,
+          "position": 2498,
+          "type": "HIGHLOW"
+        }
+      ],
+      "virtual_address": 167936
+    },
+    {
+      "block_size": 96,
+      "entries": [
+        {
+          "data": 12324,
+          "position": 36,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 12332,
+          "position": 44,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 12340,
+          "position": 52,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 12348,
+          "position": 60,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 12356,
+          "position": 68,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 12364,
+          "position": 76,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 12372,
+          "position": 84,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 12380,
+          "position": 92,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 12388,
+          "position": 100,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 12396,
+          "position": 108,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 12404,
+          "position": 116,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 12412,
+          "position": 124,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 12420,
+          "position": 132,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 12428,
+          "position": 140,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 12436,
+          "position": 148,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 12444,
+          "position": 156,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 12452,
+          "position": 164,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 12460,
+          "position": 172,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 12468,
+          "position": 180,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 12476,
+          "position": 188,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 12484,
+          "position": 196,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 12492,
+          "position": 204,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 12500,
+          "position": 212,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 12508,
+          "position": 220,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 12516,
+          "position": 228,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 12524,
+          "position": 236,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 12532,
+          "position": 244,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 12540,
+          "position": 252,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 12548,
+          "position": 260,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 12556,
+          "position": 268,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 12564,
+          "position": 276,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 12572,
+          "position": 284,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 12580,
+          "position": 292,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 12588,
+          "position": 300,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 12596,
+          "position": 308,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 12604,
+          "position": 316,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 12612,
+          "position": 324,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 12760,
+          "position": 472,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 12768,
+          "position": 480,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 12776,
+          "position": 488,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 12784,
+          "position": 496,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 12792,
+          "position": 504,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 12800,
+          "position": 512,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 0,
+          "position": 0,
+          "type": "ABSOLUTE"
+        }
+      ],
+      "virtual_address": 176128
+    }
+  ],
+  "resources_manager": {
+    "version": [
+      {
+        "file_info": {
+          "file_os": 4,
+          "file_type": 1,
+          "file_version_ls": 761,
+          "file_version_ms": 131072,
+          "product_version_ls": 761,
+          "product_version_ms": 131072,
+          "signature": 4277077181,
+          "struct_version": 65536
+        },
+        "key": "VS_VERSION_INFO",
+        "string_file_info": {
+          "items": [
+            {
+              "key": "040904b0",
+              "type": 1,
+              "values": [
+                [
+                  "Comments",
+                  "Xfire Exception Handler"
+                ],
+                [
+                  "CompanyName",
+                  "Xfire Inc."
+                ],
+                [
+                  "FileDescription",
+                  "Xfire Exception Handler"
+                ],
+                [
+                  "FileVersion",
+                  "\u02f9"
+                ],
+                [
+                  "InternalName",
+                  "xfire2_exception"
+                ],
+                [
+                  "LegalCopyright",
+                  "Copyright (C) 2012 Xfire Inc."
+                ],
+                [
+                  "OriginalFilename",
+                  "xfire2_exception.exe"
+                ],
+                [
+                  "ProductName",
+                  "Xfire"
+                ],
+                [
+                  "ProductVersion",
+                  "\u02f9"
+                ]
+              ]
+            }
+          ],
+          "key": "StringFileInfo",
+          "type": 1
+        },
+        "type": 0,
+        "var_file_info": {
+          "key": "VarFileInfo",
+          "translations": [
+            "UTF_16/ENGLISH/ENGLISH_US"
+          ],
+          "type": 1
+        }
+      }
+    ]
+  },
+  "resources_tree": {
+    "childs": [
+      {
+        "childs": [
+          {
+            "childs": [
+              {
+                "id": 1033
+              }
+            ],
+            "id": 1
+          },
+          {
+            "childs": [
+              {
+                "id": 1033
+              }
+            ],
+            "id": 2
+          },
+          {
+            "childs": [
+              {
+                "id": 1033
+              }
+            ],
+            "id": 3
+          }
+        ],
+        "id": 3
+      },
+      {
+        "childs": [
+          {
+            "childs": [
+              {
+                "id": 1033
+              }
+            ],
+            "id": 101
+          }
+        ],
+        "id": 14
+      },
+      {
+        "childs": [
+          {
+            "childs": [
+              {
+                "id": 1033
+              }
+            ],
+            "id": 1
+          }
+        ],
+        "id": 16
+      }
+    ]
+  },
+  "rich_header": {
+    "entries": [
+      {
+        "build_id": 40310,
+        "count": 1,
+        "id": 30720
+      },
+      {
+        "build_id": 64560,
+        "count": 1,
+        "id": 24064
+      },
+      {
+        "build_id": 40310,
+        "count": 36,
+        "id": 27904
+      },
+      {
+        "build_id": 40310,
+        "count": 4,
+        "id": 32000
+      },
+      {
+        "build_id": 40310,
+        "count": 7,
+        "id": 31488
+      },
+      {
+        "build_id": 0,
+        "count": 68,
+        "id": 4096
+      },
+      {
+        "build_id": 0,
+        "count": 0,
+        "id": 0
+      }
+    ],
+    "key": 3599693907
+  },
+  "sections": [
+    {
+      "characteristics": [
+        "CNT_CODE",
+        "MEM_EXECUTE",
+        "MEM_READ"
+      ],
+      "entropy": 7.32789,
+      "name": ".text",
+      "offset": 2048,
+      "pointerto_relocation": 0,
+      "size": 167936,
+      "virtual_address": 4096,
+      "virtual_size": 166342
+    },
+    {
+      "characteristics": [
+        "CNT_INITIALIZED_DATA",
+        "MEM_READ"
+      ],
+      "entropy": 5.36256,
+      "name": ".rdata",
+      "offset": 169984,
+      "pointerto_relocation": 0,
+      "size": 4096,
+      "virtual_address": 172032,
+      "virtual_size": 2988
+    },
+    {
+      "characteristics": [
+        "CNT_INITIALIZED_DATA",
+        "MEM_READ",
+        "MEM_WRITE"
+      ],
+      "entropy": 2.36162,
+      "name": ".data",
+      "offset": 174080,
+      "pointerto_relocation": 0,
+      "size": 2048,
+      "virtual_address": 176128,
+      "virtual_size": 1740
+    },
+    {
+      "characteristics": [
+        "CNT_INITIALIZED_DATA",
+        "MEM_READ"
+      ],
+      "entropy": 5.06612,
+      "name": ".rsrc",
+      "offset": 176128,
+      "pointerto_relocation": 0,
+      "size": 8192,
+      "virtual_address": 180224,
+      "virtual_size": 12288
+    },
+    {
+      "characteristics": [
+        "CNT_INITIALIZED_DATA",
+        "MEM_DISCARDABLE",
+        "MEM_READ"
+      ],
+      "entropy": 2.41221,
+      "name": ".reloc",
+      "offset": 184320,
+      "pointerto_relocation": 0,
+      "size": 2048,
+      "virtual_address": 192512,
+      "virtual_size": 16384
+    }
+  ]
+}

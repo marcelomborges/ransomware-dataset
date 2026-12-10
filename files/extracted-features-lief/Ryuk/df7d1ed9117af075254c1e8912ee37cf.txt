@@ -1,0 +1,715 @@
+Dos Header
+==========
+Magic:                        5a4d
+Used Bytes In The LastPage:   90
+File Size In Pages:           3
+Number Of Relocation:         0
+Header Size In Paragraphs:    4
+Minimum Extra Paragraphs:     0
+Maximum Extra Paragraphs:     ffff
+Initial Relative SS:          0
+Initial SP:                   b8
+Checksum:                     0
+Initial IP:                   0
+Initial Relative CS:          0
+Address Of Relocation Table:  40
+Overlay Number:               0
+OEM id:                       0
+OEM info:                     0
+Address Of New Exe Header:    118
+
+Rich Header
+===========
+Key: fe79772c
+  - ID: 0xde00 Build ID: 0x9eb5 Count: 1
+  - ID: 0x9700 Build ID: 0x0000 Count: 1
+  - ID: 0xdb00 Build ID: 0x520d Count: 1
+  - ID: 0xe500 Build ID: 0x9eb5 Count: 4
+  - ID: 0x1000 Build ID: 0x0000 Count: 273
+  - ID: 0xcb00 Build ID: 0xffdd Count: 45
+  - ID: 0xce00 Build ID: 0xffdd Count: 2
+  - ID: 0xe000 Build ID: 0x520d Count: 226
+  - ID: 0xe100 Build ID: 0x520d Count: 74
+  - ID: 0x7b00 Build ID: 0xc627 Count: 2
+  - ID: 0xdf00 Build ID: 0x520d Count: 48
+  - ID: 0xc700 Build ID: 0xa09e Count: 1
+  - ID: 0xd000 Build ID: 0xffdd Count: 1
+  - ID: 0x0000 Build ID: 0x0000 Count: 0
+
+
+Header
+======
+Signature:                    50 45 0 0 
+Machine:                      I386
+Number Of Sections:           4
+Pointer To Symbol Table:      0
+Number Of Symbols:            0
+Size Of Optional Header:      e0
+Characteristics:              RELOCS_STRIPPED - EXECUTABLE_IMAGE - CHARA_32BIT_MACHINE
+Time Date Stamp:              5e239e72
+
+Optional Header
+===============
+Magic:                           10b
+Major Linker Version:            c
+Minor Linker Version:            0
+Size Of Code:                    30800
+Size Of Initialized Data:        5ac00
+Size Of Uninitialized Data:      0
+Address Of Entry Point:          15678
+Base Of Code:                    1000
+Base Of Data:                    32000
+Image Base:                      35000000
+Section Alignment:               1000
+File Alignment:                  200
+Major Operating System Version:  6
+Minor Operating System Version:  0
+Major Image Version:             0
+Minor Image Version:             0
+Major Subsystem Version:         6
+Minor Subsystem Version:         0
+Win32 Version Value:             0
+Size Of Image:                   165000
+Size Of Headers:                 400
+CheckSum:                        99272
+Subsystem:                       WINDOWS_GUI
+DLL Characteristics:             
+- NX_COMPAT
+- TERMINAL_SERVER_AWARE
+Size Of Stack Reserve:           100000
+Size Of Stack Commit:            1000
+Size Of Heap Reserve:            100000
+Size Of Heap Commit:             1000
+Loader Flags:                    0
+Number Of RVA And Size:          10
+
+Data directories
+================
+Data directory "EXPORT_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "IMPORT_TABLE"
+RVA: 0x   41e3c
+Size: 0x  1e0
+Section:  .rdata
+
+Data directory "RESOURCE_TABLE"
+RVA: 0x   4a000
+Size: 0x  46d24
+Section:  .rsrc
+
+Data directory "EXCEPTION_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "CERTIFICATE_TABLE"
+RVA: 0x   8b800
+Size: 0x  1f08
+Section:  .rsrc
+
+Data directory "BASE_RELOCATION_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "DEBUG"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "ARCHITECTURE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "GLOBAL_PTR"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "TLS_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "LOAD_CONFIG_TABLE"
+RVA: 0x   3f9a0
+Size: 0x  40
+Section:  .rdata
+
+Data directory "BOUND_IMPORT"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "IAT"
+RVA: 0x   32000
+Size: 0x  460
+Section:  .rdata
+
+Data directory "DELAY_IMPORT_DESCRIPTOR"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "CLR_RUNTIME_HEADER"
+RVA: 0x   0
+Size: 0x  0
+
+
+Sections
+========
+.text     30707     1000      30800     400       0         6.74356   CNT_CODE - MEM_EXECUTE - MEM_READ
+.rdata    116ca     32000     11800     30c00     0         5.85493   CNT_INITIALIZED_DATA - MEM_READ
+.data     5908      44000     2600      42400     0         4.93994   CNT_INITIALIZED_DATA - MEM_READ - MEM_WRITE
+.rsrc     11ad24    4a000     46e00     44a00     0         7.78808   CNT_INITIALIZED_DATA - MEM_READ
+
+Signature
+=========
+Version:                      1
+Digest Algorithm:             SHA1
+Content Info
+============
+Content Type:                 SPC_INDIRECT_DATA_CONTEXT
+Type:                         SPC_PE_IMAGE_DATA
+Digest Algorithm:             SHA1
+
+
+Certificates
+============
+Version:                      3
+Serial Number:                07:5d:ca:9c:a8:4b:93:e8:a8:9b:77:51:28:f9:03:02
+Signature Algorithm:          SHA256_WITH_RSA_ENCRYPTION
+Valid from:                   2020-1-19 0:0:0
+Valid to:                     2021-1-22 12:0:0
+Issuer:                       C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert EV Code Signing CA (SHA2)
+Subject:                      ??=LT, ??=Private Organization, serialNumber=302493534, C=LT, L=KAUNAS, O=UAB GT-servis, CN=UAB GT-servis
+
+Version:                      3
+Serial Number:                03:f1:b4:e1:5f:3a:82:f1:14:96:78:b3:d7:d8:47:5c
+Signature Algorithm:          SHA256_WITH_RSA_ENCRYPTION
+Valid from:                   2012-4-18 12:0:0
+Valid to:                     2027-4-18 12:0:0
+Issuer:                       C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert High Assurance EV Root CA
+Subject:                      C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert EV Code Signing CA (SHA2)
+
+
+Signer Info
+===========
+Version:                      1
+Serial Number:                07:5d:ca:9c:a8:4b:93:e8:a8:9b:77:51:28:f9:03:02
+Issuer DN:                    C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert EV Code Signing CA (SHA2)
+Digest Algorithm:             SHA1
+Signature algorithm:          RSA_ENCRYPTION
+Content type:                 1.3.6.1.4.1.311.2.1.4
+Program name:                 N/A
+URL :                         N/A
+
+
+
+
+
+Imports
+=======
+KERNEL32.dll        420d8     320bc     0         0         
+	 - OutputDebugStringW               435f4               435f4               3fa                 
+	 - LoadLibraryExW                   435e2               435e2               3a7                 
+	 - HeapSize                         435d6               435d6               338                 
+	 - GetConsoleMode                   435c4               435c4               1ee                 
+	 - GetConsoleCP                     435b4               435b4               1dc                 
+	 - FlushFileBuffers                 435a0               435a0               192                 
+	 - SetFilePointerEx                 4358c               4358c               4fd                 
+	 - GetProcessHeap                   4357a               4357a               2a2                 
+	 - GetCurrentThreadId               43564               43564               20e                 
+	 - GetOEMCP                         43558               43558               286                 
+	 - GetACP                           4354e               4354e               1a4                 
+	 - IsValidCodePage                  4353c               4353c               372                 
+	 - IsDebuggerPresent                43528               43528               367                 
+	 - EnumSystemLocalesW               43512               43512               147                 
+	 - GetUserDefaultLCID               434fc               434fc               2fc                 
+	 - IsValidLocale                    434ec               434ec               374                 
+	 - GetLocaleInfoW                   434da               434da               254                 
+	 - LCMapStringW                     434ca               434ca               396                 
+	 - GetModuleHandleW                 434b6               434b6               267                 
+	 - GetStartupInfoW                  434a4               434a4               2be                 
+	 - TlsFree                          4349a               4349a               574                 
+	 - TlsSetValue                      4348c               4348c               576                 
+	 - TlsGetValue                      4347e               4347e               575                 
+	 - WriteProcessMemory               42534               42534               5ea                 
+	 - TerminateProcess                 4345e               4345e               561                 
+	 - GetCurrentProcess                4344a               4344a               209                 
+	 - GetModuleFileNameA               4360a               4360a               262                 
+	 - InitializeCriticalSectionAndSpinCount43422               43422               348                 
+	 - SetLastError                     43412               43412               50b                 
+	 - SetUnhandledExceptionFilter      433f4               433f4               543                 
+	 - UnhandledExceptionFilter         433d8               433d8               582                 
+	 - IsProcessorFeaturePresent        433bc               433bc               36d                 
+	 - RtlUnwind                        433b0               433b0               4ad                 
+	 - RaiseException                   4339e               4339e               440                 
+	 - GetCommandLineA                  4338c               4338c               1c8                 
+	 - WriteConsoleW                    4337c               4337c               5e0                 
+	 - GetModuleFileNameW               43366               43366               263                 
+	 - GetFileType                      43358               43358               23e                 
+	 - GetStdHandle                     43348               43348               2c0                 
+	 - HeapAlloc                        4333c               4333c               32f                 
+	 - AreFileApisANSI                  4332a               4332a               1b                  
+	 - GetProcAddress                   43318               43318               29d                 
+	 - GetModuleHandleExW               43302               43302               266                 
+	 - GetCPInfo                        432f6               432f6               1b3                 
+	 - HeapFree                         432ea               432ea               333                 
+	 - DeleteCriticalSection            432d2               432d2               105                 
+	 - LeaveCriticalSection             432ba               432ba               3a2                 
+	 - EnterCriticalSection             432a2               432a2               125                 
+	 - DecodePointer                    43292               43292               fe                  
+	 - EncodePointer                    43282               43282               121                 
+	 - GetStringTypeW                   43270               43270               2c5                 
+	 - QueryPerformanceCounter          43620               43620               42d                 
+	 - GetEnvironmentStringsW           4363a               4363a               227                 
+	 - FreeEnvironmentStringsW          43654               43654               19d                 
+	 - HeapReAlloc                      4366e               4366e               336                 
+	 - ReadConsoleW                     4367c               4367c               44e                 
+	 - SetStdHandle                     4368c               4368c               522                 
+	 - CreateFileW                      4369c               4369c               c2                  
+	 - SetEndOfFile                     436aa               436aa               4ea                 
+	 - GetCurrentProcessId              426e0               426e0               20a                 
+	 - CreateIoCompletionPort           426c6               426c6               c7                  
+	 - GetSystemInfo                    426b6               426b6               2d0                 
+	 - CreateTapePartition              426a0               426a0               e7                  
+	 - VirtualAlloc                     42690               42690               59b                 
+	 - GetLastError                     42680               42680               250                 
+	 - FindFirstFileA                   4266e               4266e               16c                 
+	 - EnumSystemLanguageGroupsA        42652               42652               143                 
+	 - ReadFile                         42646               42646               450                 
+	 - GetExitCodeProcess               42630               42630               22c                 
+	 - CreateEventA                     42620               42620               b3                  
+	 - GlobalAlloc                      42612               42612               317                 
+	 - GetProcessTimes                  42600               42600               2ac                 
+	 - WriteFile                        425f4               425f4               5e1                 
+	 - GetSystemTimeAsFileTime          425da               425da               2d6                 
+	 - SetEvent                         425ce               425ce               4f0                 
+	 - CloseHandle                      42526               42526               7f                  
+	 - Module32NextW                    42516               42516               3c7                 
+	 - CreateToolhelp32Snapshot         424fa               424fa               f1                  
+	 - GetModuleHandleA                 424e6               424e6               264                 
+	 - Process32NextW                   424d4               424d4               40f                 
+	 - Module32FirstW                   424c2               424c2               3c5                 
+	 - GetPrivateProfileStringA         424a6               424a6               299                 
+	 - MultiByteToWideChar              4325a               4325a               3d1                 
+	 - WideCharToMultiByte              43244               43244               5cd                 
+	 - WaitForSingleObject              425b8               425b8               5ab                 
+	 - lstrlenA                         425ac               425ac               60a                 
+	 - GetFileSize                      4259e               4259e               23b                 
+	 - CreateFileA                      42590               42590               ba                  
+	 - ExitProcess                      42582               42582               151                 
+	 - VirtualQuery                     436ba               436ba               5a3                 
+	 - CreateThread                     42572               42572               e8                  
+	 - SetConsoleTitleW                 4255e               4255e               4de                 
+	 - GetConsoleWindow                 4254a               4254a               1f9                 
+	 - ReadProcessMemory                42492               42492               453                 
+	 - Sleep                            4248a               4248a               552                 
+	 - TlsAlloc                         43472               43472               573                 
+	 - OpenProcess                      4247c               4247c               3ee                 
+
+USER32.dll          4229c     32280     0         0         
+	 - RegisterClassExW                 42806               42806               289                 
+	 - DefWindowProcW                   42788               42788               a1                  
+	 - MoveWindow                       4277a               4277a               253                 
+	 - TranslateMessage                 4281a               4281a               33f                 
+	 - LoadCursorW                      4282e               4282e               221                 
+	 - PostQuitMessage                  4283c               4283c               271                 
+	 - GetWindowRect                    4284e               4284e               1cb                 
+	 - RegisterClassA                   4285e               4285e               287                 
+	 - DialogBoxParamA                  42870               42870               b1                  
+	 - LoadCursorA                      42882               42882               21e                 
+	 - UpdateWindow                     42890               42890               357                 
+	 - SetWindowTextA                   428a0               428a0               313                 
+	 - InsertMenuA                      428b2               428b2               1e8                 
+	 - DispatchMessageW                 42766               42766               b5                  
+	 - GetForegroundWindow              42750               42750               143                 
+	 - LoadIconW                        427fa               427fa               223                 
+	 - DefMDIChildProcA                 428d4               428d4               9d                  
+	 - DispatchMessageA                 428e8               428e8               b4                  
+	 - GetWindowLongW                   427e8               427e8               1c5                 
+	 - PeekMessageW                     427d8               427d8               26c                 
+	 - ShowWindow                       4279a               4279a               320                 
+	 - CreateWindowExA                  427c6               427c6               70                  
+	 - IsWindow                         428fc               428fc               211                 
+	 - AppendMenuA                      42908               42908               9                   
+	 - DrawMenuBar                      42916               42916               cf                  
+	 - CreatePopupMenu                  42924               42924               6e                  
+	 - SetMenu                          42936               42936               2df                 
+	 - GetCursorPos                     42940               42940               133                 
+	 - SetWindowPos                     42950               42950               30f                 
+	 - DefWindowProcA                   42960               42960               a0                  
+	 - EndDialog                        42972               42972               e7                  
+	 - GetDlgItem                       4297e               4297e               13c                 
+	 - GetMenuState                     4298c               4298c               16c                 
+	 - EnableMenuItem                   4299c               4299c               e0                  
+	 - ReleaseDC                        429ae               429ae               2a5                 
+	 - SetLayeredWindowAttributes       427a8               427a8               2db                 
+	 - GetAsyncKeyState                 4273c               4273c               116                 
+	 - GetDCEx                          429ba               429ba               135                 
+	 - GetWindowLongA                   429c4               429c4               1c4                 
+	 - MessageBoxA                      429d6               429d6               246                 
+	 - SetWindowLongA                   429e4               429e4               30c                 
+	 - SetRect                          429f6               429f6               2f3                 
+	 - MessageBoxW                      4272e               4272e               24d                 
+	 - FindWindowA                      42720               42720               106                 
+	 - GetWindowThreadProcessId         42704               42704               1d3                 
+	 - GetSystemMetrics                 428c0               428c0               1aa                 
+	 - TrackPopupMenuEx                 42a00               42a00               33a                 
+	 - GetMenu                          42a14               42a14               161                 
+	 - InflateRect                      42a1e               42a1e               1e4                 
+	 - GetDC                            42a2c               42a2c               134                 
+	 - GetUpdateRect                    42a34               42a34               1b4                 
+	 - BeginPaint                       42a44               42a44               e                   
+	 - EndPaint                         42b54               42b54               e9                  
+	 - GetMessageA                      42b46               42b46               16f                 
+	 - GetClassNameA                    42b36               42b36               122                 
+	 - SetWindowRgn                     42b26               42b26               310                 
+	 - SetTimer                         42b1a               42b1a               301                 
+	 - SetActiveWindow                  42b08               42b08               2bf                 
+	 - RegisterClassExA                 42af4               42af4               288                 
+	 - FillRect                         42ae8               42ae8               105                 
+	 - KillTimer                        42adc               42adc               219                 
+	 - GetSubMenu                       42ace               42ace               1a6                 
+	 - CopyImage                        42ac2               42ac2               56                  
+	 - IsClipboardFormatAvailable       42aa4               42aa4               1fb                 
+	 - LoadIconA                        42a98               42a98               222                 
+	 - wsprintfA                        42a8c               42a8c               37a                 
+	 - GetClientRect                    42a7c               42a7c               125                 
+	 - CreateMenu                       42a6e               42a6e               6d                  
+	 - SetFocus                         42a62               42a62               2d4                 
+	 - SendMessageA                     42a52               42a52               2b7                 
+
+GDI32.dll           42058     3203c     0         0         
+	 - SetTextAlign                     42ba0               42ba0               302                 
+	 - GetTextExtentPointA              42bb0               42bb0               24b                 
+	 - CreateRectRgn                    42bc6               42bc6               50                  
+	 - GetObjectA                       42b92               42b92               227                 
+	 - GetStockObject                   42b80               42b80               239                 
+	 - GetDeviceCaps                    42c96               42c96               1f7                 
+	 - CreateEllipticRgn                42cec               42cec               39                  
+	 - BitBlt                           42ce2               42ce2               13                  
+	 - SetWindowExtEx                   42cd0               42cd0               30a                 
+	 - SetTextColor                     42cc0               42cc0               304                 
+	 - DeleteDC                         42cb4               42cb4               10c                 
+	 - CreateFontA                      42ca6               42ca6               3d                  
+	 - CreateSolidBrush                 42b6c               42b6c               56                  
+	 - CreateFontIndirectA              42c80               42c80               3e                  
+	 - SetBkColor                       42c72               42c72               2dc                 
+	 - DeleteObject                     42c62               42c62               10f                 
+	 - SelectObject                     42c52               42c52               2d5                 
+	 - CreateCompatibleDC               42c3c               42c3c               31                  
+	 - CombineRgn                       42c2e               42c2e               22                  
+	 - SetMapMode                       42c20               42c20               2f2                 
+	 - GetMapMode                       42c12               42c12               21c                 
+	 - AddFontResourceExW               42bfc               42bfc               5                   
+	 - GetColorAdjustment               42be6               42be6               1ed                 
+	 - SelectPalette                    42bd6               42bd6               2d6                 
+
+COMDLG32.dll        42050     32034     0         0         
+	 - GetOpenFileNameA                 42d0a               42d0a               b                   
+
+ADVAPI32.dll        4201c     32000     0         0         
+	 - ImpersonateLoggedOnUser          42d76               42d76               189                 
+	 - RegQueryValueExA                 42d3a               42d3a               291                 
+	 - CryptAcquireContextA             42d4e               42d4e               c0                  
+	 - CryptCreateHash                  42d90               42d90               c3                  
+	 - LogonUserW                       42d2c               42d2c               1a3                 
+	 - RegOpenKeyExA                    42d66               42d66               284                 
+
+ole32.dll           42454     32438     0         0         
+	 - CoInitialize                     42df4               42df4               4f                  
+	 - CreateItemMoniker                42e04               42e04               95                  
+	 - CoUnmarshalInterface             42e18               42e18               82                  
+	 - GetRunningObjectTable            42db0               42db0               b2                  
+	 - CoCreateInstance                 42dc8               42dc8               1a                  
+	 - CreateStreamOnHGlobal            42ddc               42ddc               9a                  
+
+OLEAUT32.dll        42278     3225c     0         0         
+	 - 80000006            80000006            0                   
+	 - 80000002            80000002            0                   
+
+d3d9.dll            423e4     323c8     0         0         
+	 - Direct3DCreate9Ex                42e48               42e48               a                   
+
+dwmapi.dll          423ec     323d0     0         0         
+	 - DwmEnableBlurBehindWindow        42e86               42e86               5                   
+	 - DwmExtendFrameIntoClientArea     42e66               42e66               8                   
+	 - DwmSetPresentParameters          42eba               42eba               19                  
+	 - DwmEnableMMCSS                   42ed4               42ed4               7                   
+	 - DwmSetWindowAttribute            42ea2               42ea2               1a                  
+	 - 80000066            80000066            0                   
+	 - DwmDetachMilContent              42ee6               42ee6               4                   
+
+WS2_32.dll          423b8     3239c     0         0         
+	 - 80000073            80000073            0                   
+	 - 80000034            80000034            0                   
+	 - 80000017            80000017            0                   
+	 - 80000074            80000074            0                   
+	 - 8000000f            8000000f            0                   
+	 - WSAEventSelect                   42f08               42f08               2e                  
+	 - 80000009            80000009            0                   
+	 - 80000008            80000008            0                   
+	 - 8000000b            8000000b            0                   
+	 - 8000000c            8000000c            0                   
+
+NETAPI32.dll        42260     32244     0         0         
+	 - NetShareGetInfo                  42f26               42f26               e7                  
+
+msi.dll             42444     32428     0         0         
+	 - 800000a7            800000a7            0                   
+	 - 800000ab            800000ab            0                   
+	 - 800000a9            800000a9            0                   
+
+AVIFIL32.dll        42040     32024     0         0         
+	 - AVIStreamSetFormat               42f4e               42f4e               36                  
+
+AVICAP32.dll        42038     3201c     0         0         
+	 - capCreateCaptureWindowA          42f64               42f64               1                   
+
+IPHLPAPI.DLL        420d0     320b4     0         0         
+	 - GetTcpTable                      42f9a               42f9a               77                  
+
+COMCTL32.dll        42048     3202c     0         0         
+	 - ImageList_Create                 42fb6               42fb6               53                  
+
+pdh.dll             42470     32454     0         0         
+	 - PdhBrowseCountersA               42fd8               42fd8               b                   
+	 - PdhCollectQueryData              42fee               42fee               12                  
+
+RPCRT4.dll          4228c     32270     0         0         
+	 - RpcStringFreeA                   4301c               4301c               200                 
+	 - UuidToStringA                    4300c               4300c               212                 
+	 - UuidFromStringA                  4302e               4302e               20e                 
+
+gdiplus.dll         4241c     32400     0         0         
+	 - GdipDisposeImage                 4308a               4308a               98                  
+	 - GdipCreateBitmapFromHBITMAP      4309e               4309e               4d                  
+	 - GdipSetSmoothingMode             43072               43072               249                 
+	 - GdipSaveImageToFile              430d0               430d0               1f0                 
+	 - GdipDrawLineI                    430e6               430e6               bc                  
+	 - GdipDeletePen                    4304c               4304c               94                  
+	 - GdipDeleteGraphics               4305c               4305c               90                  
+	 - GdipCreateFromHDC                430bc               430bc               5b                  
+	 - GdipCreatePen1                   430f6               430f6               7a                  
+
+OPENGL32.dll        42284     32268     0         0         
+	 - glEndList                        43114               43114               52                  
+
+IMM32.dll           420bc     320a0     0         0         
+	 - ImmGetDefaultIMEWnd              4316e               4316e               3f                  
+	 - ImmReleaseContext                4315a               4315a               6b                  
+	 - ImmGetCandidateListCountA        4313e               4313e               32                  
+	 - ImmGetContext                    4312e               4312e               3b                  
+
+NTDSAPI.dll         42268     3224c     0         0         
+	 - DsWriteAccountSpnA               4318e               4318e               73                  
+	 - DsIsMangledDnA                   431a4               431a4               38                  
+	 - DsInheritSecurityIdentityA       431b6               431b6               35                  
+
+eappcfg.dll         4240c     323f0     0         0         
+	 - EapHostPeerFreeMemory            43202               43202               9                   
+	 - EapHostPeerFreeErrorMemory       4321a               4321a               8                   
+	 - EapHostPeerInvokeInteractiveUI   431e0               431e0               e                   
+
+
+Resources
+=========
+  [[36mDirectory[0m] [44mAFX_DIALOG_LAYOUT[0m
+    [[36mDirectory[0m] ID: 1832
+      [[33mData[0m] ID: 1033 - ENGLISH/ENGLISH_US
+    [[36mDirectory[0m] ID: 2282
+      [[33mData[0m] ID: 1033 - ENGLISH/ENGLISH_US
+    [[36mDirectory[0m] ID: 3907
+      [[33mData[0m] ID: 1033 - ENGLISH/ENGLISH_US
+    [[36mDirectory[0m] ID: 4353
+      [[33mData[0m] ID: 1033 - ENGLISH/ENGLISH_US
+    [[36mDirectory[0m] ID: 5658
+      [[33mData[0m] ID: 1033 - ENGLISH/ENGLISH_US
+    [[36mDirectory[0m] ID: 6153
+      [[33mData[0m] ID: 1033 - ENGLISH/ENGLISH_US
+    [[36mDirectory[0m] ID: 6913
+      [[33mData[0m] ID: 1033 - ENGLISH/ENGLISH_US
+    [[36mDirectory[0m] ID: 7961
+      [[33mData[0m] ID: 1033 - ENGLISH/ENGLISH_US
+    [[36mDirectory[0m] ID: 8812
+      [[33mData[0m] ID: 1033 - ENGLISH/ENGLISH_US
+    [[36mDirectory[0m] ID: 11908
+      [[33mData[0m] ID: 1033 - ENGLISH/ENGLISH_US
+  [[36mDirectory[0m] [44mAVI[0m
+    [[36mDirectory[0m] ID: 5665
+      [[33mData[0m] ID: 1033 - ENGLISH/ENGLISH_US
+    [[36mDirectory[0m] ID: 7751
+      [[33mData[0m] ID: 1033 - ENGLISH/ENGLISH_US
+    [[36mDirectory[0m] ID: 9808
+      [[33mData[0m] ID: 1033 - ENGLISH/ENGLISH_US
+  [[36mDirectory[0m] [44mBIN[0m
+    [[36mDirectory[0m] [44m374[0m
+      [[33mData[0m] ID: 1033 - ENGLISH/ENGLISH_US
+    [[36mDirectory[0m] [44m414[0m
+      [[33mData[0m] ID: 1033 - ENGLISH/ENGLISH_US
+    [[36mDirectory[0m] [44m693[0m
+      [[33mData[0m] ID: 1033 - ENGLISH/ENGLISH_US
+    [[36mDirectory[0m] [44m819[0m
+      [[33mData[0m] ID: 1033 - ENGLISH/ENGLISH_US
+    [[36mDirectory[0m] [44m921[0m
+      [[33mData[0m] ID: 1033 - ENGLISH/ENGLISH_US
+  [[36mDirectory[0m] [44mTEXTINCLUDE[0m
+    [[36mDirectory[0m] ID: 5701
+      [[33mData[0m] ID: 1033 - ENGLISH/ENGLISH_US
+    [[36mDirectory[0m] ID: 9245
+      [[33mData[0m] ID: 1033 - ENGLISH/ENGLISH_US
+  [[36mDirectory[0m] ID: 03 - ICON
+    [[36mDirectory[0m] ID: 01
+      [[33mData[0m] ID: 1033 - ENGLISH/ENGLISH_US
+    [[36mDirectory[0m] ID: 02
+      [[33mData[0m] ID: 1033 - ENGLISH/ENGLISH_US
+    [[36mDirectory[0m] ID: 03
+      [[33mData[0m] ID: 1033 - ENGLISH/ENGLISH_US
+  [[36mDirectory[0m] ID: 09 - ACCELERATOR
+    [[36mDirectory[0m] ID: 1561
+      [[33mData[0m] ID: 1033 - ENGLISH/ENGLISH_US
+    [[36mDirectory[0m] ID: 2582
+      [[33mData[0m] ID: 1033 - ENGLISH/ENGLISH_US
+    [[36mDirectory[0m] ID: 3926
+      [[33mData[0m] ID: 1033 - ENGLISH/ENGLISH_US
+    [[36mDirectory[0m] ID: 4103
+      [[33mData[0m] ID: 1033 - ENGLISH/ENGLISH_US
+    [[36mDirectory[0m] ID: 6756
+      [[33mData[0m] ID: 1033 - ENGLISH/ENGLISH_US
+    [[36mDirectory[0m] ID: 7236
+      [[33mData[0m] ID: 1033 - ENGLISH/ENGLISH_US
+    [[36mDirectory[0m] ID: 10326
+      [[33mData[0m] ID: 1033 - ENGLISH/ENGLISH_US
+    [[36mDirectory[0m] ID: 10736
+      [[33mData[0m] ID: 1033 - ENGLISH/ENGLISH_US
+    [[36mDirectory[0m] ID: 11407
+      [[33mData[0m] ID: 1033 - ENGLISH/ENGLISH_US
+  [[36mDirectory[0m] ID: 14 - GROUP_ICON
+    [[36mDirectory[0m] ID: 101
+      [[33mData[0m] ID: 1033 - ENGLISH/ENGLISH_US
+  [[36mDirectory[0m] ID: 16 - VERSION
+    [[36mDirectory[0m] ID: 01
+      [[33mData[0m] ID: 1033 - ENGLISH/ENGLISH_US
+  [[36mDirectory[0m] ID: 24 - MANIFEST
+    [[36mDirectory[0m] ID: 01
+      [[33mData[0m] ID: 1033 - ENGLISH/ENGLISH_US
+
+Types: ICON - ACCELERATOR - GROUP_ICON - VERSION - MANIFEST
+
+Langs: ENGLISH
+
+Sub-langs: ENGLISH_US
+
+Manifest
+========
+
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<assembly xmlns="urn:schemas-microsoft-com:asm.v1" manifestVersion="1.0">
+ <assemblyIdentity
+    type="win32"
+    version="3.0.0.0"
+    name="Their"
+    publicKeyToken="6595b64144ccf1df"
+    processorArchitecture="*"/>
+  <!-- Specifies the application or assembly version. -->
+ <trustInfo xmlns="urn:schemas-microsoft-com:asm.v3">
+  <security>
+   <requestedPrivileges>
+    <requestedExecutionLevel
+     level="AsInvoker"
+     uiAccess="false"/>
+   </requestedPrivileges>
+  </security>
+ </trustInfo>
+</assembly>
+
+Version
+=======
+
+type: 0
+key:  VS_VERSION_INFO
+
+Fixed file info
+===============
+Signature:       feef04bd
+Struct version:  10000
+File version:    4 - 9 - 3 - 5
+Product version: 4 - 9 - 3 - 5
+File OS:         NT_WINDOWS32
+File type:       APP
+
+String file info
+================
+type:  1
+key:   StringFileInfo
+
+type:   1
+key:    040904b0: (ENGLISH - ENGLISH_US - UTF_16)
+Items:  
+    'CompanyName': 'Peter Zelezny'
+    'FileDescription': 'Lag Changing Idol Bastion'
+    'FileVersion': '4.9.3.5'
+    'LegalCopyright': '©. All rights reserved.'
+    'ProductName': 'Escape Grouping'
+    'ProductVersion': '4.9.3.5'
+
+
+Var file info
+=============
+type:         1
+key:          VarFileInfo
+Translations: UTF_16/ENGLISH/ENGLISH_US
+
+
+Icon #0 : 
+ID:                              1
+Size:                            64x64 pixels
+Color count:                     0
+Reserved:                        0
+Planes:                          1
+Bit count:                       20
+Hash:                            ffffffff935c63a0
+
+Icon #1 : 
+ID:                              2
+Size:                            32x32 pixels
+Color count:                     0
+Reserved:                        0
+Planes:                          1
+Bit count:                       20
+Hash:                            ffffffffc7bdf17c
+
+Icon #2 : 
+ID:                              3
+Size:                            16x16 pixels
+Color count:                     0
+Reserved:                        0
+Planes:                          1
+Bit count:                       20
+Hash:                            ffffffff98a30317
+
+
+
+Symbols
+=======
+
+Load Configuration
+==================
+Version:                                     UNKNOWN
+Characteristics:                             0x48
+Timedatestamp:                               0
+Major version:                               0
+Minor version:                               0
+Global flags clear:                          0
+Global flags set:                            0
+Critical section default timeout:            0
+Decommit free block threshold:               0
+Decommit total free threshold:               0
+Lock prefix table:                           0
+Maximum allocation size:                     0
+Virtual memory threshold:                    0
+Process affinity mask:                       0
+Process heap flags:                          0
+CSD Version:                                 0
+Reserved 1:                                  0
+Edit list:                                   0
+Security cookie:                             0x350447a8
+
+

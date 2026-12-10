@@ -1,0 +1,254 @@
+Dos Header
+==========
+Magic:                        5a4d
+Used Bytes In The LastPage:   90
+File Size In Pages:           3
+Number Of Relocation:         0
+Header Size In Paragraphs:    4
+Minimum Extra Paragraphs:     0
+Maximum Extra Paragraphs:     ffff
+Initial Relative SS:          0
+Initial SP:                   b8
+Checksum:                     0
+Initial IP:                   0
+Initial Relative CS:          0
+Address Of Relocation Table:  40
+Overlay Number:               0
+OEM id:                       0
+OEM info:                     0
+Address Of New Exe Header:    80
+
+Header
+======
+Signature:                    50 45 0 0 
+Machine:                      I386
+Number Of Sections:           4
+Pointer To Symbol Table:      0
+Number Of Symbols:            0
+Size Of Optional Header:      e0
+Characteristics:              RELOCS_STRIPPED - EXECUTABLE_IMAGE - LINE_NUMS_STRIPPED - LOCAL_SYMS_STRIPPED - CHARA_32BIT_MACHINE
+Time Date Stamp:              56935968
+
+Optional Header
+===============
+Magic:                           10b
+Major Linker Version:            2
+Minor Linker Version:            32
+Size Of Code:                    9000
+Size Of Initialized Data:        39600
+Size Of Uninitialized Data:      0
+Address Of Entry Point:          1000
+Base Of Code:                    1000
+Base Of Data:                    b000
+Image Base:                      400000
+Section Alignment:               1000
+File Alignment:                  200
+Major Operating System Version:  4
+Minor Operating System Version:  0
+Major Image Version:             0
+Minor Image Version:             0
+Major Subsystem Version:         4
+Minor Subsystem Version:         0
+Win32 Version Value:             0
+Size Of Image:                   45000
+Size Of Headers:                 400
+CheckSum:                        0
+Subsystem:                       WINDOWS_GUI
+DLL Characteristics:             
+Size Of Stack Reserve:           100000
+Size Of Stack Commit:            1000
+Size Of Heap Reserve:            100000
+Size Of Heap Commit:             1000
+Loader Flags:                    0
+Number Of RVA And Size:          10
+
+Data directories
+================
+Data directory "EXPORT_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "IMPORT_TABLE"
+RVA: 0x   3b090
+Size: 0x  50
+Section:  .data
+
+Data directory "RESOURCE_TABLE"
+RVA: 0x   3c000
+Size: 0x  8ac0
+Section:  .rsrc
+
+Data directory "EXCEPTION_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "CERTIFICATE_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "BASE_RELOCATION_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "DEBUG"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "ARCHITECTURE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "GLOBAL_PTR"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "TLS_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "LOAD_CONFIG_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "BOUND_IMPORT"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "IAT"
+RVA: 0x   3b170
+Size: 0x  90
+Section:  .data
+
+Data directory "DELAY_IMPORT_DESCRIPTOR"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "CLR_RUNTIME_HEADER"
+RVA: 0x   0
+Size: 0x  0
+
+
+Sections
+========
+.code     310       1000      400       400       0         5.58775   CNT_CODE - MEM_EXECUTE - MEM_READ
+.text     8a64      2000      8c00      800       0         6.32977   CNT_CODE - MEM_EXECUTE - MEM_READ
+.data     30820     b000      30400     9400      0         7.64431   CNT_INITIALIZED_DATA - MEM_READ - MEM_WRITE
+.rsrc     8ac0      3c000     8c00      39800     0         5.83084   CNT_INITIALIZED_DATA - MEM_READ
+
+Imports
+=======
+CRTDLL.dll          3b0e0     3b170     0         0         
+	 - memset                           3b200               3b200               0                   
+	 - floor                            3b300               3b300               0                   
+	 - _setjmp                          3b308               3b308               0                   
+	 - _isnan                           3b312               3b312               0                   
+	 - _lseek                           3b31c               3b31c               0                   
+	 - _close                           3b326               3b326               0                   
+	 - _fstat                           3b330               3b330               0                   
+	 - _open                            3b33a               3b33a               0                   
+	 - _read                            3b342               3b342               0                   
+	 - _write                           3b34a               3b34a               0                   
+
+KERNEL32.dll        3b10c     3b19c     0         0         
+	 - GetModuleHandleW                 3b216               3b216               0                   
+	 - HeapCreate                       3b22a               3b22a               0                   
+	 - GetProcAddress                   3b238               3b238               0                   
+	 - HeapDestroy                      3b24a               3b24a               0                   
+	 - ExitProcess                      3b258               3b258               0                   
+	 - HeapAlloc                        3b354               3b354               0                   
+	 - WideCharToMultiByte              3b360               3b360               0                   
+	 - HeapReAlloc                      3b376               3b376               0                   
+	 - HeapFree                         3b384               3b384               0                   
+
+MSVCRT.dll          3b134     3b1c4     0         0         
+	 - longjmp                          3b274               3b274               290                 
+	 - free                             3b27e               3b27e               25e                 
+	 - fseek                            3b286               3b286               262                 
+	 - ftell                            3b28e               3b28e               264                 
+	 - malloc                           3b296               3b296               291                 
+	 - fread                            3b2a0               3b2a0               25d                 
+	 - memcpy                           3b2a8               3b2a8               297                 
+	 - exit                             3b2b2               3b2b2               249                 
+	 - _iob                             3b2ba               3b2ba               113                 
+	 - fprintf                          3b2c2               3b2c2               258                 
+	 - sprintf                          3b2cc               3b2cc               2b2                 
+	 - getenv                           3b2d6               3b2d6               26a                 
+	 - sscanf                           3b2e0               3b2e0               2b5                 
+	 - fclose                           3b2ea               3b2ea               24c                 
+
+
+Resources
+=========
+  [[36mDirectory[0m] ID: 03 - ICON
+    [[36mDirectory[0m] ID: 01
+      [[33mData[0m] ID: 1033 - ENGLISH/ENGLISH_US
+  [[36mDirectory[0m] ID: 14 - GROUP_ICON
+    [[36mDirectory[0m] ID: 731
+      [[33mData[0m] ID: 1033 - ENGLISH/ENGLISH_US
+  [[36mDirectory[0m] ID: 16 - VERSION
+    [[36mDirectory[0m] ID: 01
+      [[33mData[0m] ID: 1033 - ENGLISH/ENGLISH_US
+
+Types: ICON - GROUP_ICON - VERSION
+
+Langs: ENGLISH
+
+Sub-langs: ENGLISH_US
+
+Version
+=======
+
+type: 0
+key:  VS_VERSION_INFO
+
+Fixed file info
+===============
+Signature:       feef04bd
+Struct version:  10000
+File version:    23 - 50 - 54 - 698
+Product version: 79 - 56 - 14 - 8211
+File OS:         WINDOWS32
+File type:       APP
+
+String file info
+================
+type:  1
+key:   StringFileInfo
+
+type:   1
+key:    040904E4: (ENGLISH - ENGLISH_US - WINDOWS_1252)
+Items:  
+    'Comments': 'Agonised Expect Vulnerability'
+    'CompanyName': 'Inweaving Annuities Photometer'
+    'FileDescription': 'Mispunctuate'
+    'FileVersion': '23.44.58.8162'
+    'InternalName': 'Flatlands Philandered You'
+    'LegalCopyright': 'Metamorphosing'
+    'LegalTrademarks': 'Confabulations Arf'
+    'OriginalFilename': 'Buttermilk Untidying Furriest Interrelated'
+    'ProductName': 'Hexameter'
+    'ProductVersion': '44.59.28.7735'
+
+
+Var file info
+=============
+type:         1
+key:          VarFileInfo
+Translations: Out of range/TSWANA/TSWANA_BOTSWANA - Out of range/Out of range/DEFAULT - Out of range/Out of range/DEFAULT
+
+
+Icon #0 : 
+ID:                              1
+Size:                            91x91 pixels
+Color count:                     0
+Reserved:                        0
+Planes:                          1
+Bit count:                       20
+Hash:                            5c345fdd
+
+
+
+Symbols
+=======
+
+

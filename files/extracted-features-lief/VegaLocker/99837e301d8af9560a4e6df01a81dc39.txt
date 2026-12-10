@@ -1,0 +1,179 @@
+Dos Header
+==========
+Magic:                        5a4d
+Used Bytes In The LastPage:   90
+File Size In Pages:           3
+Number Of Relocation:         0
+Header Size In Paragraphs:    4
+Minimum Extra Paragraphs:     0
+Maximum Extra Paragraphs:     ffff
+Initial Relative SS:          0
+Initial SP:                   b8
+Checksum:                     0
+Initial IP:                   0
+Initial Relative CS:          0
+Address Of Relocation Table:  40
+Overlay Number:               0
+OEM id:                       0
+OEM info:                     0
+Address Of New Exe Header:    80
+
+Header
+======
+Signature:                    50 45 0 0 
+Machine:                      I386
+Number Of Sections:           2
+Pointer To Symbol Table:      0
+Number Of Symbols:            0
+Size Of Optional Header:      e0
+Characteristics:              RELOCS_STRIPPED - EXECUTABLE_IMAGE - LINE_NUMS_STRIPPED - LOCAL_SYMS_STRIPPED - CHARA_32BIT_MACHINE
+Time Date Stamp:              5d87aa13
+
+Optional Header
+===============
+Magic:                           10b
+Major Linker Version:            3
+Minor Linker Version:            a
+Size Of Code:                    5d600
+Size Of Initialized Data:        8800
+Size Of Uninitialized Data:      c00
+Address Of Entry Point:          e62b
+Base Of Code:                    5e000
+Base Of Data:                    5e000
+Image Base:                      400000
+Section Alignment:               1000
+File Alignment:                  200
+Major Operating System Version:  4
+Minor Operating System Version:  0
+Major Image Version:             0
+Minor Image Version:             0
+Major Subsystem Version:         4
+Minor Subsystem Version:         0
+Win32 Version Value:             0
+Size Of Image:                   69000
+Size Of Headers:                 400
+CheckSum:                        0
+Subsystem:                       WINDOWS_GUI
+DLL Characteristics:             
+Size Of Stack Reserve:           100000
+Size Of Stack Commit:            4000
+Size Of Heap Reserve:            100000
+Size Of Heap Commit:             1000
+Loader Flags:                    0
+Number Of RVA And Size:          10
+
+Data directories
+================
+Data directory "EXPORT_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "IMPORT_TABLE"
+RVA: 0x   68000
+Size: 0x  8c
+Section:  .data
+
+Data directory "RESOURCE_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "EXCEPTION_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "CERTIFICATE_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "BASE_RELOCATION_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "DEBUG"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "ARCHITECTURE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "GLOBAL_PTR"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "TLS_TABLE"
+RVA: 0x   5e600
+Size: 0x  18
+Section:  .data
+
+Data directory "LOAD_CONFIG_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "BOUND_IMPORT"
+RVA: 0x   1c8
+Size: 0x  6c
+
+Data directory "IAT"
+RVA: 0x   5e800
+Size: 0x  4c
+Section:  .data
+
+Data directory "DELAY_IMPORT_DESCRIPTOR"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "CLR_RUNTIME_HEADER"
+RVA: 0x   0
+Size: 0x  0
+
+
+Sections
+========
+.text     5c82a     1000      5ca00     400       0         6.77744   CNT_CODE - MEM_EXECUTE - MEM_READ
+.data     a0bc      5e000     a200      5ce00     0         0.201071  CNT_CODE - CNT_INITIALIZED_DATA - CNT_UNINITIALIZED_DATA - MEM_READ - MEM_WRITE
+
+TLS
+===
+Address Of Index:                       45e628
+Address Of Callbacks:                   0
+Virtual Address of RawData (start):     45e618
+Virtual Address of RawData (end):       45e624
+Size Of Zero Fill:                      0
+Associated section:                     .data
+
+
+Imports
+=======
+kernel32.dll        5e8cc     5e808     ffffffff  ffffffff  
+	 - GetProcAddress                   5e91e               5e91e               0                   
+	 - GetVersion                       5e930               5e930               0                   
+	 - LoadLibraryA                     5e93e               5e93e               0                   
+	 - VirtualAlloc                     5e94e               5e94e               0                   
+	 - VirtualProtect                   5e95e               5e95e               0                   
+	 - ExitProcess                      5e910               5e910               0                   
+
+ole32.dll           5e8e8     5e824     ffffffff  ffffffff  
+	 - OleUninitialize                  5e98e               5e98e               0                   
+	 - OleInitialize                    5e97e               5e97e               0                   
+
+oledlg.dll          5e8f4     5e830     ffffffff  ffffffff  
+	 - OleUIConvertW                    5e9d6               5e9d6               0                   
+	 - OleUIBusyA                       5e9aa               5e9aa               0                   
+	 - OleUIConvertA                    5e9c6               5e9c6               0                   
+	 - OleUIBusyW                       5e9b8               5e9b8               0                   
+
+gdiplus.dll         5e8c4     5e800     ffffffff  ffffffff  
+	 - GdipMultiplyMatrix               5e9f2               5e9f2               0                   
+
+shell32.dll         5e908     5e844     ffffffff  ffffffff  
+	 - PifMgr_OpenProperties            5ea14               5ea14               0                   
+
+GdiPlus.dll         680b4     680ac     0         0         
+	 - GdipAddPathBezier                68098               68098               0                   
+
+
+Symbols
+=======
+
+

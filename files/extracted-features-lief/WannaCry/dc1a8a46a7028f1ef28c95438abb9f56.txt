@@ -1,0 +1,197 @@
+Dos Header
+==========
+Magic:                        5a4d
+Used Bytes In The LastPage:   90
+File Size In Pages:           3
+Number Of Relocation:         0
+Header Size In Paragraphs:    4
+Minimum Extra Paragraphs:     0
+Maximum Extra Paragraphs:     ffff
+Initial Relative SS:          0
+Initial SP:                   b8
+Checksum:                     0
+Initial IP:                   0
+Initial Relative CS:          0
+Address Of Relocation Table:  40
+Overlay Number:               0
+OEM id:                       0
+OEM info:                     0
+Address Of New Exe Header:    e0
+
+Rich Header
+===========
+Key: c1cfd39
+  - ID: 0x4000 Build ID: 0x1fe8 Count: 3
+  - ID: 0x6000 Build ID: 0x6b80 Count: 1
+  - ID: 0xb000 Build ID: 0x1fe8 Count: 1
+  - ID: 0x5d00 Build ID: 0xfc30 Count: 3
+  - ID: 0x1000 Build ID: 0x0000 Count: 15
+  - ID: 0xa000 Build ID: 0x1fe8 Count: 4
+  - ID: 0x0000 Build ID: 0x0000 Count: 0
+
+
+Header
+======
+Signature:                    50 45 0 0 
+Machine:                      I386
+Number Of Sections:           5
+Pointer To Symbol Table:      0
+Number Of Symbols:            0
+Size Of Optional Header:      e0
+Characteristics:              EXECUTABLE_IMAGE - LINE_NUMS_STRIPPED - LOCAL_SYMS_STRIPPED - CHARA_32BIT_MACHINE - DLL
+Time Date Stamp:              59145751
+
+Optional Header
+===============
+Magic:                           10b
+Major Linker Version:            6
+Minor Linker Version:            0
+Size Of Code:                    1000
+Size Of Initialized Data:        504000
+Size Of Uninitialized Data:      0
+Address Of Entry Point:          11e9
+Base Of Code:                    1000
+Base Of Data:                    2000
+Image Base:                      10000000
+Section Alignment:               1000
+File Alignment:                  1000
+Major Operating System Version:  4
+Minor Operating System Version:  0
+Major Image Version:             0
+Minor Image Version:             0
+Major Subsystem Version:         4
+Minor Subsystem Version:         0
+Win32 Version Value:             0
+Size Of Image:                   506000
+Size Of Headers:                 1000
+CheckSum:                        0
+Subsystem:                       WINDOWS_GUI
+DLL Characteristics:             
+Size Of Stack Reserve:           100000
+Size Of Stack Commit:            1000
+Size Of Heap Reserve:            100000
+Size Of Heap Commit:             1000
+Loader Flags:                    0
+Number Of RVA And Size:          10
+
+Data directories
+================
+Data directory "EXPORT_TABLE"
+RVA: 0x   2190
+Size: 0x  48
+Section:  .rdata
+
+Data directory "IMPORT_TABLE"
+RVA: 0x   203c
+Size: 0x  3c
+Section:  .rdata
+
+Data directory "RESOURCE_TABLE"
+RVA: 0x   4000
+Size: 0x  500060
+Section:  .rsrc
+
+Data directory "EXCEPTION_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "CERTIFICATE_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "BASE_RELOCATION_TABLE"
+RVA: 0x   505000
+Size: 0x  5c
+Section:  .reloc
+
+Data directory "DEBUG"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "ARCHITECTURE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "GLOBAL_PTR"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "TLS_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "LOAD_CONFIG_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "BOUND_IMPORT"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "IAT"
+RVA: 0x   2000
+Size: 0x  3c
+Section:  .rdata
+
+Data directory "DELAY_IMPORT_DESCRIPTOR"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "CLR_RUNTIME_HEADER"
+RVA: 0x   0
+Size: 0x  0
+
+
+Sections
+========
+.text     28c       1000      1000      1000      0         5.86986   CNT_CODE - MEM_EXECUTE - MEM_READ
+.rdata    1d8       2000      1000      2000      0         4.23668   CNT_INITIALIZED_DATA - MEM_READ
+.data     154       3000      1000      3000      0         0.726553  CNT_INITIALIZED_DATA - MEM_READ - MEM_WRITE
+.rsrc     500060    4000      501000    4000      0         5.34859   CNT_INITIALIZED_DATA - MEM_READ
+.reloc    2ac       505000    1000      505000    0         -0        CNT_INITIALIZED_DATA - MEM_DISCARDABLE - MEM_READ
+
+Imports
+=======
+KERNEL32.dll        2078      2000      0         0         
+	 - CloseHandle                      20b4                20b4                34                  
+	 - WriteFile                        20c2                20c2                3a4                 
+	 - CreateFileA                      20ce                20ce                53                  
+	 - SizeofResource                   20dc                20dc                355                 
+	 - LockResource                     20ee                20ee                265                 
+	 - LoadResource                     20fe                20fe                257                 
+	 - FindResourceA                    210e                210e                e3                  
+	 - CreateProcessA                   211e                211e                66                  
+
+MSVCRT.dll          209c      2024      0         0         
+	 - free                             2154                2154                25e                 
+	 - _initterm                        215c                215c                10f                 
+	 - malloc                           2168                2168                291                 
+	 - _adjust_fdiv                     2172                2172                9d                  
+	 - sprintf                          213e                213e                2b2                 
+
+
+Relocations
+===========
+
+Export
+======
+launcher.dll
+  PlayGame               1    1114      
+
+
+Resources
+=========
+  [[36mDirectory[0m] [44mW[0m
+    [[36mDirectory[0m] ID: 101
+      [[33mData[0m] ID: 1033 - ENGLISH/ENGLISH_US
+
+Langs: ENGLISH
+
+Sub-langs: ENGLISH_US
+
+
+
+Symbols
+=======
+
+

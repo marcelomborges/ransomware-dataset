@@ -1,0 +1,603 @@
+{
+  "data_directories": [
+    {
+      "RVA": 0,
+      "size": 0,
+      "type": "EXPORT_TABLE"
+    },
+    {
+      "RVA": 220556,
+      "section": ".rsrc",
+      "size": 600,
+      "type": "IMPORT_TABLE"
+    },
+    {
+      "RVA": 192512,
+      "section": ".rsrc",
+      "size": 28044,
+      "type": "RESOURCE_TABLE"
+    },
+    {
+      "RVA": 0,
+      "size": 0,
+      "type": "EXCEPTION_TABLE"
+    },
+    {
+      "RVA": 0,
+      "size": 0,
+      "type": "CERTIFICATE_TABLE"
+    },
+    {
+      "RVA": 0,
+      "size": 0,
+      "type": "BASE_RELOCATION_TABLE"
+    },
+    {
+      "RVA": 0,
+      "size": 0,
+      "type": "DEBUG"
+    },
+    {
+      "RVA": 0,
+      "size": 0,
+      "type": "ARCHITECTURE"
+    },
+    {
+      "RVA": 0,
+      "size": 0,
+      "type": "GLOBAL_PTR"
+    },
+    {
+      "RVA": 0,
+      "size": 0,
+      "type": "TLS_TABLE"
+    },
+    {
+      "RVA": 0,
+      "size": 0,
+      "type": "LOAD_CONFIG_TABLE"
+    },
+    {
+      "RVA": 0,
+      "size": 0,
+      "type": "BOUND_IMPORT"
+    },
+    {
+      "RVA": 0,
+      "size": 0,
+      "type": "IAT"
+    },
+    {
+      "RVA": 0,
+      "size": 0,
+      "type": "DELAY_IMPORT_DESCRIPTOR"
+    },
+    {
+      "RVA": 0,
+      "size": 0,
+      "type": "CLR_RUNTIME_HEADER"
+    }
+  ],
+  "dos_header": {
+    "addressof_new_exeheader": 240,
+    "addressof_relocation_table": 64,
+    "checksum": 0,
+    "file_size_in_pages": 3,
+    "header_size_in_paragraphs": 4,
+    "initial_ip": 0,
+    "initial_relative_cs": 0,
+    "initial_relative_ss": 0,
+    "initial_sp": 184,
+    "magic": 23117,
+    "maximum_extra_paragraphs": 65535,
+    "minimum_extra_paragraphs": 0,
+    "numberof_relocation": 0,
+    "oem_id": 0,
+    "oem_info": 0,
+    "overlay_number": 0,
+    "used_bytes_in_last_page": 144
+  },
+  "entrypoint": 4385808,
+  "header": {
+    "characteristics": 259,
+    "machine": "I386",
+    "numberof_sections": 3,
+    "numberof_symbols": 0,
+    "pointerto_symbol_table": 0,
+    "signature": [
+      80,
+      69,
+      0,
+      0
+    ],
+    "sizeof_optional_header": 224,
+    "time_date_stamp": 1455795920
+  },
+  "imports": [
+    {
+      "entries": [
+        {
+          "data": 220984,
+          "hint": 0,
+          "iat_value": 220984,
+          "name": "FreeSid"
+        }
+      ],
+      "forwarder_chain": 0,
+      "import_address_table_rva": 220776,
+      "import_lookup_table_rva": 0,
+      "name": "ADVAPI32.dll",
+      "timedatestamp": 0
+    },
+    {
+      "entries": [
+        {
+          "data": 220994,
+          "hint": 0,
+          "iat_value": 220994,
+          "name": "_TrackMouseEvent"
+        }
+      ],
+      "forwarder_chain": 0,
+      "import_address_table_rva": 220784,
+      "import_lookup_table_rva": 0,
+      "name": "COMCTL32.dll",
+      "timedatestamp": 0
+    },
+    {
+      "entries": [
+        {
+          "data": 221012,
+          "hint": 0,
+          "iat_value": 221012,
+          "name": "LPtoDP"
+        }
+      ],
+      "forwarder_chain": 0,
+      "import_address_table_rva": 220792,
+      "import_lookup_table_rva": 0,
+      "name": "GDI32.dll",
+      "timedatestamp": 0
+    },
+    {
+      "entries": [
+        {
+          "data": 221050,
+          "hint": 0,
+          "iat_value": 221050,
+          "name": "LoadLibraryA"
+        },
+        {
+          "data": 221020,
+          "hint": 0,
+          "iat_value": 221020,
+          "name": "ExitProcess"
+        },
+        {
+          "data": 221034,
+          "hint": 0,
+          "iat_value": 221034,
+          "name": "GetProcAddress"
+        },
+        {
+          "data": 221064,
+          "hint": 0,
+          "iat_value": 221064,
+          "name": "VirtualProtect"
+        }
+      ],
+      "forwarder_chain": 0,
+      "import_address_table_rva": 220800,
+      "import_lookup_table_rva": 0,
+      "name": "KERNEL32.DLL",
+      "timedatestamp": 0
+    },
+    {
+      "entries": [
+        {
+          "data": 221080,
+          "hint": 0,
+          "iat_value": 221080,
+          "name": "free"
+        }
+      ],
+      "forwarder_chain": 0,
+      "import_address_table_rva": 220820,
+      "import_lookup_table_rva": 0,
+      "name": "msvcrt.dll",
+      "timedatestamp": 0
+    },
+    {
+      "entries": [
+        {
+          "data": 221086,
+          "hint": 0,
+          "iat_value": 221086,
+          "name": "CoInitialize"
+        }
+      ],
+      "forwarder_chain": 0,
+      "import_address_table_rva": 220828,
+      "import_lookup_table_rva": 0,
+      "name": "ole32.dll",
+      "timedatestamp": 0
+    },
+    {
+      "entries": [
+        {
+          "data": 221100,
+          "hint": 0,
+          "iat_value": 221100,
+          "name": "OleUIBusyW"
+        }
+      ],
+      "forwarder_chain": 0,
+      "import_address_table_rva": 220836,
+      "import_lookup_table_rva": 0,
+      "name": "oledlg.dll",
+      "timedatestamp": 0
+    },
+    {
+      "entries": [
+        {
+          "data": 221112,
+          "hint": 0,
+          "iat_value": 221112,
+          "name": "SHGetMalloc"
+        }
+      ],
+      "forwarder_chain": 0,
+      "import_address_table_rva": 220844,
+      "import_lookup_table_rva": 0,
+      "name": "SHELL32.dll",
+      "timedatestamp": 0
+    },
+    {
+      "entries": [
+        {
+          "data": 221126,
+          "hint": 0,
+          "iat_value": 221126,
+          "name": "SetRect"
+        }
+      ],
+      "forwarder_chain": 0,
+      "import_address_table_rva": 220852,
+      "import_lookup_table_rva": 0,
+      "name": "USER32.dll",
+      "timedatestamp": 0
+    },
+    {
+      "entries": [
+        {
+          "data": 221136,
+          "hint": 0,
+          "iat_value": 221136,
+          "name": "VerQueryValueA"
+        }
+      ],
+      "forwarder_chain": 0,
+      "import_address_table_rva": 220860,
+      "import_lookup_table_rva": 0,
+      "name": "VERSION.dll",
+      "timedatestamp": 0
+    }
+  ],
+  "optional_header": {
+    "addressof_entrypoint": 191504,
+    "baseof_code": 90112,
+    "baseof_data": 192512,
+    "checksum": 0,
+    "dll_characteristics": 32768,
+    "file_alignment": 512,
+    "imagebase": 4194304,
+    "loader_flags": 0,
+    "magic": "PE32",
+    "major_image_version": 0,
+    "major_linker_version": 9,
+    "major_operating_system_version": 5,
+    "major_subsystem_version": 5,
+    "minor_image_version": 0,
+    "minor_linker_version": 0,
+    "minor_operating_system_version": 1,
+    "minor_subsystem_version": 1,
+    "numberof_rva_and_size": 16,
+    "section_alignment": 4096,
+    "sizeof_code": 102400,
+    "sizeof_headers": 4096,
+    "sizeof_heap_commit": 4096,
+    "sizeof_heap_reserve": 1048576,
+    "sizeof_image": 221184,
+    "sizeof_initialized_data": 28672,
+    "sizeof_stack_commit": 4096,
+    "sizeof_stack_reserve": 1048576,
+    "sizeof_uninitialized_data": 86016,
+    "subsystem": "WINDOWS_GUI",
+    "win32_version_value": 0
+  },
+  "resources_manager": {
+    "version": [
+      {
+        "file_info": {
+          "file_os": 4,
+          "file_type": 1,
+          "file_version_ls": 327680,
+          "file_version_ms": 327680,
+          "product_version_ls": 393216,
+          "product_version_ms": 327680,
+          "signature": 4277077181,
+          "struct_version": 65536
+        },
+        "key": "VS_VERSION_INFO",
+        "string_file_info": {
+          "items": [
+            {
+              "key": "040904E4",
+              "type": 1,
+              "values": [
+                [
+                  "CompanyName",
+                  "Info-ZIP"
+                ],
+                [
+                  "FileDescription",
+                  "Info-2Ij 2ij for 1inme 2qnjole"
+                ],
+                [
+                  "FileVersion",
+                  "5.2"
+                ],
+                [
+                  "InternalName",
+                  "!2z"
+                ],
+                [
+                  "LegalCopyright",
+                  "Copyright \ufffd Info-ZIP 1997 - 2008"
+                ],
+                [
+                  "OriginalFilename",
+                  "m1c2.dll"
+                ],
+                [
+                  "ProductName",
+                  "Zip"
+                ],
+                [
+                  "ProductVersion",
+                  "5.5"
+                ]
+              ]
+            }
+          ],
+          "key": "StringFileInfo",
+          "type": 1
+        },
+        "type": 0,
+        "var_file_info": {
+          "key": "VarFileInfo",
+          "translations": [
+            "WINDOWS_1252/ENGLISH/ENGLISH_US"
+          ],
+          "type": 1
+        }
+      }
+    ]
+  },
+  "resources_tree": {
+    "childs": [
+      {
+        "childs": [
+          {
+            "childs": [
+              {
+                "id": 1033
+              }
+            ],
+            "name": "2178+111"
+          },
+          {
+            "childs": [
+              {
+                "id": 1033
+              }
+            ],
+            "id": 2178
+          }
+        ],
+        "id": 2
+      },
+      {
+        "childs": [
+          {
+            "childs": [
+              {
+                "id": 1033
+              }
+            ],
+            "id": 1
+          },
+          {
+            "childs": [
+              {
+                "id": 1033
+              }
+            ],
+            "id": 2
+          },
+          {
+            "childs": [
+              {
+                "id": 1033
+              }
+            ],
+            "id": 3
+          },
+          {
+            "childs": [
+              {
+                "id": 1033
+              }
+            ],
+            "id": 4
+          },
+          {
+            "childs": [
+              {
+                "id": 1033
+              }
+            ],
+            "id": 5
+          },
+          {
+            "childs": [
+              {
+                "id": 1033
+              }
+            ],
+            "id": 6
+          },
+          {
+            "childs": [
+              {
+                "id": 1033
+              }
+            ],
+            "id": 7
+          }
+        ],
+        "id": 3
+      },
+      {
+        "childs": [
+          {
+            "childs": [
+              {
+                "id": 1033
+              }
+            ],
+            "name": "IDI_ICON3"
+          },
+          {
+            "childs": [
+              {
+                "id": 1033
+              }
+            ],
+            "name": "IDI_ICON4"
+          }
+        ],
+        "id": 14
+      },
+      {
+        "childs": [
+          {
+            "childs": [
+              {
+                "id": 1033
+              }
+            ],
+            "id": 1
+          }
+        ],
+        "id": 16
+      }
+    ]
+  },
+  "rich_header": {
+    "entries": [
+      {
+        "build_id": 30729,
+        "count": 1,
+        "id": 37120
+      },
+      {
+        "build_id": 30729,
+        "count": 1,
+        "id": 37888
+      },
+      {
+        "build_id": 0,
+        "count": 795,
+        "id": 4096
+      },
+      {
+        "build_id": 30729,
+        "count": 31,
+        "id": 37632
+      },
+      {
+        "build_id": 50727,
+        "count": 1,
+        "id": 32256
+      },
+      {
+        "build_id": 30729,
+        "count": 49,
+        "id": 33792
+      },
+      {
+        "build_id": 30729,
+        "count": 93,
+        "id": 33536
+      },
+      {
+        "build_id": 30729,
+        "count": 6,
+        "id": 38144
+      },
+      {
+        "build_id": 0,
+        "count": 0,
+        "id": 0
+      }
+    ],
+    "key": 1096996576
+  },
+  "sections": [
+    {
+      "characteristics": [
+        "CNT_UNINITIALIZED_DATA",
+        "MEM_EXECUTE",
+        "MEM_READ",
+        "MEM_WRITE"
+      ],
+      "entropy": -0.0,
+      "name": "UPX0",
+      "offset": 1024,
+      "pointerto_relocation": 0,
+      "size": 0,
+      "virtual_address": 4096,
+      "virtual_size": 86016
+    },
+    {
+      "characteristics": [
+        "CNT_INITIALIZED_DATA",
+        "MEM_EXECUTE",
+        "MEM_READ",
+        "MEM_WRITE"
+      ],
+      "entropy": 7.8467,
+      "name": "UPX1",
+      "offset": 1024,
+      "pointerto_relocation": 0,
+      "size": 101888,
+      "virtual_address": 90112,
+      "virtual_size": 102400
+    },
+    {
+      "characteristics": [
+        "CNT_INITIALIZED_DATA",
+        "MEM_READ",
+        "MEM_WRITE"
+      ],
+      "entropy": 6.06927,
+      "name": ".rsrc",
+      "offset": 102912,
+      "pointerto_relocation": 0,
+      "size": 28672,
+      "virtual_address": 192512,
+      "virtual_size": 28672
+    }
+  ]
+}

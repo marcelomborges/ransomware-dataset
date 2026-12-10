@@ -1,0 +1,3381 @@
+Dos Header
+==========
+Magic:                        5a4d
+Used Bytes In The LastPage:   90
+File Size In Pages:           3
+Number Of Relocation:         0
+Header Size In Paragraphs:    4
+Minimum Extra Paragraphs:     0
+Maximum Extra Paragraphs:     ffff
+Initial Relative SS:          0
+Initial SP:                   b8
+Checksum:                     0
+Initial IP:                   0
+Initial Relative CS:          0
+Address Of Relocation Table:  40
+Overlay Number:               0
+OEM id:                       0
+OEM info:                     0
+Address Of New Exe Header:    f0
+
+Rich Header
+===========
+Key: a43d9f08
+  - ID: 0x5c00 Build ID: 0xc050 Count: 1
+  - ID: 0x5d00 Build ID: 0x8830 Count: 23
+  - ID: 0x5f00 Build ID: 0xc050 Count: 13
+  - ID: 0x1000 Build ID: 0x0000 Count: 205
+  - ID: 0x6000 Build ID: 0xc050 Count: 23
+  - ID: 0x2700 Build ID: 0x23ca Count: 2
+  - ID: 0x6000 Build ID: 0xd0f0 Count: 84
+  - ID: 0x1c00 Build ID: 0x24fa Count: 37
+  - ID: 0x5000 Build ID: 0x20ff Count: 5
+  - ID: 0x0000 Build ID: 0x0000 Count: 0
+
+
+Header
+======
+Signature:                    50 45 0 0 
+Machine:                      I386
+Number Of Sections:           5
+Pointer To Symbol Table:      0
+Number Of Symbols:            0
+Size Of Optional Header:      e0
+Characteristics:              EXECUTABLE_IMAGE - LARGE_ADDRESS_AWARE - CHARA_32BIT_MACHINE
+Time Date Stamp:              45c27b34
+
+Optional Header
+===============
+Magic:                           10b
+Major Linker Version:            7
+Minor Linker Version:            2
+Size Of Code:                    15e00
+Size Of Initialized Data:        c800
+Size Of Uninitialized Data:      0
+Address Of Entry Point:          560b
+Base Of Code:                    1000
+Base Of Data:                    17000
+Image Base:                      400000
+Section Alignment:               1000
+File Alignment:                  200
+Major Operating System Version:  5
+Minor Operating System Version:  1
+Major Image Version:             0
+Minor Image Version:             0
+Major Subsystem Version:         5
+Minor Subsystem Version:         1
+Win32 Version Value:             0
+Size Of Image:                   26000
+Size Of Headers:                 400
+CheckSum:                        0
+Subsystem:                       WINDOWS_GUI
+DLL Characteristics:             
+- DYNAMIC_BASE
+- NX_COMPAT
+- TERMINAL_SERVER_AWARE
+Size Of Stack Reserve:           40000
+Size Of Stack Commit:            1000
+Size Of Heap Reserve:            100000
+Size Of Heap Commit:             1000
+Loader Flags:                    0
+Number Of RVA And Size:          10
+
+Data directories
+================
+Data directory "EXPORT_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "IMPORT_TABLE"
+RVA: 0x   1d130
+Size: 0x  f0
+Section:  .rdata
+
+Data directory "RESOURCE_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "EXCEPTION_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "CERTIFICATE_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "BASE_RELOCATION_TABLE"
+RVA: 0x   22000
+Size: 0x  17f8
+Section:  .reloc
+
+Data directory "DEBUG"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "ARCHITECTURE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "GLOBAL_PTR"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "TLS_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "LOAD_CONFIG_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "BOUND_IMPORT"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "IAT"
+RVA: 0x   17000
+Size: 0x  318
+Section:  .rdata
+
+Data directory "DELAY_IMPORT_DESCRIPTOR"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "CLR_RUNTIME_HEADER"
+RVA: 0x   0
+Size: 0x  0
+
+
+Sections
+========
+.text     15cdc     1000      15e00     400       0         6.66216   CNT_CODE - MEM_EXECUTE - MEM_READ
+.rdata    72dc      17000     7400      16200     0         4.8901    CNT_INITIALIZED_DATA - MEM_READ
+.data     2920      1f000     1200      1d600     0         3.80707   CNT_INITIALIZED_DATA - MEM_READ - MEM_WRITE
+.reloc    2826      22000     2a00      1e800     0         4.7998    CNT_INITIALIZED_DATA - MEM_DISCARDABLE - MEM_READ
+.cdata    1000      25000     c00       21200     0         7.82504   CNT_INITIALIZED_DATA - MEM_READ
+
+Imports
+=======
+KERNEL32.dll        1d2d0     170b0     0         0         
+	 - GetVolumeNameForVolumeMountPointA1d858               1d858               2a8                 
+	 - GetCurrentProcess                1d87c               1d87c               1c0                 
+	 - CreateProcessW                   1d890               1d890               a8                  
+	 - GetTempFileNameW                 1d8a2               1d8a2               283                 
+	 - GetSystemTime                    1d8b6               1d8b6               277                 
+	 - InitializeCriticalSection        1d8c6               1d8c6               2e2                 
+	 - DeleteCriticalSection            1d8e2               1d8e2               d1                  
+	 - EnterCriticalSection             1d8fa               1d8fa               ee                  
+	 - LeaveCriticalSection             1d912               1d912               339                 
+	 - GetCurrentThread                 1d92a               1d92a               1c4                 
+	 - FindNextFileW                    1d93e               1d93e               145                 
+	 - GetDiskFreeSpaceExW              1d94e               1d94e               1ce                 
+	 - GetVolumeInformationW            1d964               1d964               2a7                 
+	 - GetLogicalDrives                 1d97c               1d97c               209                 
+	 - GetWindowsDirectoryA             1d840               1d840               2ae                 
+	 - InterlockedDecrement             1d9a0               1d9a0               2eb                 
+	 - GetTickCount                     1d9b8               1d9b8               293                 
+	 - LoadLibraryA                     1d9c8               1d9c8               33c                 
+	 - FreeLibrary                      1d9d8               1d9d8               162                 
+	 - GetSystemDirectoryW              1d9e6               1d9e6               270                 
+	 - lstrlenA                         1e2d0               1e2d0               54d                 
+	 - LoadLibraryW                     1e2c0               1e2c0               33f                 
+	 - GetLocaleInfoA                   1d82e               1d82e               204                 
+	 - FindClose                        1d822               1d822               12e                 
+	 - GetTempPathW                     1d76a               1d76a               285                 
+	 - FindFirstFileW                   1d810               1d810               139                 
+	 - MultiByteToWideChar              1d7fa               1d7fa               367                 
+	 - WideCharToMultiByte              1d7e4               1d7e4               511                 
+	 - VirtualProtect                   1d7d2               1d7d2               4ef                 
+	 - GetProcAddress                   1d7c0               1d7c0               245                 
+	 - GetModuleHandleA                 1d7ac               1d7ac               215                 
+	 - WaitForSingleObject              1d796               1d796               4f9                 
+	 - CreateThread                     1d786               1d786               b5                  
+	 - CopyFileW                        1d77a               1d77a               75                  
+	 - Sleep                            1d762               1d762               4b2                 
+	 - GetUserDefaultLangID             1d74a               1d74a               29c                 
+	 - GetSystemDefaultLangID           1d730               1d730               26c                 
+	 - SetUnhandledExceptionFilter      1d712               1d712               4a5                 
+	 - SetErrorMode                     1d702               1d702               458                 
+	 - GlobalAddAtomA                   1d6f0               1d6f0               2b1                 
+	 - AddAtomA                         1d6e4               1d6e4               3                   
+	 - FindAtomA                        1d6d8               1d6d8               12c                 
+	 - GlobalFindAtomA                  1d6c6               1d6c6               2b6                 
+	 - OpenEventA                       1d6b8               1d6b8               374                 
+	 - LocalFree                        1d6ac               1d6ac               348                 
+	 - CreateEventA                     1d69c               1d69c               82                  
+	 - MulDiv                           1d692               1d692               366                 
+	 - GetUserDefaultUILanguage         1d676               1d676               29e                 
+	 - GetVersionExA                    1d666               1d666               2a3                 
+	 - ExitProcess                      1d658               1d658               119                 
+	 - GetModuleFileNameW               1d642               1d642               214                 
+	 - FlushFileBuffers                 1d62e               1d62e               157                 
+	 - SetFileTime                      1d620               1d620               46a                 
+	 - GetLastError                     1d538               1d538               202                 
+	 - GetSystemTimeAsFileTime          1d606               1d606               279                 
+	 - SetFilePointer                   1d5f4               1d5f4               466                 
+	 - ReadFile                         1d5e8               1d5e8               3c0                 
+	 - SetFileAttributesW               1d5d2               1d5d2               461                 
+	 - GetFileAttributesExW             1d5ba               1d5ba               1e7                 
+	 - DeleteFileW                      1d5ac               1d5ac               d6                  
+	 - MoveFileExW                      1d59e               1d59e               360                 
+	 - WriteFile                        1d592               1d592               525                 
+	 - GetFileSizeEx                    1d582               1d582               1f1                 
+	 - CreateFileW                      1d574               1d574               8f                  
+	 - CloseHandle                      1d566               1d566               52                  
+	 - VirtualFree                      1d558               1d558               4ec                 
+	 - VirtualAlloc                     1d548               1d548               4e9                 
+	 - GetDriveTypeW                    1d990               1d990               1d3                 
+	 - RtlUnwind                        1e2b4               1e2b4               418                 
+	 - GetStringTypeW                   1e2a2               1e2a2               269                 
+	 - LCMapStringW                     1e292               1e292               32d                 
+	 - GetCurrentProcessId              1e27c               1e27c               1c1                 
+	 - QueryPerformanceCounter          1e262               1e262               3a7                 
+	 - HeapCreate                       1e254               1e254               2cd                 
+	 - GetFileType                      1e246               1e246               1f3                 
+	 - InitializeCriticalSectionAndSpinCount1e21e               1e21e               2e3                 
+	 - SetHandleCount                   1e20c               1e20c               46f                 
+	 - GetEnvironmentStringsW           1e1f2               1e1f2               1da                 
+	 - FreeEnvironmentStringsW          1e1d8               1e1d8               161                 
+	 - GetModuleFileNameA               1e1c2               1e1c2               213                 
+	 - GetCurrentThreadId               1e1ac               1e1ac               1c5                 
+	 - SetLastError                     1e19c               1e19c               473                 
+	 - TlsFree                          1e192               1e192               4c6                 
+	 - TlsSetValue                      1e184               1e184               4c8                 
+	 - TlsGetValue                      1e176               1e176               4c7                 
+	 - TlsAlloc                         1e16a               1e16a               4c5                 
+	 - IsValidCodePage                  1e158               1e158               30a                 
+	 - GetOEMCP                         1e14c               1e14c               237                 
+	 - GetACP                           1e142               1e142               168                 
+	 - InterlockedIncrement             1e12a               1e12a               2ef                 
+	 - GetCPInfo                        1e11e               1e11e               172                 
+	 - GetModuleHandleW                 1e10a               1e10a               218                 
+	 - IsProcessorFeaturePresent        1e0ee               1e0ee               304                 
+	 - HeapReAlloc                      1e0e0               1e0e0               2d2                 
+	 - HeapSize                         1e0d4               1e0d4               2d4                 
+	 - TerminateProcess                 1e0c0               1e0c0               4c0                 
+	 - IsDebuggerPresent                1e0ac               1e0ac               300                 
+	 - UnhandledExceptionFilter         1e090               1e090               4d3                 
+	 - GetStdHandle                     1e080               1e080               264                 
+	 - RaiseException                   1e06e               1e06e               3b1                 
+	 - HeapFree                         1e062               1e062               2cf                 
+	 - HeapAlloc                        1e056               1e056               2cb                 
+	 - GetStartupInfoW                  1e044               1e044               263                 
+	 - HeapSetInformation               1e02e               1e02e               2d3                 
+	 - GetCommandLineA                  1e01c               1e01c               186                 
+
+USER32.dll          1d4c0     172a0     0         0         
+	 - SystemParametersInfoW            1da56               1da56               2ec                 
+	 - FrameRect                        1da4a               1da4a               fd                  
+	 - DrawTextW                        1da32               1da32               d0                  
+	 - ReleaseDC                        1da26               1da26               265                 
+	 - GetDC                            1da1e               1da1e               121                 
+	 - GetSystemMetrics                 1da0a               1da0a               17e                 
+	 - FillRect                         1da3e               1da3e               f6                  
+
+GDI32.dll           1d29c     1707c     0         0         
+	 - GetDeviceCaps                    1da9c               1da9c               1cb                 
+	 - GetDIBits                        1db32               1db32               1ca                 
+	 - GetObjectA                       1db24               1db24               1fb                 
+	 - SetBkMode                        1db18               1db18               27f                 
+	 - SetTextColor                     1db08               1db08               2a6                 
+	 - CreateSolidBrush                 1daf4               1daf4               54                  
+	 - CreateCompatibleBitmap           1dada               1dada               2f                  
+	 - SelectObject                     1daca               1daca               277                 
+	 - CreateFontA                      1dabc               1dabc               3c                  
+	 - DeleteObject                     1daac               1daac               e6                  
+	 - CreateCompatibleDC               1da86               1da86               30                  
+	 - DeleteDC                         1da7a               1da7a               e3                  
+
+ADVAPI32.dll        1d220     17000     0         0         
+	 - CryptCreateHash                  1dcae               1dcae               b3                  
+	 - AccessCheck                      1dd80               1dd80               5                   
+	 - MapGenericMask                   1dd6e               1dd6e               1e3                 
+	 - DuplicateToken                   1dd5c               1dd5c               de                  
+	 - OpenThreadToken                  1dd4a               1dd4a               1fc                 
+	 - GetFileSecurityW                 1dd36               1dd36               130                 
+	 - CryptGetKeyParam                 1dd22               1dd22               c5                  
+	 - CryptSetHashParam                1dd0e               1dd0e               cc                  
+	 - CryptHashData                    1dcfe               1dcfe               c8                  
+	 - SetTokenInformation              1dce8               1dce8               2c2                 
+	 - OpenProcessToken                 1dcd4               1dcd4               1f7                 
+	 - CryptDestroyHash                 1dcc0               1dcc0               b6                  
+	 - CryptGetHashParam                1dc9a               1dc9a               c4                  
+	 - RegSetValueExW                   1dc88               1dc88               27e                 
+	 - RegSetValueExA                   1dc76               1dc76               27d                 
+	 - RegDeleteValueA                  1dc64               1dc64               247                 
+	 - FreeSid                          1dc5a               1dc5a               120                 
+	 - SetSecurityDescriptorDacl        1dc3e               1dc3e               2b6                 
+	 - InitializeSecurityDescriptor     1dc1e               1dc1e               177                 
+	 - SetEntriesInAclA                 1dc0a               1dc0a               2a5                 
+	 - AllocateAndInitializeSid         1dbee               1dbee               20                  
+	 - RegCloseKey                      1dbe0               1dbe0               230                 
+	 - RegOpenKeyExA                    1dbd0               1dbd0               260                 
+	 - CryptAcquireContextA             1dbb8               1dbb8               b0                  
+	 - CryptGenRandom                   1dba6               1dba6               c1                  
+	 - CryptReleaseContext              1db90               1db90               cb                  
+	 - CryptEncrypt                     1db80               1db80               ba                  
+	 - CryptSetKeyParam                 1db6c               1db6c               cd                  
+	 - CryptImportKey                   1db5a               1db5a               ca                  
+	 - CryptDestroyKey                  1db48               1db48               b7                  
+
+SHELL32.dll         1d4b4     17294     0         0         
+	 - ShellExecuteW                    1ddb0               1ddb0               122                 
+	 - SHGetFolderPathW                 1dd9c               1dd9c               c3                  
+
+ole32.dll           1d51c     172fc     0         0         
+	 - CoInitializeEx                   1dde0               1dde0               3f                  
+	 - CoUninitialize                   1de0a               1de0a               6c                  
+	 - CoInitializeSecurity             1ddf2               1ddf2               40                  
+	 - CoCreateInstance                 1ddcc               1ddcc               10                  
+
+OLEAUT32.dll        1d498     17278     0         0         
+	 - 80000009            80000009            0                   
+	 - 80000002            80000002            0                   
+	 - 80000096            80000096            0                   
+	 - 80000095            80000095            0                   
+	 - 80000006            80000006            0                   
+	 - 80000008            80000008            0                   
+
+WININET.dll         1d4e0     172c0     0         0         
+	 - HttpSendRequestA                 1df1a               1df1a               5b                  
+	 - HttpEndRequestA                  1df08               1df08               55                  
+	 - InternetReadFile                 1df40               1df40               9f                  
+	 - InternetWriteFile                1def4               1def4               bf                  
+	 - HttpSendRequestExA               1dede               1dede               5c                  
+	 - HttpAddRequestHeadersA           1dec4               1dec4               52                  
+	 - InternetQueryOptionA             1deac               1deac               9d                  
+	 - InternetCloseHandle              1de34               1de34               6b                  
+	 - InternetCrackUrlA                1de4a               1de4a               73                  
+	 - InternetOpenA                    1de5e               1de5e               97                  
+	 - InternetSetOptionA               1de6e               1de6e               ac                  
+	 - InternetConnectA                 1de84               1de84               71                  
+	 - HttpQueryInfoA                   1df2e               1df2e               59                  
+	 - HttpOpenRequestA                 1de98               1de98               57                  
+
+MPR.dll             1d478     17258     0         0         
+	 - WNetEnumResourceW                1df70               1df70               1c                  
+	 - WNetAddConnection2W              1df84               1df84               6                   
+	 - WNetCloseEnum                    1df9a               1df9a               10                  
+	 - WNetOpenEnumW                    1df60               1df60               3d                  
+
+NETAPI32.dll        1d48c     1726c     0         0         
+	 - DsRoleFreeMemory                 1dfd6               1dfd6               23                  
+	 - DsRoleGetPrimaryDomainInformation1dfb2               1dfb2               27                  
+
+urlmon.dll          1d530     17310     0         0         
+	 - ObtainUserAgentString            1dff8               1dff8               54                  
+
+
+Relocations
+===========
+1000      90        
+    - HIGHLOW   69    
+    - HIGHLOW   77    
+    - HIGHLOW   82    
+    - HIGHLOW   8b    
+    - HIGHLOW   92    
+    - HIGHLOW   97    
+    - HIGHLOW   b1    
+    - HIGHLOW   c5    
+    - HIGHLOW   ea    
+    - HIGHLOW   fd    
+    - HIGHLOW   10a   
+    - HIGHLOW   111   
+    - HIGHLOW   11e   
+    - HIGHLOW   2b2   
+    - HIGHLOW   3bf   
+    - HIGHLOW   3c7   
+    - HIGHLOW   3e0   
+    - HIGHLOW   3e8   
+    - HIGHLOW   444   
+    - HIGHLOW   449   
+    - HIGHLOW   458   
+    - HIGHLOW   45d   
+    - HIGHLOW   473   
+    - HIGHLOW   47a   
+    - HIGHLOW   50d   
+    - HIGHLOW   512   
+    - HIGHLOW   5a3   
+    - HIGHLOW   60a   
+    - HIGHLOW   646   
+    - HIGHLOW   676   
+    - HIGHLOW   687   
+    - HIGHLOW   6c1   
+    - HIGHLOW   6e9   
+    - HIGHLOW   6ef   
+    - HIGHLOW   77c   
+    - HIGHLOW   788   
+    - HIGHLOW   790   
+    - HIGHLOW   79b   
+    - HIGHLOW   877   
+    - HIGHLOW   8f4   
+    - HIGHLOW   8fd   
+    - HIGHLOW   90a   
+    - HIGHLOW   92c   
+    - HIGHLOW   93b   
+    - HIGHLOW   947   
+    - HIGHLOW   95b   
+    - HIGHLOW   979   
+    - HIGHLOW   995   
+    - HIGHLOW   9b0   
+    - HIGHLOW   9ba   
+    - HIGHLOW   9c2   
+    - HIGHLOW   9cd   
+    - HIGHLOW   9dd   
+    - HIGHLOW   9f7   
+    - HIGHLOW   a09   
+    - HIGHLOW   a80   
+    - HIGHLOW   ace   
+    - HIGHLOW   b19   
+    - HIGHLOW   bda   
+    - HIGHLOW   c65   
+    - HIGHLOW   d1a   
+    - HIGHLOW   d88   
+    - HIGHLOW   d90   
+    - HIGHLOW   fdb   
+    - HIGHLOW   fe5   
+    - HIGHLOW   ff0   
+    - HIGHLOW   ffc   
+    - ABSOLUTE  0     
+
+2000      7c        
+    - HIGHLOW   15    
+    - HIGHLOW   28    
+    - HIGHLOW   46    
+    - HIGHLOW   fc    
+    - HIGHLOW   10b   
+    - HIGHLOW   118   
+    - HIGHLOW   187   
+    - HIGHLOW   1fa   
+    - HIGHLOW   221   
+    - HIGHLOW   283   
+    - HIGHLOW   289   
+    - HIGHLOW   349   
+    - HIGHLOW   353   
+    - HIGHLOW   363   
+    - HIGHLOW   368   
+    - HIGHLOW   3a9   
+    - HIGHLOW   507   
+    - HIGHLOW   656   
+    - HIGHLOW   696   
+    - HIGHLOW   6b7   
+    - HIGHLOW   6c1   
+    - HIGHLOW   6d1   
+    - HIGHLOW   6d6   
+    - HIGHLOW   706   
+    - HIGHLOW   742   
+    - HIGHLOW   766   
+    - HIGHLOW   79a   
+    - HIGHLOW   7b0   
+    - HIGHLOW   7ba   
+    - HIGHLOW   7ca   
+    - HIGHLOW   7cf   
+    - HIGHLOW   814   
+    - HIGHLOW   81e   
+    - HIGHLOW   828   
+    - HIGHLOW   82d   
+    - HIGHLOW   844   
+    - HIGHLOW   853   
+    - HIGHLOW   943   
+    - HIGHLOW   99d   
+    - HIGHLOW   9ca   
+    - HIGHLOW   a0e   
+    - HIGHLOW   a49   
+    - HIGHLOW   a5f   
+    - HIGHLOW   a6c   
+    - HIGHLOW   a7c   
+    - HIGHLOW   a81   
+    - HIGHLOW   af4   
+    - HIGHLOW   c36   
+    - HIGHLOW   c55   
+    - HIGHLOW   d02   
+    - HIGHLOW   d82   
+    - HIGHLOW   e4f   
+    - HIGHLOW   e59   
+    - HIGHLOW   e61   
+    - HIGHLOW   e6c   
+    - HIGHLOW   e9d   
+    - HIGHLOW   ee3   
+    - HIGHLOW   f6c   
+
+3000      d4        
+    - HIGHLOW   0     
+    - HIGHLOW   c8    
+    - HIGHLOW   d1    
+    - HIGHLOW   dc    
+    - HIGHLOW   e3    
+    - HIGHLOW   f7    
+    - HIGHLOW   101   
+    - HIGHLOW   109   
+    - HIGHLOW   114   
+    - HIGHLOW   132   
+    - HIGHLOW   13c   
+    - HIGHLOW   144   
+    - HIGHLOW   14f   
+    - HIGHLOW   177   
+    - HIGHLOW   182   
+    - HIGHLOW   18a   
+    - HIGHLOW   195   
+    - HIGHLOW   1b8   
+    - HIGHLOW   1c2   
+    - HIGHLOW   1ca   
+    - HIGHLOW   1d5   
+    - HIGHLOW   1f7   
+    - HIGHLOW   258   
+    - HIGHLOW   2d4   
+    - HIGHLOW   36f   
+    - HIGHLOW   3a2   
+    - HIGHLOW   3b1   
+    - HIGHLOW   42c   
+    - HIGHLOW   4f5   
+    - HIGHLOW   61f   
+    - HIGHLOW   629   
+    - HIGHLOW   631   
+    - HIGHLOW   63c   
+    - HIGHLOW   65b   
+    - HIGHLOW   665   
+    - HIGHLOW   66d   
+    - HIGHLOW   678   
+    - HIGHLOW   6a9   
+    - HIGHLOW   6c3   
+    - HIGHLOW   6cb   
+    - HIGHLOW   6d6   
+    - HIGHLOW   6ef   
+    - HIGHLOW   708   
+    - HIGHLOW   70e   
+    - HIGHLOW   742   
+    - HIGHLOW   76a   
+    - HIGHLOW   78f   
+    - HIGHLOW   7a8   
+    - HIGHLOW   7ae   
+    - HIGHLOW   7b5   
+    - HIGHLOW   7dd   
+    - HIGHLOW   7e4   
+    - HIGHLOW   7f0   
+    - HIGHLOW   814   
+    - HIGHLOW   81a   
+    - HIGHLOW   82b   
+    - HIGHLOW   831   
+    - HIGHLOW   83e   
+    - HIGHLOW   844   
+    - HIGHLOW   965   
+    - HIGHLOW   993   
+    - HIGHLOW   9bc   
+    - HIGHLOW   a33   
+    - HIGHLOW   a62   
+    - HIGHLOW   ac2   
+    - HIGHLOW   b24   
+    - HIGHLOW   b3c   
+    - HIGHLOW   bc3   
+    - HIGHLOW   bc9   
+    - HIGHLOW   bd7   
+    - HIGHLOW   bfe   
+    - HIGHLOW   c28   
+    - HIGHLOW   c4f   
+    - HIGHLOW   d7f   
+    - HIGHLOW   d94   
+    - HIGHLOW   db4   
+    - HIGHLOW   dc3   
+    - HIGHLOW   dd3   
+    - HIGHLOW   e22   
+    - HIGHLOW   e2a   
+    - HIGHLOW   e32   
+    - HIGHLOW   e38   
+    - HIGHLOW   e6c   
+    - HIGHLOW   ea3   
+    - HIGHLOW   ecf   
+    - HIGHLOW   ed7   
+    - HIGHLOW   eed   
+    - HIGHLOW   f11   
+    - HIGHLOW   f1f   
+    - HIGHLOW   f29   
+    - HIGHLOW   f4b   
+    - HIGHLOW   f52   
+    - HIGHLOW   f62   
+    - HIGHLOW   f69   
+    - HIGHLOW   f7a   
+    - HIGHLOW   f81   
+    - HIGHLOW   f92   
+    - HIGHLOW   f99   
+    - HIGHLOW   fb6   
+    - HIGHLOW   fbd   
+    - HIGHLOW   fc4   
+    - ABSOLUTE  0     
+
+4000      d4        
+    - HIGHLOW   33    
+    - HIGHLOW   4f    
+    - HIGHLOW   55    
+    - HIGHLOW   63    
+    - HIGHLOW   8a    
+    - HIGHLOW   b0    
+    - HIGHLOW   dc    
+    - HIGHLOW   105   
+    - HIGHLOW   12c   
+    - HIGHLOW   153   
+    - HIGHLOW   17a   
+    - HIGHLOW   2c7   
+    - HIGHLOW   2eb   
+    - HIGHLOW   32c   
+    - HIGHLOW   344   
+    - HIGHLOW   358   
+    - HIGHLOW   396   
+    - HIGHLOW   3a0   
+    - HIGHLOW   3a8   
+    - HIGHLOW   3b3   
+    - HIGHLOW   3c0   
+    - HIGHLOW   4be   
+    - HIGHLOW   523   
+    - HIGHLOW   5f0   
+    - HIGHLOW   699   
+    - HIGHLOW   6b4   
+    - HIGHLOW   6c1   
+    - HIGHLOW   6cb   
+    - HIGHLOW   6d0   
+    - HIGHLOW   6ff   
+    - HIGHLOW   70a   
+    - HIGHLOW   70f   
+    - HIGHLOW   725   
+    - HIGHLOW   79e   
+    - HIGHLOW   7e9   
+    - HIGHLOW   7f3   
+    - HIGHLOW   7fd   
+    - HIGHLOW   802   
+    - HIGHLOW   819   
+    - HIGHLOW   827   
+    - HIGHLOW   837   
+    - HIGHLOW   89b   
+    - HIGHLOW   8b2   
+    - HIGHLOW   8c1   
+    - HIGHLOW   9e8   
+    - HIGHLOW   a1e   
+    - HIGHLOW   a2d   
+    - HIGHLOW   a58   
+    - HIGHLOW   a80   
+    - HIGHLOW   a8f   
+    - HIGHLOW   ac8   
+    - HIGHLOW   aea   
+    - HIGHLOW   b4f   
+    - HIGHLOW   b5a   
+    - HIGHLOW   b66   
+    - HIGHLOW   b71   
+    - HIGHLOW   b7c   
+    - HIGHLOW   b8e   
+    - HIGHLOW   bbb   
+    - HIGHLOW   bee   
+    - HIGHLOW   c00   
+    - HIGHLOW   c0a   
+    - HIGHLOW   c32   
+    - HIGHLOW   ca6   
+    - HIGHLOW   cd4   
+    - HIGHLOW   ce3   
+    - HIGHLOW   cf6   
+    - HIGHLOW   d23   
+    - HIGHLOW   d34   
+    - HIGHLOW   d44   
+    - HIGHLOW   d4e   
+    - HIGHLOW   d61   
+    - HIGHLOW   d67   
+    - HIGHLOW   d74   
+    - HIGHLOW   d94   
+    - HIGHLOW   da3   
+    - HIGHLOW   de4   
+    - HIGHLOW   e14   
+    - HIGHLOW   e1e   
+    - HIGHLOW   e25   
+    - HIGHLOW   e3e   
+    - HIGHLOW   e5d   
+    - HIGHLOW   e62   
+    - HIGHLOW   e68   
+    - HIGHLOW   e75   
+    - HIGHLOW   e81   
+    - HIGHLOW   e95   
+    - HIGHLOW   ea4   
+    - HIGHLOW   ebb   
+    - HIGHLOW   ecf   
+    - HIGHLOW   eef   
+    - HIGHLOW   f08   
+    - HIGHLOW   f3c   
+    - HIGHLOW   f67   
+    - HIGHLOW   f98   
+    - HIGHLOW   f9e   
+    - HIGHLOW   fa9   
+    - HIGHLOW   fb8   
+    - HIGHLOW   fc1   
+    - HIGHLOW   fc8   
+    - HIGHLOW   fd6   
+    - HIGHLOW   ff7   
+
+5000      ec        
+    - HIGHLOW   c     
+    - HIGHLOW   40    
+    - HIGHLOW   46    
+    - HIGHLOW   6c    
+    - HIGHLOW   a9    
+    - HIGHLOW   b6    
+    - HIGHLOW   c6    
+    - HIGHLOW   103   
+    - HIGHLOW   16a   
+    - HIGHLOW   17a   
+    - HIGHLOW   1ba   
+    - HIGHLOW   20a   
+    - HIGHLOW   242   
+    - HIGHLOW   24a   
+    - HIGHLOW   285   
+    - HIGHLOW   28f   
+    - HIGHLOW   2b1   
+    - HIGHLOW   30d   
+    - HIGHLOW   347   
+    - HIGHLOW   354   
+    - HIGHLOW   368   
+    - HIGHLOW   389   
+    - HIGHLOW   399   
+    - HIGHLOW   3a3   
+    - HIGHLOW   3bc   
+    - HIGHLOW   3c6   
+    - HIGHLOW   3de   
+    - HIGHLOW   3ed   
+    - HIGHLOW   3f2   
+    - HIGHLOW   403   
+    - HIGHLOW   40c   
+    - HIGHLOW   41a   
+    - HIGHLOW   430   
+    - HIGHLOW   443   
+    - HIGHLOW   44d   
+    - HIGHLOW   452   
+    - HIGHLOW   46c   
+    - HIGHLOW   482   
+    - HIGHLOW   491   
+    - HIGHLOW   49f   
+    - HIGHLOW   4a4   
+    - HIGHLOW   4cc   
+    - HIGHLOW   4d2   
+    - HIGHLOW   4de   
+    - HIGHLOW   4ef   
+    - HIGHLOW   4f9   
+    - HIGHLOW   504   
+    - HIGHLOW   50d   
+    - HIGHLOW   51b   
+    - HIGHLOW   520   
+    - HIGHLOW   534   
+    - HIGHLOW   544   
+    - HIGHLOW   54a   
+    - HIGHLOW   551   
+    - HIGHLOW   558   
+    - HIGHLOW   55e   
+    - HIGHLOW   564   
+    - HIGHLOW   56b   
+    - HIGHLOW   572   
+    - HIGHLOW   57c   
+    - HIGHLOW   593   
+    - HIGHLOW   5ba   
+    - HIGHLOW   5c7   
+    - HIGHLOW   5d9   
+    - HIGHLOW   5e8   
+    - HIGHLOW   5f7   
+    - HIGHLOW   606   
+    - HIGHLOW   618   
+    - HIGHLOW   659   
+    - HIGHLOW   669   
+    - HIGHLOW   695   
+    - HIGHLOW   713   
+    - HIGHLOW   75a   
+    - HIGHLOW   7a9   
+    - HIGHLOW   7b5   
+    - HIGHLOW   7c4   
+    - HIGHLOW   7d1   
+    - HIGHLOW   7d6   
+    - HIGHLOW   7e1   
+    - HIGHLOW   7ee   
+    - HIGHLOW   7fb   
+    - HIGHLOW   803   
+    - HIGHLOW   8a0   
+    - HIGHLOW   9df   
+    - HIGHLOW   a79   
+    - HIGHLOW   a7f   
+    - HIGHLOW   a91   
+    - HIGHLOW   a9b   
+    - HIGHLOW   b62   
+    - HIGHLOW   b80   
+    - HIGHLOW   b8a   
+    - HIGHLOW   b90   
+    - HIGHLOW   bc9   
+    - HIGHLOW   bd0   
+    - HIGHLOW   bdb   
+    - HIGHLOW   be0   
+    - HIGHLOW   c09   
+    - HIGHLOW   c0e   
+    - HIGHLOW   c28   
+    - HIGHLOW   c30   
+    - HIGHLOW   c36   
+    - HIGHLOW   c66   
+    - HIGHLOW   c8a   
+    - HIGHLOW   d56   
+    - HIGHLOW   de7   
+    - HIGHLOW   eda   
+    - HIGHLOW   f1f   
+    - HIGHLOW   f2b   
+    - HIGHLOW   f36   
+    - HIGHLOW   f77   
+    - HIGHLOW   faa   
+    - HIGHLOW   fb9   
+    - HIGHLOW   ff4   
+    - ABSOLUTE  0     
+
+6000      88        
+    - HIGHLOW   0     
+    - HIGHLOW   b     
+    - HIGHLOW   119   
+    - HIGHLOW   138   
+    - HIGHLOW   1d9   
+    - HIGHLOW   25d   
+    - HIGHLOW   324   
+    - HIGHLOW   34a   
+    - HIGHLOW   4e3   
+    - HIGHLOW   56d   
+    - HIGHLOW   5a7   
+    - HIGHLOW   5af   
+    - HIGHLOW   5ba   
+    - HIGHLOW   5cd   
+    - HIGHLOW   5f0   
+    - HIGHLOW   61e   
+    - HIGHLOW   626   
+    - HIGHLOW   636   
+    - HIGHLOW   68e   
+    - HIGHLOW   6cf   
+    - HIGHLOW   6e6   
+    - HIGHLOW   71a   
+    - HIGHLOW   724   
+    - HIGHLOW   72c   
+    - HIGHLOW   737   
+    - HIGHLOW   752   
+    - HIGHLOW   75d   
+    - HIGHLOW   765   
+    - HIGHLOW   770   
+    - HIGHLOW   784   
+    - HIGHLOW   78c   
+    - HIGHLOW   797   
+    - HIGHLOW   7ae   
+    - HIGHLOW   7ba   
+    - HIGHLOW   7c2   
+    - HIGHLOW   7cd   
+    - HIGHLOW   7f6   
+    - HIGHLOW   806   
+    - HIGHLOW   8cf   
+    - HIGHLOW   947   
+    - HIGHLOW   9ea   
+    - HIGHLOW   9fb   
+    - HIGHLOW   a70   
+    - HIGHLOW   af3   
+    - HIGHLOW   c25   
+    - HIGHLOW   ca2   
+    - HIGHLOW   cac   
+    - HIGHLOW   cb3   
+    - HIGHLOW   cbb   
+    - HIGHLOW   cd0   
+    - HIGHLOW   d56   
+    - HIGHLOW   d5e   
+    - HIGHLOW   d69   
+    - HIGHLOW   d7a   
+    - HIGHLOW   d7f   
+    - HIGHLOW   d85   
+    - HIGHLOW   d8c   
+    - HIGHLOW   dbe   
+    - HIGHLOW   dd1   
+    - HIGHLOW   de9   
+    - HIGHLOW   ee6   
+    - HIGHLOW   f1e   
+    - HIGHLOW   fa2   
+    - HIGHLOW   fef   
+
+7000      d4        
+    - HIGHLOW   11    
+    - HIGHLOW   55    
+    - HIGHLOW   d1    
+    - HIGHLOW   131   
+    - HIGHLOW   1de   
+    - HIGHLOW   200   
+    - HIGHLOW   20e   
+    - HIGHLOW   253   
+    - HIGHLOW   264   
+    - HIGHLOW   2f6   
+    - HIGHLOW   308   
+    - HIGHLOW   3c0   
+    - HIGHLOW   3d2   
+    - HIGHLOW   3db   
+    - HIGHLOW   40c   
+    - HIGHLOW   502   
+    - HIGHLOW   52b   
+    - HIGHLOW   535   
+    - HIGHLOW   53f   
+    - HIGHLOW   544   
+    - HIGHLOW   56b   
+    - HIGHLOW   575   
+    - HIGHLOW   57f   
+    - HIGHLOW   584   
+    - HIGHLOW   5c9   
+    - HIGHLOW   5dc   
+    - HIGHLOW   650   
+    - HIGHLOW   679   
+    - HIGHLOW   680   
+    - HIGHLOW   695   
+    - HIGHLOW   6a0   
+    - HIGHLOW   6af   
+    - HIGHLOW   6b4   
+    - HIGHLOW   6ba   
+    - HIGHLOW   6c1   
+    - HIGHLOW   6d5   
+    - HIGHLOW   736   
+    - HIGHLOW   755   
+    - HIGHLOW   765   
+    - HIGHLOW   7a2   
+    - HIGHLOW   7b3   
+    - HIGHLOW   85e   
+    - HIGHLOW   8de   
+    - HIGHLOW   970   
+    - HIGHLOW   9ac   
+    - HIGHLOW   9e8   
+    - HIGHLOW   9f1   
+    - HIGHLOW   9fb   
+    - HIGHLOW   a03   
+    - HIGHLOW   a0e   
+    - HIGHLOW   a34   
+    - HIGHLOW   a3a   
+    - HIGHLOW   a6a   
+    - HIGHLOW   a74   
+    - HIGHLOW   a7c   
+    - HIGHLOW   a87   
+    - HIGHLOW   ac5   
+    - HIGHLOW   ae0   
+    - HIGHLOW   b51   
+    - HIGHLOW   b5b   
+    - HIGHLOW   b63   
+    - HIGHLOW   b6e   
+    - HIGHLOW   bc8   
+    - HIGHLOW   c00   
+    - HIGHLOW   c08   
+    - HIGHLOW   c13   
+    - HIGHLOW   c1e   
+    - HIGHLOW   c92   
+    - HIGHLOW   cac   
+    - HIGHLOW   cb4   
+    - HIGHLOW   cbf   
+    - HIGHLOW   cd7   
+    - HIGHLOW   ce5   
+    - HIGHLOW   d3e   
+    - HIGHLOW   d43   
+    - HIGHLOW   d53   
+    - HIGHLOW   d59   
+    - HIGHLOW   d7c   
+    - HIGHLOW   d9a   
+    - HIGHLOW   db8   
+    - HIGHLOW   dc8   
+    - HIGHLOW   dd4   
+    - HIGHLOW   dd9   
+    - HIGHLOW   de7   
+    - HIGHLOW   df2   
+    - HIGHLOW   e05   
+    - HIGHLOW   e10   
+    - HIGHLOW   e25   
+    - HIGHLOW   e3a   
+    - HIGHLOW   e53   
+    - HIGHLOW   e6d   
+    - HIGHLOW   ec9   
+    - HIGHLOW   ed5   
+    - HIGHLOW   edc   
+    - HIGHLOW   ef4   
+    - HIGHLOW   f00   
+    - HIGHLOW   f05   
+    - HIGHLOW   f61   
+    - HIGHLOW   fb6   
+    - HIGHLOW   ff1   
+    - HIGHLOW   ffb   
+    - ABSOLUTE  0     
+
+8000      10c       
+    - HIGHLOW   7     
+    - HIGHLOW   c     
+    - HIGHLOW   9e    
+    - HIGHLOW   c3    
+    - HIGHLOW   d1    
+    - HIGHLOW   dd    
+    - HIGHLOW   e2    
+    - HIGHLOW   f1    
+    - HIGHLOW   fd    
+    - HIGHLOW   102   
+    - HIGHLOW   11b   
+    - HIGHLOW   120   
+    - HIGHLOW   141   
+    - HIGHLOW   14b   
+    - HIGHLOW   157   
+    - HIGHLOW   15c   
+    - HIGHLOW   18c   
+    - HIGHLOW   191   
+    - HIGHLOW   1bc   
+    - HIGHLOW   21a   
+    - HIGHLOW   240   
+    - HIGHLOW   245   
+    - HIGHLOW   254   
+    - HIGHLOW   260   
+    - HIGHLOW   265   
+    - HIGHLOW   292   
+    - HIGHLOW   2c8   
+    - HIGHLOW   2cd   
+    - HIGHLOW   2ea   
+    - HIGHLOW   2ef   
+    - HIGHLOW   305   
+    - HIGHLOW   30b   
+    - HIGHLOW   31e   
+    - HIGHLOW   32e   
+    - HIGHLOW   44c   
+    - HIGHLOW   494   
+    - HIGHLOW   536   
+    - HIGHLOW   577   
+    - HIGHLOW   695   
+    - HIGHLOW   6af   
+    - HIGHLOW   6c1   
+    - HIGHLOW   6cd   
+    - HIGHLOW   6d7   
+    - HIGHLOW   6dc   
+    - HIGHLOW   6f4   
+    - HIGHLOW   700   
+    - HIGHLOW   710   
+    - HIGHLOW   715   
+    - HIGHLOW   7a6   
+    - HIGHLOW   801   
+    - HIGHLOW   80e   
+    - HIGHLOW   818   
+    - HIGHLOW   822   
+    - HIGHLOW   827   
+    - HIGHLOW   83e   
+    - HIGHLOW   84d   
+    - HIGHLOW   92c   
+    - HIGHLOW   936   
+    - HIGHLOW   93e   
+    - HIGHLOW   955   
+    - HIGHLOW   979   
+    - HIGHLOW   998   
+    - HIGHLOW   9a1   
+    - HIGHLOW   9a7   
+    - HIGHLOW   9b8   
+    - HIGHLOW   9c3   
+    - HIGHLOW   a1d   
+    - HIGHLOW   a38   
+    - HIGHLOW   a87   
+    - HIGHLOW   ab8   
+    - HIGHLOW   abd   
+    - HIGHLOW   b48   
+    - HIGHLOW   b4d   
+    - HIGHLOW   b87   
+    - HIGHLOW   b8c   
+    - HIGHLOW   bb0   
+    - HIGHLOW   bbd   
+    - HIGHLOW   bd1   
+    - HIGHLOW   c22   
+    - HIGHLOW   c30   
+    - HIGHLOW   c3e   
+    - HIGHLOW   c4c   
+    - HIGHLOW   c83   
+    - HIGHLOW   c8f   
+    - HIGHLOW   ca5   
+    - HIGHLOW   cb2   
+    - HIGHLOW   cb9   
+    - HIGHLOW   cc8   
+    - HIGHLOW   cd3   
+    - HIGHLOW   cde   
+    - HIGHLOW   cf6   
+    - HIGHLOW   d0c   
+    - HIGHLOW   d12   
+    - HIGHLOW   d19   
+    - HIGHLOW   d28   
+    - HIGHLOW   d3b   
+    - HIGHLOW   d4d   
+    - HIGHLOW   d53   
+    - HIGHLOW   d5c   
+    - HIGHLOW   d66   
+    - HIGHLOW   d70   
+    - HIGHLOW   d75   
+    - HIGHLOW   d94   
+    - HIGHLOW   da7   
+    - HIGHLOW   db3   
+    - HIGHLOW   dba   
+    - HIGHLOW   dc0   
+    - HIGHLOW   de3   
+    - HIGHLOW   dee   
+    - HIGHLOW   df9   
+    - HIGHLOW   e2c   
+    - HIGHLOW   e36   
+    - HIGHLOW   e4a   
+    - HIGHLOW   e5a   
+    - HIGHLOW   e66   
+    - HIGHLOW   e76   
+    - HIGHLOW   e88   
+    - HIGHLOW   eaa   
+    - HIGHLOW   eb0   
+    - HIGHLOW   ed0   
+    - HIGHLOW   edf   
+    - HIGHLOW   f53   
+    - HIGHLOW   f6a   
+    - HIGHLOW   f87   
+    - HIGHLOW   f8c   
+    - HIGHLOW   f92   
+    - HIGHLOW   fa6   
+    - HIGHLOW   fac   
+    - HIGHLOW   fc4   
+    - HIGHLOW   fce   
+
+9000      d8        
+    - HIGHLOW   3     
+    - HIGHLOW   21    
+    - HIGHLOW   2b    
+    - HIGHLOW   31    
+    - HIGHLOW   6b    
+    - HIGHLOW   74    
+    - HIGHLOW   7f    
+    - HIGHLOW   85    
+    - HIGHLOW   c0    
+    - HIGHLOW   dd    
+    - HIGHLOW   e3    
+    - HIGHLOW   e8    
+    - HIGHLOW   118   
+    - HIGHLOW   14f   
+    - HIGHLOW   155   
+    - HIGHLOW   15f   
+    - HIGHLOW   167   
+    - HIGHLOW   172   
+    - HIGHLOW   18e   
+    - HIGHLOW   1a8   
+    - HIGHLOW   202   
+    - HIGHLOW   23b   
+    - HIGHLOW   28f   
+    - HIGHLOW   2b5   
+    - HIGHLOW   338   
+    - HIGHLOW   345   
+    - HIGHLOW   34f   
+    - HIGHLOW   357   
+    - HIGHLOW   362   
+    - HIGHLOW   382   
+    - HIGHLOW   38c   
+    - HIGHLOW   394   
+    - HIGHLOW   39f   
+    - HIGHLOW   3b2   
+    - HIGHLOW   3cf   
+    - HIGHLOW   3d9   
+    - HIGHLOW   3e1   
+    - HIGHLOW   3ec   
+    - HIGHLOW   3fd   
+    - HIGHLOW   426   
+    - HIGHLOW   447   
+    - HIGHLOW   44d   
+    - HIGHLOW   457   
+    - HIGHLOW   461   
+    - HIGHLOW   466   
+    - HIGHLOW   495   
+    - HIGHLOW   49f   
+    - HIGHLOW   4a9   
+    - HIGHLOW   4ae   
+    - HIGHLOW   4ec   
+    - HIGHLOW   4fb   
+    - HIGHLOW   503   
+    - HIGHLOW   50e   
+    - HIGHLOW   55c   
+    - HIGHLOW   566   
+    - HIGHLOW   56e   
+    - HIGHLOW   579   
+    - HIGHLOW   587   
+    - HIGHLOW   594   
+    - HIGHLOW   5b4   
+    - HIGHLOW   5d4   
+    - HIGHLOW   5db   
+    - HIGHLOW   5ef   
+    - HIGHLOW   612   
+    - HIGHLOW   61a   
+    - HIGHLOW   625   
+    - HIGHLOW   639   
+    - HIGHLOW   645   
+    - HIGHLOW   6b9   
+    - HIGHLOW   6c3   
+    - HIGHLOW   6cb   
+    - HIGHLOW   6d6   
+    - HIGHLOW   6f2   
+    - HIGHLOW   71e   
+    - HIGHLOW   76a   
+    - HIGHLOW   771   
+    - HIGHLOW   780   
+    - HIGHLOW   787   
+    - HIGHLOW   79a   
+    - HIGHLOW   7df   
+    - HIGHLOW   800   
+    - HIGHLOW   811   
+    - HIGHLOW   837   
+    - HIGHLOW   84a   
+    - HIGHLOW   872   
+    - HIGHLOW   915   
+    - HIGHLOW   9ba   
+    - HIGHLOW   a28   
+    - HIGHLOW   ac0   
+    - HIGHLOW   add   
+    - HIGHLOW   af9   
+    - HIGHLOW   ba5   
+    - HIGHLOW   bca   
+    - HIGHLOW   bf4   
+    - HIGHLOW   c18   
+    - HIGHLOW   c68   
+    - HIGHLOW   d0e   
+    - HIGHLOW   d1f   
+    - HIGHLOW   d69   
+    - HIGHLOW   ebc   
+    - HIGHLOW   f0f   
+    - HIGHLOW   f87   
+    - HIGHLOW   fc8   
+    - ABSOLUTE  0     
+
+a000      38        
+    - HIGHLOW   2b9   
+    - HIGHLOW   349   
+    - HIGHLOW   39f   
+    - HIGHLOW   3f6   
+    - HIGHLOW   435   
+    - HIGHLOW   456   
+    - HIGHLOW   52a   
+    - HIGHLOW   534   
+    - HIGHLOW   554   
+    - HIGHLOW   625   
+    - HIGHLOW   62f   
+    - HIGHLOW   650   
+    - HIGHLOW   72b   
+    - HIGHLOW   735   
+    - HIGHLOW   78e   
+    - HIGHLOW   7bc   
+    - HIGHLOW   c5c   
+    - HIGHLOW   cc1   
+    - HIGHLOW   d25   
+    - HIGHLOW   e20   
+    - HIGHLOW   e8a   
+    - HIGHLOW   f0e   
+    - HIGHLOW   fbc   
+    - ABSOLUTE  0     
+
+b000      74        
+    - HIGHLOW   161   
+    - HIGHLOW   202   
+    - HIGHLOW   2ba   
+    - HIGHLOW   5cf   
+    - HIGHLOW   625   
+    - HIGHLOW   684   
+    - HIGHLOW   6b4   
+    - HIGHLOW   6f7   
+    - HIGHLOW   70c   
+    - HIGHLOW   72d   
+    - HIGHLOW   733   
+    - HIGHLOW   748   
+    - HIGHLOW   7a3   
+    - HIGHLOW   7cc   
+    - HIGHLOW   7d4   
+    - HIGHLOW   7dd   
+    - HIGHLOW   7eb   
+    - HIGHLOW   87c   
+    - HIGHLOW   8b0   
+    - HIGHLOW   9a4   
+    - HIGHLOW   a4b   
+    - HIGHLOW   a55   
+    - HIGHLOW   a7d   
+    - HIGHLOW   a93   
+    - HIGHLOW   ac2   
+    - HIGHLOW   aca   
+    - HIGHLOW   b59   
+    - HIGHLOW   bc4   
+    - HIGHLOW   c99   
+    - HIGHLOW   ca3   
+    - HIGHLOW   cb9   
+    - HIGHLOW   cbe   
+    - HIGHLOW   ccc   
+    - HIGHLOW   cde   
+    - HIGHLOW   ced   
+    - HIGHLOW   d4b   
+    - HIGHLOW   dd5   
+    - HIGHLOW   dea   
+    - HIGHLOW   e11   
+    - HIGHLOW   e2e   
+    - HIGHLOW   e50   
+    - HIGHLOW   e79   
+    - HIGHLOW   f01   
+    - HIGHLOW   f38   
+    - HIGHLOW   f72   
+    - HIGHLOW   f7a   
+    - HIGHLOW   f85   
+    - HIGHLOW   fcd   
+    - HIGHLOW   fd3   
+    - HIGHLOW   fd8   
+    - HIGHLOW   fe0   
+    - HIGHLOW   ff0   
+    - HIGHLOW   ffa   
+    - ABSOLUTE  0     
+
+c000      cc        
+    - HIGHLOW   0     
+    - HIGHLOW   14    
+    - HIGHLOW   2a    
+    - HIGHLOW   78    
+    - HIGHLOW   7e    
+    - HIGHLOW   175   
+    - HIGHLOW   18e   
+    - HIGHLOW   202   
+    - HIGHLOW   24f   
+    - HIGHLOW   262   
+    - HIGHLOW   290   
+    - HIGHLOW   2da   
+    - HIGHLOW   30c   
+    - HIGHLOW   324   
+    - HIGHLOW   32b   
+    - HIGHLOW   333   
+    - HIGHLOW   338   
+    - HIGHLOW   33c   
+    - HIGHLOW   340   
+    - HIGHLOW   369   
+    - HIGHLOW   38f   
+    - HIGHLOW   3ad   
+    - HIGHLOW   3b4   
+    - HIGHLOW   3b8   
+    - HIGHLOW   3bc   
+    - HIGHLOW   3c0   
+    - HIGHLOW   3c4   
+    - HIGHLOW   3c8   
+    - HIGHLOW   3cc   
+    - HIGHLOW   3d0   
+    - HIGHLOW   41a   
+    - HIGHLOW   420   
+    - HIGHLOW   424   
+    - HIGHLOW   428   
+    - HIGHLOW   42c   
+    - HIGHLOW   492   
+    - HIGHLOW   49d   
+    - HIGHLOW   4b8   
+    - HIGHLOW   4bf   
+    - HIGHLOW   4c4   
+    - HIGHLOW   4c8   
+    - HIGHLOW   4cc   
+    - HIGHLOW   4ed   
+    - HIGHLOW   517   
+    - HIGHLOW   549   
+    - HIGHLOW   550   
+    - HIGHLOW   554   
+    - HIGHLOW   558   
+    - HIGHLOW   55c   
+    - HIGHLOW   560   
+    - HIGHLOW   564   
+    - HIGHLOW   568   
+    - HIGHLOW   56c   
+    - HIGHLOW   5b6   
+    - HIGHLOW   5bc   
+    - HIGHLOW   5c0   
+    - HIGHLOW   5c4   
+    - HIGHLOW   5c8   
+    - HIGHLOW   61b   
+    - HIGHLOW   622   
+    - HIGHLOW   62a   
+    - HIGHLOW   69a   
+    - HIGHLOW   69f   
+    - HIGHLOW   6a8   
+    - HIGHLOW   6b7   
+    - HIGHLOW   6da   
+    - HIGHLOW   6df   
+    - HIGHLOW   6e4   
+    - HIGHLOW   6fb   
+    - HIGHLOW   775   
+    - HIGHLOW   77d   
+    - HIGHLOW   792   
+    - HIGHLOW   79d   
+    - HIGHLOW   a04   
+    - HIGHLOW   a17   
+    - HIGHLOW   a30   
+    - HIGHLOW   a55   
+    - HIGHLOW   a64   
+    - HIGHLOW   a6c   
+    - HIGHLOW   a79   
+    - HIGHLOW   a85   
+    - HIGHLOW   a91   
+    - HIGHLOW   a97   
+    - HIGHLOW   aa9   
+    - HIGHLOW   ab1   
+    - HIGHLOW   abc   
+    - HIGHLOW   b03   
+    - HIGHLOW   b08   
+    - HIGHLOW   b12   
+    - HIGHLOW   b63   
+    - HIGHLOW   d69   
+    - HIGHLOW   efb   
+    - HIGHLOW   f2a   
+    - HIGHLOW   f30   
+    - HIGHLOW   f3f   
+    - HIGHLOW   f8f   
+    - HIGHLOW   f95   
+    - HIGHLOW   fa7   
+
+d000      c4        
+    - HIGHLOW   c1    
+    - HIGHLOW   20c   
+    - HIGHLOW   219   
+    - HIGHLOW   21f   
+    - HIGHLOW   24b   
+    - HIGHLOW   27e   
+    - HIGHLOW   289   
+    - HIGHLOW   2a9   
+    - HIGHLOW   2ae   
+    - HIGHLOW   39b   
+    - HIGHLOW   3c4   
+    - HIGHLOW   3d6   
+    - HIGHLOW   3e9   
+    - HIGHLOW   3fc   
+    - HIGHLOW   40e   
+    - HIGHLOW   455   
+    - HIGHLOW   46d   
+    - HIGHLOW   477   
+    - HIGHLOW   492   
+    - HIGHLOW   49a   
+    - HIGHLOW   4a0   
+    - HIGHLOW   4ae   
+    - HIGHLOW   4e2   
+    - HIGHLOW   4ef   
+    - HIGHLOW   504   
+    - HIGHLOW   535   
+    - HIGHLOW   552   
+    - HIGHLOW   59e   
+    - HIGHLOW   5cc   
+    - HIGHLOW   5f3   
+    - HIGHLOW   602   
+    - HIGHLOW   614   
+    - HIGHLOW   6f4   
+    - HIGHLOW   6fe   
+    - HIGHLOW   70b   
+    - HIGHLOW   749   
+    - HIGHLOW   750   
+    - HIGHLOW   75d   
+    - HIGHLOW   763   
+    - HIGHLOW   7a0   
+    - HIGHLOW   7bc   
+    - HIGHLOW   7df   
+    - HIGHLOW   80f   
+    - HIGHLOW   815   
+    - HIGHLOW   840   
+    - HIGHLOW   a92   
+    - HIGHLOW   a97   
+    - HIGHLOW   ab8   
+    - HIGHLOW   ac1   
+    - HIGHLOW   acd   
+    - HIGHLOW   b04   
+    - HIGHLOW   b0d   
+    - HIGHLOW   b19   
+    - HIGHLOW   b52   
+    - HIGHLOW   b5b   
+    - HIGHLOW   b67   
+    - HIGHLOW   b83   
+    - HIGHLOW   b89   
+    - HIGHLOW   b92   
+    - HIGHLOW   b99   
+    - HIGHLOW   bbb   
+    - HIGHLOW   c30   
+    - HIGHLOW   c38   
+    - HIGHLOW   c4b   
+    - HIGHLOW   c56   
+    - HIGHLOW   c5b   
+    - HIGHLOW   c6d   
+    - HIGHLOW   c77   
+    - HIGHLOW   c7c   
+    - HIGHLOW   c98   
+    - HIGHLOW   ca2   
+    - HIGHLOW   cb8   
+    - HIGHLOW   cc3   
+    - HIGHLOW   cdd   
+    - HIGHLOW   ce8   
+    - HIGHLOW   cf0   
+    - HIGHLOW   d00   
+    - HIGHLOW   d06   
+    - HIGHLOW   d17   
+    - HIGHLOW   d50   
+    - HIGHLOW   d5a   
+    - HIGHLOW   d80   
+    - HIGHLOW   d87   
+    - HIGHLOW   da1   
+    - HIGHLOW   da8   
+    - HIGHLOW   dd3   
+    - HIGHLOW   e71   
+    - HIGHLOW   e8e   
+    - HIGHLOW   ee2   
+    - HIGHLOW   fbc   
+    - HIGHLOW   fc4   
+    - HIGHLOW   fdc   
+    - HIGHLOW   ff7   
+    - ABSOLUTE  0     
+
+e000      114       
+    - HIGHLOW   4e    
+    - HIGHLOW   c1    
+    - HIGHLOW   fe    
+    - HIGHLOW   115   
+    - HIGHLOW   285   
+    - HIGHLOW   296   
+    - HIGHLOW   2d0   
+    - HIGHLOW   2dd   
+    - HIGHLOW   2e7   
+    - HIGHLOW   2f5   
+    - HIGHLOW   2fe   
+    - HIGHLOW   308   
+    - HIGHLOW   33c   
+    - HIGHLOW   347   
+    - HIGHLOW   351   
+    - HIGHLOW   36a   
+    - HIGHLOW   374   
+    - HIGHLOW   387   
+    - HIGHLOW   3ab   
+    - HIGHLOW   3e2   
+    - HIGHLOW   417   
+    - HIGHLOW   42a   
+    - HIGHLOW   49a   
+    - HIGHLOW   4b7   
+    - HIGHLOW   500   
+    - HIGHLOW   56f   
+    - HIGHLOW   58e   
+    - HIGHLOW   603   
+    - HIGHLOW   60f   
+    - HIGHLOW   622   
+    - HIGHLOW   634   
+    - HIGHLOW   64f   
+    - HIGHLOW   657   
+    - HIGHLOW   65f   
+    - HIGHLOW   676   
+    - HIGHLOW   68f   
+    - HIGHLOW   6ab   
+    - HIGHLOW   6b4   
+    - HIGHLOW   6ba   
+    - HIGHLOW   6c3   
+    - HIGHLOW   6c8   
+    - HIGHLOW   6d7   
+    - HIGHLOW   6fe   
+    - HIGHLOW   727   
+    - HIGHLOW   738   
+    - HIGHLOW   74c   
+    - HIGHLOW   798   
+    - HIGHLOW   7e7   
+    - HIGHLOW   82f   
+    - HIGHLOW   883   
+    - HIGHLOW   946   
+    - HIGHLOW   974   
+    - HIGHLOW   9ec   
+    - HIGHLOW   a06   
+    - HIGHLOW   a17   
+    - HIGHLOW   a50   
+    - HIGHLOW   a80   
+    - HIGHLOW   a87   
+    - HIGHLOW   a93   
+    - HIGHLOW   a99   
+    - HIGHLOW   aa5   
+    - HIGHLOW   aab   
+    - HIGHLOW   ab4   
+    - HIGHLOW   aba   
+    - HIGHLOW   ac3   
+    - HIGHLOW   acf   
+    - HIGHLOW   ad5   
+    - HIGHLOW   add   
+    - HIGHLOW   ae3   
+    - HIGHLOW   aef   
+    - HIGHLOW   af5   
+    - HIGHLOW   b02   
+    - HIGHLOW   b0c   
+    - HIGHLOW   b12   
+    - HIGHLOW   b1c   
+    - HIGHLOW   b3e   
+    - HIGHLOW   b53   
+    - HIGHLOW   b79   
+    - HIGHLOW   bb9   
+    - HIGHLOW   bbf   
+    - HIGHLOW   be9   
+    - HIGHLOW   bef   
+    - HIGHLOW   bf5   
+    - HIGHLOW   c0b   
+    - HIGHLOW   c23   
+    - HIGHLOW   c49   
+    - HIGHLOW   cc3   
+    - HIGHLOW   ce6   
+    - HIGHLOW   cf0   
+    - HIGHLOW   d28   
+    - HIGHLOW   d30   
+    - HIGHLOW   d79   
+    - HIGHLOW   d7f   
+    - HIGHLOW   d95   
+    - HIGHLOW   d9a   
+    - HIGHLOW   da2   
+    - HIGHLOW   da8   
+    - HIGHLOW   daf   
+    - HIGHLOW   db5   
+    - HIGHLOW   dbc   
+    - HIGHLOW   dc2   
+    - HIGHLOW   dca   
+    - HIGHLOW   dd1   
+    - HIGHLOW   dd6   
+    - HIGHLOW   dde   
+    - HIGHLOW   de7   
+    - HIGHLOW   df3   
+    - HIGHLOW   df8   
+    - HIGHLOW   dfd   
+    - HIGHLOW   e03   
+    - HIGHLOW   e07   
+    - HIGHLOW   e0d   
+    - HIGHLOW   e12   
+    - HIGHLOW   e18   
+    - HIGHLOW   e1d   
+    - HIGHLOW   e2c   
+    - HIGHLOW   e42   
+    - HIGHLOW   e48   
+    - HIGHLOW   e50   
+    - HIGHLOW   e55   
+    - HIGHLOW   e5d   
+    - HIGHLOW   e62   
+    - HIGHLOW   e6a   
+    - HIGHLOW   e6f   
+    - HIGHLOW   e76   
+    - HIGHLOW   e85   
+    - HIGHLOW   e8a   
+    - HIGHLOW   e90   
+    - HIGHLOW   e99   
+    - HIGHLOW   eb9   
+    - HIGHLOW   ebf   
+    - HIGHLOW   ed7   
+    - HIGHLOW   feb   
+    - HIGHLOW   ff1   
+
+f000      fc        
+    - HIGHLOW   14a   
+    - HIGHLOW   157   
+    - HIGHLOW   160   
+    - HIGHLOW   1a3   
+    - HIGHLOW   1b2   
+    - HIGHLOW   1ea   
+    - HIGHLOW   1f4   
+    - HIGHLOW   235   
+    - HIGHLOW   240   
+    - HIGHLOW   24a   
+    - HIGHLOW   25b   
+    - HIGHLOW   266   
+    - HIGHLOW   426   
+    - HIGHLOW   437   
+    - HIGHLOW   43f   
+    - HIGHLOW   445   
+    - HIGHLOW   44a   
+    - HIGHLOW   450   
+    - HIGHLOW   4bc   
+    - HIGHLOW   4c2   
+    - HIGHLOW   4de   
+    - HIGHLOW   506   
+    - HIGHLOW   552   
+    - HIGHLOW   55e   
+    - HIGHLOW   578   
+    - HIGHLOW   59e   
+    - HIGHLOW   5a4   
+    - HIGHLOW   5ce   
+    - HIGHLOW   613   
+    - HIGHLOW   61a   
+    - HIGHLOW   62f   
+    - HIGHLOW   676   
+    - HIGHLOW   680   
+    - HIGHLOW   6ab   
+    - HIGHLOW   6c3   
+    - HIGHLOW   6e1   
+    - HIGHLOW   705   
+    - HIGHLOW   735   
+    - HIGHLOW   747   
+    - HIGHLOW   775   
+    - HIGHLOW   798   
+    - HIGHLOW   79e   
+    - HIGHLOW   7b2   
+    - HIGHLOW   7b7   
+    - HIGHLOW   7d8   
+    - HIGHLOW   7dd   
+    - HIGHLOW   805   
+    - HIGHLOW   811   
+    - HIGHLOW   821   
+    - HIGHLOW   844   
+    - HIGHLOW   851   
+    - HIGHLOW   85d   
+    - HIGHLOW   865   
+    - HIGHLOW   86d   
+    - HIGHLOW   879   
+    - HIGHLOW   8a2   
+    - HIGHLOW   8aa   
+    - HIGHLOW   97e   
+    - HIGHLOW   9aa   
+    - HIGHLOW   9c2   
+    - HIGHLOW   9e0   
+    - HIGHLOW   9e7   
+    - HIGHLOW   9f1   
+    - HIGHLOW   a03   
+    - HIGHLOW   a1a   
+    - HIGHLOW   a28   
+    - HIGHLOW   a2e   
+    - HIGHLOW   a51   
+    - HIGHLOW   a58   
+    - HIGHLOW   a71   
+    - HIGHLOW   a85   
+    - HIGHLOW   a8b   
+    - HIGHLOW   a94   
+    - HIGHLOW   aa7   
+    - HIGHLOW   acb   
+    - HIGHLOW   b0b   
+    - HIGHLOW   b5f   
+    - HIGHLOW   b7f   
+    - HIGHLOW   ba5   
+    - HIGHLOW   bb1   
+    - HIGHLOW   cbc   
+    - HIGHLOW   ceb   
+    - HIGHLOW   cf0   
+    - HIGHLOW   cf5   
+    - HIGHLOW   cfa   
+    - HIGHLOW   d0a   
+    - HIGHLOW   d39   
+    - HIGHLOW   d3f   
+    - HIGHLOW   d47   
+    - HIGHLOW   d8e   
+    - HIGHLOW   d93   
+    - HIGHLOW   dcd   
+    - HIGHLOW   dd2   
+    - HIGHLOW   dd9   
+    - HIGHLOW   dde   
+    - HIGHLOW   de5   
+    - HIGHLOW   dea   
+    - HIGHLOW   df8   
+    - HIGHLOW   e59   
+    - HIGHLOW   e62   
+    - HIGHLOW   e68   
+    - HIGHLOW   ef0   
+    - HIGHLOW   f13   
+    - HIGHLOW   f1e   
+    - HIGHLOW   f24   
+    - HIGHLOW   f34   
+    - HIGHLOW   f39   
+    - HIGHLOW   f4a   
+    - HIGHLOW   f52   
+    - HIGHLOW   f58   
+    - HIGHLOW   f62   
+    - HIGHLOW   f68   
+    - HIGHLOW   f72   
+    - HIGHLOW   f78   
+    - HIGHLOW   f82   
+    - HIGHLOW   f8b   
+    - HIGHLOW   f96   
+    - HIGHLOW   f9b   
+    - HIGHLOW   fa4   
+    - HIGHLOW   fae   
+    - HIGHLOW   fb9   
+    - HIGHLOW   ff4   
+
+10000     8c        
+    - HIGHLOW   e     
+    - HIGHLOW   28    
+    - HIGHLOW   22a   
+    - HIGHLOW   231   
+    - HIGHLOW   237   
+    - HIGHLOW   254   
+    - HIGHLOW   283   
+    - HIGHLOW   382   
+    - HIGHLOW   388   
+    - HIGHLOW   392   
+    - HIGHLOW   400   
+    - HIGHLOW   406   
+    - HIGHLOW   412   
+    - HIGHLOW   449   
+    - HIGHLOW   461   
+    - HIGHLOW   475   
+    - HIGHLOW   4c1   
+    - HIGHLOW   4cc   
+    - HIGHLOW   4d2   
+    - HIGHLOW   4f7   
+    - HIGHLOW   4fd   
+    - HIGHLOW   502   
+    - HIGHLOW   510   
+    - HIGHLOW   51e   
+    - HIGHLOW   524   
+    - HIGHLOW   52a   
+    - HIGHLOW   5d8   
+    - HIGHLOW   5dd   
+    - HIGHLOW   5ef   
+    - HIGHLOW   60d   
+    - HIGHLOW   621   
+    - HIGHLOW   627   
+    - HIGHLOW   695   
+    - HIGHLOW   6de   
+    - HIGHLOW   777   
+    - HIGHLOW   847   
+    - HIGHLOW   8c1   
+    - HIGHLOW   8e4   
+    - HIGHLOW   97d   
+    - HIGHLOW   d68   
+    - HIGHLOW   d7a   
+    - HIGHLOW   d8c   
+    - HIGHLOW   d9e   
+    - HIGHLOW   db0   
+    - HIGHLOW   dd6   
+    - HIGHLOW   de8   
+    - HIGHLOW   dfa   
+    - HIGHLOW   e0c   
+    - HIGHLOW   e1e   
+    - HIGHLOW   e30   
+    - HIGHLOW   e42   
+    - HIGHLOW   e54   
+    - HIGHLOW   e66   
+    - HIGHLOW   e78   
+    - HIGHLOW   e8a   
+    - HIGHLOW   e9c   
+    - HIGHLOW   eae   
+    - HIGHLOW   f7a   
+    - HIGHLOW   fac   
+    - HIGHLOW   fc4   
+    - HIGHLOW   fcb   
+    - HIGHLOW   fd3   
+    - HIGHLOW   fd8   
+    - HIGHLOW   fdc   
+    - HIGHLOW   fe0   
+    - ABSOLUTE  0     
+
+11000     108       
+    - HIGHLOW   9     
+    - HIGHLOW   2f    
+    - HIGHLOW   4d    
+    - HIGHLOW   54    
+    - HIGHLOW   58    
+    - HIGHLOW   5c    
+    - HIGHLOW   60    
+    - HIGHLOW   64    
+    - HIGHLOW   68    
+    - HIGHLOW   6c    
+    - HIGHLOW   70    
+    - HIGHLOW   ba    
+    - HIGHLOW   c0    
+    - HIGHLOW   c4    
+    - HIGHLOW   c8    
+    - HIGHLOW   cc    
+    - HIGHLOW   132   
+    - HIGHLOW   13d   
+    - HIGHLOW   158   
+    - HIGHLOW   15f   
+    - HIGHLOW   164   
+    - HIGHLOW   168   
+    - HIGHLOW   16c   
+    - HIGHLOW   18d   
+    - HIGHLOW   1b7   
+    - HIGHLOW   1e9   
+    - HIGHLOW   1f0   
+    - HIGHLOW   1f4   
+    - HIGHLOW   1f8   
+    - HIGHLOW   1fc   
+    - HIGHLOW   200   
+    - HIGHLOW   204   
+    - HIGHLOW   208   
+    - HIGHLOW   20c   
+    - HIGHLOW   256   
+    - HIGHLOW   25c   
+    - HIGHLOW   260   
+    - HIGHLOW   264   
+    - HIGHLOW   268   
+    - HIGHLOW   39c   
+    - HIGHLOW   401   
+    - HIGHLOW   40d   
+    - HIGHLOW   485   
+    - HIGHLOW   49f   
+    - HIGHLOW   4a8   
+    - HIGHLOW   4d3   
+    - HIGHLOW   4d9   
+    - HIGHLOW   4df   
+    - HIGHLOW   4e5   
+    - HIGHLOW   4eb   
+    - HIGHLOW   4f1   
+    - HIGHLOW   4f8   
+    - HIGHLOW   4ff   
+    - HIGHLOW   506   
+    - HIGHLOW   50d   
+    - HIGHLOW   514   
+    - HIGHLOW   51b   
+    - HIGHLOW   522   
+    - HIGHLOW   52a   
+    - HIGHLOW   532   
+    - HIGHLOW   53a   
+    - HIGHLOW   546   
+    - HIGHLOW   54f   
+    - HIGHLOW   554   
+    - HIGHLOW   55a   
+    - HIGHLOW   564   
+    - HIGHLOW   56d   
+    - HIGHLOW   578   
+    - HIGHLOW   584   
+    - HIGHLOW   589   
+    - HIGHLOW   599   
+    - HIGHLOW   59e   
+    - HIGHLOW   5a4   
+    - HIGHLOW   5aa   
+    - HIGHLOW   5c0   
+    - HIGHLOW   5c7   
+    - HIGHLOW   757   
+    - HIGHLOW   83b   
+    - HIGHLOW   861   
+    - HIGHLOW   86c   
+    - HIGHLOW   888   
+    - HIGHLOW   8ae   
+    - HIGHLOW   8b9   
+    - HIGHLOW   8d5   
+    - HIGHLOW   91d   
+    - HIGHLOW   938   
+    - HIGHLOW   93d   
+    - HIGHLOW   94c   
+    - HIGHLOW   979   
+    - HIGHLOW   98f   
+    - HIGHLOW   99e   
+    - HIGHLOW   a2d   
+    - HIGHLOW   a48   
+    - HIGHLOW   a63   
+    - HIGHLOW   aba   
+    - HIGHLOW   ad4   
+    - HIGHLOW   aef   
+    - HIGHLOW   afa   
+    - HIGHLOW   b2d   
+    - HIGHLOW   b6d   
+    - HIGHLOW   b87   
+    - HIGHLOW   ba4   
+    - HIGHLOW   bf8   
+    - HIGHLOW   cb1   
+    - HIGHLOW   cc9   
+    - HIGHLOW   cce   
+    - HIGHLOW   f35   
+    - HIGHLOW   f55   
+    - HIGHLOW   f8d   
+    - HIGHLOW   f92   
+    - HIGHLOW   f98   
+    - HIGHLOW   f9c   
+    - HIGHLOW   fa2   
+    - HIGHLOW   fa6   
+    - HIGHLOW   fac   
+    - HIGHLOW   fb0   
+    - HIGHLOW   fb6   
+    - HIGHLOW   fba   
+    - HIGHLOW   fbf   
+    - HIGHLOW   fc5   
+    - HIGHLOW   fc9   
+    - HIGHLOW   fcf   
+    - HIGHLOW   fd3   
+    - HIGHLOW   fd9   
+    - HIGHLOW   fdd   
+    - HIGHLOW   fe3   
+    - HIGHLOW   fe7   
+    - ABSOLUTE  0     
+
+12000     24        
+    - HIGHLOW   7     
+    - HIGHLOW   1a    
+    - HIGHLOW   e8    
+    - HIGHLOW   209   
+    - HIGHLOW   2fd   
+    - HIGHLOW   346   
+    - HIGHLOW   4e2   
+    - HIGHLOW   661   
+    - HIGHLOW   990   
+    - HIGHLOW   9c0   
+    - HIGHLOW   9ca   
+    - HIGHLOW   9d5   
+    - HIGHLOW   bec   
+    - HIGHLOW   fad   
+
+13000     28        
+    - HIGHLOW   3     
+    - HIGHLOW   49    
+    - HIGHLOW   5a9   
+    - HIGHLOW   66a   
+    - HIGHLOW   839   
+    - HIGHLOW   8f5   
+    - HIGHLOW   901   
+    - HIGHLOW   925   
+    - HIGHLOW   9cd   
+    - HIGHLOW   bdb   
+    - HIGHLOW   dc7   
+    - HIGHLOW   e4a   
+    - HIGHLOW   f3e   
+    - HIGHLOW   f46   
+    - HIGHLOW   ff7   
+    - ABSOLUTE  0     
+
+14000     54        
+    - HIGHLOW   d8    
+    - HIGHLOW   170   
+    - HIGHLOW   176   
+    - HIGHLOW   217   
+    - HIGHLOW   21d   
+    - HIGHLOW   22b   
+    - HIGHLOW   2c7   
+    - HIGHLOW   2de   
+    - HIGHLOW   318   
+    - HIGHLOW   39b   
+    - HIGHLOW   48f   
+    - HIGHLOW   497   
+    - HIGHLOW   548   
+    - HIGHLOW   629   
+    - HIGHLOW   6c1   
+    - HIGHLOW   6c7   
+    - HIGHLOW   768   
+    - HIGHLOW   76e   
+    - HIGHLOW   77c   
+    - HIGHLOW   818   
+    - HIGHLOW   82f   
+    - HIGHLOW   869   
+    - HIGHLOW   8ec   
+    - HIGHLOW   ba9   
+    - HIGHLOW   bc0   
+    - HIGHLOW   f0c   
+    - HIGHLOW   f10   
+    - HIGHLOW   f14   
+    - HIGHLOW   f18   
+    - HIGHLOW   f1c   
+    - HIGHLOW   f20   
+    - HIGHLOW   f24   
+    - HIGHLOW   f28   
+    - HIGHLOW   f2c   
+    - HIGHLOW   f30   
+    - HIGHLOW   f34   
+    - HIGHLOW   f38   
+    - HIGHLOW   f45   
+
+15000     24        
+    - HIGHLOW   7     
+    - HIGHLOW   2f    
+    - HIGHLOW   3f    
+    - HIGHLOW   5c    
+    - HIGHLOW   ad    
+    - HIGHLOW   d1    
+    - HIGHLOW   ad8   
+    - HIGHLOW   e5b   
+    - HIGHLOW   e68   
+    - HIGHLOW   e76   
+    - HIGHLOW   ea6   
+    - HIGHLOW   f82   
+    - HIGHLOW   f96   
+    - HIGHLOW   fa8   
+
+16000     d8        
+    - HIGHLOW   1d    
+    - HIGHLOW   2f    
+    - HIGHLOW   41    
+    - HIGHLOW   4b    
+    - HIGHLOW   55    
+    - HIGHLOW   72    
+    - HIGHLOW   7c    
+    - HIGHLOW   91    
+    - HIGHLOW   b8    
+    - HIGHLOW   dd    
+    - HIGHLOW   e7    
+    - HIGHLOW   f1    
+    - HIGHLOW   fb    
+    - HIGHLOW   10d   
+    - HIGHLOW   124   
+    - HIGHLOW   147   
+    - HIGHLOW   159   
+    - HIGHLOW   17c   
+    - HIGHLOW   19f   
+    - HIGHLOW   1b1   
+    - HIGHLOW   1f6   
+    - HIGHLOW   208   
+    - HIGHLOW   25d   
+    - HIGHLOW   279   
+    - HIGHLOW   295   
+    - HIGHLOW   2a7   
+    - HIGHLOW   2b9   
+    - HIGHLOW   2c8   
+    - HIGHLOW   2d2   
+    - HIGHLOW   2e1   
+    - HIGHLOW   2eb   
+    - HIGHLOW   2f5   
+    - HIGHLOW   309   
+    - HIGHLOW   325   
+    - HIGHLOW   337   
+    - HIGHLOW   38e   
+    - HIGHLOW   3a0   
+    - HIGHLOW   3b2   
+    - HIGHLOW   402   
+    - HIGHLOW   458   
+    - HIGHLOW   462   
+    - HIGHLOW   46c   
+    - HIGHLOW   49a   
+    - HIGHLOW   4d7   
+    - HIGHLOW   4e6   
+    - HIGHLOW   4f0   
+    - HIGHLOW   51c   
+    - HIGHLOW   55f   
+    - HIGHLOW   589   
+    - HIGHLOW   5ea   
+    - HIGHLOW   6ea   
+    - HIGHLOW   6fe   
+    - HIGHLOW   7a6   
+    - HIGHLOW   8a2   
+    - HIGHLOW   9b0   
+    - HIGHLOW   9c4   
+    - HIGHLOW   aa5   
+    - HIGHLOW   ab1   
+    - HIGHLOW   abd   
+    - HIGHLOW   ac9   
+    - HIGHLOW   ad5   
+    - HIGHLOW   ae1   
+    - HIGHLOW   aed   
+    - HIGHLOW   af9   
+    - HIGHLOW   b05   
+    - HIGHLOW   b11   
+    - HIGHLOW   b1d   
+    - HIGHLOW   b29   
+    - HIGHLOW   b2f   
+    - HIGHLOW   b34   
+    - HIGHLOW   b40   
+    - HIGHLOW   b51   
+    - HIGHLOW   b61   
+    - HIGHLOW   b6b   
+    - HIGHLOW   b87   
+    - HIGHLOW   b93   
+    - HIGHLOW   ba2   
+    - HIGHLOW   ba9   
+    - HIGHLOW   bb0   
+    - HIGHLOW   bbd   
+    - HIGHLOW   bd0   
+    - HIGHLOW   be3   
+    - HIGHLOW   bf6   
+    - HIGHLOW   c03   
+    - HIGHLOW   c0e   
+    - HIGHLOW   c14   
+    - HIGHLOW   c21   
+    - HIGHLOW   c27   
+    - HIGHLOW   c32   
+    - HIGHLOW   c3e   
+    - HIGHLOW   c4b   
+    - HIGHLOW   c55   
+    - HIGHLOW   c75   
+    - HIGHLOW   c86   
+    - HIGHLOW   c8b   
+    - HIGHLOW   c90   
+    - HIGHLOW   c96   
+    - HIGHLOW   c9c   
+    - HIGHLOW   ca8   
+    - HIGHLOW   cb6   
+    - HIGHLOW   cba   
+    - HIGHLOW   cbf   
+    - HIGHLOW   cd1   
+    - HIGHLOW   cd7   
+
+17000     68        
+    - HIGHLOW   31c   
+    - HIGHLOW   320   
+    - HIGHLOW   324   
+    - HIGHLOW   328   
+    - HIGHLOW   32c   
+    - HIGHLOW   330   
+    - HIGHLOW   334   
+    - HIGHLOW   338   
+    - HIGHLOW   33c   
+    - HIGHLOW   340   
+    - HIGHLOW   344   
+    - HIGHLOW   348   
+    - HIGHLOW   34c   
+    - HIGHLOW   358   
+    - HIGHLOW   35c   
+    - HIGHLOW   360   
+    - HIGHLOW   364   
+    - HIGHLOW   3ac   
+    - HIGHLOW   3b0   
+    - HIGHLOW   3b4   
+    - HIGHLOW   3b8   
+    - HIGHLOW   3bc   
+    - HIGHLOW   3c0   
+    - HIGHLOW   3c4   
+    - HIGHLOW   3c8   
+    - HIGHLOW   c84   
+    - HIGHLOW   c8c   
+    - HIGHLOW   c94   
+    - HIGHLOW   c9c   
+    - HIGHLOW   ca4   
+    - HIGHLOW   cac   
+    - HIGHLOW   cb4   
+    - HIGHLOW   cbc   
+    - HIGHLOW   cc4   
+    - HIGHLOW   ccc   
+    - HIGHLOW   cd4   
+    - HIGHLOW   cdc   
+    - HIGHLOW   ce4   
+    - HIGHLOW   cec   
+    - HIGHLOW   cf4   
+    - HIGHLOW   cfc   
+    - HIGHLOW   d04   
+    - HIGHLOW   d0c   
+    - HIGHLOW   d14   
+    - HIGHLOW   d1c   
+    - HIGHLOW   d24   
+    - HIGHLOW   d2c   
+    - ABSOLUTE  0     
+
+18000     cc        
+    - HIGHLOW   878   
+    - HIGHLOW   87c   
+    - HIGHLOW   880   
+    - HIGHLOW   884   
+    - HIGHLOW   888   
+    - HIGHLOW   88c   
+    - HIGHLOW   890   
+    - HIGHLOW   894   
+    - HIGHLOW   898   
+    - HIGHLOW   89c   
+    - HIGHLOW   8a0   
+    - HIGHLOW   8a4   
+    - HIGHLOW   8a8   
+    - HIGHLOW   8ac   
+    - HIGHLOW   8b0   
+    - HIGHLOW   8b4   
+    - HIGHLOW   8b8   
+    - HIGHLOW   8bc   
+    - HIGHLOW   8c0   
+    - HIGHLOW   8c4   
+    - HIGHLOW   8c8   
+    - HIGHLOW   8cc   
+    - HIGHLOW   8d0   
+    - HIGHLOW   8d4   
+    - HIGHLOW   8d8   
+    - HIGHLOW   8dc   
+    - HIGHLOW   8e0   
+    - HIGHLOW   8e4   
+    - HIGHLOW   8e8   
+    - HIGHLOW   8ec   
+    - HIGHLOW   8f0   
+    - HIGHLOW   8f4   
+    - HIGHLOW   8f8   
+    - HIGHLOW   8fc   
+    - HIGHLOW   900   
+    - HIGHLOW   904   
+    - HIGHLOW   908   
+    - HIGHLOW   90c   
+    - HIGHLOW   910   
+    - HIGHLOW   914   
+    - HIGHLOW   918   
+    - HIGHLOW   91c   
+    - HIGHLOW   920   
+    - HIGHLOW   924   
+    - HIGHLOW   928   
+    - HIGHLOW   92c   
+    - HIGHLOW   930   
+    - HIGHLOW   934   
+    - HIGHLOW   938   
+    - HIGHLOW   93c   
+    - HIGHLOW   940   
+    - HIGHLOW   944   
+    - HIGHLOW   948   
+    - HIGHLOW   94c   
+    - HIGHLOW   950   
+    - HIGHLOW   954   
+    - HIGHLOW   958   
+    - HIGHLOW   95c   
+    - HIGHLOW   960   
+    - HIGHLOW   964   
+    - HIGHLOW   968   
+    - HIGHLOW   96c   
+    - HIGHLOW   970   
+    - HIGHLOW   974   
+    - HIGHLOW   978   
+    - HIGHLOW   97c   
+    - HIGHLOW   980   
+    - HIGHLOW   984   
+    - HIGHLOW   988   
+    - HIGHLOW   98c   
+    - HIGHLOW   990   
+    - HIGHLOW   994   
+    - HIGHLOW   998   
+    - HIGHLOW   99c   
+    - HIGHLOW   9a0   
+    - HIGHLOW   9a4   
+    - HIGHLOW   9a8   
+    - HIGHLOW   9ac   
+    - HIGHLOW   9b0   
+    - HIGHLOW   9b4   
+    - HIGHLOW   9b8   
+    - HIGHLOW   9bc   
+    - HIGHLOW   9c0   
+    - HIGHLOW   9c4   
+    - HIGHLOW   9c8   
+    - HIGHLOW   9cc   
+    - HIGHLOW   9d0   
+    - HIGHLOW   9d4   
+    - HIGHLOW   9d8   
+    - HIGHLOW   9dc   
+    - HIGHLOW   9e0   
+    - HIGHLOW   9e4   
+    - HIGHLOW   9e8   
+    - HIGHLOW   9ec   
+    - HIGHLOW   9f0   
+    - HIGHLOW   9f4   
+    - HIGHLOW   9f8   
+    - ABSOLUTE  0     
+
+19000     1e0       
+    - HIGHLOW   280   
+    - HIGHLOW   284   
+    - HIGHLOW   288   
+    - HIGHLOW   28c   
+    - HIGHLOW   290   
+    - HIGHLOW   294   
+    - HIGHLOW   298   
+    - HIGHLOW   29c   
+    - HIGHLOW   2a0   
+    - HIGHLOW   2a4   
+    - HIGHLOW   2a8   
+    - HIGHLOW   56c   
+    - HIGHLOW   570   
+    - HIGHLOW   574   
+    - HIGHLOW   578   
+    - HIGHLOW   57c   
+    - HIGHLOW   580   
+    - HIGHLOW   5c0   
+    - HIGHLOW   5c8   
+    - HIGHLOW   5d0   
+    - HIGHLOW   5d8   
+    - HIGHLOW   5e0   
+    - HIGHLOW   5e8   
+    - HIGHLOW   5f0   
+    - HIGHLOW   5f8   
+    - HIGHLOW   600   
+    - HIGHLOW   608   
+    - HIGHLOW   610   
+    - HIGHLOW   618   
+    - HIGHLOW   620   
+    - HIGHLOW   628   
+    - HIGHLOW   630   
+    - HIGHLOW   638   
+    - HIGHLOW   640   
+    - HIGHLOW   648   
+    - HIGHLOW   650   
+    - HIGHLOW   658   
+    - HIGHLOW   660   
+    - HIGHLOW   668   
+    - HIGHLOW   670   
+    - HIGHLOW   678   
+    - HIGHLOW   680   
+    - HIGHLOW   688   
+    - HIGHLOW   690   
+    - HIGHLOW   698   
+    - HIGHLOW   6a0   
+    - HIGHLOW   6a8   
+    - HIGHLOW   6b0   
+    - HIGHLOW   6b8   
+    - HIGHLOW   6c0   
+    - HIGHLOW   6c8   
+    - HIGHLOW   6d0   
+    - HIGHLOW   6d8   
+    - HIGHLOW   6e0   
+    - HIGHLOW   6e8   
+    - HIGHLOW   6f0   
+    - HIGHLOW   6f8   
+    - HIGHLOW   700   
+    - HIGHLOW   708   
+    - HIGHLOW   710   
+    - HIGHLOW   718   
+    - HIGHLOW   720   
+    - HIGHLOW   728   
+    - HIGHLOW   730   
+    - HIGHLOW   738   
+    - HIGHLOW   740   
+    - HIGHLOW   748   
+    - HIGHLOW   750   
+    - HIGHLOW   758   
+    - HIGHLOW   760   
+    - HIGHLOW   768   
+    - HIGHLOW   770   
+    - HIGHLOW   778   
+    - HIGHLOW   780   
+    - HIGHLOW   788   
+    - HIGHLOW   790   
+    - HIGHLOW   798   
+    - HIGHLOW   7a0   
+    - HIGHLOW   7a8   
+    - HIGHLOW   7b0   
+    - HIGHLOW   7b8   
+    - HIGHLOW   7c0   
+    - HIGHLOW   7c8   
+    - HIGHLOW   7d0   
+    - HIGHLOW   7d8   
+    - HIGHLOW   7e0   
+    - HIGHLOW   7e8   
+    - HIGHLOW   7f0   
+    - HIGHLOW   7f8   
+    - HIGHLOW   800   
+    - HIGHLOW   808   
+    - HIGHLOW   810   
+    - HIGHLOW   818   
+    - HIGHLOW   820   
+    - HIGHLOW   828   
+    - HIGHLOW   830   
+    - HIGHLOW   838   
+    - HIGHLOW   840   
+    - HIGHLOW   848   
+    - HIGHLOW   850   
+    - HIGHLOW   858   
+    - HIGHLOW   860   
+    - HIGHLOW   868   
+    - HIGHLOW   870   
+    - HIGHLOW   878   
+    - HIGHLOW   880   
+    - HIGHLOW   888   
+    - HIGHLOW   890   
+    - HIGHLOW   898   
+    - HIGHLOW   8a0   
+    - HIGHLOW   8a8   
+    - HIGHLOW   8b0   
+    - HIGHLOW   8b8   
+    - HIGHLOW   8c0   
+    - HIGHLOW   8c8   
+    - HIGHLOW   8d0   
+    - HIGHLOW   8d8   
+    - HIGHLOW   8e0   
+    - HIGHLOW   8e8   
+    - HIGHLOW   8f0   
+    - HIGHLOW   8f8   
+    - HIGHLOW   900   
+    - HIGHLOW   908   
+    - HIGHLOW   910   
+    - HIGHLOW   918   
+    - HIGHLOW   920   
+    - HIGHLOW   928   
+    - HIGHLOW   930   
+    - HIGHLOW   938   
+    - HIGHLOW   940   
+    - HIGHLOW   948   
+    - HIGHLOW   950   
+    - HIGHLOW   958   
+    - HIGHLOW   960   
+    - HIGHLOW   968   
+    - HIGHLOW   970   
+    - HIGHLOW   978   
+    - HIGHLOW   980   
+    - HIGHLOW   988   
+    - HIGHLOW   990   
+    - HIGHLOW   998   
+    - HIGHLOW   9a0   
+    - HIGHLOW   9a8   
+    - HIGHLOW   9b0   
+    - HIGHLOW   9b8   
+    - HIGHLOW   9c0   
+    - HIGHLOW   9c8   
+    - HIGHLOW   9d0   
+    - HIGHLOW   9d8   
+    - HIGHLOW   9e0   
+    - HIGHLOW   9e8   
+    - HIGHLOW   9f0   
+    - HIGHLOW   9f8   
+    - HIGHLOW   a00   
+    - HIGHLOW   a08   
+    - HIGHLOW   a10   
+    - HIGHLOW   a18   
+    - HIGHLOW   a20   
+    - HIGHLOW   a28   
+    - HIGHLOW   a30   
+    - HIGHLOW   a38   
+    - HIGHLOW   a40   
+    - HIGHLOW   a48   
+    - HIGHLOW   a50   
+    - HIGHLOW   a58   
+    - HIGHLOW   a60   
+    - HIGHLOW   a68   
+    - HIGHLOW   a70   
+    - HIGHLOW   a78   
+    - HIGHLOW   a80   
+    - HIGHLOW   a88   
+    - HIGHLOW   a90   
+    - HIGHLOW   a98   
+    - HIGHLOW   aa0   
+    - HIGHLOW   aa8   
+    - HIGHLOW   ab0   
+    - HIGHLOW   ab8   
+    - HIGHLOW   ac0   
+    - HIGHLOW   ac8   
+    - HIGHLOW   ad0   
+    - HIGHLOW   ad8   
+    - HIGHLOW   ae0   
+    - HIGHLOW   ae8   
+    - HIGHLOW   af0   
+    - HIGHLOW   af8   
+    - HIGHLOW   b00   
+    - HIGHLOW   b08   
+    - HIGHLOW   b10   
+    - HIGHLOW   b18   
+    - HIGHLOW   b20   
+    - HIGHLOW   b28   
+    - HIGHLOW   b30   
+    - HIGHLOW   b38   
+    - HIGHLOW   b40   
+    - HIGHLOW   b48   
+    - HIGHLOW   b50   
+    - HIGHLOW   b58   
+    - HIGHLOW   b60   
+    - HIGHLOW   b68   
+    - HIGHLOW   b70   
+    - HIGHLOW   b78   
+    - HIGHLOW   b80   
+    - HIGHLOW   b88   
+    - HIGHLOW   b90   
+    - HIGHLOW   b98   
+    - HIGHLOW   ba0   
+    - HIGHLOW   ba8   
+    - HIGHLOW   bb0   
+    - HIGHLOW   bb8   
+    - HIGHLOW   bc0   
+    - HIGHLOW   bc8   
+    - HIGHLOW   bd0   
+    - HIGHLOW   bd8   
+    - HIGHLOW   d04   
+    - HIGHLOW   d08   
+    - HIGHLOW   d0c   
+    - HIGHLOW   d10   
+    - HIGHLOW   d14   
+    - HIGHLOW   d18   
+    - HIGHLOW   d1c   
+    - HIGHLOW   d20   
+    - HIGHLOW   d24   
+    - HIGHLOW   d28   
+    - HIGHLOW   d2c   
+    - HIGHLOW   d30   
+    - HIGHLOW   d34   
+    - HIGHLOW   d38   
+    - HIGHLOW   d3c   
+    - HIGHLOW   d40   
+    - HIGHLOW   d44   
+    - HIGHLOW   d48   
+    - HIGHLOW   d4c   
+    - HIGHLOW   d50   
+    - HIGHLOW   d54   
+    - HIGHLOW   d58   
+    - ABSOLUTE  0     
+
+1a000     c         
+    - HIGHLOW   378   
+    - HIGHLOW   37c   
+
+1b000     23c       
+    - HIGHLOW   4c    
+    - HIGHLOW   50    
+    - HIGHLOW   60    
+    - HIGHLOW   64    
+    - HIGHLOW   6c    
+    - HIGHLOW   84    
+    - HIGHLOW   94    
+    - HIGHLOW   98    
+    - HIGHLOW   a8    
+    - HIGHLOW   ac    
+    - HIGHLOW   bc    
+    - HIGHLOW   c0    
+    - HIGHLOW   c4    
+    - HIGHLOW   cc    
+    - HIGHLOW   e4    
+    - HIGHLOW   f4    
+    - HIGHLOW   f8    
+    - HIGHLOW   108   
+    - HIGHLOW   10c   
+    - HIGHLOW   110   
+    - HIGHLOW   114   
+    - HIGHLOW   11c   
+    - HIGHLOW   134   
+    - HIGHLOW   144   
+    - HIGHLOW   148   
+    - HIGHLOW   158   
+    - HIGHLOW   15c   
+    - HIGHLOW   160   
+    - HIGHLOW   164   
+    - HIGHLOW   16c   
+    - HIGHLOW   184   
+    - HIGHLOW   194   
+    - HIGHLOW   198   
+    - HIGHLOW   1a8   
+    - HIGHLOW   1ac   
+    - HIGHLOW   1b0   
+    - HIGHLOW   1b8   
+    - HIGHLOW   1d0   
+    - HIGHLOW   1e0   
+    - HIGHLOW   1e4   
+    - HIGHLOW   1f4   
+    - HIGHLOW   1f8   
+    - HIGHLOW   1fc   
+    - HIGHLOW   204   
+    - HIGHLOW   21c   
+    - HIGHLOW   22c   
+    - HIGHLOW   230   
+    - HIGHLOW   240   
+    - HIGHLOW   244   
+    - HIGHLOW   24c   
+    - HIGHLOW   264   
+    - HIGHLOW   274   
+    - HIGHLOW   278   
+    - HIGHLOW   288   
+    - HIGHLOW   28c   
+    - HIGHLOW   290   
+    - HIGHLOW   294   
+    - HIGHLOW   298   
+    - HIGHLOW   2a0   
+    - HIGHLOW   2b8   
+    - HIGHLOW   2bc   
+    - HIGHLOW   2d4   
+    - HIGHLOW   2e4   
+    - HIGHLOW   2e8   
+    - HIGHLOW   2ec   
+    - HIGHLOW   2f4   
+    - HIGHLOW   30c   
+    - HIGHLOW   31c   
+    - HIGHLOW   320   
+    - HIGHLOW   328   
+    - HIGHLOW   340   
+    - HIGHLOW   344   
+    - HIGHLOW   35c   
+    - HIGHLOW   36c   
+    - HIGHLOW   370   
+    - HIGHLOW   380   
+    - HIGHLOW   384   
+    - HIGHLOW   38c   
+    - HIGHLOW   3a4   
+    - HIGHLOW   3b4   
+    - HIGHLOW   3b8   
+    - HIGHLOW   3c8   
+    - HIGHLOW   3cc   
+    - HIGHLOW   3d0   
+    - HIGHLOW   3d8   
+    - HIGHLOW   3f0   
+    - HIGHLOW   400   
+    - HIGHLOW   404   
+    - HIGHLOW   40c   
+    - HIGHLOW   424   
+    - HIGHLOW   434   
+    - HIGHLOW   438   
+    - HIGHLOW   448   
+    - HIGHLOW   44c   
+    - HIGHLOW   450   
+    - HIGHLOW   458   
+    - HIGHLOW   470   
+    - HIGHLOW   480   
+    - HIGHLOW   484   
+    - HIGHLOW   494   
+    - HIGHLOW   498   
+    - HIGHLOW   49c   
+    - HIGHLOW   4a4   
+    - HIGHLOW   4bc   
+    - HIGHLOW   4e8   
+    - HIGHLOW   504   
+    - HIGHLOW   508   
+    - HIGHLOW   528   
+    - HIGHLOW   548   
+    - HIGHLOW   568   
+    - HIGHLOW   588   
+    - HIGHLOW   5a8   
+    - HIGHLOW   5c8   
+    - HIGHLOW   5d4   
+    - HIGHLOW   5f0   
+    - HIGHLOW   5fc   
+    - HIGHLOW   618   
+    - HIGHLOW   638   
+    - HIGHLOW   654   
+    - HIGHLOW   658   
+    - HIGHLOW   674   
+    - HIGHLOW   678   
+    - HIGHLOW   694   
+    - HIGHLOW   698   
+    - HIGHLOW   6a0   
+    - HIGHLOW   6b4   
+    - HIGHLOW   6bc   
+    - HIGHLOW   6c4   
+    - HIGHLOW   6cc   
+    - HIGHLOW   6d0   
+    - HIGHLOW   6d4   
+    - HIGHLOW   6dc   
+    - HIGHLOW   6f0   
+    - HIGHLOW   6f8   
+    - HIGHLOW   700   
+    - HIGHLOW   708   
+    - HIGHLOW   70c   
+    - HIGHLOW   710   
+    - HIGHLOW   718   
+    - HIGHLOW   72c   
+    - HIGHLOW   744   
+    - HIGHLOW   748   
+    - HIGHLOW   750   
+    - HIGHLOW   758   
+    - HIGHLOW   760   
+    - HIGHLOW   768   
+    - HIGHLOW   77c   
+    - HIGHLOW   798   
+    - HIGHLOW   7a0   
+    - HIGHLOW   7a4   
+    - HIGHLOW   7bc   
+    - HIGHLOW   7c0   
+    - HIGHLOW   7d0   
+    - HIGHLOW   7f4   
+    - HIGHLOW   800   
+    - HIGHLOW   808   
+    - HIGHLOW   838   
+    - HIGHLOW   840   
+    - HIGHLOW   844   
+    - HIGHLOW   85c   
+    - HIGHLOW   860   
+    - HIGHLOW   87c   
+    - HIGHLOW   880   
+    - HIGHLOW   888   
+    - HIGHLOW   890   
+    - HIGHLOW   898   
+    - HIGHLOW   89c   
+    - HIGHLOW   8a4   
+    - HIGHLOW   8b8   
+    - HIGHLOW   8d4   
+    - HIGHLOW   8d8   
+    - HIGHLOW   8e0   
+    - HIGHLOW   8f4   
+    - HIGHLOW   8fc   
+    - HIGHLOW   910   
+    - HIGHLOW   918   
+    - HIGHLOW   91c   
+    - HIGHLOW   924   
+    - HIGHLOW   92c   
+    - HIGHLOW   934   
+    - HIGHLOW   948   
+    - HIGHLOW   950   
+    - HIGHLOW   964   
+    - HIGHLOW   96c   
+    - HIGHLOW   970   
+    - HIGHLOW   978   
+    - HIGHLOW   980   
+    - HIGHLOW   988   
+    - HIGHLOW   990   
+    - HIGHLOW   998   
+    - HIGHLOW   9a0   
+    - HIGHLOW   9b4   
+    - HIGHLOW   9bc   
+    - HIGHLOW   9c0   
+    - HIGHLOW   9c8   
+    - HIGHLOW   9d0   
+    - HIGHLOW   9d8   
+    - HIGHLOW   9e4   
+    - HIGHLOW   a04   
+    - HIGHLOW   a10   
+    - HIGHLOW   a34   
+    - HIGHLOW   a3c   
+    - HIGHLOW   a44   
+    - HIGHLOW   a4c   
+    - HIGHLOW   a54   
+    - HIGHLOW   a5c   
+    - HIGHLOW   a64   
+    - HIGHLOW   a6c   
+    - HIGHLOW   a74   
+    - HIGHLOW   a7c   
+    - HIGHLOW   a84   
+    - HIGHLOW   a8c   
+    - HIGHLOW   a94   
+    - HIGHLOW   aa0   
+    - HIGHLOW   ac0   
+    - HIGHLOW   acc   
+    - HIGHLOW   aec   
+    - HIGHLOW   af8   
+    - HIGHLOW   b40   
+    - HIGHLOW   b50   
+    - HIGHLOW   b64   
+    - HIGHLOW   b78   
+    - HIGHLOW   b84   
+    - HIGHLOW   b8c   
+    - HIGHLOW   bbc   
+    - HIGHLOW   bd0   
+    - HIGHLOW   bdc   
+    - HIGHLOW   be4   
+    - HIGHLOW   bfc   
+    - HIGHLOW   c04   
+    - HIGHLOW   c10   
+    - HIGHLOW   c58   
+    - HIGHLOW   c68   
+    - HIGHLOW   c7c   
+    - HIGHLOW   c90   
+    - HIGHLOW   c9c   
+    - HIGHLOW   ca4   
+    - HIGHLOW   cbc   
+    - HIGHLOW   cc8   
+    - HIGHLOW   ce8   
+    - HIGHLOW   cf0   
+    - HIGHLOW   cf8   
+    - HIGHLOW   d04   
+    - HIGHLOW   d24   
+    - HIGHLOW   d2c   
+    - HIGHLOW   d34   
+    - HIGHLOW   d40   
+    - HIGHLOW   d78   
+    - HIGHLOW   d8c   
+    - HIGHLOW   d98   
+    - HIGHLOW   da0   
+    - HIGHLOW   dc4   
+    - HIGHLOW   dfc   
+    - HIGHLOW   e10   
+    - HIGHLOW   e1c   
+    - HIGHLOW   e24   
+    - HIGHLOW   e3c   
+    - HIGHLOW   e48   
+    - HIGHLOW   e68   
+    - HIGHLOW   e70   
+    - HIGHLOW   e7c   
+    - HIGHLOW   e9c   
+    - HIGHLOW   ea8   
+    - HIGHLOW   ec8   
+    - HIGHLOW   ed4   
+    - HIGHLOW   ef4   
+    - HIGHLOW   f00   
+    - HIGHLOW   f20   
+    - HIGHLOW   f2c   
+    - HIGHLOW   f4c   
+    - HIGHLOW   f58   
+    - HIGHLOW   f78   
+    - HIGHLOW   f80   
+    - HIGHLOW   f88   
+    - HIGHLOW   f90   
+    - HIGHLOW   f98   
+    - HIGHLOW   fa0   
+    - HIGHLOW   fa8   
+    - HIGHLOW   fb4   
+    - HIGHLOW   fd4   
+    - HIGHLOW   fe0   
+    - ABSOLUTE  0     
+
+1c000     2b0       
+    - HIGHLOW   0     
+    - HIGHLOW   8     
+    - HIGHLOW   10    
+    - HIGHLOW   1c    
+    - HIGHLOW   3c    
+    - HIGHLOW   44    
+    - HIGHLOW   50    
+    - HIGHLOW   70    
+    - HIGHLOW   78    
+    - HIGHLOW   84    
+    - HIGHLOW   a4    
+    - HIGHLOW   b0    
+    - HIGHLOW   d0    
+    - HIGHLOW   dc    
+    - HIGHLOW   104   
+    - HIGHLOW   11c   
+    - HIGHLOW   130   
+    - HIGHLOW   13c   
+    - HIGHLOW   144   
+    - HIGHLOW   174   
+    - HIGHLOW   188   
+    - HIGHLOW   194   
+    - HIGHLOW   19c   
+    - HIGHLOW   1b4   
+    - HIGHLOW   1c0   
+    - HIGHLOW   1f8   
+    - HIGHLOW   20c   
+    - HIGHLOW   218   
+    - HIGHLOW   220   
+    - HIGHLOW   250   
+    - HIGHLOW   264   
+    - HIGHLOW   270   
+    - HIGHLOW   278   
+    - HIGHLOW   290   
+    - HIGHLOW   298   
+    - HIGHLOW   2a4   
+    - HIGHLOW   2c4   
+    - HIGHLOW   2cc   
+    - HIGHLOW   2d8   
+    - HIGHLOW   2f8   
+    - HIGHLOW   304   
+    - HIGHLOW   324   
+    - HIGHLOW   32c   
+    - HIGHLOW   334   
+    - HIGHLOW   33c   
+    - HIGHLOW   344   
+    - HIGHLOW   34c   
+    - HIGHLOW   354   
+    - HIGHLOW   360   
+    - HIGHLOW   380   
+    - HIGHLOW   38c   
+    - HIGHLOW   3ac   
+    - HIGHLOW   3b8   
+    - HIGHLOW   3dc   
+    - HIGHLOW   3e4   
+    - HIGHLOW   3ec   
+    - HIGHLOW   3f4   
+    - HIGHLOW   3fc   
+    - HIGHLOW   404   
+    - HIGHLOW   40c   
+    - HIGHLOW   414   
+    - HIGHLOW   41c   
+    - HIGHLOW   428   
+    - HIGHLOW   454   
+    - HIGHLOW   45c   
+    - HIGHLOW   46c   
+    - HIGHLOW   474   
+    - HIGHLOW   47c   
+    - HIGHLOW   484   
+    - HIGHLOW   48c   
+    - HIGHLOW   494   
+    - HIGHLOW   49c   
+    - HIGHLOW   4a4   
+    - HIGHLOW   4ac   
+    - HIGHLOW   4b4   
+    - HIGHLOW   4bc   
+    - HIGHLOW   4c4   
+    - HIGHLOW   4cc   
+    - HIGHLOW   4e0   
+    - HIGHLOW   4ec   
+    - HIGHLOW   4f4   
+    - HIGHLOW   524   
+    - HIGHLOW   538   
+    - HIGHLOW   544   
+    - HIGHLOW   54c   
+    - HIGHLOW   57c   
+    - HIGHLOW   590   
+    - HIGHLOW   59c   
+    - HIGHLOW   5a4   
+    - HIGHLOW   5bc   
+    - HIGHLOW   5c4   
+    - HIGHLOW   5cc   
+    - HIGHLOW   5d4   
+    - HIGHLOW   5dc   
+    - HIGHLOW   5e8   
+    - HIGHLOW   60c   
+    - HIGHLOW   614   
+    - HIGHLOW   61c   
+    - HIGHLOW   624   
+    - HIGHLOW   62c   
+    - HIGHLOW   634   
+    - HIGHLOW   63c   
+    - HIGHLOW   644   
+    - HIGHLOW   650   
+    - HIGHLOW   678   
+    - HIGHLOW   690   
+    - HIGHLOW   6a4   
+    - HIGHLOW   6b0   
+    - HIGHLOW   6b8   
+    - HIGHLOW   6e8   
+    - HIGHLOW   6fc   
+    - HIGHLOW   708   
+    - HIGHLOW   710   
+    - HIGHLOW   728   
+    - HIGHLOW   730   
+    - HIGHLOW   738   
+    - HIGHLOW   740   
+    - HIGHLOW   750   
+    - HIGHLOW   75c   
+    - HIGHLOW   77c   
+    - HIGHLOW   784   
+    - HIGHLOW   78c   
+    - HIGHLOW   794   
+    - HIGHLOW   79c   
+    - HIGHLOW   7a4   
+    - HIGHLOW   7b0   
+    - HIGHLOW   7d0   
+    - HIGHLOW   7d8   
+    - HIGHLOW   7e0   
+    - HIGHLOW   7e8   
+    - HIGHLOW   7f4   
+    - HIGHLOW   814   
+    - HIGHLOW   81c   
+    - HIGHLOW   824   
+    - HIGHLOW   82c   
+    - HIGHLOW   83c   
+    - HIGHLOW   84c   
+    - HIGHLOW   854   
+    - HIGHLOW   85c   
+    - HIGHLOW   864   
+    - HIGHLOW   86c   
+    - HIGHLOW   874   
+    - HIGHLOW   87c   
+    - HIGHLOW   884   
+    - HIGHLOW   88c   
+    - HIGHLOW   894   
+    - HIGHLOW   8a8   
+    - HIGHLOW   8b4   
+    - HIGHLOW   8bc   
+    - HIGHLOW   8d4   
+    - HIGHLOW   8dc   
+    - HIGHLOW   8e4   
+    - HIGHLOW   8ec   
+    - HIGHLOW   8f4   
+    - HIGHLOW   8fc   
+    - HIGHLOW   904   
+    - HIGHLOW   90c   
+    - HIGHLOW   914   
+    - HIGHLOW   91c   
+    - HIGHLOW   924   
+    - HIGHLOW   92c   
+    - HIGHLOW   934   
+    - HIGHLOW   93c   
+    - HIGHLOW   944   
+    - HIGHLOW   94c   
+    - HIGHLOW   954   
+    - HIGHLOW   95c   
+    - HIGHLOW   964   
+    - HIGHLOW   96c   
+    - HIGHLOW   974   
+    - HIGHLOW   97c   
+    - HIGHLOW   984   
+    - HIGHLOW   98c   
+    - HIGHLOW   994   
+    - HIGHLOW   99c   
+    - HIGHLOW   9a4   
+    - HIGHLOW   9ac   
+    - HIGHLOW   9b4   
+    - HIGHLOW   9bc   
+    - HIGHLOW   9c4   
+    - HIGHLOW   9cc   
+    - HIGHLOW   9d4   
+    - HIGHLOW   9dc   
+    - HIGHLOW   9e4   
+    - HIGHLOW   9ec   
+    - HIGHLOW   9f4   
+    - HIGHLOW   9fc   
+    - HIGHLOW   a04   
+    - HIGHLOW   a1c   
+    - HIGHLOW   a2c   
+    - HIGHLOW   a3c   
+    - HIGHLOW   a44   
+    - HIGHLOW   a54   
+    - HIGHLOW   a68   
+    - HIGHLOW   a7c   
+    - HIGHLOW   a88   
+    - HIGHLOW   a90   
+    - HIGHLOW   aa8   
+    - HIGHLOW   ab4   
+    - HIGHLOW   ad4   
+    - HIGHLOW   adc   
+    - HIGHLOW   ae4   
+    - HIGHLOW   aec   
+    - HIGHLOW   af4   
+    - HIGHLOW   afc   
+    - HIGHLOW   b04   
+    - HIGHLOW   b0c   
+    - HIGHLOW   b14   
+    - HIGHLOW   b24   
+    - HIGHLOW   b2c   
+    - HIGHLOW   b34   
+    - HIGHLOW   b3c   
+    - HIGHLOW   b44   
+    - HIGHLOW   b4c   
+    - HIGHLOW   b5c   
+    - HIGHLOW   b64   
+    - HIGHLOW   b78   
+    - HIGHLOW   b84   
+    - HIGHLOW   b8c   
+    - HIGHLOW   ba4   
+    - HIGHLOW   bac   
+    - HIGHLOW   bb4   
+    - HIGHLOW   bbc   
+    - HIGHLOW   bc4   
+    - HIGHLOW   bcc   
+    - HIGHLOW   bd4   
+    - HIGHLOW   bdc   
+    - HIGHLOW   be4   
+    - HIGHLOW   bec   
+    - HIGHLOW   bf4   
+    - HIGHLOW   bfc   
+    - HIGHLOW   c04   
+    - HIGHLOW   c0c   
+    - HIGHLOW   c14   
+    - HIGHLOW   c1c   
+    - HIGHLOW   c24   
+    - HIGHLOW   c2c   
+    - HIGHLOW   c34   
+    - HIGHLOW   c3c   
+    - HIGHLOW   c44   
+    - HIGHLOW   c4c   
+    - HIGHLOW   c54   
+    - HIGHLOW   c5c   
+    - HIGHLOW   c64   
+    - HIGHLOW   c6c   
+    - HIGHLOW   c74   
+    - HIGHLOW   c7c   
+    - HIGHLOW   c84   
+    - HIGHLOW   c8c   
+    - HIGHLOW   c94   
+    - HIGHLOW   c9c   
+    - HIGHLOW   ca4   
+    - HIGHLOW   cac   
+    - HIGHLOW   cb4   
+    - HIGHLOW   cbc   
+    - HIGHLOW   cc4   
+    - HIGHLOW   ccc   
+    - HIGHLOW   cd4   
+    - HIGHLOW   cdc   
+    - HIGHLOW   ce4   
+    - HIGHLOW   cec   
+    - HIGHLOW   cf4   
+    - HIGHLOW   d00   
+    - HIGHLOW   d24   
+    - HIGHLOW   d2c   
+    - HIGHLOW   d34   
+    - HIGHLOW   d3c   
+    - HIGHLOW   d4c   
+    - HIGHLOW   d54   
+    - HIGHLOW   d5c   
+    - HIGHLOW   d64   
+    - HIGHLOW   d6c   
+    - HIGHLOW   d74   
+    - HIGHLOW   d7c   
+    - HIGHLOW   d84   
+    - HIGHLOW   d8c   
+    - HIGHLOW   d94   
+    - HIGHLOW   da4   
+    - HIGHLOW   dac   
+    - HIGHLOW   db4   
+    - HIGHLOW   dbc   
+    - HIGHLOW   dc4   
+    - HIGHLOW   dcc   
+    - HIGHLOW   dd4   
+    - HIGHLOW   ddc   
+    - HIGHLOW   de4   
+    - HIGHLOW   dec   
+    - HIGHLOW   df4   
+    - HIGHLOW   dfc   
+    - HIGHLOW   e04   
+    - HIGHLOW   e0c   
+    - HIGHLOW   e14   
+    - HIGHLOW   e1c   
+    - HIGHLOW   e24   
+    - HIGHLOW   e2c   
+    - HIGHLOW   e34   
+    - HIGHLOW   e3c   
+    - HIGHLOW   e44   
+    - HIGHLOW   e4c   
+    - HIGHLOW   e54   
+    - HIGHLOW   e5c   
+    - HIGHLOW   e64   
+    - HIGHLOW   e6c   
+    - HIGHLOW   e74   
+    - HIGHLOW   e7c   
+    - HIGHLOW   e84   
+    - HIGHLOW   e98   
+    - HIGHLOW   ea4   
+    - HIGHLOW   eac   
+    - HIGHLOW   ecc   
+    - HIGHLOW   edc   
+    - HIGHLOW   ee4   
+    - HIGHLOW   eec   
+    - HIGHLOW   ef4   
+    - HIGHLOW   f04   
+    - HIGHLOW   f18   
+    - HIGHLOW   f24   
+    - HIGHLOW   f2c   
+    - HIGHLOW   f4c   
+    - HIGHLOW   f54   
+    - HIGHLOW   f5c   
+    - HIGHLOW   f64   
+    - HIGHLOW   f6c   
+    - HIGHLOW   f74   
+    - HIGHLOW   f84   
+    - HIGHLOW   f8c   
+    - HIGHLOW   f94   
+    - HIGHLOW   f9c   
+    - HIGHLOW   fa4   
+    - HIGHLOW   fac   
+    - HIGHLOW   fb4   
+    - HIGHLOW   fbc   
+    - HIGHLOW   fc4   
+    - HIGHLOW   fcc   
+    - HIGHLOW   fd4   
+    - HIGHLOW   fe4   
+    - HIGHLOW   fec   
+    - HIGHLOW   ff4   
+    - HIGHLOW   ffc   
+    - ABSOLUTE  0     
+
+1d000     2c        
+    - HIGHLOW   3c    
+    - HIGHLOW   44    
+    - HIGHLOW   54    
+    - HIGHLOW   64    
+    - HIGHLOW   74    
+    - HIGHLOW   7c    
+    - HIGHLOW   84    
+    - HIGHLOW   8c    
+    - HIGHLOW   94    
+    - HIGHLOW   a4    
+    - HIGHLOW   b8    
+    - HIGHLOW   cc    
+    - HIGHLOW   e0    
+    - HIGHLOW   f4    
+    - HIGHLOW   108   
+    - HIGHLOW   114   
+    - HIGHLOW   11c   
+    - ABSOLUTE  0     
+
+1f000     134       
+    - HIGHLOW   0     
+    - HIGHLOW   4     
+    - HIGHLOW   8     
+    - HIGHLOW   5d8   
+    - HIGHLOW   6d8   
+    - HIGHLOW   6dc   
+    - HIGHLOW   6e0   
+    - HIGHLOW   6e4   
+    - HIGHLOW   6e8   
+    - HIGHLOW   6ec   
+    - HIGHLOW   6f0   
+    - HIGHLOW   6f4   
+    - HIGHLOW   6f8   
+    - HIGHLOW   6fc   
+    - HIGHLOW   700   
+    - HIGHLOW   704   
+    - HIGHLOW   708   
+    - HIGHLOW   70c   
+    - HIGHLOW   710   
+    - HIGHLOW   714   
+    - HIGHLOW   718   
+    - HIGHLOW   71c   
+    - HIGHLOW   720   
+    - HIGHLOW   724   
+    - HIGHLOW   728   
+    - HIGHLOW   72c   
+    - HIGHLOW   730   
+    - HIGHLOW   734   
+    - HIGHLOW   738   
+    - HIGHLOW   73c   
+    - HIGHLOW   740   
+    - HIGHLOW   744   
+    - HIGHLOW   748   
+    - HIGHLOW   74c   
+    - HIGHLOW   750   
+    - HIGHLOW   754   
+    - HIGHLOW   758   
+    - HIGHLOW   75c   
+    - HIGHLOW   760   
+    - HIGHLOW   764   
+    - HIGHLOW   768   
+    - HIGHLOW   76c   
+    - HIGHLOW   770   
+    - HIGHLOW   774   
+    - HIGHLOW   778   
+    - HIGHLOW   77c   
+    - HIGHLOW   780   
+    - HIGHLOW   790   
+    - HIGHLOW   794   
+    - HIGHLOW   798   
+    - HIGHLOW   79c   
+    - HIGHLOW   7a0   
+    - HIGHLOW   7a4   
+    - HIGHLOW   7a8   
+    - HIGHLOW   7ac   
+    - HIGHLOW   7b0   
+    - HIGHLOW   7b4   
+    - HIGHLOW   7b8   
+    - HIGHLOW   7bc   
+    - HIGHLOW   7c0   
+    - HIGHLOW   7c4   
+    - HIGHLOW   7c8   
+    - HIGHLOW   7cc   
+    - HIGHLOW   7d0   
+    - HIGHLOW   7d4   
+    - HIGHLOW   7d8   
+    - HIGHLOW   7dc   
+    - HIGHLOW   7e0   
+    - HIGHLOW   7e4   
+    - HIGHLOW   7e8   
+    - HIGHLOW   7ec   
+    - HIGHLOW   7f0   
+    - HIGHLOW   7f4   
+    - HIGHLOW   7f8   
+    - HIGHLOW   7fc   
+    - HIGHLOW   800   
+    - HIGHLOW   804   
+    - HIGHLOW   808   
+    - HIGHLOW   80c   
+    - HIGHLOW   810   
+    - HIGHLOW   814   
+    - HIGHLOW   818   
+    - HIGHLOW   81c   
+    - HIGHLOW   820   
+    - HIGHLOW   824   
+    - HIGHLOW   828   
+    - HIGHLOW   82c   
+    - HIGHLOW   830   
+    - HIGHLOW   834   
+    - HIGHLOW   838   
+    - HIGHLOW   898   
+    - HIGHLOW   8a8   
+    - HIGHLOW   8b8   
+    - HIGHLOW   8c8   
+    - HIGHLOW   8d8   
+    - HIGHLOW   8fc   
+    - HIGHLOW   908   
+    - HIGHLOW   90c   
+    - HIGHLOW   910   
+    - HIGHLOW   914   
+    - HIGHLOW   918   
+    - HIGHLOW   91c   
+    - HIGHLOW   920   
+    - HIGHLOW   92c   
+    - HIGHLOW   aa0   
+    - HIGHLOW   aa4   
+    - HIGHLOW   aa8   
+    - HIGHLOW   aac   
+    - HIGHLOW   ab0   
+    - HIGHLOW   ab4   
+    - HIGHLOW   ab8   
+    - HIGHLOW   abc   
+    - HIGHLOW   ac0   
+    - HIGHLOW   ac4   
+    - HIGHLOW   ad0   
+    - HIGHLOW   ad4   
+    - HIGHLOW   ad8   
+    - HIGHLOW   adc   
+    - HIGHLOW   ae0   
+    - HIGHLOW   ae4   
+    - HIGHLOW   ae8   
+    - HIGHLOW   aec   
+    - HIGHLOW   af0   
+    - HIGHLOW   af4   
+    - HIGHLOW   b00   
+    - HIGHLOW   b04   
+    - HIGHLOW   b08   
+    - HIGHLOW   b0c   
+    - HIGHLOW   b10   
+    - HIGHLOW   b14   
+    - HIGHLOW   b18   
+    - HIGHLOW   b1c   
+    - HIGHLOW   b20   
+    - HIGHLOW   b24   
+    - HIGHLOW   b28   
+    - HIGHLOW   b50   
+    - HIGHLOW   b70   
+    - HIGHLOW   b90   
+    - HIGHLOW   bb0   
+    - HIGHLOW   bc8   
+    - HIGHLOW   bec   
+    - HIGHLOW   f18   
+    - HIGHLOW   f38   
+    - HIGHLOW   f60   
+    - HIGHLOW   f7c   
+    - HIGHLOW   f94   
+    - HIGHLOW   fb0   
+    - HIGHLOW   fd0   
+    - HIGHLOW   fec   
+    - ABSOLUTE  0     
+
+20000     30        
+    - HIGHLOW   8     
+    - HIGHLOW   24    
+    - HIGHLOW   40    
+    - HIGHLOW   44    
+    - HIGHLOW   48    
+    - HIGHLOW   4c    
+    - HIGHLOW   50    
+    - HIGHLOW   54    
+    - HIGHLOW   58    
+    - HIGHLOW   5c    
+    - HIGHLOW   60    
+    - HIGHLOW   64    
+    - HIGHLOW   68    
+    - HIGHLOW   6c    
+    - HIGHLOW   70    
+    - HIGHLOW   74    
+    - HIGHLOW   78    
+    - HIGHLOW   7c    
+    - HIGHLOW   80    
+    - ABSOLUTE  0     
+
+
+Symbols
+=======
+
+

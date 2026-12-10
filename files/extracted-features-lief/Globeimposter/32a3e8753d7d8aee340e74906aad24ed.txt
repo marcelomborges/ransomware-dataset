@@ -1,0 +1,229 @@
+Dos Header
+==========
+Magic:                        5a4d
+Used Bytes In The LastPage:   90
+File Size In Pages:           3
+Number Of Relocation:         0
+Header Size In Paragraphs:    4
+Minimum Extra Paragraphs:     0
+Maximum Extra Paragraphs:     ffff
+Initial Relative SS:          0
+Initial SP:                   b8
+Checksum:                     0
+Initial IP:                   0
+Initial Relative CS:          0
+Address Of Relocation Table:  40
+Overlay Number:               0
+OEM id:                       0
+OEM info:                     0
+Address Of New Exe Header:    e8
+
+Rich Header
+===========
+Key: 57c1c8a6
+  - ID: 0xde00 Build ID: 0x520d Count: 1
+  - ID: 0xe000 Build ID: 0x520d Count: 17
+  - ID: 0x1000 Build ID: 0x0000 Count: 64
+  - ID: 0x9300 Build ID: 0x7809 Count: 9
+  - ID: 0xf000 Build ID: 0xfc30 Count: 3
+  - ID: 0x5f00 Build ID: 0xfc30 Count: 1
+  - ID: 0x5d00 Build ID: 0xfc30 Count: 2
+  - ID: 0x0000 Build ID: 0x0000 Count: 0
+
+
+Header
+======
+Signature:                    50 45 0 0 
+Machine:                      I386
+Number Of Sections:           1
+Pointer To Symbol Table:      0
+Number Of Symbols:            0
+Size Of Optional Header:      e0
+Characteristics:              RELOCS_STRIPPED - EXECUTABLE_IMAGE - CHARA_32BIT_MACHINE
+Time Date Stamp:              5ac25e98
+
+Optional Header
+===============
+Magic:                           10b
+Major Linker Version:            c
+Minor Linker Version:            0
+Size Of Code:                    0
+Size Of Initialized Data:        c200
+Size Of Uninitialized Data:      0
+Address Of Entry Point:          9f20
+Base Of Code:                    1000
+Base Of Data:                    1000
+Image Base:                      400000
+Section Alignment:               1000
+File Alignment:                  200
+Major Operating System Version:  5
+Minor Operating System Version:  1
+Major Image Version:             0
+Minor Image Version:             0
+Major Subsystem Version:         5
+Minor Subsystem Version:         1
+Win32 Version Value:             0
+Size Of Image:                   d600
+Size Of Headers:                 400
+CheckSum:                        0
+Subsystem:                       WINDOWS_GUI
+DLL Characteristics:             
+- NO_ISOLATION
+- TERMINAL_SERVER_AWARE
+Size Of Stack Reserve:           100000
+Size Of Stack Commit:            1000
+Size Of Heap Reserve:            100000
+Size Of Heap Commit:             1000
+Loader Flags:                    0
+Number Of RVA And Size:          10
+
+Data directories
+================
+Data directory "EXPORT_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "IMPORT_TABLE"
+RVA: 0x   cab8
+Size: 0x  78
+Section:  .rdata
+
+Data directory "RESOURCE_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "EXCEPTION_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "CERTIFICATE_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "BASE_RELOCATION_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "DEBUG"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "ARCHITECTURE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "GLOBAL_PTR"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "TLS_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "LOAD_CONFIG_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "BOUND_IMPORT"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "IAT"
+RVA: 0x   1000
+Size: 0x  114
+Section:  .rdata
+
+Data directory "DELAY_IMPORT_DESCRIPTOR"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "CLR_RUNTIME_HEADER"
+RVA: 0x   0
+Size: 0x  0
+
+
+Sections
+========
+.rdata    c428      1000      c600      400       0         5.87121   CNT_INITIALIZED_DATA - MEM_EXECUTE - MEM_READ - MEM_WRITE
+
+Imports
+=======
+KERNEL32.dll        cb54      1024      0         0         
+	 - SetFilePointerEx                 ccc0                ccc0                467                 
+	 - CloseHandle                      ccd4                ccd4                52                  
+	 - lstrlenW                         cce2                cce2                54e                 
+	 - CreateFileW                      ccee                ccee                8f                  
+	 - HeapCreate                       ccfc                ccfc                2cd                 
+	 - GetCurrentProcess                cd0a                cd0a                1c0                 
+	 - ExitProcess                      cd1e                cd1e                119                 
+	 - CreateThread                     cd2c                cd2c                b5                  
+	 - GetCurrentThread                 cd3c                cd3c                1c4                 
+	 - SetThreadPriority                cd50                cd50                499                 
+	 - WaitForMultipleObjects           cd64                cd64                4f7                 
+	 - Sleep                            cd7e                cd7e                4b2                 
+	 - GetLogicalDrives                 cd86                cd86                209                 
+	 - SetFilePointer                   cd9a                cd9a                466                 
+	 - FindClose                        cdac                cdac                12e                 
+	 - lstrcmpiA                        cdb8                cdb8                544                 
+	 - lstrcmpiW                        cdc4                cdc4                545                 
+	 - lstrcpyA                         cdd0                cdd0                547                 
+	 - ReadFile                         ccb4                ccb4                3c0                 
+	 - lstrcatW                         cde8                cde8                53f                 
+	 - GetModuleFileNameW               cdf4                cdf4                214                 
+	 - CreateProcessW                   ce0a                ce0a                a8                  
+	 - GetEnvironmentVariableW          ce1c                ce1c                1dc                 
+	 - GetDriveTypeA                    ce36                ce36                1d2                 
+	 - GetTempPathW                     ce46                ce46                285                 
+	 - GetTempFileNameW                 ce56                ce56                283                 
+	 - SetFileAttributesW               ce6a                ce6a                461                 
+	 - GetFileAttributesW               ce80                ce80                1ea                 
+	 - FindFirstFileW                   ce96                ce96                139                 
+	 - FindNextFileW                    cea8                cea8                145                 
+	 - CopyFileW                        ceb8                ceb8                75                  
+	 - MoveFileExW                      cec4                cec4                360                 
+	 - SetPriorityClass                 ced2                ced2                47d                 
+	 - MultiByteToWideChar              cee6                cee6                367                 
+	 - WideCharToMultiByte              cefc                cefc                511                 
+	 - CompareStringA                   cf12                cf12                61                  
+	 - WriteFile                        cca8                cca8                525                 
+	 - GetFileSizeEx                    cc98                cc98                1f1                 
+	 - GetLastError                     cc88                cc88                202                 
+	 - lstrlenA                         cc7c                cc7c                54d                 
+	 - GetProcessHeap                   cc6a                cc6a                24a                 
+	 - HeapFree                         cc5e                cc5e                2cf                 
+	 - HeapReAlloc                      cc50                cc50                2d2                 
+	 - lstrcpyW                         cddc                cddc                548                 
+	 - HeapAlloc                        cc44                cc44                2cb                 
+
+ADVAPI32.dll        cb30      1000      0         0         
+	 - RegQueryValueExW                 cfa2                cfa2                26e                 
+	 - RegOpenKeyExW                    cf92                cf92                261                 
+	 - RegCreateKeyExW                  cf80                cf80                239                 
+	 - RegCloseKey                      cf72                cf72                230                 
+	 - CryptGenRandom                   cf60                cf60                c1                  
+	 - CryptReleaseContext              cf4a                cf4a                cb                  
+	 - CryptAcquireContextW             cf32                cf32                b1                  
+	 - RegSetValueExW                   cfb6                cfb6                27e                 
+
+SHELL32.dll         cc0c      10dc      0         0         
+	 - SHChangeNotify                   cfe8                cfe8                7f                  
+	 - ShellExecuteExW                  cfd6                cfd6                121                 
+
+SHLWAPI.dll         cc18      10e8      0         0         
+	 - PathFindFileNameW                d01a                d01a                49                  
+	 - PathRemoveFileSpecW              d02e                d02e                8b                  
+	 - PathAddBackslashW                d006                d006                30                  
+
+ntdll.dll           cc28      10f8      0         0         
+	 - _aulldiv                         d050                d050                4fe                 
+	 - _alldiv                          d05c                d05c                4f6                 
+	 - _allrem                          d066                d066                4fa                 
+	 - _chkstk                          d070                d070                502                 
+	 - RtlUnwind                        d084                d084                396                 
+	 - NtQueryVirtualMemory             d090                d090                135                 
+
+
+Symbols
+=======
+
+

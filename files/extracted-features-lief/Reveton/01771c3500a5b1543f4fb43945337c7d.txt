@@ -1,0 +1,323 @@
+Dos Header
+==========
+Magic:                        5a4d
+Used Bytes In The LastPage:   90
+File Size In Pages:           3
+Number Of Relocation:         0
+Header Size In Paragraphs:    4
+Minimum Extra Paragraphs:     0
+Maximum Extra Paragraphs:     ffff
+Initial Relative SS:          0
+Initial SP:                   b8
+Checksum:                     0
+Initial IP:                   0
+Initial Relative CS:          0
+Address Of Relocation Table:  40
+Overlay Number:               0
+OEM id:                       0
+OEM info:                     0
+Address Of New Exe Header:    e8
+
+Rich Header
+===========
+Key: 693cd65f
+  - ID: 0x9100 Build ID: 0x521e Count: 1
+  - ID: 0x9400 Build ID: 0x521e Count: 1
+  - ID: 0x8400 Build ID: 0x521e Count: 1
+  - ID: 0x1000 Build ID: 0x0000 Count: 89
+  - ID: 0x9300 Build ID: 0x7809 Count: 9
+  - ID: 0xaa00 Build ID: 0x9d1b Count: 107
+  - ID: 0x9e00 Build ID: 0x9d1b Count: 24
+  - ID: 0xab00 Build ID: 0x9d1b Count: 22
+  - ID: 0x0000 Build ID: 0x0000 Count: 0
+
+
+Header
+======
+Signature:                    50 45 0 0 
+Machine:                      I386
+Number Of Sections:           4
+Pointer To Symbol Table:      0
+Number Of Symbols:            0
+Size Of Optional Header:      e0
+Characteristics:              RELOCS_STRIPPED - EXECUTABLE_IMAGE - CHARA_32BIT_MACHINE
+Time Date Stamp:              5234584c
+
+Optional Header
+===============
+Magic:                           10b
+Major Linker Version:            9
+Minor Linker Version:            0
+Size Of Code:                    c600
+Size Of Initialized Data:        18800
+Size Of Uninitialized Data:      0
+Address Of Entry Point:          2207
+Base Of Code:                    1000
+Base Of Data:                    e000
+Image Base:                      400000
+Section Alignment:               1000
+File Alignment:                  200
+Major Operating System Version:  5
+Minor Operating System Version:  0
+Major Image Version:             0
+Minor Image Version:             0
+Major Subsystem Version:         5
+Minor Subsystem Version:         0
+Win32 Version Value:             0
+Size Of Image:                   2b000
+Size Of Headers:                 400
+CheckSum:                        0
+Subsystem:                       WINDOWS_GUI
+DLL Characteristics:             
+- TERMINAL_SERVER_AWARE
+Size Of Stack Reserve:           100000
+Size Of Stack Commit:            1000
+Size Of Heap Reserve:            100000
+Size Of Heap Commit:             1000
+Loader Flags:                    0
+Number Of RVA And Size:          10
+
+Data directories
+================
+Data directory "EXPORT_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "IMPORT_TABLE"
+RVA: 0x   148c4
+Size: 0x  64
+Section:  .rdata
+
+Data directory "RESOURCE_TABLE"
+RVA: 0x   1a000
+Size: 0x  100fc
+Section:  .rsrc
+
+Data directory "EXCEPTION_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "CERTIFICATE_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "BASE_RELOCATION_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "DEBUG"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "ARCHITECTURE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "GLOBAL_PTR"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "TLS_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "LOAD_CONFIG_TABLE"
+RVA: 0x   14588
+Size: 0x  40
+Section:  .rdata
+
+Data directory "BOUND_IMPORT"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "IAT"
+RVA: 0x   e000
+Size: 0x  148
+Section:  .rdata
+
+Data directory "DELAY_IMPORT_DESCRIPTOR"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "CLR_RUNTIME_HEADER"
+RVA: 0x   0
+Size: 0x  0
+
+
+Sections
+========
+.text     c463      1000      c600      400       0         6.71735   CNT_CODE - MEM_EXECUTE - MEM_READ
+.rdata    702c      e000      7200      ca00      0         6.49777   CNT_INITIALIZED_DATA - MEM_READ
+.data     3184      16000     1400      13c00     0         3.25348   CNT_INITIALIZED_DATA - MEM_READ - MEM_WRITE
+.rsrc     100fc     1a000     10200     15000     0         6.02892   CNT_INITIALIZED_DATA - MEM_READ
+
+Imports
+=======
+USER32.dll          14a50     e128      0         0         
+	 - MessageBoxA                      14a70               14a70               20e                 
+
+ole32.dll           14a58     e130      0         0         
+	 - CoAddRefServerProcess            14ab6               14ab6               9                   
+	 - OleRegEnumFormatEtc              14aa0               14aa0               13d                 
+	 - OleCreateFromFileEx              14a8a               14a8a               120                 
+	 - CoSwitchCallContext              14ae6               14ae6               66                  
+	 - CreateOleAdviseHolder            14ace               14ace               83                  
+
+OPENGL32.dll        14a30     e108      0         0         
+	 - glColor3ui                       14b5c               14b5c               23                  
+	 - glEndList                        14b50               14b50               52                  
+	 - glVertex2fv                      14b42               14b42               140                 
+	 - glPushName                       14b34               14b34               da                  
+	 - glMaterialfv                     14b24               14b24               b2                  
+	 - glPixelMapfv                     14b14               14b14               c6                  
+	 - glVertex3sv                      14b06               14b06               14c                 
+
+KERNEL32.dll        14928     e000      0         0         
+	 - GetEnvironmentStringsW           14dc6               14dc6               1da                 
+	 - CreateFileW                      15010               15010               8f                  
+	 - WriteConsoleW                    15000               15000               524                 
+	 - CloseHandle                      14ff2               14ff2               52                  
+	 - GetStringTypeW                   14fe0               14fe0               269                 
+	 - LCMapStringW                     14fd0               14fd0               32d                 
+	 - SetStdHandle                     14fc0               14fc0               487                 
+	 - SetFilePointer                   14fae               14fae               466                 
+	 - FlushFileBuffers                 14f9a               14f9a               157                 
+	 - GetConsoleMode                   14f88               14f88               1ac                 
+	 - GetConsoleCP                     14f78               14f78               19a                 
+	 - HeapReAlloc                      14f6a               14f6a               2d2                 
+	 - HeapAlloc                        14b78               14b78               2cb                 
+	 - GetCommandLineA                  14b84               14b84               186                 
+	 - HeapSetInformation               14b96               14b96               2d3                 
+	 - GetStartupInfoW                  14bac               14bac               263                 
+	 - IsProcessorFeaturePresent        14bbe               14bbe               304                 
+	 - GetProcAddress                   14bda               14bda               245                 
+	 - GetModuleHandleW                 14bec               14bec               218                 
+	 - ExitProcess                      14c00               14c00               119                 
+	 - DecodePointer                    14c0e               14c0e               ca                  
+	 - WriteFile                        14c1e               14c1e               525                 
+	 - GetStdHandle                     14c2a               14c2a               264                 
+	 - GetModuleFileNameW               14c3a               14c3a               214                 
+	 - HeapCreate                       14c50               14c50               2cd                 
+	 - EncodePointer                    14c5e               14c5e               ea                  
+	 - EnterCriticalSection             14c6e               14c6e               ee                  
+	 - LeaveCriticalSection             14c86               14c86               339                 
+	 - SetHandleCount                   14c9e               14c9e               46f                 
+	 - InitializeCriticalSectionAndSpinCount14cb0               14cb0               2e3                 
+	 - GetFileType                      14cd8               14cd8               1f3                 
+	 - DeleteCriticalSection            14ce6               14ce6               d1                  
+	 - UnhandledExceptionFilter         14cfe               14cfe               4d3                 
+	 - SetUnhandledExceptionFilter      14d1a               14d1a               4a5                 
+	 - IsDebuggerPresent                14d38               14d38               300                 
+	 - TerminateProcess                 14d4c               14d4c               4c0                 
+	 - GetCurrentProcess                14d60               14d60               1c0                 
+	 - RtlUnwind                        14d74               14d74               418                 
+	 - GetModuleFileNameA               14d80               14d80               213                 
+	 - FreeEnvironmentStringsW          14d96               14d96               161                 
+	 - WideCharToMultiByte              14db0               14db0               511                 
+	 - TlsAlloc                         14de0               14de0               4c5                 
+	 - TlsGetValue                      14dec               14dec               4c7                 
+	 - TlsSetValue                      14dfa               14dfa               4c8                 
+	 - TlsFree                          14e08               14e08               4c6                 
+	 - InterlockedIncrement             14e12               14e12               2ef                 
+	 - SetLastError                     14e2a               14e2a               473                 
+	 - GetCurrentThreadId               14e3a               14e3a               1c5                 
+	 - GetLastError                     14e50               14e50               202                 
+	 - InterlockedDecrement             14e60               14e60               2eb                 
+	 - QueryPerformanceCounter          14e78               14e78               3a7                 
+	 - GetTickCount                     14e92               14e92               293                 
+	 - GetCurrentProcessId              14ea2               14ea2               1c1                 
+	 - GetSystemTimeAsFileTime          14eb8               14eb8               279                 
+	 - LoadLibraryW                     14ed2               14ed2               33f                 
+	 - Sleep                            14ee2               14ee2               4b2                 
+	 - HeapFree                         14eea               14eea               2cf                 
+	 - MultiByteToWideChar              14ef6               14ef6               367                 
+	 - ReadFile                         14f0c               14f0c               3c0                 
+	 - GetCPInfo                        14f18               14f18               172                 
+	 - GetACP                           14f24               14f24               168                 
+	 - GetOEMCP                         14f2e               14f2e               237                 
+	 - IsValidCodePage                  14f3a               14f3a               30a                 
+	 - RaiseException                   14f4c               14f4c               3b1                 
+	 - HeapSize                         14f5e               14f5e               2d4                 
+
+
+Resources
+=========
+  [[36mDirectory[0m] ID: 16 - VERSION
+    [[36mDirectory[0m] ID: 01
+      [[33mData[0m] ID: 10249 - ENGLISH/ENGLISH_BELIZE
+  [[36mDirectory[0m] ID: 23 - HTML
+    [[36mDirectory[0m] ID: 74
+      [[33mData[0m] ID: 10249 - ENGLISH/ENGLISH_BELIZE
+
+Types: VERSION - HTML
+
+Langs: ENGLISH
+
+Sub-langs: ENGLISH_BELIZE
+
+Version
+=======
+
+type: 0
+key:  VS_VERSION_INFO
+
+Fixed file info
+===============
+Signature:       feef04bd
+Struct version:  10000
+File version:    3 - 0 - 0 - 810
+Product version: 3 - 0 - 0 - 810
+File OS:         WINDOWS32
+File type:       APP
+
+String file info
+================
+type:  0
+key:   StringFileInfo
+
+type:   0
+key:    041904E3: (RUSSIAN - DEFAULT - WINDOWS_1251)
+Items:  
+    'Comments': 'Made in Russia'
+    'CompanyName': 'AIMP DevTeam'
+    'FileDescription': 'AIMP3'
+    'FileVersion': '3.0.0.810'
+    'LegalCopyright': 'Artem Izmaylov'
+    'ProductName': 'AIMP3'
+
+
+Var file info
+=============
+type:         0
+key:          VarFileInfo
+Translations: WINDOWS_1251/RUSSIAN/DEFAULT
+
+
+
+
+Symbols
+=======
+
+Load Configuration
+==================
+Version:                                     UNKNOWN
+Characteristics:                             0x48
+Timedatestamp:                               0
+Major version:                               0
+Minor version:                               0
+Global flags clear:                          0
+Global flags set:                            0
+Critical section default timeout:            0
+Decommit free block threshold:               0
+Decommit total free threshold:               0
+Lock prefix table:                           0
+Maximum allocation size:                     0
+Virtual memory threshold:                    0
+Process affinity mask:                       0
+Process heap flags:                          0
+CSD Version:                                 0
+Reserved 1:                                  0
+Edit list:                                   0
+Security cookie:                             0x41600c
+
+

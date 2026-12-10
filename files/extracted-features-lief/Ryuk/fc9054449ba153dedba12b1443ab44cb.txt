@@ -1,0 +1,1183 @@
+Dos Header
+==========
+Magic:                        5a4d
+Used Bytes In The LastPage:   90
+File Size In Pages:           3
+Number Of Relocation:         0
+Header Size In Paragraphs:    4
+Minimum Extra Paragraphs:     0
+Maximum Extra Paragraphs:     ffff
+Initial Relative SS:          0
+Initial SP:                   b8
+Checksum:                     0
+Initial IP:                   0
+Initial Relative CS:          0
+Address Of Relocation Table:  40
+Overlay Number:               0
+OEM id:                       0
+OEM info:                     0
+Address Of New Exe Header:    108
+
+Rich Header
+===========
+Key: cb7685d2
+  - ID: 0x1020 Build ID: 0x5d6e Count: 1
+  - ID: 0xff00 Build ID: 0x5d6e Count: 1
+  - ID: 0x1090 Build ID: 0x5d6e Count: 2
+  - ID: 0x1000 Build ID: 0x0000 Count: 115
+  - ID: 0x9300 Build ID: 0x7809 Count: 7
+  - ID: 0x1040 Build ID: 0x5d63 Count: 18
+  - ID: 0x1050 Build ID: 0x5d63 Count: 35
+  - ID: 0x1030 Build ID: 0x5d63 Count: 6
+  - ID: 0xf200 Build ID: 0x9cb4 Count: 13
+  - ID: 0xf300 Build ID: 0x9cb4 Count: 122
+  - ID: 0xf100 Build ID: 0x9cb4 Count: 4
+  - ID: 0x0000 Build ID: 0x0000 Count: 0
+
+
+Header
+======
+Signature:                    50 45 0 0 
+Machine:                      AMD64
+Number Of Sections:           7
+Pointer To Symbol Table:      0
+Number Of Symbols:            0
+Size Of Optional Header:      f0
+Characteristics:              EXECUTABLE_IMAGE - LARGE_ADDRESS_AWARE
+Time Date Stamp:              5bb7b821
+
+Optional Header
+===============
+Magic:                           20b
+Major Linker Version:            e
+Minor Linker Version:            0
+Size Of Code:                    15600
+Size Of Initialized Data:        36dc00
+Size Of Uninitialized Data:      0
+Address Of Entry Point:          7a44
+Base Of Code:                    1000
+Base Of Data:                    0
+Image Base:                      140000000
+Section Alignment:               1000
+File Alignment:                  200
+Major Operating System Version:  5
+Minor Operating System Version:  2
+Major Image Version:             0
+Minor Image Version:             0
+Major Subsystem Version:         5
+Minor Subsystem Version:         2
+Win32 Version Value:             0
+Size Of Image:                   389000
+Size Of Headers:                 400
+CheckSum:                        0
+Subsystem:                       WINDOWS_GUI
+DLL Characteristics:             
+- HIGH_ENTROPY_VA
+- DYNAMIC_BASE
+- NX_COMPAT
+- TERMINAL_SERVER_AWARE
+Size Of Stack Reserve:           100000
+Size Of Stack Commit:            1000
+Size Of Heap Reserve:            100000
+Size Of Heap Commit:             1000
+Loader Flags:                    0
+Number Of RVA And Size:          10
+
+Data directories
+================
+Data directory "EXPORT_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "IMPORT_TABLE"
+RVA: 0x   217c8
+Size: 0x  50
+Section:  .rdata
+
+Data directory "RESOURCE_TABLE"
+RVA: 0x   387000
+Size: 0x  1e0
+Section:  .rsrc
+
+Data directory "EXCEPTION_TABLE"
+RVA: 0x   384000
+Size: 0x  1158
+Section:  .pdata
+
+Data directory "CERTIFICATE_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "BASE_RELOCATION_TABLE"
+RVA: 0x   388000
+Size: 0x  610
+Section:  .reloc
+
+Data directory "DEBUG"
+RVA: 0x   20280
+Size: 0x  70
+Section:  .rdata
+
+Data directory "ARCHITECTURE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "GLOBAL_PTR"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "TLS_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "LOAD_CONFIG_TABLE"
+RVA: 0x   202f0
+Size: 0x  94
+Section:  .rdata
+
+Data directory "BOUND_IMPORT"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "IAT"
+RVA: 0x   17000
+Size: 0x  310
+Section:  .rdata
+
+Data directory "DELAY_IMPORT_DESCRIPTOR"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "CLR_RUNTIME_HEADER"
+RVA: 0x   0
+Size: 0x  0
+
+
+Sections
+========
+.text     15470     1000      15600     400       0         6.45953   CNT_CODE - MEM_EXECUTE - MEM_READ
+.rdata    b232      17000     b400      15a00     0         5.37827   CNT_INITIALIZED_DATA - MEM_READ
+.data     360930    23000     3000      20e00     0         5.01475   CNT_INITIALIZED_DATA - MEM_READ - MEM_WRITE
+.pdata    1158      384000    1200      23e00     0         5.14311   CNT_INITIALIZED_DATA - MEM_READ
+.gfids    a8        386000    200       25000     0         3.50258   CNT_INITIALIZED_DATA - MEM_READ
+.rsrc     1e0       387000    200       25200     0         4.87164   CNT_INITIALIZED_DATA - MEM_READ
+.reloc    610       388000    800       25400     0         5.39448   CNT_INITIALIZED_DATA - MEM_DISCARDABLE - MEM_READ
+
+Imports
+=======
+KERNEL32.dll        21860     17048     0         0         
+	 - GetModuleHandleA                 21bc4               21bc4               21b                 
+	 - OpenProcess                      21bd8               21bd8               382                 
+	 - CreateToolhelp32Snapshot         21be6               21be6               bd                  
+	 - Sleep                            21c02               21c02               4c0                 
+	 - GetLastError                     21c0a               21c0a               208                 
+	 - Process32NextW                   21c1a               21c1a               39a                 
+	 - GetCurrentThread                 21c2c               21c2c               1ca                 
+	 - LoadLibraryA                     21c40               21c40               33e                 
+	 - GlobalAlloc                      21c50               21c50               2bb                 
+	 - DeleteFileW                      21c5e               21c5e               d7                  
+	 - Process32FirstW                  21c6c               21c6c               398                 
+	 - GetVersionExW                    21bb4               21bb4               2ac                 
+	 - CloseHandle                      21c8c               21c8c               52                  
+	 - LoadLibraryW                     21c9a               21c9a               341                 
+	 - HeapAlloc                        21caa               21caa               2d3                 
+	 - GetWindowsDirectoryW             21cb6               21cb6               2b7                 
+	 - GetProcAddress                   21cce               21cce               24c                 
+	 - VirtualAllocEx                   21ce0               21ce0               4f9                 
+	 - LocalFree                        21cf2               21cf2               34a                 
+	 - GetProcessHeap                   21cfe               21cfe               251                 
+	 - FreeLibrary                      21d10               21d10               168                 
+	 - CreateRemoteThread               21d1e               21d1e               a9                  
+	 - VirtualFreeEx                    21d34               21d34               4fc                 
+	 - CreateFileW                      21ba6               21ba6               8f                  
+	 - CreateMutexA                     21b96               21b96               9b                  
+	 - GetModuleFileNameW               21b80               21b80               21a                 
+	 - GetCurrentProcess                21b6c               21b6c               1c6                 
+	 - GetCommandLineW                  21b5a               21b5a               18d                 
+	 - SetLastError                     21b4a               21b4a               480                 
+	 - HeapFree                         21b3e               21b3e               2d7                 
+	 - GlobalFree                       21c7e               21c7e               2c2                 
+	 - WriteConsoleW                    2220e               2220e               533                 
+	 - SetFilePointerEx                 221fa               221fa               475                 
+	 - HeapReAlloc                      221ec               221ec               2da                 
+	 - RtlCaptureContext                21e24               21e24               418                 
+	 - RtlLookupFunctionEntry           21e38               21e38               41f                 
+	 - RtlVirtualUnwind                 21e52               21e52               426                 
+	 - UnhandledExceptionFilter         21e66               21e66               4e2                 
+	 - SetUnhandledExceptionFilter      21e82               21e82               4b3                 
+	 - TerminateProcess                 21ea0               21ea0               4ce                 
+	 - IsProcessorFeaturePresent        21eb4               21eb4               306                 
+	 - QueryPerformanceCounter          21ed0               21ed0               3a9                 
+	 - GetCurrentProcessId              21eea               21eea               1c7                 
+	 - GetCurrentThreadId               21f00               21f00               1cb                 
+	 - GetSystemTimeAsFileTime          21f16               21f16               280                 
+	 - InitializeSListHead              21f30               21f30               2ef                 
+	 - IsDebuggerPresent                21f46               21f46               302                 
+	 - GetStartupInfoW                  21f5a               21f5a               26a                 
+	 - GetModuleHandleW                 21f6c               21f6c               21e                 
+	 - RtlUnwindEx                      21f80               21f80               425                 
+	 - RaiseException                   21f8e               21f8e               3b4                 
+	 - InitializeCriticalSectionAndSpinCount21fa0               21fa0               2eb                 
+	 - TlsAlloc                         21fc8               21fc8               4d3                 
+	 - TlsGetValue                      21fd4               21fd4               4d5                 
+	 - TlsSetValue                      21fe2               21fe2               4d6                 
+	 - TlsFree                          21ff0               21ff0               4d4                 
+	 - LoadLibraryExW                   21ffa               21ffa               340                 
+	 - EnterCriticalSection             2200c               2200c               f2                  
+	 - LeaveCriticalSection             22024               22024               33b                 
+	 - DeleteCriticalSection            2203c               2203c               d2                  
+	 - ExitProcess                      22054               22054               11f                 
+	 - GetModuleHandleExW               22062               22062               21d                 
+	 - GetStdHandle                     22078               22078               26b                 
+	 - WriteFile                        22088               22088               534                 
+	 - MultiByteToWideChar              22094               22094               369                 
+	 - WideCharToMultiByte              220aa               220aa               520                 
+	 - GetACP                           220c0               220c0               16e                 
+	 - LCMapStringW                     220ca               220ca               32f                 
+	 - GetFileType                      220da               220da               1fa                 
+	 - FindClose                        220e8               220e8               134                 
+	 - FindFirstFileExW                 220f4               220f4               13a                 
+	 - FindNextFileW                    22108               22108               14b                 
+	 - IsValidCodePage                  22118               22118               30c                 
+	 - GetOEMCP                         2212a               2212a               23e                 
+	 - GetCPInfo                        22136               22136               178                 
+	 - GetCommandLineA                  22142               22142               18c                 
+	 - GetEnvironmentStringsW           22154               22154               1e1                 
+	 - FreeEnvironmentStringsW          2216e               2216e               167                 
+	 - SetStdHandle                     22188               22188               494                 
+	 - GetStringTypeW                   22198               22198               270                 
+	 - FlushFileBuffers                 221aa               221aa               15d                 
+	 - GetConsoleCP                     221be               221be               1a0                 
+	 - GetConsoleMode                   221ce               221ce               1b2                 
+	 - HeapSize                         221e0               221e0               2dc                 
+	 - WriteProcessMemory               21b28               21b28               53d                 
+
+ADVAPI32.dll        21818     17000     0         0         
+	 - SystemFunction036                2221e               2221e               2f1                 
+	 - LookupPrivilegeValueW            21dcc               21dcc               197                 
+	 - AdjustTokenPrivileges            21db4               21db4               1f                  
+	 - ImpersonateSelf                  21da2               21da2               175                 
+	 - OpenProcessToken                 21d8e               21d8e               1f7                 
+	 - OpenThreadToken                  21d7c               21d7c               1fc                 
+	 - LookupAccountSidW                21d68               21d68               191                 
+	 - GetTokenInformation              21d52               21d52               15a                 
+
+SHELL32.dll         21b10     172f8     0         0         
+	 - ShellExecuteW                    21df2               21df2               122                 
+	 - CommandLineToArgvW               21e02               21e02               6                   
+
+
+Debug
+=====
+Characteristics:    0
+Timestamp:          5bb7b821
+Major version:      0
+Minor version:      0
+Type:               CODEVIEW
+Size of data:       92
+Address of rawdata: 2043c
+Pointer to rawdata: 1ee3c
+
+Code View Signature:  PDB_70
+
+
+Characteristics:    0
+Timestamp:          5bb7b821
+Major version:      0
+Minor version:      0
+Type:               VC_FEATURE
+Size of data:       14
+Address of rawdata: 204d0
+Pointer to rawdata: 1eed0
+
+Characteristics:    0
+Timestamp:          5bb7b821
+Major version:      0
+Minor version:      0
+Type:               POGO
+Size of data:       340
+Address of rawdata: 204e4
+Pointer to rawdata: 1eee4
+
+POGO Signature:       LCTG
+  .text                   1000      (1e0)
+  .text$mn                11e0      (15040)
+  .text$mn$00             16220     (20)
+  .text$x                 16240     (230)
+  .idata$5                17000     (310)
+  .00cfg                  17310     (10)
+  .CRT$XCA                17320     (8)
+  .CRT$XCAA               17328     (8)
+  .CRT$XCZ                17330     (8)
+  .CRT$XIA                17338     (8)
+  .CRT$XIAA               17340     (8)
+  .CRT$XIAC               17348     (8)
+  .CRT$XIC                17350     (18)
+  .CRT$XIZ                17368     (8)
+  .CRT$XPA                17370     (8)
+  .CRT$XPX                17378     (10)
+  .CRT$XPXA               17388     (8)
+  .CRT$XPZ                17390     (8)
+  .CRT$XTA                17398     (8)
+  .CRT$XTZ                173a0     (10)
+  .rdata                  173b0     (8fd8)
+  .rdata$zETW0            20388     (10)
+  .rdata$zETW1            20398     (77)
+  .rdata$zETW2            2040f     (2c)
+  .rdata$zETW9            2043b     (1)
+  .rdata$zzzdbg           2043c     (3ec)
+  .rtc$IAA                20828     (8)
+  .rtc$IZZ                20830     (8)
+  .rtc$TAA                20838     (8)
+  .rtc$TZZ                20840     (8)
+  .xdata                  20848     (f80)
+  .idata$2                217c8     (3c)
+  .idata$3                21804     (14)
+  .idata$4                21818     (310)
+  .idata$6                21b28     (70a)
+  .data                   23000     (2eb0)
+  .bss                    25eb0     (35da80)
+  .pdata                  384000    (1158)
+  .gfids$x                386000    (80)
+  .gfids$y                386080    (28)
+  .rsrc$01                387000    (60)
+  .rsrc$02                387060    (180)
+
+
+Characteristics:    0
+Timestamp:          5bb7b821
+Major version:      0
+Minor version:      0
+Type:               ILTCG
+Size of data:       0
+Address of rawdata: 0
+Pointer to rawdata: 0
+
+
+Relocations
+===========
+17000     f4        
+    - DIR64     310   
+    - DIR64     318   
+    - DIR64     328   
+    - DIR64     340   
+    - DIR64     348   
+    - DIR64     350   
+    - DIR64     358   
+    - DIR64     360   
+    - DIR64     378   
+    - DIR64     380   
+    - DIR64     388   
+    - DIR64     3b0   
+    - DIR64     3b8   
+    - DIR64     3c0   
+    - DIR64     3e8   
+    - DIR64     3f0   
+    - DIR64     3f8   
+    - DIR64     400   
+    - DIR64     590   
+    - DIR64     598   
+    - DIR64     5a0   
+    - DIR64     5a8   
+    - DIR64     5b0   
+    - DIR64     5b8   
+    - DIR64     5c0   
+    - DIR64     5c8   
+    - DIR64     5d0   
+    - DIR64     5d8   
+    - DIR64     5e0   
+    - DIR64     5e8   
+    - DIR64     5f0   
+    - DIR64     5f8   
+    - DIR64     600   
+    - DIR64     608   
+    - DIR64     610   
+    - DIR64     618   
+    - DIR64     620   
+    - DIR64     628   
+    - DIR64     630   
+    - DIR64     638   
+    - DIR64     640   
+    - DIR64     648   
+    - DIR64     650   
+    - DIR64     658   
+    - DIR64     660   
+    - DIR64     668   
+    - DIR64     670   
+    - DIR64     678   
+    - DIR64     680   
+    - DIR64     688   
+    - DIR64     690   
+    - DIR64     698   
+    - DIR64     6a0   
+    - DIR64     6a8   
+    - DIR64     6b0   
+    - DIR64     6b8   
+    - DIR64     6c0   
+    - DIR64     6c8   
+    - DIR64     6d0   
+    - DIR64     6d8   
+    - DIR64     6e0   
+    - DIR64     6e8   
+    - DIR64     6f0   
+    - DIR64     6f8   
+    - DIR64     700   
+    - DIR64     708   
+    - DIR64     710   
+    - DIR64     718   
+    - DIR64     720   
+    - DIR64     728   
+    - DIR64     730   
+    - DIR64     738   
+    - DIR64     740   
+    - DIR64     748   
+    - DIR64     750   
+    - DIR64     758   
+    - DIR64     760   
+    - DIR64     768   
+    - DIR64     770   
+    - DIR64     778   
+    - DIR64     780   
+    - DIR64     788   
+    - DIR64     790   
+    - DIR64     798   
+    - DIR64     7a0   
+    - DIR64     7a8   
+    - DIR64     7b0   
+    - DIR64     7b8   
+    - DIR64     7c0   
+    - DIR64     7c8   
+    - DIR64     7d0   
+    - DIR64     7d8   
+    - DIR64     7e0   
+    - DIR64     7e8   
+    - DIR64     7f0   
+    - DIR64     7f8   
+    - DIR64     800   
+    - DIR64     808   
+    - DIR64     810   
+    - DIR64     818   
+    - DIR64     820   
+    - DIR64     828   
+    - DIR64     830   
+    - DIR64     838   
+    - DIR64     840   
+    - DIR64     848   
+    - DIR64     850   
+    - DIR64     858   
+    - DIR64     860   
+    - DIR64     868   
+    - DIR64     870   
+    - DIR64     878   
+    - DIR64     880   
+    - DIR64     888   
+    - DIR64     890   
+    - DIR64     898   
+    - DIR64     8a0   
+    - DIR64     8a8   
+
+18000     118       
+    - DIR64     90    
+    - DIR64     a0    
+    - DIR64     b0    
+    - DIR64     b8    
+    - DIR64     c0    
+    - DIR64     c8    
+    - DIR64     d0    
+    - DIR64     d8    
+    - DIR64     e0    
+    - DIR64     e8    
+    - DIR64     f8    
+    - DIR64     100   
+    - DIR64     108   
+    - DIR64     110   
+    - DIR64     118   
+    - DIR64     120   
+    - DIR64     128   
+    - DIR64     130   
+    - DIR64     148   
+    - DIR64     158   
+    - DIR64     160   
+    - DIR64     168   
+    - DIR64     170   
+    - DIR64     178   
+    - DIR64     180   
+    - DIR64     188   
+    - DIR64     190   
+    - DIR64     198   
+    - DIR64     1a0   
+    - DIR64     1a8   
+    - DIR64     1b0   
+    - DIR64     1b8   
+    - DIR64     1c0   
+    - DIR64     1c8   
+    - DIR64     1d0   
+    - DIR64     1d8   
+    - DIR64     1e0   
+    - DIR64     1e8   
+    - DIR64     1f0   
+    - DIR64     1f8   
+    - DIR64     200   
+    - DIR64     208   
+    - DIR64     210   
+    - DIR64     218   
+    - DIR64     8f0   
+    - DIR64     8f8   
+    - DIR64     900   
+    - DIR64     908   
+    - DIR64     910   
+    - DIR64     918   
+    - DIR64     920   
+    - DIR64     928   
+    - DIR64     930   
+    - DIR64     938   
+    - DIR64     940   
+    - DIR64     948   
+    - DIR64     950   
+    - DIR64     958   
+    - DIR64     960   
+    - DIR64     968   
+    - DIR64     970   
+    - DIR64     978   
+    - DIR64     980   
+    - DIR64     988   
+    - DIR64     990   
+    - DIR64     998   
+    - DIR64     9a0   
+    - DIR64     9a8   
+    - DIR64     9b0   
+    - DIR64     9b8   
+    - DIR64     9c0   
+    - DIR64     9c8   
+    - DIR64     9d0   
+    - DIR64     9d8   
+    - DIR64     9e0   
+    - DIR64     9e8   
+    - DIR64     9f0   
+    - DIR64     9f8   
+    - DIR64     a00   
+    - DIR64     a08   
+    - DIR64     a10   
+    - DIR64     a18   
+    - DIR64     a20   
+    - DIR64     a28   
+    - DIR64     a30   
+    - DIR64     a38   
+    - DIR64     a40   
+    - DIR64     a50   
+    - DIR64     a58   
+    - DIR64     a60   
+    - DIR64     a68   
+    - DIR64     a70   
+    - DIR64     a78   
+    - DIR64     a80   
+    - DIR64     a88   
+    - DIR64     a90   
+    - DIR64     a98   
+    - DIR64     aa0   
+    - DIR64     aa8   
+    - DIR64     ab0   
+    - DIR64     ab8   
+    - DIR64     ac0   
+    - DIR64     ac8   
+    - DIR64     ad0   
+    - DIR64     ad8   
+    - DIR64     ae0   
+    - DIR64     ae8   
+    - DIR64     af0   
+    - DIR64     af8   
+    - DIR64     b00   
+    - DIR64     b08   
+    - DIR64     b10   
+    - DIR64     b18   
+    - DIR64     b20   
+    - DIR64     b28   
+    - DIR64     b30   
+    - DIR64     b38   
+    - DIR64     b40   
+    - DIR64     b48   
+    - DIR64     b50   
+    - DIR64     b58   
+    - DIR64     b60   
+    - DIR64     b68   
+    - DIR64     b70   
+    - DIR64     b78   
+    - DIR64     b80   
+    - DIR64     b88   
+    - DIR64     b90   
+    - DIR64     b98   
+    - DIR64     ba0   
+    - DIR64     ba8   
+    - DIR64     f70   
+    - DIR64     f78   
+    - DIR64     f80   
+    - DIR64     f88   
+    - ABSOLUTE  0     
+
+19000     14c       
+    - DIR64     5e8   
+    - DIR64     5f8   
+    - DIR64     608   
+    - DIR64     618   
+    - DIR64     628   
+    - DIR64     638   
+    - DIR64     648   
+    - DIR64     658   
+    - DIR64     668   
+    - DIR64     678   
+    - DIR64     688   
+    - DIR64     698   
+    - DIR64     6a8   
+    - DIR64     6b8   
+    - DIR64     6c8   
+    - DIR64     6d8   
+    - DIR64     6e8   
+    - DIR64     6f8   
+    - DIR64     708   
+    - DIR64     718   
+    - DIR64     728   
+    - DIR64     738   
+    - DIR64     748   
+    - DIR64     758   
+    - DIR64     768   
+    - DIR64     778   
+    - DIR64     788   
+    - DIR64     798   
+    - DIR64     7a8   
+    - DIR64     7b8   
+    - DIR64     7c8   
+    - DIR64     7d8   
+    - DIR64     7e8   
+    - DIR64     7f8   
+    - DIR64     808   
+    - DIR64     818   
+    - DIR64     828   
+    - DIR64     838   
+    - DIR64     848   
+    - DIR64     858   
+    - DIR64     868   
+    - DIR64     878   
+    - DIR64     888   
+    - DIR64     898   
+    - DIR64     8a8   
+    - DIR64     8b8   
+    - DIR64     8c8   
+    - DIR64     8d8   
+    - DIR64     8e8   
+    - DIR64     8f8   
+    - DIR64     908   
+    - DIR64     918   
+    - DIR64     928   
+    - DIR64     938   
+    - DIR64     948   
+    - DIR64     958   
+    - DIR64     968   
+    - DIR64     978   
+    - DIR64     988   
+    - DIR64     998   
+    - DIR64     9a8   
+    - DIR64     9b8   
+    - DIR64     9c8   
+    - DIR64     9d8   
+    - DIR64     9e8   
+    - DIR64     9f8   
+    - DIR64     a08   
+    - DIR64     a18   
+    - DIR64     a28   
+    - DIR64     a38   
+    - DIR64     a48   
+    - DIR64     a58   
+    - DIR64     a68   
+    - DIR64     a78   
+    - DIR64     a88   
+    - DIR64     a98   
+    - DIR64     aa8   
+    - DIR64     ab8   
+    - DIR64     ac8   
+    - DIR64     ad8   
+    - DIR64     ae8   
+    - DIR64     af8   
+    - DIR64     b08   
+    - DIR64     b18   
+    - DIR64     b28   
+    - DIR64     b38   
+    - DIR64     b48   
+    - DIR64     b58   
+    - DIR64     b68   
+    - DIR64     b78   
+    - DIR64     b88   
+    - DIR64     b98   
+    - DIR64     ba8   
+    - DIR64     bb8   
+    - DIR64     bc8   
+    - DIR64     bd8   
+    - DIR64     be8   
+    - DIR64     bf8   
+    - DIR64     c08   
+    - DIR64     c18   
+    - DIR64     c28   
+    - DIR64     c38   
+    - DIR64     c48   
+    - DIR64     c58   
+    - DIR64     c68   
+    - DIR64     c78   
+    - DIR64     c88   
+    - DIR64     c98   
+    - DIR64     ca8   
+    - DIR64     cb8   
+    - DIR64     cc8   
+    - DIR64     cd8   
+    - DIR64     ce8   
+    - DIR64     cf8   
+    - DIR64     d08   
+    - DIR64     d18   
+    - DIR64     d28   
+    - DIR64     d38   
+    - DIR64     d48   
+    - DIR64     d58   
+    - DIR64     d68   
+    - DIR64     d78   
+    - DIR64     d88   
+    - DIR64     d98   
+    - DIR64     da8   
+    - DIR64     db8   
+    - DIR64     dc8   
+    - DIR64     dd8   
+    - DIR64     de8   
+    - DIR64     df8   
+    - DIR64     e08   
+    - DIR64     e18   
+    - DIR64     e28   
+    - DIR64     e38   
+    - DIR64     e48   
+    - DIR64     e58   
+    - DIR64     e68   
+    - DIR64     e78   
+    - DIR64     e88   
+    - DIR64     e98   
+    - DIR64     ea8   
+    - DIR64     eb8   
+    - DIR64     ec8   
+    - DIR64     ed8   
+    - DIR64     ee8   
+    - DIR64     ef8   
+    - DIR64     f08   
+    - DIR64     f18   
+    - DIR64     f28   
+    - DIR64     f38   
+    - DIR64     f48   
+    - DIR64     f58   
+    - DIR64     f68   
+    - DIR64     f78   
+    - DIR64     f88   
+    - DIR64     f98   
+    - DIR64     fa8   
+    - DIR64     fb8   
+    - DIR64     fc8   
+    - DIR64     fd8   
+    - DIR64     fe8   
+    - DIR64     ff8   
+
+1a000     8c        
+    - DIR64     8     
+    - DIR64     18    
+    - DIR64     28    
+    - DIR64     38    
+    - DIR64     48    
+    - DIR64     58    
+    - DIR64     68    
+    - DIR64     78    
+    - DIR64     88    
+    - DIR64     98    
+    - DIR64     a8    
+    - DIR64     b8    
+    - DIR64     c8    
+    - DIR64     d8    
+    - DIR64     e8    
+    - DIR64     f8    
+    - DIR64     108   
+    - DIR64     118   
+    - DIR64     128   
+    - DIR64     138   
+    - DIR64     148   
+    - DIR64     158   
+    - DIR64     168   
+    - DIR64     178   
+    - DIR64     188   
+    - DIR64     198   
+    - DIR64     1a8   
+    - DIR64     1b8   
+    - DIR64     1c8   
+    - DIR64     1d8   
+    - DIR64     1e8   
+    - DIR64     1f8   
+    - DIR64     208   
+    - DIR64     218   
+    - DIR64     228   
+    - DIR64     238   
+    - DIR64     248   
+    - DIR64     258   
+    - DIR64     268   
+    - DIR64     278   
+    - DIR64     288   
+    - DIR64     298   
+    - DIR64     2a8   
+    - DIR64     2b8   
+    - DIR64     2c8   
+    - DIR64     2d8   
+    - DIR64     2e8   
+    - DIR64     2f8   
+    - DIR64     308   
+    - DIR64     318   
+    - DIR64     328   
+    - DIR64     338   
+    - DIR64     348   
+    - DIR64     358   
+    - DIR64     368   
+    - DIR64     378   
+    - DIR64     388   
+    - DIR64     398   
+    - DIR64     3a8   
+    - DIR64     3b8   
+    - DIR64     3c8   
+    - DIR64     3d8   
+    - DIR64     3e8   
+    - DIR64     3f8   
+    - DIR64     408   
+    - DIR64     418   
+
+1b000     1d0       
+    - DIR64     30    
+    - DIR64     40    
+    - DIR64     50    
+    - DIR64     60    
+    - DIR64     70    
+    - DIR64     80    
+    - DIR64     90    
+    - DIR64     a0    
+    - DIR64     b0    
+    - DIR64     c0    
+    - DIR64     d0    
+    - DIR64     e0    
+    - DIR64     f0    
+    - DIR64     100   
+    - DIR64     110   
+    - DIR64     120   
+    - DIR64     130   
+    - DIR64     140   
+    - DIR64     150   
+    - DIR64     160   
+    - DIR64     170   
+    - DIR64     180   
+    - DIR64     190   
+    - DIR64     1a0   
+    - DIR64     1b0   
+    - DIR64     1c0   
+    - DIR64     1d0   
+    - DIR64     1e0   
+    - DIR64     1f0   
+    - DIR64     200   
+    - DIR64     210   
+    - DIR64     220   
+    - DIR64     230   
+    - DIR64     240   
+    - DIR64     250   
+    - DIR64     260   
+    - DIR64     270   
+    - DIR64     280   
+    - DIR64     290   
+    - DIR64     2a0   
+    - DIR64     2b0   
+    - DIR64     2c0   
+    - DIR64     2d0   
+    - DIR64     2e0   
+    - DIR64     2f0   
+    - DIR64     300   
+    - DIR64     310   
+    - DIR64     320   
+    - DIR64     330   
+    - DIR64     340   
+    - DIR64     350   
+    - DIR64     360   
+    - DIR64     370   
+    - DIR64     380   
+    - DIR64     390   
+    - DIR64     3a0   
+    - DIR64     3b0   
+    - DIR64     3c0   
+    - DIR64     3d0   
+    - DIR64     3e0   
+    - DIR64     3f0   
+    - DIR64     400   
+    - DIR64     410   
+    - DIR64     420   
+    - DIR64     430   
+    - DIR64     440   
+    - DIR64     450   
+    - DIR64     460   
+    - DIR64     470   
+    - DIR64     480   
+    - DIR64     490   
+    - DIR64     4a0   
+    - DIR64     4b0   
+    - DIR64     4c0   
+    - DIR64     4d0   
+    - DIR64     4e0   
+    - DIR64     4f0   
+    - DIR64     500   
+    - DIR64     510   
+    - DIR64     520   
+    - DIR64     530   
+    - DIR64     540   
+    - DIR64     550   
+    - DIR64     560   
+    - DIR64     570   
+    - DIR64     580   
+    - DIR64     590   
+    - DIR64     5a0   
+    - DIR64     5b0   
+    - DIR64     5c0   
+    - DIR64     5d0   
+    - DIR64     5e0   
+    - DIR64     5f0   
+    - DIR64     600   
+    - DIR64     610   
+    - DIR64     620   
+    - DIR64     630   
+    - DIR64     640   
+    - DIR64     650   
+    - DIR64     660   
+    - DIR64     670   
+    - DIR64     680   
+    - DIR64     690   
+    - DIR64     6a0   
+    - DIR64     6b0   
+    - DIR64     6c0   
+    - DIR64     6d0   
+    - DIR64     6e0   
+    - DIR64     6f0   
+    - DIR64     700   
+    - DIR64     710   
+    - DIR64     720   
+    - DIR64     730   
+    - DIR64     740   
+    - DIR64     750   
+    - DIR64     760   
+    - DIR64     770   
+    - DIR64     780   
+    - DIR64     790   
+    - DIR64     7a0   
+    - DIR64     7b0   
+    - DIR64     7c0   
+    - DIR64     7d0   
+    - DIR64     7e0   
+    - DIR64     7f0   
+    - DIR64     800   
+    - DIR64     810   
+    - DIR64     820   
+    - DIR64     830   
+    - DIR64     840   
+    - DIR64     850   
+    - DIR64     860   
+    - DIR64     870   
+    - DIR64     880   
+    - DIR64     890   
+    - DIR64     8a0   
+    - DIR64     8b0   
+    - DIR64     8c0   
+    - DIR64     8d0   
+    - DIR64     8e0   
+    - DIR64     8f0   
+    - DIR64     900   
+    - DIR64     910   
+    - DIR64     920   
+    - DIR64     930   
+    - DIR64     940   
+    - DIR64     950   
+    - DIR64     960   
+    - DIR64     970   
+    - DIR64     980   
+    - DIR64     990   
+    - DIR64     9a0   
+    - DIR64     9b0   
+    - DIR64     9c0   
+    - DIR64     9d0   
+    - DIR64     9e0   
+    - DIR64     9f0   
+    - DIR64     a00   
+    - DIR64     a10   
+    - DIR64     a20   
+    - DIR64     a30   
+    - DIR64     a40   
+    - DIR64     a50   
+    - DIR64     a60   
+    - DIR64     a70   
+    - DIR64     a80   
+    - DIR64     a90   
+    - DIR64     aa0   
+    - DIR64     ab0   
+    - DIR64     ac0   
+    - DIR64     ad0   
+    - DIR64     ae0   
+    - DIR64     af0   
+    - DIR64     b00   
+    - DIR64     b10   
+    - DIR64     b20   
+    - DIR64     b30   
+    - DIR64     b40   
+    - DIR64     b50   
+    - DIR64     b60   
+    - DIR64     b70   
+    - DIR64     b80   
+    - DIR64     b90   
+    - DIR64     ba0   
+    - DIR64     bb0   
+    - DIR64     bc0   
+    - DIR64     bd0   
+    - DIR64     be0   
+    - DIR64     bf0   
+    - DIR64     c00   
+    - DIR64     c10   
+    - DIR64     c20   
+    - DIR64     c30   
+    - DIR64     c40   
+    - DIR64     c50   
+    - DIR64     c60   
+    - DIR64     c70   
+    - DIR64     c80   
+    - DIR64     c90   
+    - DIR64     ca0   
+    - DIR64     cb0   
+    - DIR64     cc0   
+    - DIR64     cd0   
+    - DIR64     ce0   
+    - DIR64     cf0   
+    - DIR64     d00   
+    - DIR64     d10   
+    - DIR64     d20   
+    - DIR64     d30   
+    - DIR64     d40   
+    - DIR64     d50   
+    - DIR64     d60   
+    - DIR64     d70   
+    - DIR64     d80   
+    - DIR64     d90   
+    - DIR64     da0   
+    - DIR64     db0   
+    - DIR64     dc0   
+    - DIR64     dd0   
+    - DIR64     de0   
+    - DIR64     df0   
+    - DIR64     e00   
+    - DIR64     e10   
+    - DIR64     e20   
+    - DIR64     e30   
+    - DIR64     e40   
+    - DIR64     e50   
+    - DIR64     e60   
+
+20000     10        
+    - DIR64     348   
+    - DIR64     360   
+    - DIR64     368   
+    - ABSOLUTE  0     
+
+23000     4c        
+    - DIR64     38    
+    - DIR64     78    
+    - DIR64     200   
+    - DIR64     248   
+    - DIR64     268   
+    - DIR64     288   
+    - DIR64     2a8   
+    - DIR64     2c8   
+    - DIR64     2f8   
+    - DIR64     310   
+    - DIR64     318   
+    - DIR64     320   
+    - DIR64     358   
+    - DIR64     360   
+    - DIR64     598   
+    - DIR64     8b0   
+    - DIR64     8b8   
+    - DIR64     8c0   
+    - DIR64     8c8   
+    - DIR64     8d0   
+    - DIR64     8d8   
+    - DIR64     8e0   
+    - DIR64     8e8   
+    - DIR64     8f0   
+    - DIR64     8f8   
+    - DIR64     908   
+    - DIR64     910   
+    - DIR64     918   
+    - DIR64     920   
+    - DIR64     928   
+    - DIR64     930   
+    - DIR64     938   
+    - DIR64     940   
+    - ABSOLUTE  0     
+
+
+Resources
+=========
+  [[36mDirectory[0m] ID: 24 - MANIFEST
+    [[36mDirectory[0m] ID: 01
+      [[33mData[0m] ID: 1033 - ENGLISH/ENGLISH_US
+
+Types: MANIFEST
+
+Langs: ENGLISH
+
+Sub-langs: ENGLISH_US
+
+Manifest
+========
+
+<?xml version='1.0' encoding='UTF-8' standalone='yes'?>
+<assembly xmlns='urn:schemas-microsoft-com:asm.v1' manifestVersion='1.0'>
+  <trustInfo xmlns="urn:schemas-microsoft-com:asm.v3">
+    <security>
+      <requestedPrivileges>
+        <requestedExecutionLevel level='asInvoker' uiAccess='false' />
+      </requestedPrivileges>
+    </security>
+  </trustInfo>
+</assembly>
+
+
+
+
+Symbols
+=======
+
+Load Configuration
+==================
+Version:                                     WIN_8_1
+Characteristics:                             0x94
+Timedatestamp:                               0
+Major version:                               0
+Minor version:                               0
+Global flags clear:                          0
+Global flags set:                            0
+Critical section default timeout:            0
+Decommit free block threshold:               0
+Decommit total free threshold:               0
+Lock prefix table:                           0
+Maximum allocation size:                     0
+Virtual memory threshold:                    0
+Process affinity mask:                       0
+Process heap flags:                          0
+CSD Version:                                 0
+Reserved 1:                                  0
+Edit list:                                   0
+Security cookie:                             0x40023000
+SE handler table:                            0
+SE handler count:                            0
+GCF check function pointer:                  0x140017310
+GCF dispatch function pointer:               0x140017318
+GCF function table :                         0
+GCF Function count:                          0
+Guard flags:                                 INSTRUMENTED (0x100)
+
+

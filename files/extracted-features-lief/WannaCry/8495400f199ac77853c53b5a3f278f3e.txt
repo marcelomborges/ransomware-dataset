@@ -1,0 +1,236 @@
+Dos Header
+==========
+Magic:                        5a4d
+Used Bytes In The LastPage:   90
+File Size In Pages:           3
+Number Of Relocation:         0
+Header Size In Paragraphs:    4
+Minimum Extra Paragraphs:     0
+Maximum Extra Paragraphs:     ffff
+Initial Relative SS:          0
+Initial SP:                   b8
+Checksum:                     0
+Initial IP:                   0
+Initial Relative CS:          0
+Address Of Relocation Table:  40
+Overlay Number:               0
+OEM id:                       0
+OEM info:                     0
+Address Of New Exe Header:    d0
+
+Rich Header
+===========
+Key: dc762e67
+  - ID: 0xb000 Build ID: 0x2636 Count: 1
+  - ID: 0x1000 Build ID: 0x0000 Count: 24
+  - ID: 0x5d00 Build ID: 0xfc30 Count: 3
+  - ID: 0x4000 Build ID: 0x1f6f Count: 2
+  - ID: 0xa000 Build ID: 0x1f6f Count: 11
+  - ID: 0xe000 Build ID: 0x1c83 Count: 1
+  - ID: 0x0000 Build ID: 0x0000 Count: 0
+
+
+Header
+======
+Signature:                    50 45 0 0 
+Machine:                      I386
+Number Of Sections:           4
+Pointer To Symbol Table:      0
+Number Of Symbols:            0
+Size Of Optional Header:      e0
+Characteristics:              RELOCS_STRIPPED - EXECUTABLE_IMAGE - LINE_NUMS_STRIPPED - LOCAL_SYMS_STRIPPED - CHARA_32BIT_MACHINE
+Time Date Stamp:              4a5bc010
+
+Optional Header
+===============
+Magic:                           10b
+Major Linker Version:            6
+Minor Linker Version:            0
+Size Of Code:                    1000
+Size Of Initialized Data:        3000
+Size Of Uninitialized Data:      0
+Address Of Entry Point:          154c
+Base Of Code:                    1000
+Base Of Data:                    2000
+Image Base:                      400000
+Section Alignment:               1000
+File Alignment:                  1000
+Major Operating System Version:  4
+Minor Operating System Version:  0
+Major Image Version:             0
+Minor Image Version:             0
+Major Subsystem Version:         4
+Minor Subsystem Version:         0
+Win32 Version Value:             0
+Size Of Image:                   5000
+Size Of Headers:                 1000
+CheckSum:                        0
+Subsystem:                       WINDOWS_GUI
+DLL Characteristics:             
+Size Of Stack Reserve:           100000
+Size Of Stack Commit:            1000
+Size Of Heap Reserve:            100000
+Size Of Heap Commit:             1000
+Loader Flags:                    0
+Number Of RVA And Size:          10
+
+Data directories
+================
+Data directory "EXPORT_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "IMPORT_TABLE"
+RVA: 0x   207c
+Size: 0x  3c
+Section:  .rdata
+
+Data directory "RESOURCE_TABLE"
+RVA: 0x   4000
+Size: 0x  414
+Section:  .rsrc
+
+Data directory "EXCEPTION_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "CERTIFICATE_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "BASE_RELOCATION_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "DEBUG"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "ARCHITECTURE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "GLOBAL_PTR"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "TLS_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "LOAD_CONFIG_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "BOUND_IMPORT"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "IAT"
+RVA: 0x   2000
+Size: 0x  60
+Section:  .rdata
+
+Data directory "DELAY_IMPORT_DESCRIPTOR"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "CLR_RUNTIME_HEADER"
+RVA: 0x   0
+Size: 0x  0
+
+
+Sections
+========
+.text     6d2       1000      1000      1000      0         6.01969   CNT_CODE - MEM_EXECUTE - MEM_READ
+.rdata    280       2000      1000      2000      0         4.596     CNT_INITIALIZED_DATA - MEM_READ
+.data     1c0       3000      1000      3000      0         4.39252   CNT_INITIALIZED_DATA - MEM_READ - MEM_WRITE
+.rsrc     414       4000      1000      4000      0         3.47892   CNT_INITIALIZED_DATA - MEM_READ
+
+Imports
+=======
+KERNEL32.dll        20b8      2000      0         0         
+	 - WaitForSingleObject              2118                2118                390                 
+	 - GetProcAddress                   212e                212e                1a0                 
+	 - LoadLibraryA                     2140                2140                252                 
+	 - GetModuleHandleA                 2150                2150                17f                 
+	 - Sleep                            2164                2164                356                 
+	 - GetStartupInfoA                  226e                226e                1b7                 
+
+MSVCRT.dll          20d4      201c      0         0         
+	 - _local_unwind2                   218e                218e                13c                 
+	 - __p___argv                       21a0                21a0                63                  
+	 - __p___argc                       21ae                21ae                62                  
+	 - _exit                            21c8                21c8                d3                  
+	 - _XcptFilter                      21d0                21d0                48                  
+	 - exit                             21de                21de                249                 
+	 - _except_handler3                 217a                217a                ca                  
+	 - __getmainargs                    21f0                21f0                58                  
+	 - _initterm                        2200                2200                10f                 
+	 - __setusermatherr                 220c                220c                83                  
+	 - _adjust_fdiv                     2220                2220                9d                  
+	 - __p__commode                     2230                2230                6a                  
+	 - __p__fmode                       2240                2240                6f                  
+	 - __set_app_type                   224e                224e                81                  
+	 - _controlfp                       2260                2260                b7                  
+	 - _acmdln                          21e6                21e6                8f                  
+
+
+Resources
+=========
+  [[36mDirectory[0m] ID: 16 - VERSION
+    [[36mDirectory[0m] ID: 01
+      [[33mData[0m] ID: 1033 - ENGLISH/ENGLISH_US
+
+Types: VERSION
+
+Langs: ENGLISH
+
+Sub-langs: ENGLISH_US
+
+Version
+=======
+
+type: 0
+key:  VS_VERSION_INFO
+
+Fixed file info
+===============
+Signature:       feef04bd
+Struct version:  10000
+File version:    6 - 1 - 7600 - 16385
+Product version: 6 - 1 - 7600 - 16385
+File OS:         NT_WINDOWS32
+File type:       APP
+
+String file info
+================
+type:  1
+key:   StringFileInfo
+
+type:   1
+key:    040904B0: (ENGLISH - ENGLISH_US - UTF_16)
+Items:  
+    'CompanyName': 'Microsoft Corporation'
+    'FileDescription': 'waitfor - wait/send a signal over a network'
+    'FileVersion': '6.1.7600.16385 (win7_rtm.090713-1255)'
+    'InternalName': 'waitfor.exe'
+    'LegalCopyright': '© Microsoft Corporation. All rights reserved.'
+    'OriginalFilename': 'waitfor.exe'
+    'ProductName': 'Microsoft® Windows® Operating System'
+    'ProductVersion': '6.1.7600.16385'
+
+
+Var file info
+=============
+type:         1
+key:          VarFileInfo
+Translations: UTF_16/ENGLISH/ENGLISH_US
+
+
+
+
+Symbols
+=======
+
+

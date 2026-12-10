@@ -1,0 +1,406 @@
+Dos Header
+==========
+Magic:                        5a4d
+Used Bytes In The LastPage:   90
+File Size In Pages:           3
+Number Of Relocation:         0
+Header Size In Paragraphs:    4
+Minimum Extra Paragraphs:     0
+Maximum Extra Paragraphs:     ffff
+Initial Relative SS:          0
+Initial SP:                   b8
+Checksum:                     0
+Initial IP:                   0
+Initial Relative CS:          0
+Address Of Relocation Table:  40
+Overlay Number:               0
+OEM id:                       0
+OEM info:                     0
+Address Of New Exe Header:    e0
+
+Rich Header
+===========
+Key: 869efd60
+  - ID: 0x7800 Build ID: 0xc627 Count: 1
+  - ID: 0x0000 Build ID: 0x0000 Count: 1
+  - ID: 0x1000 Build ID: 0x0000 Count: 128
+  - ID: 0x5d00 Build ID: 0xfc30 Count: 11
+  - ID: 0x6e00 Build ID: 0xc627 Count: 39
+  - ID: 0x6d00 Build ID: 0xc627 Count: 114
+  - ID: 0x7d00 Build ID: 0xc627 Count: 21
+  - ID: 0x0000 Build ID: 0x0000 Count: 0
+
+
+Header
+======
+Signature:                    50 45 0 0 
+Machine:                      I386
+Number Of Sections:           6
+Pointer To Symbol Table:      0
+Number Of Symbols:            0
+Size Of Optional Header:      e0
+Characteristics:              RELOCS_STRIPPED - EXECUTABLE_IMAGE - CHARA_32BIT_MACHINE
+Time Date Stamp:              57010194
+
+Optional Header
+===============
+Magic:                           10b
+Major Linker Version:            8
+Minor Linker Version:            0
+Size Of Code:                    2e000
+Size Of Initialized Data:        29000
+Size Of Uninitialized Data:      0
+Address Of Entry Point:          3050
+Base Of Code:                    1000
+Base Of Data:                    2f000
+Image Base:                      400000
+Section Alignment:               1000
+File Alignment:                  1000
+Major Operating System Version:  4
+Minor Operating System Version:  0
+Major Image Version:             0
+Minor Image Version:             0
+Major Subsystem Version:         4
+Minor Subsystem Version:         0
+Win32 Version Value:             0
+Size Of Image:                   8b000
+Size Of Headers:                 1000
+CheckSum:                        400014a6
+Subsystem:                       WINDOWS_GUI
+DLL Characteristics:             
+Size Of Stack Reserve:           100000
+Size Of Stack Commit:            1000
+Size Of Heap Reserve:            100000
+Size Of Heap Commit:             1000
+Loader Flags:                    0
+Number Of RVA And Size:          10
+
+Data directories
+================
+Data directory "EXPORT_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "IMPORT_TABLE"
+RVA: 0x   26750
+Size: 0x  78
+Section:  .text
+
+Data directory "RESOURCE_TABLE"
+RVA: 0x   4d000
+Size: 0x  ab8b
+Section:  .rsrc
+
+Data directory "EXCEPTION_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "CERTIFICATE_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "BASE_RELOCATION_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "DEBUG"
+RVA: 0x   1250
+Size: 0x  1c
+Section:  .text
+
+Data directory "ARCHITECTURE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "GLOBAL_PTR"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "TLS_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "LOAD_CONFIG_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "BOUND_IMPORT"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "IAT"
+RVA: 0x   1000
+Size: 0x  210
+Section:  .text
+
+Data directory "DELAY_IMPORT_DESCRIPTOR"
+RVA: 0x   266ec
+Size: 0x  40
+Section:  .text
+
+Data directory "CLR_RUNTIME_HEADER"
+RVA: 0x   0
+Size: 0x  0
+
+
+Sections
+========
+.text     26390     1000      27000     1000      0         6.64676   CNT_CODE - MEM_EXECUTE - MEM_READ
+~f6c:D    6723      28000     7000      28000     0         7.84887   CNT_CODE - MEM_EXECUTE - MEM_READ
+.data     3164      2f000     2000      2f000     0         2.58647   CNT_INITIALIZED_DATA - MEM_READ - MEM_WRITE
+.erloc    f5f8      33000     10000     31000     0         7.89694   CNT_INITIALIZED_DATA - MEM_READ - MEM_WRITE
+B;z^#     9331      43000     a000      41000     0         7.87531   CNT_INITIALIZED_DATA - MEM_READ - MEM_WRITE
+.rsrc     3db8b     4d000     b000      4b000     0         1.69676   CNT_INITIALIZED_DATA - MEM_READ
+
+Imports
+=======
+USER32.dll          269cc     1204      0         0         
+	 - GetProcessWindowStation          269ec               269ec               14a                 
+	 - CreateMDIWindowW                 269d8               269d8               5c                  
+
+KERNEL32.dll        267d0     1008      0         0         
+	 - LocalAlloc                       27364               27364               247                 
+	 - WriteFile                        26a12               26a12               38b                 
+	 - GetThreadPriorityBoost           26a1e               26a1e               1ce                 
+	 - GetCurrentThread                 26a38               26a38               13d                 
+	 - GetThreadPriority                26a4c               26a4c               1cd                 
+	 - GetCPInfoExA                     26a60               26a60               fe                  
+	 - GetTickCount                     26a70               26a70               1d1                 
+	 - FileTimeToDosDateTime            26a80               26a80               c1                  
+	 - LocalSize                        26a98               26a98               250                 
+	 - GetConsoleCP                     26aa4               26aa4               11b                 
+	 - EnumCalendarInfoA                26ab4               26ab4               97                  
+	 - FindActCtxSectionGuid            26ac8               26ac8               c7                  
+	 - GetStringTypeExA                 26ae0               26ae0               1b0                 
+	 - IsWow64Process                   26af4               26af4               232                 
+	 - ExpandEnvironmentStringsA        26b06               26b06               b9                  
+	 - GetShortPathNameW                26b22               26b22               1ab                 
+	 - LocalFlags                       26b36               26b36               24a                 
+	 - EnumDateFormatsExA               26b44               26b44               9c                  
+	 - IsBadHugeReadPtr                 26b5a               26b5a               222                 
+	 - MoveFileA                        26b6e               26b6e               25d                 
+	 - GetProcessTimes                  26b7a               26b7a               1a0                 
+	 - LocalFree                        27372               27372               24b                 
+	 - lstrcmpA                         26ba2               26ba2               3a7                 
+	 - GetProfileSectionA               26bae               26bae               1a5                 
+	 - InterlockedIncrement             26bc4               26bc4               21d                 
+	 - CloseHandle                      26bdc               26bdc               31                  
+	 - MoveFileWithProgressW            26bea               26bea               262                 
+	 - GetCalendarInfoA                 26c02               26c02               100                 
+	 - GetLocaleInfoA                   26c16               26c16               16b                 
+	 - CreateFileW                      26c28               26c28               52                  
+	 - SetComputerNameExA               26c36               26c36               2d5                 
+	 - GetVolumeNameForVolumeMountPointA26c4c               26c4c               1df                 
+	 - EnumSystemLocalesA               26c70               26c70               ac                  
+	 - GetCalendarInfoW                 26c86               26c86               101                 
+	 - GetNamedPipeHandleStateW         26c9a               26c9a               17a                 
+	 - GetStringTypeA                   26cb6               26cb6               1af                 
+	 - InterlockedPushEntrySList        26cc8               26cc8               21f                 
+	 - MoveFileWithProgressA            26ce4               26ce4               261                 
+	 - WaitForMultipleObjectsEx         26cfc               26cfc               379                 
+	 - GlobalFlags                      26d18               26d18               1f0                 
+	 - SetEnvironmentVariableA          2734a               2734a               2fe                 
+	 - CompareStringW                   27338               27338               38                  
+	 - CompareStringA                   27326               27326               37                  
+	 - WriteConsoleInputW               26b8c               26b8c               384                 
+	 - GetFileType                      26f00               26f00               15e                 
+	 - ReadFile                         2731a               2731a               2a3                 
+	 - GetLocaleInfoW                   27308               27308               16c                 
+	 - GetCommandLineA                  26db6               26db6               109                 
+	 - GetVersionExA                    26dc8               26dc8               1db                 
+	 - GetStartupInfoA                  26dd8               26dd8               1ac                 
+	 - SetUnhandledExceptionFilter      26dea               26dea               332                 
+	 - GetProcAddress                   26e08               26e08               197                 
+	 - GetModuleHandleA                 26e1a               26e1a               175                 
+	 - ExitProcess                      26e2e               26e2e               b6                  
+	 - GetStdHandle                     26e3c               26e3c               1ae                 
+	 - GetModuleFileNameA               26e4c               26e4c               173                 
+	 - FreeEnvironmentStringsA          26e62               26e62               ee                  
+	 - GetEnvironmentStrings            26e7c               26e7c               14d                 
+	 - FreeEnvironmentStringsW          26e94               26e94               ef                  
+	 - WideCharToMultiByte              26eae               26eae               37e                 
+	 - GetLastError                     26ec4               26ec4               168                 
+	 - GetEnvironmentStringsW           26ed4               26ed4               14f                 
+	 - SetHandleCount                   26eee               26eee               30f                 
+	 - RaiseException                   2737e               2737e               296                 
+	 - DeleteCriticalSection            26f0e               26f0e               7f                  
+	 - TlsGetValue                      26f26               26f26               34d                 
+	 - TlsAlloc                         26f34               26f34               34b                 
+	 - TlsSetValue                      26f40               26f40               34e                 
+	 - TlsFree                          26f4e               26f4e               34c                 
+	 - SetLastError                     26f58               26f58               313                 
+	 - InterlockedDecrement             26f68               26f68               219                 
+	 - GetCurrentThreadId               26f80               26f80               13e                 
+	 - HeapDestroy                      26f96               26f96               206                 
+	 - HeapCreate                       26fa4               26fa4               204                 
+	 - VirtualFree                      26fb2               26fb2               36d                 
+	 - HeapFree                         26fc0               26fc0               208                 
+	 - QueryPerformanceCounter          26fcc               26fcc               291                 
+	 - GetCurrentProcessId              26fe6               26fe6               13c                 
+	 - GetSystemTimeAsFileTime          26ffc               26ffc               1bd                 
+	 - EnterCriticalSection             27016               27016               96                  
+	 - LeaveCriticalSection             2702e               2702e               240                 
+	 - OutputDebugStringA               27046               27046               27b                 
+	 - GetCPInfo                        2705c               2705c               fd                  
+	 - GetACP                           27068               27068               f6                  
+	 - GetOEMCP                         27072               27072               18a                 
+	 - GetConsoleMode                   2707e               2707e               12c                 
+	 - FlushFileBuffers                 27090               27090               e6                  
+	 - FatalAppExitA                    270a4               270a4               be                  
+	 - SetConsoleCtrlHandler            270b4               270b4               2db                 
+	 - FreeLibrary                      270cc               270cc               f0                  
+	 - InterlockedExchange              270da               270da               21a                 
+	 - LoadLibraryA                     270f0               270f0               241                 
+	 - InitializeCriticalSection        27100               27100               215                 
+	 - GetModuleHandleW                 2711c               2711c               178                 
+	 - HeapAlloc                        27130               27130               202                 
+	 - Sleep                            2713c               2713c               33e                 
+	 - VirtualAlloc                     27144               27144               36a                 
+	 - HeapReAlloc                      27154               27154               20c                 
+	 - RtlUnwind                        27162               27162               2c4                 
+	 - SetFilePointer                   2716e               2716e               306                 
+	 - LCMapStringA                     27180               27180               233                 
+	 - MultiByteToWideChar              27190               27190               264                 
+	 - LCMapStringW                     271a6               271a6               234                 
+	 - GetStringTypeW                   271b6               271b6               1b2                 
+	 - GetTimeFormatA                   271c8               271c8               1d2                 
+	 - GetDateFormatA                   271da               271da               13f                 
+	 - GetUserDefaultLCID               271ec               271ec               1d5                 
+	 - IsValidLocale                    27202               27202               230                 
+	 - IsValidCodePage                  27212               27212               22e                 
+	 - WriteConsoleA                    27224               27224               380                 
+	 - GetConsoleOutputCP               27234               27234               12e                 
+	 - WriteConsoleW                    2724a               2724a               38a                 
+	 - SetStdHandle                     2725a               2725a               321                 
+	 - UnhandledExceptionFilter         2726a               2726a               357                 
+	 - TerminateProcess                 27286               27286               346                 
+	 - GetCurrentProcess                2729a               2729a               13b                 
+	 - VirtualProtect                   272ae               272ae               370                 
+	 - GetSystemInfo                    272c0               272c0               1b8                 
+	 - VirtualQuery                     272d0               272d0               372                 
+	 - GetTimeZoneInformation           272e0               272e0               1d4                 
+	 - CreateFileA                      272fa               272fa               4f                  
+
+MPRAPI.dll          269b8     11f0      0         0         
+	 - MprAdminServerGetInfo            26d4a               26d4a               34                  
+	 - MprAdminMIBEntrySet              26d34               26d34               27                  
+
+CLUSAPI.dll         267c8     1000      0         0         
+	 - OfflineClusterResource           26d6e               26d6e               5c                  
+
+SHELL32.dll         269c4     11fc      0         0         
+	 - SHQueryRecycleBinW               26d94               26d94               e1                  
+
+
+Debug
+=====
+Characteristics:    0
+Timestamp:          570101df
+Major version:      0
+Minor version:      0
+Type:               CODEVIEW
+Size of data:       36
+Address of rawdata: 2e5c
+Pointer to rawdata: 2e5c
+
+Code View Signature:  PDB_70
+
+
+
+Resources
+=========
+  [[36mDirectory[0m] [44mMUI[0m
+    [[36mDirectory[0m] ID: 01
+      [[33mData[0m] ID: 1033 - ENGLISH/ENGLISH_US
+  [[36mDirectory[0m] ID: 02 - BITMAP
+    [[36mDirectory[0m] ID: 901
+      [[33mData[0m] ID: 1033 - ENGLISH/ENGLISH_US
+    [[36mDirectory[0m] ID: 1901
+      [[33mData[0m] ID: 1033 - ENGLISH/ENGLISH_US
+  [[36mDirectory[0m] ID: 16 - VERSION
+    [[36mDirectory[0m] ID: 01
+      [[33mData[0m] ID: 1033 - ENGLISH/ENGLISH_US
+  [[36mDirectory[0m] ID: 24 - MANIFEST
+    [[36mDirectory[0m] ID: 02
+      [[33mData[0m] ID: 1033 - ENGLISH/ENGLISH_US
+
+Types: BITMAP - VERSION - MANIFEST
+
+Langs: ENGLISH
+
+Sub-langs: ENGLISH_US
+
+Manifest
+========
+
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<!-- Copyright (c) Microsoft Corporation -->
+<assembly xmlns="urn:schemas-microsoft-com:asm.v1" manifestVersion="1.0">
+<assemblyIdentity
+    name="Microsoft.Windows.Authentication.SmartcardCredentialProvider"
+    processorArchitecture="x86"
+    version="5.1.0.0"
+    type="win32"/>
+<description>SmartcardCredentialProvider</description>
+<dependency>
+    <dependentAssembly>
+        <assemblyIdentity
+            type="win32"
+            name="Microsoft.Windows.Common-Controls"
+            version="6.0.0.0"
+            processorArchitecture="*"
+            publicKeyToken="6595b64144ccf1df"
+            language="*"
+        />
+    </dependentAssembly>
+</dependency>
+</assembly>
+
+
+
+Version
+=======
+
+type: 0
+key:  VS_VERSION_INFO
+
+Fixed file info
+===============
+Signature:       feef04bd
+Struct version:  10000
+File version:    10 - 0 - 10240 - 16384
+Product version: 10 - 0 - 10240 - 16384
+File OS:         NT_WINDOWS32
+File type:       DLL
+
+String file info
+================
+type:  1
+key:   StringFileInfo
+
+type:   1
+key:    040904B0: (ENGLISH - ENGLISH_US - UTF_16)
+Items:  
+    'CompanyName': 'Microsoft Corporation'
+    'FileDescription': 'Windows Smartcard Credential Provider'
+    'FileVersion': '10.0.10240.16384 (th1.150709-1700)'
+    'InternalName': 'SmartcardCredentialProvider.dll'
+    'LegalCopyright': '© Microsoft Corporation. All rights reserved.'
+    'OriginalFilename': 'SmartcardCredentialProvider.dll'
+    'ProductName': 'Microsoft® Windows® Operating System'
+    'ProductVersion': '10.0.10240.16384'
+
+
+Var file info
+=============
+type:         1
+key:          VarFileInfo
+Translations: UTF_16/ENGLISH/ENGLISH_US
+
+
+
+
+Symbols
+=======
+
+

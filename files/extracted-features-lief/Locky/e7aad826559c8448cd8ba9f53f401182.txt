@@ -1,0 +1,396 @@
+Dos Header
+==========
+Magic:                        5a4d
+Used Bytes In The LastPage:   90
+File Size In Pages:           3
+Number Of Relocation:         0
+Header Size In Paragraphs:    4
+Minimum Extra Paragraphs:     0
+Maximum Extra Paragraphs:     ffff
+Initial Relative SS:          0
+Initial SP:                   b8
+Checksum:                     0
+Initial IP:                   0
+Initial Relative CS:          0
+Address Of Relocation Table:  40
+Overlay Number:               0
+OEM id:                       0
+OEM info:                     0
+Address Of New Exe Header:    e8
+
+Rich Header
+===========
+Key: 2699e72b
+  - ID: 0x6000 Build ID: 0x6c70 Count: 1
+  - ID: 0xb000 Build ID: 0x2636 Count: 1
+  - ID: 0x0000 Build ID: 0x0000 Count: 84
+  - ID: 0x1300 Build ID: 0x1f62 Count: 95
+  - ID: 0x1000 Build ID: 0x0000 Count: 86
+  - ID: 0x4000 Build ID: 0x1f6f Count: 249
+  - ID: 0xe000 Build ID: 0x1c83 Count: 1
+  - ID: 0xa000 Build ID: 0x1f6f Count: 30
+  - ID: 0x0000 Build ID: 0x0000 Count: 0
+
+
+Header
+======
+Signature:                    50 45 0 0 
+Machine:                      I386
+Number Of Sections:           4
+Pointer To Symbol Table:      0
+Number Of Symbols:            0
+Size Of Optional Header:      e0
+Characteristics:              RELOCS_STRIPPED - EXECUTABLE_IMAGE - LINE_NUMS_STRIPPED - LOCAL_SYMS_STRIPPED - CHARA_32BIT_MACHINE
+Time Date Stamp:              47eb4e79
+
+Optional Header
+===============
+Magic:                           10b
+Major Linker Version:            6
+Minor Linker Version:            0
+Size Of Code:                    e000
+Size Of Initialized Data:        2e000
+Size Of Uninitialized Data:      0
+Address Of Entry Point:          df12
+Base Of Code:                    1000
+Base Of Data:                    f000
+Image Base:                      400000
+Section Alignment:               1000
+File Alignment:                  1000
+Major Operating System Version:  4
+Minor Operating System Version:  0
+Major Image Version:             0
+Minor Image Version:             0
+Major Subsystem Version:         4
+Minor Subsystem Version:         0
+Win32 Version Value:             0
+Size Of Image:                   3d000
+Size Of Headers:                 1000
+CheckSum:                        0
+Subsystem:                       WINDOWS_GUI
+DLL Characteristics:             
+Size Of Stack Reserve:           100000
+Size Of Stack Commit:            1000
+Size Of Heap Reserve:            100000
+Size Of Heap Commit:             1000
+Loader Flags:                    0
+Number Of RVA And Size:          10
+
+Data directories
+================
+Data directory "EXPORT_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "IMPORT_TABLE"
+RVA: 0x   f194
+Size: 0x  a0
+Section:  .rdata
+
+Data directory "RESOURCE_TABLE"
+RVA: 0x   2f000
+Size: 0x  de18
+Section:  .rsrc
+
+Data directory "EXCEPTION_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "CERTIFICATE_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "BASE_RELOCATION_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "DEBUG"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "ARCHITECTURE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "GLOBAL_PTR"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "TLS_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "LOAD_CONFIG_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "BOUND_IMPORT"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "IAT"
+RVA: 0x   f000
+Size: 0x  184
+Section:  .rdata
+
+Data directory "DELAY_IMPORT_DESCRIPTOR"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "CLR_RUNTIME_HEADER"
+RVA: 0x   0
+Size: 0x  0
+
+
+Sections
+========
+.text     d0ac      1000      e000      1000      0         7.61262   CNT_CODE - MEM_EXECUTE - MEM_READ
+.rdata    aae       f000      1000      f000      0         5.17005   CNT_INITIALIZED_DATA - MEM_READ
+.data     1e594     10000     2000      10000     0         3.59309   CNT_INITIALIZED_DATA - MEM_READ - MEM_WRITE
+.rsrc     de18      2f000     e000      12000     0         7.84007   CNT_INITIALIZED_DATA - MEM_READ
+
+Imports
+=======
+IMM32.dll           f300      f0cc      0         0         
+	 - ImmGetConversionListW            f4cc                f4cc                20                  
+	 - ImmGetDescriptionW               f4b6                f4b6                24                  
+	 - ImmEnumRegisterWordW             f49e                f49e                f                   
+	 - ImmRegisterWordW                 f48a                f48a                4e                  
+	 - ImmGetDescriptionA               f474                f474                23                  
+	 - ImmGetIMEFileNameA               f45e                f45e                2b                  
+	 - ImmGetCandidateListW             f446                f446                17                  
+	 - ImmGetStatusWindowPos            f42e                f42e                34                  
+	 - ImmInstallIMEA                   f41c                f41c                3d                  
+	 - ImmGetCompositionFontA           f402                f402                19                  
+	 - ImmConfigureIMEW                 f3ee                f3ee                5                   
+	 - ImmGetCompositionStringA         f3d2                f3d2                1b                  
+	 - ImmSetCompositionFontW           f3b8                f3b8                58                  
+
+GDI32.dll           f280      f04c      0         0         
+	 - EnumFontFamiliesA                f52e                f52e                8a                  
+	 - GetClipRgn                       f542                f542                11b                 
+	 - CreateFontIndirectA              f550                f550                37                  
+	 - GetCharWidthA                    f566                f566                112                 
+	 - GetBitmapBits                    f576                f576                105                 
+	 - ExtFloodFill                     f586                f586                9c                  
+	 - CreatePen                        f596                f596                44                  
+	 - RealizePalette                   f5a2                f5a2                1ac                 
+	 - CreateFontW                      f5b4                f5b4                3b                  
+	 - SetDIBColorTable                 f5c2                f5c2                1d5                 
+	 - GetSystemPaletteEntries          f5d6                f5d6                163                 
+	 - CloseEnhMetaFile                 f5f0                f5f0                19                  
+	 - ScaleViewportExtEx               f604                f604                1c1                 
+	 - SaveDC                           f524                f524                1c0                 
+	 - CreateEllipticRgn                f63a                f63a                32                  
+	 - SetDeviceGammaRamp               f64e                f64e                1d8                 
+	 - RestoreDC                        f664                f664                1b9                 
+	 - DPtoLP                           f670                f670                4e                  
+	 - GetTextFaceA                     f67a                f67a                173                 
+	 - GetObjectA                       f68a                f68a                14f                 
+	 - PolyBezier                       f698                f698                19c                 
+	 - CreateICA                        f6a6                f6a6                3e                  
+	 - SetTextAlign                     f6b2                f6b2                1f1                 
+	 - GetBrushOrgEx                    f6c2                f6c2                10a                 
+	 - GetRgnBox                        f6d2                f6d2                15e                 
+	 - GetTextColor                     f6de                f6de                169                 
+	 - StartDocA                        f518                f518                1fc                 
+	 - Chord                            f510                f510                18                  
+	 - CreateMetaFileA                  f4fe                f4fe                40                  
+	 - CreateRectRgn                    f4ee                f4ee                48                  
+	 - GetEnhMetaFilePaletteEntries     f61a                f61a                12f                 
+
+ADVAPI32.dll        f234      f000      0         0         
+	 - RegSetValueA                     f734                f734                185                 
+	 - OpenSCManagerW                   f844                f844                146                 
+	 - EnumServicesStatusA              f82e                f82e                95                  
+	 - GetSidIdentifierAuthority        f812                f812                c7                  
+	 - AdjustTokenPrivileges            f7fa                f7fa                17                  
+	 - CopySid                          f7f0                f7f0                45                  
+	 - RegCreateKeyExW                  f7de                f7de                160                 
+	 - GetSidSubAuthority               f7c8                f7c8                c9                  
+	 - ReadEventLogW                    f7b8                f7b8                159                 
+	 - LsaFreeMemory                    f7a8                f7a8                10a                 
+	 - GetEffectiveRightsFromAclW       f78a                f78a                a7                  
+	 - ReportEventW                     f77a                f77a                192                 
+	 - CreateServiceW                   f768                f768                4d                  
+	 - RegQueryInfoKeyW                 f754                f754                177                 
+	 - RegEnumKeyExA                    f744                f744                167                 
+	 - LookupPrivilegeValueW            f71c                f71c                f6                  
+	 - OpenServiceA                     f70c                f70c                147                 
+	 - SetServiceStatus                 f6f8                f6f8                1ae                 
+
+VERSION.dll         f380      f14c      0         0         
+	 - GetFileVersionInfoA              f87a                f87a                0                   
+	 - VerQueryValueA                   f890                f890                a                   
+	 - VerInstallFileA                  f8a2                f8a2                6                   
+	 - GetFileVersionInfoSizeW          f8b4                f8b4                2                   
+	 - GetFileVersionInfoSizeA          f8ce                f8ce                1                   
+	 - GetFileVersionInfoW              f864                f864                3                   
+
+urlmon.dll          f39c      f168      0         0         
+	 - RegisterFormatEnumerator         f916                f916                34                  
+	 - RegisterBindStatusCallback       f932                f932                33                  
+	 - RegisterMediaTypes               f950                f950                36                  
+	 - FindMimeFromData                 f966                f966                20                  
+	 - CoInternetGetProtocolFlags       f97a                f97a                b                   
+	 - CoInternetCreateSecurityManager  f8f4                f8f4                9                   
+
+KERNEL32.dll        f338      f104      0         0         
+	 - LocalFlags                       fa9c                fa9c                150                 
+	 - GetCalendarInfoW                 fa88                fa88                126                 
+	 - LoadLibraryW                     f9a4                f9a4                1c5                 
+
+MSVCRT.dll          f348      f114      0         0         
+	 - _controlfp                       fa7a                fa7a                b7                  
+	 - _snwscanf                        fa5a                fa5a                ca                  
+	 - __set_app_type                   fa48                fa48                81                  
+	 - __p__commode                     fa2a                fa2a                6a                  
+	 - _adjust_fdiv                     fa1a                fa1a                9d                  
+	 - __setusermatherr                 fa06                fa06                83                  
+	 - _initterm                        f9fa                f9fa                10f                 
+	 - __getmainargs                    f9ea                f9ea                58                  
+	 - __p__fmode                       fa3a                fa3a                6f                  
+	 - _ltoa                            f9c2                f9c2                d3                  
+	 - _ctime64                         f9ca                f9ca                48                  
+	 - log                              f9d8                f9d8                249                 
+	 - _acmdln                          f9e0                f9e0                8f                  
+
+
+Resources
+=========
+  [[36mDirectory[0m] ID: 03 - ICON
+    [[36mDirectory[0m] ID: 4123
+      [[33mData[0m] ID: 2067 - DUTCH/DUTCH_BELGIAN
+    [[36mDirectory[0m] ID: 4124
+      [[33mData[0m] ID: 2067 - DUTCH/DUTCH_BELGIAN
+    [[36mDirectory[0m] ID: 4125
+      [[33mData[0m] ID: 2067 - DUTCH/DUTCH_BELGIAN
+    [[36mDirectory[0m] ID: 4126
+      [[33mData[0m] ID: 2067 - DUTCH/DUTCH_BELGIAN
+  [[36mDirectory[0m] ID: 05 - DIALOG
+    [[36mDirectory[0m] ID: 1665
+      [[33mData[0m] ID: 2067 - DUTCH/DUTCH_BELGIAN
+    [[36mDirectory[0m] ID: 1666
+      [[33mData[0m] ID: 2067 - DUTCH/DUTCH_BELGIAN
+  [[36mDirectory[0m] ID: 09 - ACCELERATOR
+    [[36mDirectory[0m] ID: 3364
+      [[33mData[0m] ID: 2067 - DUTCH/DUTCH_BELGIAN
+    [[36mDirectory[0m] ID: 3365
+      [[33mData[0m] ID: 2067 - DUTCH/DUTCH_BELGIAN
+    [[36mDirectory[0m] ID: 3366
+      [[33mData[0m] ID: 2067 - DUTCH/DUTCH_BELGIAN
+    [[36mDirectory[0m] ID: 3367
+      [[33mData[0m] ID: 2067 - DUTCH/DUTCH_BELGIAN
+    [[36mDirectory[0m] ID: 3368
+      [[33mData[0m] ID: 2067 - DUTCH/DUTCH_BELGIAN
+    [[36mDirectory[0m] ID: 3369
+      [[33mData[0m] ID: 2067 - DUTCH/DUTCH_BELGIAN
+    [[36mDirectory[0m] ID: 3370
+      [[33mData[0m] ID: 2067 - DUTCH/DUTCH_BELGIAN
+  [[36mDirectory[0m] ID: 10 - RCDATA
+    [[36mDirectory[0m] ID: 3783
+      [[33mData[0m] ID: 2067 - DUTCH/DUTCH_BELGIAN
+    [[36mDirectory[0m] ID: 3784
+      [[33mData[0m] ID: 2067 - DUTCH/DUTCH_BELGIAN
+    [[36mDirectory[0m] ID: 3785
+      [[33mData[0m] ID: 2067 - DUTCH/DUTCH_BELGIAN
+  [[36mDirectory[0m] ID: 14 - GROUP_ICON
+    [[36mDirectory[0m] ID: 3794
+      [[33mData[0m] ID: 2067 - DUTCH/DUTCH_BELGIAN
+    [[36mDirectory[0m] ID: 3795
+      [[33mData[0m] ID: 2067 - DUTCH/DUTCH_BELGIAN
+    [[36mDirectory[0m] ID: 3796
+      [[33mData[0m] ID: 2067 - DUTCH/DUTCH_BELGIAN
+    [[36mDirectory[0m] ID: 3797
+      [[33mData[0m] ID: 2067 - DUTCH/DUTCH_BELGIAN
+  [[36mDirectory[0m] ID: 16 - VERSION
+    [[36mDirectory[0m] ID: 62657
+      [[33mData[0m] ID: 2067 - DUTCH/DUTCH_BELGIAN
+
+Types: ICON - DIALOG - ACCELERATOR - RCDATA - GROUP_ICON - VERSION
+
+Langs: DUTCH
+
+Sub-langs: DUTCH_BELGIAN
+
+Version
+=======
+
+type: 0
+key:  VS_VERSION_INFO
+
+Fixed file info
+===============
+Signature:       feef04bd
+Struct version:  10000
+File version:    3 - 9 - 2 - 1
+Product version: 3 - 9 - 2 - 1
+File OS:         NT_WINDOWS32
+File type:       APP
+
+String file info
+================
+type:  1
+key:   StringFileInfo
+
+type:   1
+key:    040904E2: (ENGLISH - ENGLISH_US - WINDOWS_1250)
+Items:  
+    'CompanyName': 'Jay Elaraj'
+    'FileDescription': 'Helices'
+    'FileVersion': '3.9.2.1'
+    'InternalName': 'Kiss.exe'
+    'OriginalFilename': 'Kiss.exe'
+    'ProductName': 'Hoverer'
+    'ProductVersion': '3.9.2.1'
+
+
+Var file info
+=============
+type:         1
+key:          VarFileInfo
+Translations: WINDOWS_1250/ENGLISH/ENGLISH_US
+
+
+Icon #0 : 
+ID:                              101b
+Size:                            24x24 pixels
+Color count:                     0
+Reserved:                        0
+Planes:                          1
+Bit count:                       4
+Hash:                            ffffffffb7999635
+
+Icon #1 : 
+ID:                              101c
+Size:                            32x32 pixels
+Color count:                     0
+Reserved:                        0
+Planes:                          1
+Bit count:                       18
+Hash:                            ffffffffcd7607f5
+
+Icon #2 : 
+ID:                              101d
+Size:                            24x24 pixels
+Color count:                     0
+Reserved:                        0
+Planes:                          1
+Bit count:                       8
+Hash:                            66ce5293
+
+Icon #3 : 
+ID:                              101e
+Size:                            24x24 pixels
+Color count:                     0
+Reserved:                        0
+Planes:                          1
+Bit count:                       4
+Hash:                            1e76abb6
+
+
+
+Symbols
+=======
+
+

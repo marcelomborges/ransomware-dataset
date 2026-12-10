@@ -1,0 +1,618 @@
+Dos Header
+==========
+Magic:                        5a4d
+Used Bytes In The LastPage:   90
+File Size In Pages:           3
+Number Of Relocation:         0
+Header Size In Paragraphs:    4
+Minimum Extra Paragraphs:     0
+Maximum Extra Paragraphs:     ffff
+Initial Relative SS:          0
+Initial SP:                   b8
+Checksum:                     0
+Initial IP:                   0
+Initial Relative CS:          0
+Address Of Relocation Table:  40
+Overlay Number:               0
+OEM id:                       0
+OEM info:                     0
+Address Of New Exe Header:    f0
+
+Rich Header
+===========
+Key: 9b2cedb7
+  - ID: 0xcc00 Build ID: 0xecc2 Count: 1
+  - ID: 0x9700 Build ID: 0x0000 Count: 1
+  - ID: 0xc900 Build ID: 0xecc2 Count: 1
+  - ID: 0xd300 Build ID: 0xecc2 Count: 67
+  - ID: 0x9300 Build ID: 0x7809 Count: 33
+  - ID: 0x1000 Build ID: 0x0000 Count: 316
+  - ID: 0x9500 Build ID: 0x7809 Count: 3
+  - ID: 0x8300 Build ID: 0x7809 Count: 1
+  - ID: 0x8400 Build ID: 0x7809 Count: 1
+  - ID: 0x0000 Build ID: 0x0000 Count: 0
+
+
+Header
+======
+Signature:                    50 45 0 0 
+Machine:                      I386
+Number Of Sections:           5
+Pointer To Symbol Table:      0
+Number Of Symbols:            0
+Size Of Optional Header:      e0
+Characteristics:              EXECUTABLE_IMAGE - CHARA_32BIT_MACHINE
+Time Date Stamp:              522b3ef5
+
+Optional Header
+===============
+Magic:                           10b
+Major Linker Version:            b
+Minor Linker Version:            0
+Size Of Code:                    fc00
+Size Of Initialized Data:        45600
+Size Of Uninitialized Data:      0
+Address Of Entry Point:          1e00
+Base Of Code:                    1000
+Base Of Data:                    11000
+Image Base:                      400000
+Section Alignment:               1000
+File Alignment:                  200
+Major Operating System Version:  5
+Minor Operating System Version:  1
+Major Image Version:             0
+Minor Image Version:             0
+Major Subsystem Version:         5
+Minor Subsystem Version:         1
+Win32 Version Value:             0
+Size Of Image:                   57000
+Size Of Headers:                 1000
+CheckSum:                        0
+Subsystem:                       WINDOWS_GUI
+DLL Characteristics:             
+- DYNAMIC_BASE
+- NX_COMPAT
+- TERMINAL_SERVER_AWARE
+Size Of Stack Reserve:           100000
+Size Of Stack Commit:            1000
+Size Of Heap Reserve:            100000
+Size Of Heap Commit:             1000
+Loader Flags:                    0
+Number Of RVA And Size:          10
+
+Data directories
+================
+Data directory "EXPORT_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "IMPORT_TABLE"
+RVA: 0x   13dbc
+Size: 0x  12c
+Section:  .rdata
+
+Data directory "RESOURCE_TABLE"
+RVA: 0x   17000
+Size: 0x  3df78
+Section:  .rsrc
+
+Data directory "EXCEPTION_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "CERTIFICATE_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "BASE_RELOCATION_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "DEBUG"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "ARCHITECTURE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "GLOBAL_PTR"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "TLS_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "LOAD_CONFIG_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "BOUND_IMPORT"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "IAT"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "DELAY_IMPORT_DESCRIPTOR"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "CLR_RUNTIME_HEADER"
+RVA: 0x   0
+Size: 0x  0
+
+
+Sections
+========
+.text     fa90      1000      fc00      400       0         6.36246   CNT_CODE - MEM_EXECUTE - MEM_READ
+.rdata    45e8      11000     4600      10000     0         4.40344   CNT_INITIALIZED_DATA - MEM_READ
+.data     f24       16000     200       14600     0         2.09609   CNT_INITIALIZED_DATA - MEM_READ - MEM_WRITE
+.rsrc     3df78     17000     3e000     14800     0         7.96704   CNT_INITIALIZED_DATA - MEM_READ
+.reloc    1f3c      55000     2000      52800     0         -0        CNT_INITIALIZED_DATA - MEM_DISCARDABLE - MEM_READ
+
+Imports
+=======
+KERNEL32.DLL        0         110bc     0         0         
+	 - LoadLibraryW                     143d2               143d2               0                   
+	 - FreeLibrary                      143e0               143e0               0                   
+	 - GetProcAddress                   143ee               143ee               0                   
+	 - WideCharToMultiByte              143fe               143fe               0                   
+	 - MultiByteToWideChar              14414               14414               0                   
+	 - lstrcmpA                         1442a               1442a               0                   
+	 - GlobalLock                       14434               14434               0                   
+	 - GlobalAlloc                      14440               14440               0                   
+	 - GlobalUnlock                     1444e               1444e               0                   
+	 - GlobalFree                       1445c               1445c               0                   
+	 - CreateMutexW                     14468               14468               0                   
+	 - ReleaseMutex                     14476               14476               0                   
+	 - FindResourceExW                  14484               14484               0                   
+	 - LoadResource                     14496               14496               0                   
+	 - SizeofResource                   144a4               144a4               0                   
+	 - LockResource                     144b4               144b4               0                   
+	 - CreateProcessW                   144c2               144c2               0                   
+	 - SetFilePointerEx                 144d2               144d2               0                   
+	 - FindNextFileW                    144e4               144e4               0                   
+	 - SystemTimeToFileTime             144f4               144f4               0                   
+	 - FileTimeToSystemTime             1450a               1450a               0                   
+	 - FileTimeToLocalFileTime          14520               14520               0                   
+	 - GetSystemTime                    1453a               1453a               0                   
+	 - GetDateFormatW                   1454a               1454a               0                   
+	 - GetTimeFormatW                   1455a               1455a               0                   
+	 - GetCurrentThreadId               1456a               1456a               0                   
+	 - HeapReAlloc                      1457e               1457e               0                   
+	 - HeapAlloc                        1458c               1458c               0                   
+	 - HeapFree                         14598               14598               0                   
+	 - GetProcessHeap                   145a2               145a2               0                   
+	 - GetEnvironmentVariableW          145b2               145b2               0                   
+	 - CopyFileExW                      145cc               145cc               0                   
+	 - GetUserDefaultUILanguage         145da               145da               0                   
+	 - DeleteCriticalSection            145f4               145f4               0                   
+	 - FindClose                        1460c               1460c               0                   
+	 - FindFirstFileW                   14618               14618               0                   
+	 - DeleteFileW                      14628               14628               0                   
+	 - GetFileTime                      14636               14636               0                   
+	 - SetLastError                     14644               14644               0                   
+	 - GetFileSizeEx                    14652               14652               0                   
+	 - FlushFileBuffers                 14662               14662               0                   
+	 - ReadFile                         14674               14674               0                   
+	 - WriteFile                        1467e               1467e               0                   
+	 - SetFileTime                      1468a               1468a               0                   
+	 - ResumeThread                     14698               14698               0                   
+	 - EnterCriticalSection             146a6               146a6               0                   
+	 - LeaveCriticalSection             146bc               146bc               0                   
+	 - InitializeCriticalSection        146d2               146d2               0                   
+	 - QueryPerformanceCounter          146ee               146ee               0                   
+	 - SetFileAttributesW               14708               14708               0                   
+	 - CreateFileW                      1471c               1471c               0                   
+	 - GetFileAttributesW               1472a               1472a               0                   
+	 - Sleep                            1473e               1473e               0                   
+	 - GetTickCount                     14746               14746               0                   
+	 - MoveFileExW                      14754               14754               0                   
+	 - ExpandEnvironmentStringsW        14762               14762               0                   
+	 - GetVolumeInformationW            1477e               1477e               0                   
+	 - GetDiskFreeSpaceExW              14796               14796               0                   
+	 - WaitForMultipleObjects           147ac               147ac               0                   
+	 - ResetEvent                       147c4               147c4               0                   
+	 - GetTempPathW                     147d0               147d0               0                   
+	 - GetLogicalDrives                 147de               147de               0                   
+	 - GetDriveTypeW                    147f0               147f0               0                   
+	 - LocalFree                        14800               14800               0                   
+	 - CloseHandle                      1480c               1480c               0                   
+	 - CreateEventW                     1481a               1481a               0                   
+	 - GetLastError                     14828               14828               0                   
+	 - GetHandleInformation             14836               14836               0                   
+	 - SetThreadPriority                1484c               1484c               0                   
+	 - GetModuleFileNameW               14860               14860               0                   
+	 - GetCurrentThread                 14874               14874               0                   
+	 - GetModuleHandleW                 14886               14886               0                   
+	 - SetEvent                         14898               14898               0                   
+	 - GetComputerNameW                 148a2               148a2               0                   
+	 - WaitForSingleObject              148b4               148b4               0                   
+	 - SetErrorMode                     148ca               148ca               0                   
+	 - GetCommandLineW                  148d8               148d8               0                   
+	 - ExitProcess                      148ea               148ea               0                   
+	 - CreateThread                     148f8               148f8               0                   
+
+ADVAPI32.dll        0         11000     0         0         
+	 - CryptAcquireContextW             14906               14906               0                   
+	 - RegSetValueExW                   1491c               1491c               0                   
+	 - RegEnumKeyExW                    1492c               1492c               0                   
+	 - RegFlushKey                      1493c               1493c               0                   
+	 - CryptSetKeyParam                 1494a               1494a               0                   
+	 - CryptGetKeyParam                 1495c               1495c               0                   
+	 - CryptReleaseContext              1496e               1496e               0                   
+	 - CryptImportKey                   14984               14984               0                   
+	 - CryptEncrypt                     14994               14994               0                   
+	 - CryptGenKey                      149a2               149a2               0                   
+	 - CryptDestroyKey                  149b0               149b0               0                   
+	 - CryptDecrypt                     149c2               149c2               0                   
+	 - CryptGetHashParam                149d0               149d0               0                   
+	 - CryptCreateHash                  149e4               149e4               0                   
+	 - CryptDestroyHash                 149f6               149f6               0                   
+	 - CryptHashData                    14a08               14a08               0                   
+	 - RegCreateKeyExW                  14a18               14a18               0                   
+	 - RegCloseKey                      14a2a               14a2a               0                   
+	 - CryptExportKey                   14a38               14a38               0                   
+	 - RegQueryValueExW                 14a48               14a48               0                   
+	 - RegQueryInfoKeyW                 14a5a               14a5a               0                   
+	 - RegDeleteKeyW                    14a6c               14a6c               0                   
+	 - RegDeleteValueW                  14a7c               14a7c               0                   
+	 - RegEnumValueW                    14a8e               14a8e               0                   
+	 - RegOpenKeyExW                    14a9e               14a9e               0                   
+
+COMCTL32.dll        0         11068     0         0         
+	 - InitCommonControlsEx             14aae               14aae               0                   
+	 - 8000019d            8000019d            0                   
+	 - 8000019a            8000019a            0                   
+
+CRYPT32.dll         0         11078     0         0         
+	 - CryptImportPublicKeyInfo         14ac4               14ac4               0                   
+	 - CryptStringToBinaryA             14ade               14ade               0                   
+	 - CryptDecodeObjectEx              14af4               14af4               0                   
+
+GDI32.dll           0         11088     0         0         
+	 - GetDeviceCaps                    14b0a               14b0a               0                   
+	 - CreateSolidBrush                 14b1a               14b1a               0                   
+	 - GetObjectW                       14b2c               14b2c               0                   
+	 - CreateCompatibleDC               14b38               14b38               0                   
+	 - SelectObject                     14b4c               14b4c               0                   
+	 - DeleteObject                     14b5a               14b5a               0                   
+	 - SetBkMode                        14b68               14b68               0                   
+	 - SetBkColor                       14b74               14b74               0                   
+	 - DeleteDC                         14b80               14b80               0                   
+	 - SetTextColor                     14b8a               14b8a               0                   
+	 - GetObjectA                       14b98               14b98               0                   
+	 - CreateFontIndirectW              14ba4               14ba4               0                   
+
+gdiplus.dll         0         113a8     0         0         
+	 - GdipAlloc                        14bba               14bba               0                   
+	 - GdipDisposeImage                 14bc6               14bc6               0                   
+	 - GdipCreateHBITMAPFromBitmap      14bd8               14bd8               0                   
+	 - GdipCloneImage                   14bf6               14bf6               0                   
+	 - GdiplusStartup                   14c06               14c06               0                   
+	 - GdipDeleteBrush                  14c16               14c16               0                   
+	 - GdipCreateBitmapFromStream       14c28               14c28               0                   
+	 - GdipCreateFontFromLogfontA       14c44               14c44               0                   
+	 - GdipSetStringFormatLineAlign     14c60               14c60               0                   
+	 - GdipDeleteFont                   14c7e               14c7e               0                   
+	 - GdipDeleteGraphics               14c8e               14c8e               0                   
+	 - GdipDrawImageRectI               14ca2               14ca2               0                   
+	 - GdipSetStringFormatAlign         14cb6               14cb6               0                   
+	 - GdipCreateSolidFill              14cd0               14cd0               0                   
+	 - GdipDrawString                   14ce6               14ce6               0                   
+	 - GdipCreateFromHDC                14cf6               14cf6               0                   
+	 - GdipSetStringFormatHotkeyPrefix  14d0a               14d0a               0                   
+	 - GdipCreateStringFormat           14d2c               14d2c               0                   
+	 - GdipDeleteStringFormat           14d44               14d44               0                   
+	 - GdipCreateFontFromDC             14d5c               14d5c               0                   
+	 - GdipGetImageHeight               14d72               14d72               0                   
+	 - GdipGetImageWidth                14d86               14d86               0                   
+	 - GdiplusShutdown                  14d9a               14d9a               0                   
+	 - GdipFree                         14dac               14dac               0                   
+	 - GdipCloneBrush                   14db6               14db6               0                   
+
+MSIMG32.dll         0         111fc     0         0         
+	 - AlphaBlend                       14dc6               14dc6               0                   
+
+msvcrt.dll          0         11410     0         0         
+	 - _except_handler3                 14dd2               14dd2               0                   
+	 - memcpy                           14de4               14de4               0                   
+	 - memmove                          14dec               14dec               0                   
+	 - _vsnprintf                       14df6               14df6               0                   
+	 - _vsnwprintf                      14e02               14e02               0                   
+	 - _purecall                        14e10               14e10               0                   
+	 - memset                           14e1c               14e1c               0                   
+
+ole32.dll           0         11430     0         0         
+	 - CoInitializeEx                   14e24               14e24               0                   
+	 - CoUninitialize                   14e34               14e34               0                   
+	 - CoTaskMemFree                    14e44               14e44               0                   
+	 - StringFromGUID2                  14e54               14e54               0                   
+
+SHELL32.dll         0         11204     0         0         
+	 - SHGetFileInfoW                   14e66               14e66               0                   
+	 - SHGetFolderPathW                 14e76               14e76               0                   
+	 - ShellExecuteExW                  14e88               14e88               0                   
+	 - CommandLineToArgvW               14e9a               14e9a               0                   
+
+SHLWAPI.dll         0         11218     0         0         
+	 - StrCmpW                          14eae               14eae               0                   
+	 - StrCmpNW                         14eb8               14eb8               0                   
+	 - StrCmpIW                         14ec2               14ec2               0                   
+	 - PathMatchSpecW                   14ecc               14ecc               0                   
+	 - PathRemoveBackslashW             14edc               14edc               0                   
+	 - PathAddBackslashW                14ef2               14ef2               0                   
+	 - 8000000c            8000000c            0                   
+	 - PathFindFileNameW                14f06               14f06               0                   
+	 - PathRemoveFileSpecW              14f1a               14f1a               0                   
+	 - PathUnquoteSpacesW               14f30               14f30               0                   
+	 - StrChrW                          14f44               14f44               0                   
+	 - PathQuoteSpacesW                 14f4e               14f4e               0                   
+
+USER32.dll          0         1124c     0         0         
+	 - MessageBoxIndirectW              14f60               14f60               0                   
+	 - InSendMessage                    14f76               14f76               0                   
+	 - ClientToScreen                   14f86               14f86               0                   
+	 - GetWindowLongW                   14f96               14f96               0                   
+	 - GetClassNameW                    14fa6               14fa6               0                   
+	 - GetCaretPos                      14fb6               14fb6               0                   
+	 - TrackPopupMenu                   14fc4               14fc4               0                   
+	 - AppendMenuW                      14fd4               14fd4               0                   
+	 - GetCursorPos                     14fe2               14fe2               0                   
+	 - CreatePopupMenu                  14ff0               14ff0               0                   
+	 - SetMenuDefaultItem               15002               15002               0                   
+	 - DestroyMenu                      15016               15016               0                   
+	 - LoadIconW                        15024               15024               0                   
+	 - CloseClipboard                   15030               15030               0                   
+	 - EmptyClipboard                   15040               15040               0                   
+	 - OpenClipboard                    15050               15050               0                   
+	 - SetClipboardData                 15060               15060               0                   
+	 - SystemParametersInfoW            15072               15072               0                   
+	 - ScrollWindowEx                   1508a               1508a               0                   
+	 - GetSystemMetrics                 1509a               1509a               0                   
+	 - UpdateWindow                     150ac               150ac               0                   
+	 - SetScrollInfo                    150ba               150ba               0                   
+	 - MessageBoxW                      150ca               150ca               0                   
+	 - EndPaint                         150d8               150d8               0                   
+	 - ScreenToClient                   150e2               150e2               0                   
+	 - GetWindowRect                    150f2               150f2               0                   
+	 - DrawTextW                        15102               15102               0                   
+	 - GetParent                        1510e               1510e               0                   
+	 - GetClientRect                    1511a               1511a               0                   
+	 - IsDialogMessageW                 1512a               1512a               0                   
+	 - DestroyWindow                    1513c               1513c               0                   
+	 - BeginPaint                       1514c               1514c               0                   
+	 - DrawFocusRect                    15158               15158               0                   
+	 - IntersectRect                    15168               15168               0                   
+	 - GetDlgItem                       15178               15178               0                   
+	 - SendMessageW                     15184               15184               0                   
+	 - GetDlgCtrlID                     15192               15192               0                   
+	 - SetWindowTextW                   151a0               151a0               0                   
+	 - MoveWindow                       151b0               151b0               0                   
+	 - GetDC                            151bc               151bc               0                   
+	 - ReleaseDC                        151c4               151c4               0                   
+	 - CharLowerW                       151d0               151d0               0                   
+	 - PostQuitMessage                  151dc               151dc               0                   
+	 - MsgWaitForMultipleObjects        151ee               151ee               0                   
+	 - TranslateMessage                 1520a               1520a               0                   
+	 - PeekMessageW                     1521c               1521c               0                   
+	 - DispatchMessageW                 1522a               1522a               0                   
+	 - SetTimer                         1523c               1523c               0                   
+	 - PostMessageW                     15246               15246               0                   
+	 - SetFocus                         15254               15254               0                   
+	 - RegisterClassExW                 1525e               1525e               0                   
+	 - FlashWindowEx                    15270               15270               0                   
+	 - InvalidateRect                   15280               15280               0                   
+	 - GetWindowTextW                   15290               15290               0                   
+	 - MonitorFromWindow                152a0               152a0               0                   
+	 - SetWindowPos                     152b4               152b4               0                   
+	 - ShowWindow                       152c2               152c2               0                   
+	 - GetForegroundWindow              152ce               152ce               0                   
+	 - AdjustWindowRectEx               152e4               152e4               0                   
+	 - IsWindowVisible                  152f8               152f8               0                   
+	 - GetMonitorInfoW                  1530a               1530a               0                   
+	 - DefWindowProcW                   1531c               1531c               0                   
+	 - DialogBoxParamW                  1532c               1532c               0                   
+	 - SetWindowLongW                   1533e               1533e               0                   
+	 - EndDialog                        1534e               1534e               0                   
+	 - CreateDialogParamW               1535a               1535a               0                   
+	 - MonitorFromPoint                 1536e               1536e               0                   
+	 - UnregisterClassW                 15380               15380               0                   
+	 - SetForegroundWindow              15392               15392               0                   
+	 - GetKeyState                      153a8               153a8               0                   
+	 - ReplyMessage                     153b6               153b6               0                   
+	 - GetScrollInfo                    153c4               153c4               0                   
+	 - CreateWindowExW                  153d4               153d4               0                   
+
+UxTheme.dll         0         11374     0         0         
+	 - SetWindowTheme                   153e6               153e6               0                   
+
+WINHTTP.dll         0         1137c     0         0         
+	 - WinHttpConnect                   153f6               153f6               0                   
+	 - WinHttpCloseHandle               15406               15406               0                   
+	 - WinHttpQueryHeaders              1541a               1541a               0                   
+	 - WinHttpWriteData                 15430               15430               0                   
+	 - WinHttpOpenRequest               15442               15442               0                   
+	 - WinHttpReadData                  15456               15456               0                   
+	 - WinHttpAddRequestHeaders         15468               15468               0                   
+	 - WinHttpSendRequest               15482               15482               0                   
+	 - WinHttpReceiveResponse           15496               15496               0                   
+	 - WinHttpOpen                      154ae               154ae               0                   
+
+
+Resources
+=========
+  [[36mDirectory[0m] ID: 03 - ICON
+    [[36mDirectory[0m] ID: 01
+      [[33mData[0m] ID: 00 - NEUTRAL/DEFAULT
+    [[36mDirectory[0m] ID: 02
+      [[33mData[0m] ID: 00 - NEUTRAL/DEFAULT
+  [[36mDirectory[0m] ID: 05 - DIALOG
+    [[36mDirectory[0m] ID: 101
+      [[33mData[0m] ID: 00 - NEUTRAL/DEFAULT
+    [[36mDirectory[0m] ID: 102
+      [[33mData[0m] ID: 00 - NEUTRAL/DEFAULT
+    [[36mDirectory[0m] ID: 103
+      [[33mData[0m] ID: 00 - NEUTRAL/DEFAULT
+    [[36mDirectory[0m] ID: 104
+      [[33mData[0m] ID: 00 - NEUTRAL/DEFAULT
+    [[36mDirectory[0m] ID: 105
+      [[33mData[0m] ID: 00 - NEUTRAL/DEFAULT
+  [[36mDirectory[0m] ID: 10 - RCDATA
+    [[36mDirectory[0m] ID: 101
+      [[33mData[0m] ID: 00 - NEUTRAL/DEFAULT
+    [[36mDirectory[0m] ID: 102
+      [[33mData[0m] ID: 00 - NEUTRAL/DEFAULT
+    [[36mDirectory[0m] ID: 103
+      [[33mData[0m] ID: 00 - NEUTRAL/DEFAULT
+    [[36mDirectory[0m] ID: 2000
+      [[33mData[0m] ID: 00 - NEUTRAL/DEFAULT
+    [[36mDirectory[0m] ID: 2002
+      [[33mData[0m] ID: 00 - NEUTRAL/DEFAULT
+    [[36mDirectory[0m] ID: 2003
+      [[33mData[0m] ID: 00 - NEUTRAL/DEFAULT
+    [[36mDirectory[0m] ID: 2004
+      [[33mData[0m] ID: 00 - NEUTRAL/DEFAULT
+    [[36mDirectory[0m] ID: 2010
+      [[33mData[0m] ID: 00 - NEUTRAL/DEFAULT
+    [[36mDirectory[0m] ID: 2012
+      [[33mData[0m] ID: 00 - NEUTRAL/DEFAULT
+    [[36mDirectory[0m] ID: 2013
+      [[33mData[0m] ID: 00 - NEUTRAL/DEFAULT
+    [[36mDirectory[0m] ID: 2014
+      [[33mData[0m] ID: 00 - NEUTRAL/DEFAULT
+  [[36mDirectory[0m] ID: 14 - GROUP_ICON
+    [[36mDirectory[0m] ID: 101
+      [[33mData[0m] ID: 00 - NEUTRAL/DEFAULT
+  [[36mDirectory[0m] ID: 24 - MANIFEST
+    [[36mDirectory[0m] ID: 01
+      [[33mData[0m] ID: 1033 - ENGLISH/ENGLISH_US
+
+Types: ICON - DIALOG - RCDATA - GROUP_ICON - MANIFEST
+
+Langs: NEUTRAL - ENGLISH
+
+Sub-langs: DEFAULT - ENGLISH_US
+
+Manifest
+========
+
+<?xml version='1.0' encoding='UTF-8' standalone='yes'?>
+<assembly xmlns='urn:schemas-microsoft-com:asm.v1' manifestVersion='1.0'>
+  <trustInfo xmlns="urn:schemas-microsoft-com:asm.v3">
+    <security>
+      <requestedPrivileges>
+        <requestedExecutionLevel level='asInvoker' uiAccess='false' />
+      </requestedPrivileges>
+    </security>
+  </trustInfo>
+  <dependency>
+    <dependentAssembly>
+      <assemblyIdentity type='win32' name='Microsoft.Windows.Common-Controls' version='6.0.0.0' processorArchitecture='x86' publicKeyToken='6595b64144ccf1df' language='*' />
+    </dependentAssembly>
+  </dependency>
+</assembly>
+
+
+Icon #0 : 
+ID:                              1
+Size:                            32x32 pixels
+Color count:                     0
+Reserved:                        0
+Planes:                          1
+Bit count:                       20
+Hash:                            ffffffffd035b97f
+
+Icon #1 : 
+ID:                              2
+Size:                            16x16 pixels
+Color count:                     0
+Reserved:                        0
+Planes:                          1
+Bit count:                       20
+Hash:                            5db59d56
+
+Dialog #0 : 
+DIALOGEX 0, 0, 100, 100
+Version: 1
+Signature: ffff
+Styles: CLIPCHILDREN, CHILD
+Dialog box styles: SETFONT, SHELLFONT
+Extended styles: 
+Lang: NEUTRAL / DEFAULT
+Title: ""
+Font: "12 Tahoma", false, 1
+{
+    "", 1, MAXIMIZEBOX, VISIBLE, CHILD, 0, 0, 50, 50
+    "", 1001, MAXIMIZEBOX, VSCROLL, VISIBLE, CHILD, 0, 0, 50, 50
+}
+
+Dialog #1 : 
+DIALOGEX 0, 0, 100, 100
+Version: 1
+Signature: ffff
+Styles: CLIPCHILDREN, CHILD
+Dialog box styles: SETFONT, SHELLFONT
+Extended styles: 
+Lang: NEUTRAL / DEFAULT
+Title: ""
+Font: "12 Tahoma", false, 1
+{
+    "", 2000, MAXIMIZEBOX, VSCROLL, VISIBLE, CHILD, 0, 0, 50, 50
+    "", 2002, MAXIMIZEBOX, VSCROLL, CHILD, 0, 0, 50, 50
+    "", 2004, MAXIMIZEBOX, BORDER, CAPTION, CHILD, 0, 0, 50, 50
+    "", 2005, MAXIMIZEBOX, VSCROLL, CHILD, 0, 0, 50, 50
+    "", 2, VISIBLE, CHILD, 0, 0, 50, 50
+    "", 1, MAXIMIZEBOX, VISIBLE, CHILD, 0, 0, 50, 50
+}
+
+Dialog #2 : 
+DIALOGEX 0, 0, 100, 100
+Version: 1
+Signature: ffff
+Styles: CLIPCHILDREN, CHILD
+Dialog box styles: SETFONT, SHELLFONT
+Extended styles: 
+Lang: NEUTRAL / DEFAULT
+Title: ""
+Font: "12 Tahoma", false, 1
+{
+}
+
+Dialog #3 : 
+DIALOGEX 0, 0, 100, 100
+Version: 1
+Signature: ffff
+Styles: CLIPCHILDREN, CHILD
+Dialog box styles: SETFONT, SHELLFONT
+Extended styles: 
+Lang: NEUTRAL / DEFAULT
+Title: ""
+Font: "12 Tahoma", false, 1
+{
+    "", 1005, VISIBLE, CHILD, 0, 0, 50, 50
+}
+
+Dialog #4 : 
+DIALOGEX 0, 0, 100, 100
+Version: 1
+Signature: ffff
+Styles: MAXIMIZEBOX, THICKFRAME, SYSMENU, DLGFRAME, BORDER, CAPTION, CLIPCHILDREN, POPUP
+Dialog box styles: SETFONT, SHELLFONT
+Extended styles: 
+Lang: NEUTRAL / DEFAULT
+Title: ""
+Font: "8 Tahoma", false, 1
+{
+    "", 1001, VISIBLE, CHILD, CLIENTEDGE, 0, 0, 50, 50
+}
+
+
+
+Symbols
+=======
+
+

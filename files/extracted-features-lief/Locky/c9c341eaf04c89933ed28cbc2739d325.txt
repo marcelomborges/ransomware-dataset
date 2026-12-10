@@ -1,0 +1,477 @@
+Dos Header
+==========
+Magic:                        5a4d
+Used Bytes In The LastPage:   90
+File Size In Pages:           3
+Number Of Relocation:         0
+Header Size In Paragraphs:    4
+Minimum Extra Paragraphs:     0
+Maximum Extra Paragraphs:     ffff
+Initial Relative SS:          0
+Initial SP:                   b8
+Checksum:                     0
+Initial IP:                   0
+Initial Relative CS:          0
+Address Of Relocation Table:  40
+Overlay Number:               0
+OEM id:                       0
+OEM info:                     0
+Address Of New Exe Header:    e0
+
+Rich Header
+===========
+Key: d860339a
+  - ID: 0x6000 Build ID: 0x6b80 Count: 1
+  - ID: 0xb000 Build ID: 0x1fe8 Count: 1
+  - ID: 0x0000 Build ID: 0x0000 Count: 1
+  - ID: 0x1300 Build ID: 0x1f62 Count: 61
+  - ID: 0x1000 Build ID: 0x0000 Count: 152
+  - ID: 0x4000 Build ID: 0x1fe8 Count: 17
+  - ID: 0xe000 Build ID: 0x1c83 Count: 1
+  - ID: 0xa000 Build ID: 0x1fe8 Count: 89
+  - ID: 0x0000 Build ID: 0x0000 Count: 0
+
+
+Header
+======
+Signature:                    50 45 0 0 
+Machine:                      I386
+Number Of Sections:           4
+Pointer To Symbol Table:      0
+Number Of Symbols:            0
+Size Of Optional Header:      e0
+Characteristics:              RELOCS_STRIPPED - EXECUTABLE_IMAGE - LINE_NUMS_STRIPPED - LOCAL_SYMS_STRIPPED - CHARA_32BIT_MACHINE
+Time Date Stamp:              42b63e17
+
+Optional Header
+===============
+Magic:                           10b
+Major Linker Version:            6
+Minor Linker Version:            0
+Size Of Code:                    c000
+Size Of Initialized Data:        3c4000
+Size Of Uninitialized Data:      0
+Address Of Entry Point:          c0dc
+Base Of Code:                    1000
+Base Of Data:                    d000
+Image Base:                      400000
+Section Alignment:               1000
+File Alignment:                  1000
+Major Operating System Version:  4
+Minor Operating System Version:  0
+Major Image Version:             0
+Minor Image Version:             0
+Major Subsystem Version:         4
+Minor Subsystem Version:         0
+Win32 Version Value:             0
+Size Of Image:                   3d1000
+Size Of Headers:                 1000
+CheckSum:                        0
+Subsystem:                       WINDOWS_GUI
+DLL Characteristics:             
+Size Of Stack Reserve:           100000
+Size Of Stack Commit:            1000
+Size Of Heap Reserve:            100000
+Size Of Heap Commit:             1000
+Loader Flags:                    0
+Number Of RVA And Size:          10
+
+Data directories
+================
+Data directory "EXPORT_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "IMPORT_TABLE"
+RVA: 0x   d2d4
+Size: 0x  8c
+Section:  .rdata
+
+Data directory "RESOURCE_TABLE"
+RVA: 0x   3b7000
+Size: 0x  190c8
+Section:  .rsrc
+
+Data directory "EXCEPTION_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "CERTIFICATE_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "BASE_RELOCATION_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "DEBUG"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "ARCHITECTURE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "GLOBAL_PTR"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "TLS_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "LOAD_CONFIG_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "BOUND_IMPORT"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "IAT"
+RVA: 0x   d000
+Size: 0x  270
+Section:  .rdata
+
+Data directory "DELAY_IMPORT_DESCRIPTOR"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "CLR_RUNTIME_HEADER"
+RVA: 0x   0
+Size: 0x  0
+
+
+Sections
+========
+.text     b2cc      1000      c000      1000      0         6.82551   CNT_CODE - MEM_EXECUTE - MEM_READ
+.rdata    10c2      d000      2000      d000      0         5.36183   CNT_INITIALIZED_DATA - MEM_READ
+.data     3a77f4    f000      4000      f000      0         4.14334   CNT_INITIALIZED_DATA - MEM_READ - MEM_WRITE
+.rsrc     190c8     3b7000    1a000     13000     0         7.17528   CNT_INITIALIZED_DATA - MEM_READ
+
+Imports
+=======
+ADVAPI32.dll        d360      d000      0         0         
+	 - GetSecurityDescriptorDacl        d5d0                d5d0                bb                  
+	 - RegisterEventSourceA             d5ec                d5ec                18c                 
+	 - RegQueryInfoKeyA                 d604                d604                176                 
+	 - GetSidSubAuthorityCount          d618                d618                ca                  
+	 - RegSetValueExA                   d632                d632                186                 
+	 - RegDeleteKeyA                    d644                d644                162                 
+	 - GetKernelObjectSecurity          d654                d654                ac                  
+	 - RegCloseKey                      d66e                d66e                15b                 
+	 - RegQueryValueA                   d67c                d67c                17a                 
+	 - RegLoadKeyA                      d68e                d68e                16e                 
+	 - GetSidSubAuthority               d69c                d69c                c9                  
+	 - RegConnectRegistryA              d6b2                d6b2                15c                 
+	 - LookupPrivilegeValueA            d6c8                d6c8                f5                  
+	 - InitiateSystemShutdownA          d6e0                d6e0                e1                  
+	 - CreateProcessAsUserA             d6fa                d6fa                48                  
+	 - GetSidIdentifierAuthority        d712                d712                c7                  
+	 - OpenThreadToken                  d72e                d72e                149                 
+	 - LsaQueryInformationPolicy        d740                d740                11f                 
+	 - RegQueryValueW                   d75c                d75c                17d                 
+	 - EncryptFileW                     d76e                d76e                91                  
+	 - RegSetValueW                     d77e                d77e                188                 
+	 - MakeAbsoluteSD                   d78e                d78e                131                 
+	 - RegOpenKeyExA                    d7a0                d7a0                172                 
+	 - RegCreateKeyExW                  d7b0                d7b0                160                 
+	 - AddAce                           d7c2                d7c2                11                  
+	 - SetNamedSecurityInfoW            d7cc                d7cc                1a1                 
+	 - OpenEventLogW                    d7e4                d7e4                141                 
+	 - GetUserNameW                     d7f4                d7f4                d8                  
+	 - SetSecurityDescriptorSacl        d804                d804                1a8                 
+	 - MakeSelfRelativeSD               d820                d820                132                 
+	 - RegFlushKey                      d836                d836                16c                 
+	 - InitializeSecurityDescriptor     d844                d844                df                  
+	 - InitializeAcl                    d864                d864                de                  
+	 - SetEntriesInAclA                 d874                d874                197                 
+	 - GetSidLengthRequired             d888                d888                c8                  
+	 - RegSetValueA                     d8a0                d8a0                185                 
+	 - SetEntriesInAclW                 d8b0                d8b0                198                 
+	 - GetAclInformation                d8c4                d8c4                a1                  
+
+USER32.dll          d48c      d12c      0         0         
+	 - DrawIconEx                       db52                db52                aa                  
+	 - IsDialogMessageA                 db60                db60                188                 
+	 - OffsetRect                       da02                da02                1d2                 
+	 - PostThreadMessageW               db84                db84                1e2                 
+	 - DialogBoxParamA                  db9a                db9a                93                  
+	 - GetLastActivePopup               dbac                dbac                119                 
+	 - GetGUIThreadInfo                 dbc2                dbc2                109                 
+	 - DrawStateA                       dbd6                dbd6                ad                  
+	 - IsWindow                         dbe4                dbe4                18f                 
+	 - OpenClipboard                    dbf0                dbf0                1d3                 
+	 - InSendMessage                    dc00                dc00                16f                 
+	 - FindWindowW                      dc10                dc10                d8                  
+	 - IsMenu                           dc1e                dc1e                18d                 
+	 - EnumDisplaySettingsA             dc28                dc28                c5                  
+	 - DrawAnimatedRects                dc40                dc40                a1                  
+	 - FrameRect                        dc54                dc54                db                  
+	 - SetMenuDefaultItem               dc60                dc60                237                 
+	 - GrayStringW                      dc76                dc76                165                 
+	 - CreateDialogIndirectParamW       dc84                dc84                4e                  
+	 - ClientToScreen                   dca2                dca2                3a                  
+	 - GetParent                        dcb4                dcb4                135                 
+	 - TranslateMDISysAccel             dcc0                dcc0                281                 
+	 - CreateDesktopW                   dcd8                dcd8                4b                  
+	 - ShowCaret                        dcea                dcea                265                 
+	 - GetProcessWindowStation          dcf6                dcf6                138                 
+	 - TrackPopupMenu                   dd10                dd10                27c                 
+	 - IntersectRect                    dd22                dd22                179                 
+	 - DialogBoxIndirectParamA          dd32                dd32                90                  
+	 - DefWindowProcA                   db40                db40                84                  
+	 - ReuseDDElParam                   dd62                dd62                209                 
+	 - NotifyWinEvent                   dd74                dd74                1cc                 
+	 - SetClipboardData                 dd86                dd86                223                 
+	 - CloseClipboard                   dd9a                dd9a                3c                  
+	 - DdeDisconnect                    ddac                ddac                67                  
+	 - GetClassNameA                    ddbc                ddbc                ed                  
+	 - GetCaretPos                      ddcc                ddcc                e6                  
+	 - CharLowerW                       ddda                ddda                24                  
+	 - GetWindowModuleFileNameA         dde8                dde8                159                 
+	 - IsWindowVisible                  de04                de04                192                 
+	 - wvsprintfA                       de16                de16                2ae                 
+	 - ModifyMenuA                      de24                de24                1c4                 
+	 - SendDlgItemMessageW              de32                de32                210                 
+	 - SetCaretBlinkTime                db2c                db2c                21e                 
+	 - LoadMenuW                        db20                db20                1a9                 
+	 - GetMenuState                     db10                db10                127                 
+	 - DrawTextExA                      db02                db02                b0                  
+	 - ChangeDisplaySettingsW           dae8                dae8                1e                  
+	 - CreateWindowExW                  dad6                dad6                5a                  
+	 - GetCapture                       dac8                dac8                e4                  
+	 - CreatePopupMenu                  dab6                dab6                58                  
+	 - SetMenu                          daac                daac                235                 
+	 - CharUpperBuffW                   da9a                da9a                31                  
+	 - DrawStateW                       da8c                da8c                ae                  
+	 - LoadImageA                       da7e                da7e                1a0                 
+	 - GetScrollPos                     da6e                da6e                13f                 
+	 - GetDlgItem                       da60                da60                102                 
+	 - GetClipboardFormatNameW          da46                da46                f4                  
+	 - ValidateRgn                      da38                da38                29b                 
+	 - GetWindowThreadProcessId         d9e6                d9e6                162                 
+	 - GetClassInfoExW                  d9d4                d9d4                e9                  
+	 - DdeAccessData                    d9c4                d9c4                5e                  
+	 - ShowWindow                       d9b6                d9b6                26a                 
+	 - GetKeyboardLayout                d9a2                d9a2                113                 
+	 - GetClassInfoW                    d992                d992                ea                  
+	 - SetCaretPos                      d984                d984                21f                 
+	 - LoadCursorA                      d976                d976                19a                 
+	 - FillRect                         d96a                d96a                d4                  
+	 - LoadMenuA                        d95e                d95e                1a6                 
+	 - mouse_event                      d950                d950                2ab                 
+	 - ModifyMenuW                      d942                d942                1c5                 
+	 - InvalidateRgn                    d932                d932                17b                 
+	 - GetMenuItemID                    d922                d922                123                 
+	 - IsIconic                         d916                d916                18c                 
+	 - OemToCharA                       da2a                da2a                1ce                 
+	 - LoadCursorFromFileW              dd4c                dd4c                19c                 
+	 - RegisterWindowMessageA           da10                da10                200                 
+	 - DispatchMessageW                 d902                d902                96                  
+	 - GetCursorPos                     d8f2                d8f2                fc                  
+	 - CharPrevA                        d8e6                d8e6                28                  
+	 - GetWindowWord                    db74                db74                163                 
+
+IMM32.dll           d3fc      d09c      0         0         
+	 - ImmGetProperty                   dfc6                dfc6                31                  
+	 - ImmGetCandidateListCountA        df2c                df2c                15                  
+	 - ImmGetCompositionStringA         df48                df48                1b                  
+	 - ImmSetConversionStatus           e024                e024                5c                  
+	 - ImmSetOpenStatus                 e010                e010                5e                  
+	 - ImmCreateContext                 dffc                dffc                6                   
+	 - ImmGetOpenStatus                 dfe8                dfe8                30                  
+	 - ImmNotifyIME                     dfd8                dfd8                48                  
+	 - ImmInstallIMEA                   df1a                df1a                3d                  
+	 - ImmGetContext                    dfb6                dfb6                1e                  
+	 - ImmDestroyContext                dfa2                dfa2                9                   
+	 - ImmSimulateHotKey                df8e                df8e                61                  
+	 - ImmConfigureIMEA                 df7a                df7a                4                   
+	 - ImmAssociateContext              df64                df64                1                   
+
+RASAPI32.dll        d480      d120      0         0         
+	 - RasDialA                         e048                e048                c                   
+	 - RasGetProjectionInfoA            e054                e054                33                  
+
+KERNEL32.dll        d438      d0d8      0         0         
+	 - WriteFileGather                  e08e                e08e                126                 
+	 - PulseEvent                       e0a2                e0a2                150                 
+	 - GetLongPathNameA                 e07a                e07a                121                 
+
+
+Resources
+=========
+  [[36mDirectory[0m] ID: 03 - ICON
+    [[36mDirectory[0m] ID: 124
+      [[33mData[0m] ID: 00 - NEUTRAL/DEFAULT
+    [[36mDirectory[0m] ID: 125
+      [[33mData[0m] ID: 00 - NEUTRAL/DEFAULT
+    [[36mDirectory[0m] ID: 126
+      [[33mData[0m] ID: 00 - NEUTRAL/DEFAULT
+    [[36mDirectory[0m] ID: 127
+      [[33mData[0m] ID: 00 - NEUTRAL/DEFAULT
+  [[36mDirectory[0m] ID: 04 - MENU
+    [[36mDirectory[0m] ID: 279
+      [[33mData[0m] ID: 00 - NEUTRAL/DEFAULT
+    [[36mDirectory[0m] ID: 280
+      [[33mData[0m] ID: 00 - NEUTRAL/DEFAULT
+  [[36mDirectory[0m] ID: 05 - DIALOG
+    [[36mDirectory[0m] ID: 2628
+      [[33mData[0m] ID: 00 - NEUTRAL/DEFAULT
+    [[36mDirectory[0m] ID: 2629
+      [[33mData[0m] ID: 00 - NEUTRAL/DEFAULT
+    [[36mDirectory[0m] ID: 2630
+      [[33mData[0m] ID: 00 - NEUTRAL/DEFAULT
+    [[36mDirectory[0m] ID: 2631
+      [[33mData[0m] ID: 00 - NEUTRAL/DEFAULT
+    [[36mDirectory[0m] ID: 2632
+      [[33mData[0m] ID: 00 - NEUTRAL/DEFAULT
+    [[36mDirectory[0m] ID: 2633
+      [[33mData[0m] ID: 00 - NEUTRAL/DEFAULT
+    [[36mDirectory[0m] ID: 2634
+      [[33mData[0m] ID: 00 - NEUTRAL/DEFAULT
+    [[36mDirectory[0m] ID: 2635
+      [[33mData[0m] ID: 00 - NEUTRAL/DEFAULT
+    [[36mDirectory[0m] ID: 2636
+      [[33mData[0m] ID: 00 - NEUTRAL/DEFAULT
+    [[36mDirectory[0m] ID: 2637
+      [[33mData[0m] ID: 00 - NEUTRAL/DEFAULT
+    [[36mDirectory[0m] ID: 2638
+      [[33mData[0m] ID: 00 - NEUTRAL/DEFAULT
+    [[36mDirectory[0m] ID: 2639
+      [[33mData[0m] ID: 00 - NEUTRAL/DEFAULT
+    [[36mDirectory[0m] ID: 2640
+      [[33mData[0m] ID: 00 - NEUTRAL/DEFAULT
+    [[36mDirectory[0m] ID: 2641
+      [[33mData[0m] ID: 00 - NEUTRAL/DEFAULT
+  [[36mDirectory[0m] ID: 09 - ACCELERATOR
+    [[36mDirectory[0m] ID: 1906
+      [[33mData[0m] ID: 00 - NEUTRAL/DEFAULT
+    [[36mDirectory[0m] ID: 1907
+      [[33mData[0m] ID: 00 - NEUTRAL/DEFAULT
+    [[36mDirectory[0m] ID: 1908
+      [[33mData[0m] ID: 00 - NEUTRAL/DEFAULT
+    [[36mDirectory[0m] ID: 1909
+      [[33mData[0m] ID: 00 - NEUTRAL/DEFAULT
+    [[36mDirectory[0m] ID: 1910
+      [[33mData[0m] ID: 00 - NEUTRAL/DEFAULT
+    [[36mDirectory[0m] ID: 1911
+      [[33mData[0m] ID: 00 - NEUTRAL/DEFAULT
+    [[36mDirectory[0m] ID: 1912
+      [[33mData[0m] ID: 00 - NEUTRAL/DEFAULT
+    [[36mDirectory[0m] ID: 1913
+      [[33mData[0m] ID: 00 - NEUTRAL/DEFAULT
+    [[36mDirectory[0m] ID: 1914
+      [[33mData[0m] ID: 00 - NEUTRAL/DEFAULT
+    [[36mDirectory[0m] ID: 1915
+      [[33mData[0m] ID: 00 - NEUTRAL/DEFAULT
+  [[36mDirectory[0m] ID: 15 - Out of range
+    [[36mDirectory[0m] ID: 1704
+      [[33mData[0m] ID: 00 - NEUTRAL/DEFAULT
+    [[36mDirectory[0m] ID: 1705
+      [[33mData[0m] ID: 00 - NEUTRAL/DEFAULT
+    [[36mDirectory[0m] ID: 1706
+      [[33mData[0m] ID: 00 - NEUTRAL/DEFAULT
+    [[36mDirectory[0m] ID: 1707
+      [[33mData[0m] ID: 00 - NEUTRAL/DEFAULT
+    [[36mDirectory[0m] ID: 1708
+      [[33mData[0m] ID: 00 - NEUTRAL/DEFAULT
+  [[36mDirectory[0m] ID: 14 - GROUP_ICON
+    [[36mDirectory[0m] ID: 3498
+      [[33mData[0m] ID: 00 - NEUTRAL/DEFAULT
+    [[36mDirectory[0m] ID: 3499
+      [[33mData[0m] ID: 00 - NEUTRAL/DEFAULT
+    [[36mDirectory[0m] ID: 3500
+      [[33mData[0m] ID: 00 - NEUTRAL/DEFAULT
+    [[36mDirectory[0m] ID: 3501
+      [[33mData[0m] ID: 00 - NEUTRAL/DEFAULT
+  [[36mDirectory[0m] ID: 16 - VERSION
+    [[36mDirectory[0m] ID: 01
+      [[33mData[0m] ID: 00 - NEUTRAL/DEFAULT
+
+Types: ICON - MENU - DIALOG - ACCELERATOR - GROUP_ICON - VERSION
+
+Langs: NEUTRAL
+
+Sub-langs: DEFAULT
+
+Version
+=======
+
+type: 0
+key:  VS_VERSION_INFO
+
+Fixed file info
+===============
+Signature:       feef04bd
+Struct version:  10000
+File version:    0 - 170 - 16 - 207
+Product version: 0 - 195 - 154 - 99
+File OS:         NT_WINDOWS32
+File type:       APP
+
+String file info
+================
+type:  1
+key:   StringFileInfo
+
+type:   1
+key:    000004b0: (NEUTRAL - DEFAULT - UTF_16)
+Items:  
+    'Comments': ''
+    'CompanyName': 'FileSee.com'
+    'FileDescription': ''
+    'FileVersion': '0.37.213.27'
+    'InternalName': ''
+    'LegalCopyright': 'Intend (C) 2013'
+    'LegalTrademarks': ''
+    'OriginalFilename': ''
+    'PrivateBuild': ''
+    'ProductName': 'Lipreading Fenced'
+    'ProductVersion': '0.144.212.113'
+    'SpecialBuild': ''
+
+
+
+Icon #0 : 
+ID:                              7c
+Size:                            32x32 pixels
+Color count:                     0
+Reserved:                        0
+Planes:                          1
+Bit count:                       8
+Hash:                            ffffffffbdb849af
+
+Icon #1 : 
+ID:                              7d
+Size:                            32x32 pixels
+Color count:                     0
+Reserved:                        0
+Planes:                          1
+Bit count:                       8
+Hash:                            e8b58ca
+
+Icon #2 : 
+ID:                              7e
+Size:                            32x32 pixels
+Color count:                     0
+Reserved:                        0
+Planes:                          1
+Bit count:                       8
+Hash:                            ffffffffdc03c94c
+
+Icon #3 : 
+ID:                              7f
+Size:                            32x32 pixels
+Color count:                     0
+Reserved:                        0
+Planes:                          1
+Bit count:                       8
+Hash:                            5897e3d6
+
+
+
+Symbols
+=======
+
+

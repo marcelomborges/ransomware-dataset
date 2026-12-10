@@ -1,0 +1,1556 @@
+{
+  "data_directories": [
+    {
+      "RVA": 0,
+      "size": 0,
+      "type": "EXPORT_TABLE"
+    },
+    {
+      "RVA": 249852,
+      "section": ".rdata",
+      "size": 220,
+      "type": "IMPORT_TABLE"
+    },
+    {
+      "RVA": 372736,
+      "section": ".rsrc",
+      "size": 852,
+      "type": "RESOURCE_TABLE"
+    },
+    {
+      "RVA": 0,
+      "size": 0,
+      "type": "EXCEPTION_TABLE"
+    },
+    {
+      "RVA": 0,
+      "size": 0,
+      "type": "CERTIFICATE_TABLE"
+    },
+    {
+      "RVA": 0,
+      "size": 0,
+      "type": "BASE_RELOCATION_TABLE"
+    },
+    {
+      "RVA": 0,
+      "size": 0,
+      "type": "DEBUG"
+    },
+    {
+      "RVA": 0,
+      "size": 0,
+      "type": "ARCHITECTURE"
+    },
+    {
+      "RVA": 0,
+      "size": 0,
+      "type": "GLOBAL_PTR"
+    },
+    {
+      "RVA": 0,
+      "size": 0,
+      "type": "TLS_TABLE"
+    },
+    {
+      "RVA": 246360,
+      "section": ".rdata",
+      "size": 64,
+      "type": "LOAD_CONFIG_TABLE"
+    },
+    {
+      "RVA": 0,
+      "size": 0,
+      "type": "BOUND_IMPORT"
+    },
+    {
+      "RVA": 225280,
+      "section": ".rdata",
+      "size": 764,
+      "type": "IAT"
+    },
+    {
+      "RVA": 0,
+      "size": 0,
+      "type": "DELAY_IMPORT_DESCRIPTOR"
+    },
+    {
+      "RVA": 0,
+      "size": 0,
+      "type": "CLR_RUNTIME_HEADER"
+    }
+  ],
+  "dos_header": {
+    "addressof_new_exeheader": 240,
+    "addressof_relocation_table": 64,
+    "checksum": 0,
+    "file_size_in_pages": 3,
+    "header_size_in_paragraphs": 4,
+    "initial_ip": 0,
+    "initial_relative_cs": 0,
+    "initial_relative_ss": 0,
+    "initial_sp": 184,
+    "magic": 23117,
+    "maximum_extra_paragraphs": 65535,
+    "minimum_extra_paragraphs": 0,
+    "numberof_relocation": 0,
+    "oem_id": 0,
+    "oem_info": 0,
+    "overlay_number": 0,
+    "used_bytes_in_last_page": 144
+  },
+  "entrypoint": 4347809,
+  "header": {
+    "characteristics": 259,
+    "machine": "I386",
+    "numberof_sections": 4,
+    "numberof_symbols": 0,
+    "pointerto_symbol_table": 0,
+    "signature": [
+      80,
+      69,
+      0,
+      0
+    ],
+    "sizeof_optional_header": 224,
+    "time_date_stamp": 1424187812
+  },
+  "imports": [
+    {
+      "entries": [
+        {
+          "data": 250836,
+          "hint": 50,
+          "iat_value": 250836,
+          "name": "PathFindFileNameW"
+        }
+      ],
+      "forwarder_chain": 0,
+      "import_address_table_rva": 225844,
+      "import_lookup_table_rva": 250636,
+      "name": "SHLWAPI.dll",
+      "timedatestamp": 0
+    },
+    {
+      "entries": [
+        {
+          "data": 250896,
+          "hint": 5,
+          "iat_value": 250896,
+          "name": "EnumProcesses"
+        },
+        {
+          "data": 250868,
+          "hint": 19,
+          "iat_value": 250868,
+          "name": "GetProcessImageFileNameW"
+        }
+      ],
+      "forwarder_chain": 0,
+      "import_address_table_rva": 225812,
+      "import_lookup_table_rva": 250604,
+      "name": "PSAPI.DLL",
+      "timedatestamp": 0
+    },
+    {
+      "entries": [
+        {
+          "data": 250922,
+          "hint": 2,
+          "iat_value": 250922,
+          "name": "GradientFill"
+        }
+      ],
+      "forwarder_chain": 0,
+      "import_address_table_rva": 225804,
+      "import_lookup_table_rva": 250596,
+      "name": "MSIMG32.dll",
+      "timedatestamp": 0
+    },
+    {
+      "entries": [
+        {
+          "data": 251178,
+          "hint": 375,
+          "iat_value": 251178,
+          "name": "GetLogicalDriveStringsW"
+        },
+        {
+          "data": 251204,
+          "hint": 102,
+          "iat_value": 251204,
+          "name": "CreateProcessA"
+        },
+        {
+          "data": 251222,
+          "hint": 111,
+          "iat_value": 251222,
+          "name": "CreateThread"
+        },
+        {
+          "data": 251238,
+          "hint": 369,
+          "iat_value": 251238,
+          "name": "GetLastError"
+        },
+        {
+          "data": 251254,
+          "hint": 522,
+          "iat_value": 251254,
+          "name": "GlobalUnlock"
+        },
+        {
+          "data": 251270,
+          "hint": 515,
+          "iat_value": 251270,
+          "name": "GlobalLock"
+        },
+        {
+          "data": 251284,
+          "hint": 504,
+          "iat_value": 251284,
+          "name": "GlobalAlloc"
+        },
+        {
+          "data": 251298,
+          "hint": 604,
+          "iat_value": 251298,
+          "name": "LocalFree"
+        },
+        {
+          "data": 251310,
+          "hint": 600,
+          "iat_value": 251310,
+          "name": "LocalAlloc"
+        },
+        {
+          "data": 251324,
+          "hint": 322,
+          "iat_value": 251324,
+          "name": "GetCurrentProcess"
+        },
+        {
+          "data": 251344,
+          "hint": 808,
+          "iat_value": 251344,
+          "name": "SetLastError"
+        },
+        {
+          "data": 251360,
+          "hint": 345,
+          "iat_value": 251360,
+          "name": "GetEnvironmentVariableW"
+        },
+        {
+          "data": 251386,
+          "hint": 958,
+          "iat_value": 251386,
+          "name": "lstrcatW"
+        },
+        {
+          "data": 251398,
+          "hint": 967,
+          "iat_value": 251398,
+          "name": "lstrcpyW"
+        },
+        {
+          "data": 251410,
+          "hint": 438,
+          "iat_value": 251410,
+          "name": "GetShortPathNameW"
+        },
+        {
+          "data": 251430,
+          "hint": 382,
+          "iat_value": 251430,
+          "name": "GetModuleFileNameW"
+        },
+        {
+          "data": 251452,
+          "hint": 973,
+          "iat_value": 251452,
+          "name": "lstrlenW"
+        },
+        {
+          "data": 251464,
+          "hint": 854,
+          "iat_value": 251464,
+          "name": "Sleep"
+        },
+        {
+          "data": 251472,
+          "hint": 862,
+          "iat_value": 251472,
+          "name": "TerminateProcess"
+        },
+        {
+          "data": 251492,
+          "hint": 646,
+          "iat_value": 251492,
+          "name": "OpenProcess"
+        },
+        {
+          "data": 251506,
+          "hint": 323,
+          "iat_value": 251506,
+          "name": "GetCurrentProcessId"
+        },
+        {
+          "data": 251528,
+          "hint": 386,
+          "iat_value": 251528,
+          "name": "GetModuleHandleW"
+        },
+        {
+          "data": 251548,
+          "hint": 105,
+          "iat_value": 251548,
+          "name": "CreateProcessW"
+        },
+        {
+          "data": 251566,
+          "hint": 70,
+          "iat_value": 251566,
+          "name": "CopyFileW"
+        },
+        {
+          "data": 251578,
+          "hint": 362,
+          "iat_value": 251578,
+          "name": "GetFullPathNameW"
+        },
+        {
+          "data": 251598,
+          "hint": 597,
+          "iat_value": 251598,
+          "name": "LoadLibraryW"
+        },
+        {
+          "data": 251614,
+          "hint": 10,
+          "iat_value": 251614,
+          "name": "AllocConsole"
+        },
+        {
+          "data": 251630,
+          "hint": 490,
+          "iat_value": 251630,
+          "name": "GetVersionExW"
+        },
+        {
+          "data": 251646,
+          "hint": 97,
+          "iat_value": 251646,
+          "name": "CreateMutexW"
+        },
+        {
+          "data": 251662,
+          "hint": 453,
+          "iat_value": 251662,
+          "name": "GetSystemInfo"
+        },
+        {
+          "data": 251678,
+          "hint": 479,
+          "iat_value": 251678,
+          "name": "GetTickCount"
+        },
+        {
+          "data": 251694,
+          "hint": 675,
+          "iat_value": 251694,
+          "name": "QueryPerformanceCounter"
+        },
+        {
+          "data": 251720,
+          "hint": 516,
+          "iat_value": 251720,
+          "name": "GlobalMemoryStatus"
+        },
+        {
+          "data": 251742,
+          "hint": 248,
+          "iat_value": 251742,
+          "name": "FreeLibrary"
+        },
+        {
+          "data": 251756,
+          "hint": 416,
+          "iat_value": 251756,
+          "name": "GetProcAddress"
+        },
+        {
+          "data": 251162,
+          "hint": 340,
+          "iat_value": 251162,
+          "name": "GetDriveTypeW"
+        },
+        {
+          "data": 254034,
+          "hint": 445,
+          "iat_value": 254034,
+          "name": "GetStringTypeW"
+        },
+        {
+          "data": 254016,
+          "hint": 442,
+          "iat_value": 254016,
+          "name": "GetStringTypeA"
+        },
+        {
+          "data": 254004,
+          "hint": 540,
+          "iat_value": 254004,
+          "name": "HeapSize"
+        },
+        {
+          "data": 253988,
+          "hint": 931,
+          "iat_value": 253988,
+          "name": "WriteConsoleW"
+        },
+        {
+          "data": 253966,
+          "hint": 309,
+          "iat_value": 253966,
+          "name": "GetConsoleOutputCP"
+        },
+        {
+          "data": 253950,
+          "hint": 921,
+          "iat_value": 253950,
+          "name": "WriteConsoleA"
+        },
+        {
+          "data": 253934,
+          "hint": 823,
+          "iat_value": 253934,
+          "name": "SetStdHandle"
+        },
+        {
+          "data": 253918,
+          "hint": 594,
+          "iat_value": 253918,
+          "name": "LoadLibraryA"
+        },
+        {
+          "data": 253890,
+          "hint": 547,
+          "iat_value": 253890,
+          "name": "InitializeCriticalSection"
+        },
+        {
+          "data": 253872,
+          "hint": 273,
+          "iat_value": 253872,
+          "name": "GetCommandLineW"
+        },
+        {
+          "data": 253854,
+          "hint": 272,
+          "iat_value": 253854,
+          "name": "GetCommandLineA"
+        },
+        {
+          "data": 253828,
+          "hint": 343,
+          "iat_value": 253828,
+          "name": "GetEnvironmentStringsW"
+        },
+        {
+          "data": 253802,
+          "hint": 247,
+          "iat_value": 253802,
+          "name": "FreeEnvironmentStringsW"
+        },
+        {
+          "data": 253778,
+          "hint": 341,
+          "iat_value": 253778,
+          "name": "GetEnvironmentStrings"
+        },
+        {
+          "data": 253752,
+          "hint": 246,
+          "iat_value": 253752,
+          "name": "FreeEnvironmentStringsA"
+        },
+        {
+          "data": 253736,
+          "hint": 581,
+          "iat_value": 253736,
+          "name": "LCMapStringW"
+        },
+        {
+          "data": 253720,
+          "hint": 580,
+          "iat_value": 253720,
+          "name": "LCMapStringA"
+        },
+        {
+          "data": 253708,
+          "hint": 403,
+          "iat_value": 253708,
+          "name": "GetOEMCP"
+        },
+        {
+          "data": 253698,
+          "hint": 253,
+          "iat_value": 253698,
+          "name": "GetACP"
+        },
+        {
+          "data": 253686,
+          "hint": 260,
+          "iat_value": 253686,
+          "name": "GetCPInfo"
+        },
+        {
+          "data": 253668,
+          "hint": 439,
+          "iat_value": 253668,
+          "name": "GetStartupInfoA"
+        },
+        {
+          "data": 253654,
+          "hint": 358,
+          "iat_value": 253654,
+          "name": "GetFileType"
+        },
+        {
+          "data": 253636,
+          "hint": 804,
+          "iat_value": 253636,
+          "name": "SetHandleCount"
+        },
+        {
+          "data": 253616,
+          "hint": 238,
+          "iat_value": 253616,
+          "name": "FlushFileBuffers"
+        },
+        {
+          "data": 253594,
+          "hint": 629,
+          "iat_value": 253594,
+          "name": "MultiByteToWideChar"
+        },
+        {
+          "data": 253570,
+          "hint": 552,
+          "iat_value": 253570,
+          "name": "InterlockedDecrement"
+        },
+        {
+          "data": 253548,
+          "hint": 326,
+          "iat_value": 253548,
+          "name": "GetCurrentThreadId"
+        },
+        {
+          "data": 253524,
+          "hint": 556,
+          "iat_value": 253524,
+          "name": "InterlockedIncrement"
+        },
+        {
+          "data": 253514,
+          "hint": 868,
+          "iat_value": 253514,
+          "name": "TlsFree"
+        },
+        {
+          "data": 253500,
+          "hint": 870,
+          "iat_value": 253500,
+          "name": "TlsSetValue"
+        },
+        {
+          "data": 251148,
+          "hint": 186,
+          "iat_value": 251148,
+          "name": "ExitThread"
+        },
+        {
+          "data": 251130,
+          "hint": 213,
+          "iat_value": 251130,
+          "name": "FindFirstFileW"
+        },
+        {
+          "data": 251114,
+          "hint": 221,
+          "iat_value": 251114,
+          "name": "FindNextFileW"
+        },
+        {
+          "data": 251102,
+          "hint": 206,
+          "iat_value": 251102,
+          "name": "FindClose"
+        },
+        {
+          "data": 251088,
+          "hint": 132,
+          "iat_value": 251088,
+          "name": "DeleteFileW"
+        },
+        {
+          "data": 251074,
+          "hint": 86,
+          "iat_value": 251074,
+          "name": "CreateFileW"
+        },
+        {
+          "data": 251060,
+          "hint": 355,
+          "iat_value": 251060,
+          "name": "GetFileSize"
+        },
+        {
+          "data": 251046,
+          "hint": 52,
+          "iat_value": 251046,
+          "name": "CloseHandle"
+        },
+        {
+          "data": 251034,
+          "hint": 693,
+          "iat_value": 251034,
+          "name": "ReadFile"
+        },
+        {
+          "data": 251016,
+          "hint": 795,
+          "iat_value": 251016,
+          "name": "SetFilePointer"
+        },
+        {
+          "data": 251004,
+          "hint": 932,
+          "iat_value": 251004,
+          "name": "WriteFile"
+        },
+        {
+          "data": 250992,
+          "hint": 625,
+          "iat_value": 250992,
+          "name": "MoveFileW"
+        },
+        {
+          "data": 250966,
+          "hint": 458,
+          "iat_value": 250966,
+          "name": "GetSystemTimeAsFileTime"
+        },
+        {
+          "data": 250950,
+          "hint": 371,
+          "iat_value": 250950,
+          "name": "GetLocalTime"
+        },
+        {
+          "data": 254070,
+          "hint": 83,
+          "iat_value": 254070,
+          "name": "CreateFileA"
+        },
+        {
+          "data": 254084,
+          "hint": 784,
+          "iat_value": 254084,
+          "name": "SetEndOfFile"
+        },
+        {
+          "data": 254052,
+          "hint": 372,
+          "iat_value": 254052,
+          "name": "GetLocaleInfoA"
+        },
+        {
+          "data": 253488,
+          "hint": 867,
+          "iat_value": 253488,
+          "name": "TlsAlloc"
+        },
+        {
+          "data": 253474,
+          "hint": 869,
+          "iat_value": 253474,
+          "name": "TlsGetValue"
+        },
+        {
+          "data": 253456,
+          "hint": 307,
+          "iat_value": 253456,
+          "name": "GetConsoleMode"
+        },
+        {
+          "data": 253440,
+          "hint": 290,
+          "iat_value": 253440,
+          "name": "GetConsoleCP"
+        },
+        {
+          "data": 253418,
+          "hint": 916,
+          "iat_value": 253418,
+          "name": "WideCharToMultiByte"
+        },
+        {
+          "data": 253396,
+          "hint": 381,
+          "iat_value": 253396,
+          "name": "GetModuleFileNameA"
+        },
+        {
+          "data": 253380,
+          "hint": 441,
+          "iat_value": 253380,
+          "name": "GetStdHandle"
+        },
+        {
+          "data": 253366,
+          "hint": 185,
+          "iat_value": 253366,
+          "name": "ExitProcess"
+        },
+        {
+          "data": 253346,
+          "hint": 383,
+          "iat_value": 253346,
+          "name": "GetModuleHandleA"
+        },
+        {
+          "data": 253330,
+          "hint": 897,
+          "iat_value": 253330,
+          "name": "VirtualAlloc"
+        },
+        {
+          "data": 253306,
+          "hint": 129,
+          "iat_value": 253306,
+          "name": "DeleteCriticalSection"
+        },
+        {
+          "data": 253292,
+          "hint": 899,
+          "iat_value": 253292,
+          "name": "VirtualFree"
+        },
+        {
+          "data": 253278,
+          "hint": 530,
+          "iat_value": 253278,
+          "name": "HeapCreate"
+        },
+        {
+          "data": 253264,
+          "hint": 532,
+          "iat_value": 253264,
+          "name": "HeapDestroy"
+        },
+        {
+          "data": 253246,
+          "hint": 440,
+          "iat_value": 253246,
+          "name": "GetStartupInfoW"
+        },
+        {
+          "data": 253018,
+          "hint": 534,
+          "iat_value": 253018,
+          "name": "HeapFree"
+        },
+        {
+          "data": 253030,
+          "hint": 528,
+          "iat_value": 253030,
+          "name": "HeapAlloc"
+        },
+        {
+          "data": 253042,
+          "hint": 538,
+          "iat_value": 253042,
+          "name": "HeapReAlloc"
+        },
+        {
+          "data": 253056,
+          "hint": 878,
+          "iat_value": 253056,
+          "name": "UnhandledExceptionFilter"
+        },
+        {
+          "data": 253084,
+          "hint": 842,
+          "iat_value": 253084,
+          "name": "SetUnhandledExceptionFilter"
+        },
+        {
+          "data": 253114,
+          "hint": 569,
+          "iat_value": 253114,
+          "name": "IsDebuggerPresent"
+        },
+        {
+          "data": 253134,
+          "hint": 679,
+          "iat_value": 253134,
+          "name": "RaiseException"
+        },
+        {
+          "data": 253152,
+          "hint": 727,
+          "iat_value": 253152,
+          "name": "RtlUnwind"
+        },
+        {
+          "data": 253164,
+          "hint": 152,
+          "iat_value": 253164,
+          "name": "EnterCriticalSection"
+        },
+        {
+          "data": 253188,
+          "hint": 593,
+          "iat_value": 253188,
+          "name": "LeaveCriticalSection"
+        },
+        {
+          "data": 253212,
+          "hint": 489,
+          "iat_value": 253212,
+          "name": "GetVersionExA"
+        },
+        {
+          "data": 253228,
+          "hint": 419,
+          "iat_value": 253228,
+          "name": "GetProcessHeap"
+        }
+      ],
+      "forwarder_chain": 0,
+      "import_address_table_rva": 225360,
+      "import_lookup_table_rva": 250152,
+      "name": "KERNEL32.dll",
+      "timedatestamp": 0
+    },
+    {
+      "entries": [
+        {
+          "data": 251804,
+          "hint": 66,
+          "iat_value": 251804,
+          "name": "CloseClipboard"
+        },
+        {
+          "data": 251788,
+          "hint": 515,
+          "iat_value": 251788,
+          "name": "PostMessageW"
+        },
+        {
+          "data": 251822,
+          "hint": 586,
+          "iat_value": 251822,
+          "name": "SetClipboardData"
+        },
+        {
+          "data": 251842,
+          "hint": 193,
+          "iat_value": 251842,
+          "name": "EmptyClipboard"
+        },
+        {
+          "data": 252380,
+          "hint": 445,
+          "iat_value": 252380,
+          "name": "LoadCursorW"
+        },
+        {
+          "data": 252366,
+          "hint": 318,
+          "iat_value": 252366,
+          "name": "GetMessageW"
+        },
+        {
+          "data": 252346,
+          "hint": 682,
+          "iat_value": 252346,
+          "name": "TranslateMessage"
+        },
+        {
+          "data": 252326,
+          "hint": 162,
+          "iat_value": 252326,
+          "name": "DispatchMessageW"
+        },
+        {
+          "data": 252306,
+          "hint": 536,
+          "iat_value": 252306,
+          "name": "RegisterClassExW"
+        },
+        {
+          "data": 252292,
+          "hint": 658,
+          "iat_value": 252292,
+          "name": "ShowWindow"
+        },
+        {
+          "data": 252274,
+          "hint": 516,
+          "iat_value": 252274,
+          "name": "PostQuitMessage"
+        },
+        {
+          "data": 252258,
+          "hint": 196,
+          "iat_value": 252258,
+          "name": "EnableWindow"
+        },
+        {
+          "data": 252240,
+          "hint": 143,
+          "iat_value": 252240,
+          "name": "DefWindowProcW"
+        },
+        {
+          "data": 252224,
+          "hint": 700,
+          "iat_value": 252224,
+          "name": "UpdateWindow"
+        },
+        {
+          "data": 252208,
+          "hint": 576,
+          "iat_value": 252208,
+          "name": "SendMessageW"
+        },
+        {
+          "data": 252196,
+          "hint": 524,
+          "iat_value": 252196,
+          "name": "PtInRect"
+        },
+        {
+          "data": 252184,
+          "hint": 589,
+          "iat_value": 252184,
+          "name": "SetCursor"
+        },
+        {
+          "data": 252170,
+          "hint": 183,
+          "iat_value": 252170,
+          "name": "DrawIconEx"
+        },
+        {
+          "data": 251860,
+          "hint": 502,
+          "iat_value": 251860,
+          "name": "OpenClipboard"
+        },
+        {
+          "data": 252136,
+          "hint": 194,
+          "iat_value": 252136,
+          "name": "EnableMenuItem"
+        },
+        {
+          "data": 252106,
+          "hint": 466,
+          "iat_value": 252106,
+          "name": "LookupIconIdFromDirectoryEx"
+        },
+        {
+          "data": 252078,
+          "hint": 89,
+          "iat_value": 252078,
+          "name": "CreateIconFromResourceEx"
+        },
+        {
+          "data": 252052,
+          "hint": 157,
+          "iat_value": 252052,
+          "name": "DialogBoxIndirectParamW"
+        },
+        {
+          "data": 252038,
+          "hint": 13,
+          "iat_value": 252038,
+          "name": "BeginPaint"
+        },
+        {
+          "data": 252026,
+          "hint": 200,
+          "iat_value": 252026,
+          "name": "EndPaint"
+        },
+        {
+          "data": 252010,
+          "hint": 153,
+          "iat_value": 252010,
+          "name": "DestroyWindow"
+        },
+        {
+          "data": 251998,
+          "hint": 198,
+          "iat_value": 251998,
+          "name": "EndDialog"
+        },
+        {
+          "data": 251980,
+          "hint": 375,
+          "iat_value": 251980,
+          "name": "GetWindowTextA"
+        },
+        {
+          "data": 251966,
+          "hint": 486,
+          "iat_value": 251966,
+          "name": "MessageBoxW"
+        },
+        {
+          "data": 251948,
+          "hint": 97,
+          "iat_value": 251948,
+          "name": "CreateWindowExW"
+        },
+        {
+          "data": 251940,
+          "hint": 268,
+          "iat_value": 251940,
+          "name": "GetDC"
+        },
+        {
+          "data": 251928,
+          "hint": 554,
+          "iat_value": 251928,
+          "name": "ReleaseDC"
+        },
+        {
+          "data": 251904,
+          "hint": 666,
+          "iat_value": 251904,
+          "name": "SystemParametersInfoW"
+        },
+        {
+          "data": 251888,
+          "hint": 255,
+          "iat_value": 251888,
+          "name": "GetClientRect"
+        },
+        {
+          "data": 251876,
+          "hint": 191,
+          "iat_value": 251876,
+          "name": "DrawTextW"
+        },
+        {
+          "data": 252154,
+          "hint": 348,
+          "iat_value": 252154,
+          "name": "GetSystemMenu"
+        }
+      ],
+      "forwarder_chain": 0,
+      "import_address_table_rva": 225852,
+      "import_lookup_table_rva": 250644,
+      "name": "USER32.dll",
+      "timedatestamp": 0
+    },
+    {
+      "entries": [
+        {
+          "data": 252570,
+          "hint": 513,
+          "iat_value": 252570,
+          "name": "RoundRect"
+        },
+        {
+          "data": 252558,
+          "hint": 362,
+          "iat_value": 252558,
+          "name": "GetDIBits"
+        },
+        {
+          "data": 252510,
+          "hint": 45,
+          "iat_value": 252510,
+          "name": "CreateCompatibleDC"
+        },
+        {
+          "data": 252498,
+          "hint": 534,
+          "iat_value": 252498,
+          "name": "SetBkMode"
+        },
+        {
+          "data": 252482,
+          "hint": 572,
+          "iat_value": 252482,
+          "name": "SetTextColor"
+        },
+        {
+          "data": 252470,
+          "hint": 140,
+          "iat_value": 252470,
+          "name": "DeleteDC"
+        },
+        {
+          "data": 252456,
+          "hint": 62,
+          "iat_value": 252456,
+          "name": "CreateFontW"
+        },
+        {
+          "data": 252440,
+          "hint": 526,
+          "iat_value": 252440,
+          "name": "SelectObject"
+        },
+        {
+          "data": 252422,
+          "hint": 421,
+          "iat_value": 252422,
+          "name": "GetStockObject"
+        },
+        {
+          "data": 252406,
+          "hint": 143,
+          "iat_value": 252406,
+          "name": "DeleteObject"
+        },
+        {
+          "data": 252532,
+          "hint": 44,
+          "iat_value": 252532,
+          "name": "CreateCompatibleBitmap"
+        }
+      ],
+      "forwarder_chain": 0,
+      "import_address_table_rva": 225312,
+      "import_lookup_table_rva": 250104,
+      "name": "GDI32.dll",
+      "timedatestamp": 0
+    },
+    {
+      "entries": [
+        {
+          "data": 252706,
+          "hint": 493,
+          "iat_value": 252706,
+          "name": "RegOpenKeyExW"
+        },
+        {
+          "data": 252688,
+          "hint": 466,
+          "iat_value": 252688,
+          "name": "RegCreateKeyExW"
+        },
+        {
+          "data": 252670,
+          "hint": 517,
+          "iat_value": 252670,
+          "name": "RegSetValueExW"
+        },
+        {
+          "data": 252656,
+          "hint": 459,
+          "iat_value": 252656,
+          "name": "RegCloseKey"
+        },
+        {
+          "data": 252636,
+          "hint": 428,
+          "iat_value": 252636,
+          "name": "OpenProcessToken"
+        },
+        {
+          "data": 252614,
+          "hint": 282,
+          "iat_value": 252614,
+          "name": "GetTokenInformation"
+        },
+        {
+          "data": 252592,
+          "hint": 280,
+          "iat_value": 252592,
+          "name": "GetSidSubAuthority"
+        }
+      ],
+      "forwarder_chain": 0,
+      "import_address_table_rva": 225280,
+      "import_lookup_table_rva": 250072,
+      "name": "ADVAPI32.dll",
+      "timedatestamp": 0
+    },
+    {
+      "entries": [
+        {
+          "data": 252786,
+          "hint": 178,
+          "iat_value": 252786,
+          "name": "SHGetFolderPathW"
+        },
+        {
+          "data": 252736,
+          "hint": 267,
+          "iat_value": 252736,
+          "name": "ShellExecuteW"
+        },
+        {
+          "data": 252770,
+          "hint": 263,
+          "iat_value": 252770,
+          "name": "ShellExecuteA"
+        },
+        {
+          "data": 252752,
+          "hint": 266,
+          "iat_value": 252752,
+          "name": "ShellExecuteExW"
+        }
+      ],
+      "forwarder_chain": 0,
+      "import_address_table_rva": 225824,
+      "import_lookup_table_rva": 250616,
+      "name": "SHELL32.dll",
+      "timedatestamp": 0
+    },
+    {
+      "entries": [
+        {
+          "data": 252838,
+          "hint": 60,
+          "iat_value": 252838,
+          "name": "CoInitializeEx"
+        },
+        {
+          "data": 252818,
+          "hint": 16,
+          "iat_value": 252818,
+          "name": "CoCreateInstance"
+        }
+      ],
+      "forwarder_chain": 0,
+      "import_address_table_rva": 226032,
+      "import_lookup_table_rva": 250824,
+      "name": "ole32.dll",
+      "timedatestamp": 0
+    },
+    {
+      "entries": [
+        {
+          "data": 252866,
+          "hint": 105,
+          "iat_value": 252866,
+          "name": "InternetCloseHandle"
+        },
+        {
+          "data": 252888,
+          "hint": 154,
+          "iat_value": 252888,
+          "name": "InternetReadFile"
+        },
+        {
+          "data": 252908,
+          "hint": 89,
+          "iat_value": 252908,
+          "name": "HttpSendRequestA"
+        },
+        {
+          "data": 252928,
+          "hint": 85,
+          "iat_value": 252928,
+          "name": "HttpOpenRequestA"
+        },
+        {
+          "data": 252948,
+          "hint": 111,
+          "iat_value": 252948,
+          "name": "InternetConnectA"
+        },
+        {
+          "data": 252968,
+          "hint": 162,
+          "iat_value": 252968,
+          "name": "InternetSetCookieW"
+        },
+        {
+          "data": 252990,
+          "hint": 146,
+          "iat_value": 252990,
+          "name": "InternetOpenA"
+        }
+      ],
+      "forwarder_chain": 0,
+      "import_address_table_rva": 226000,
+      "import_lookup_table_rva": 250792,
+      "name": "WININET.dll",
+      "timedatestamp": 0
+    }
+  ],
+  "load_configuration": {
+    "characteristics": 72,
+    "critical_section_default_timeout": 0,
+    "csd_version": 0,
+    "decommit_free_block_threshold": 0,
+    "decommit_total_free_threshold": 0,
+    "editlist": 0,
+    "global_flags_clear": 0,
+    "global_flags_set": 0,
+    "lock_prefix_table": 0,
+    "major_version": 0,
+    "maximum_allocation_size": 0,
+    "minor_version": 0,
+    "process_affinity_mask": 0,
+    "process_heap_flags": 0,
+    "reserved1": 0,
+    "security_cookie": 4474976,
+    "timedatestamp": 0,
+    "version": "UNKNOWN",
+    "virtual_memory_threshold": 0
+  },
+  "optional_header": {
+    "addressof_entrypoint": 153505,
+    "baseof_code": 4096,
+    "baseof_data": 225280,
+    "checksum": 354365,
+    "dll_characteristics": 0,
+    "file_alignment": 4096,
+    "imagebase": 4194304,
+    "loader_flags": 0,
+    "magic": "PE32",
+    "major_image_version": 0,
+    "major_linker_version": 8,
+    "major_operating_system_version": 4,
+    "major_subsystem_version": 4,
+    "minor_image_version": 0,
+    "minor_linker_version": 0,
+    "minor_operating_system_version": 0,
+    "minor_subsystem_version": 0,
+    "numberof_rva_and_size": 16,
+    "section_alignment": 4096,
+    "sizeof_code": 221184,
+    "sizeof_headers": 4096,
+    "sizeof_heap_commit": 4096,
+    "sizeof_heap_reserve": 1048576,
+    "sizeof_image": 376832,
+    "sizeof_initialized_data": 65536,
+    "sizeof_stack_commit": 4096,
+    "sizeof_stack_reserve": 1048576,
+    "sizeof_uninitialized_data": 0,
+    "subsystem": "WINDOWS_GUI",
+    "win32_version_value": 0
+  },
+  "resources_manager": {
+    "manifest": "<assembly xmlns=\"urn:schemas-microsoft-com:asm.v1\" manifestVersion=\"1.0\">\n\n</assembly>",
+    "version": [
+      {
+        "file_info": {
+          "file_os": 4,
+          "file_type": 0,
+          "file_version_ls": 1,
+          "file_version_ms": 65536,
+          "product_version_ls": 1,
+          "product_version_ms": 65536,
+          "signature": 4277077181,
+          "struct_version": 65536
+        },
+        "key": "VS_VERSION_INFO",
+        "string_file_info": {
+          "items": [
+            {
+              "key": "040904b0",
+              "type": 1,
+              "values": [
+                [
+                  "FileDescription",
+                  "calc"
+                ],
+                [
+                  "FileVersion",
+                  "1, 0, 0, 1"
+                ],
+                [
+                  "InternalName",
+                  "calc"
+                ],
+                [
+                  "LegalCopyright",
+                  "Copyright (C) 2015"
+                ],
+                [
+                  "OriginalFilename",
+                  "calc"
+                ],
+                [
+                  "ProductName",
+                  "calc"
+                ],
+                [
+                  "ProductVersion",
+                  "1, 0, 0, 1"
+                ]
+              ]
+            }
+          ],
+          "key": "StringFileInfo",
+          "type": 1
+        },
+        "type": 0,
+        "var_file_info": {
+          "key": "VarFileInfo",
+          "translations": [
+            "UTF_16/ENGLISH/ENGLISH_US"
+          ],
+          "type": 1
+        }
+      }
+    ]
+  },
+  "resources_tree": {
+    "childs": [
+      {
+        "childs": [
+          {
+            "childs": [
+              {
+                "id": 1033
+              }
+            ],
+            "id": 1
+          }
+        ],
+        "id": 16
+      },
+      {
+        "childs": [
+          {
+            "childs": [
+              {
+                "id": 1033
+              }
+            ],
+            "id": 1
+          }
+        ],
+        "id": 24
+      }
+    ]
+  },
+  "rich_header": {
+    "entries": [
+      {
+        "build_id": 50727,
+        "count": 1,
+        "id": 30720
+      },
+      {
+        "build_id": 50727,
+        "count": 1,
+        "id": 31744
+      },
+      {
+        "build_id": 50727,
+        "count": 194,
+        "id": 27904
+      },
+      {
+        "build_id": 0,
+        "count": 1,
+        "id": 0
+      },
+      {
+        "build_id": 50727,
+        "count": 65,
+        "id": 28160
+      },
+      {
+        "build_id": 64560,
+        "count": 23,
+        "id": 23808
+      },
+      {
+        "build_id": 0,
+        "count": 204,
+        "id": 4096
+      },
+      {
+        "build_id": 64560,
+        "count": 2,
+        "id": 24320
+      },
+      {
+        "build_id": 50727,
+        "count": 27,
+        "id": 32000
+      },
+      {
+        "build_id": 0,
+        "count": 0,
+        "id": 0
+      }
+    ],
+    "key": 3083816299
+  },
+  "sections": [
+    {
+      "characteristics": [
+        "CNT_CODE",
+        "MEM_EXECUTE",
+        "MEM_READ"
+      ],
+      "entropy": 6.68743,
+      "name": ".text",
+      "offset": 4096,
+      "pointerto_relocation": 0,
+      "size": 221184,
+      "virtual_address": 4096,
+      "virtual_size": 219398
+    },
+    {
+      "characteristics": [
+        "CNT_INITIALIZED_DATA",
+        "MEM_READ"
+      ],
+      "entropy": 5.06354,
+      "name": ".rdata",
+      "offset": 225280,
+      "pointerto_relocation": 0,
+      "size": 32768,
+      "virtual_address": 225280,
+      "virtual_size": 28820
+    },
+    {
+      "characteristics": [
+        "CNT_INITIALIZED_DATA",
+        "MEM_READ",
+        "MEM_WRITE"
+      ],
+      "entropy": 4.96835,
+      "name": ".data",
+      "offset": 258048,
+      "pointerto_relocation": 0,
+      "size": 28672,
+      "virtual_address": 258048,
+      "virtual_size": 111364
+    },
+    {
+      "characteristics": [
+        "CNT_INITIALIZED_DATA",
+        "MEM_READ"
+      ],
+      "entropy": 3.54319,
+      "name": ".rsrc",
+      "offset": 286720,
+      "pointerto_relocation": 0,
+      "size": 4096,
+      "virtual_address": 372736,
+      "virtual_size": 852
+    }
+  ]
+}

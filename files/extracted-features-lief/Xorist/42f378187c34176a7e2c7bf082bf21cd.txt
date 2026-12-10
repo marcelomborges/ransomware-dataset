@@ -1,0 +1,396 @@
+Dos Header
+==========
+Magic:                        5a4d
+Used Bytes In The LastPage:   90
+File Size In Pages:           3
+Number Of Relocation:         0
+Header Size In Paragraphs:    4
+Minimum Extra Paragraphs:     0
+Maximum Extra Paragraphs:     ffff
+Initial Relative SS:          0
+Initial SP:                   b8
+Checksum:                     0
+Initial IP:                   0
+Initial Relative CS:          0
+Address Of Relocation Table:  40
+Overlay Number:               0
+OEM id:                       0
+OEM info:                     0
+Address Of New Exe Header:    80
+
+Header
+======
+Signature:                    50 45 0 0 
+Machine:                      I386
+Number Of Sections:           4
+Pointer To Symbol Table:      0
+Number Of Symbols:            0
+Size Of Optional Header:      e0
+Characteristics:              RELOCS_STRIPPED - EXECUTABLE_IMAGE - LINE_NUMS_STRIPPED - LOCAL_SYMS_STRIPPED - CHARA_32BIT_MACHINE
+Time Date Stamp:              4cfb9dcb
+
+Optional Header
+===============
+Magic:                           10b
+Major Linker Version:            5
+Minor Linker Version:            c
+Size Of Code:                    1600
+Size Of Initialized Data:        7400
+Size Of Uninitialized Data:      0
+Address Of Entry Point:          1efb
+Base Of Code:                    1000
+Base Of Data:                    3000
+Image Base:                      400000
+Section Alignment:               1000
+File Alignment:                  200
+Major Operating System Version:  4
+Minor Operating System Version:  0
+Major Image Version:             0
+Minor Image Version:             0
+Major Subsystem Version:         4
+Minor Subsystem Version:         0
+Win32 Version Value:             0
+Size Of Image:                   e000
+Size Of Headers:                 400
+CheckSum:                        0
+Subsystem:                       WINDOWS_GUI
+DLL Characteristics:             
+Size Of Stack Reserve:           100000
+Size Of Stack Commit:            1000
+Size Of Heap Reserve:            100000
+Size Of Heap Commit:             1000
+Loader Flags:                    0
+Number Of RVA And Size:          10
+
+Data directories
+================
+Data directory "EXPORT_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "IMPORT_TABLE"
+RVA: 0x   3108
+Size: 0x  a0
+Section:  .rdata
+
+Data directory "RESOURCE_TABLE"
+RVA: 0x   7000
+Size: 0x  6120
+Section:  .rsrc
+
+Data directory "EXCEPTION_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "CERTIFICATE_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "BASE_RELOCATION_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "DEBUG"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "ARCHITECTURE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "GLOBAL_PTR"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "TLS_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "LOAD_CONFIG_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "BOUND_IMPORT"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "IAT"
+RVA: 0x   3000
+Size: 0x  108
+Section:  .rdata
+
+Data directory "DELAY_IMPORT_DESCRIPTOR"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "CLR_RUNTIME_HEADER"
+RVA: 0x   0
+Size: 0x  0
+
+
+Sections
+========
+.text     1416      1000      1600      400       0         5.64401   CNT_CODE - MEM_EXECUTE - MEM_READ
+.rdata    6d6       3000      800       1a00      0         4.92396   CNT_INITIALIZED_DATA - MEM_READ
+.data     2e43      4000      a00       2200      0         6.51597   CNT_INITIALIZED_DATA - MEM_READ - MEM_WRITE
+.rsrc     6120      7000      6200      2c00      0         4.63492   CNT_INITIALIZED_DATA - MEM_READ
+
+Imports
+=======
+user32.dll          3274      30cc      0         0         
+	 - TranslateMessage                 3376                3376                25e                 
+	 - SendMessageA                     3366                3366                1fd                 
+	 - RegisterClassExA                 3352                3352                1e1                 
+	 - UpdateWindow                     338a                338a                26a                 
+	 - LoadCursorA                      3336                3336                194                 
+	 - GetSystemMetrics                 3322                3322                143                 
+	 - GetMessageA                      3314                3314                122                 
+	 - GetDlgItemTextA                  3302                3302                fc                  
+	 - EndPaint                         32f6                32f6                b6                  
+	 - MessageBoxA                      3344                3344                1b1                 
+	 - DispatchMessageA                 32e2                32e2                93                  
+	 - DefWindowProcA                   32d0                32d0                83                  
+	 - CreateWindowExA                  32be                32be                56                  
+	 - BeginPaint                       32b0                32b0                b                   
+
+kernel32.dll        31e8      3040      0         0         
+	 - CreateFileA                      33c0                33c0                3d                  
+	 - CreateMutexA                     33ce                33ce                4a                  
+	 - CloseHandle                      33a6                33a6                23                  
+	 - ExitProcess                      33ec                33ec                9b                  
+	 - FindClose                        33fa                33fa                ad                  
+	 - FindFirstFileA                   3406                3406                b1                  
+	 - DeleteFileA                      33de                33de                69                  
+	 - CopyFileA                        33b4                33b4                2e                  
+	 - GetCommandLineA                  3428                3428                e6                  
+	 - GetEnvironmentVariableA          343a                343a                113                 
+	 - GetFileSize                      3454                3454                11c                 
+	 - GetLogicalDrives                 3462                3462                12e                 
+	 - GetModuleFileNameA               3476                3476                132                 
+	 - GetModuleHandleA                 348c                348c                134                 
+	 - GetSystemDirectoryA              34a0                34a0                172                 
+	 - GlobalAlloc                      34b6                34b6                1a5                 
+	 - GlobalFree                       34c4                34c4                1ac                 
+	 - MoveFileA                        34d2                34d2                206                 
+	 - OpenMutexA                       34de                34de                216                 
+	 - ReadFile                         34ec                34ec                241                 
+	 - SetErrorMode                     34f8                34f8                283                 
+	 - SetFilePointer                   3508                3508                289                 
+	 - WriteFile                        351a                351a                2fb                 
+	 - lstrcatA                         3526                3526                313                 
+	 - lstrcmpA                         3532                3532                315                 
+	 - lstrcmpiA                        353e                353e                317                 
+	 - lstrcpyA                         354a                354a                319                 
+	 - lstrcpynA                        3556                3556                31b                 
+	 - lstrlenA                         3562                3562                31d                 
+	 - FindNextFileA                    3418                3418                ba                  
+
+shell32.dll         3264      30bc      0         0         
+	 - ShellExecuteA                    357c                357c                d9                  
+
+advapi32.dll        31a8      3000      0         0         
+	 - CryptAcquireContextA             3598                3598                7d                  
+	 - CryptGetHashParam                35d6                35d6                91                  
+	 - CryptHashData                    35ea                35ea                95                  
+	 - CryptCreateHash                  35b0                35b0                80                  
+	 - RegSetValueExA                   3652                3652                1e7                 
+	 - RegDeleteValueA                  3640                3640                1c0                 
+	 - RegDeleteKeyA                    3630                3630                1be                 
+	 - RegCreateKeyExA                  361e                361e                1bb                 
+	 - RegCloseKey                      3610                3610                1b7                 
+	 - CryptReleaseContext              35fa                35fa                98                  
+	 - CryptDestroyHash                 35c2                35c2                83                  
+
+shlwapi.dll         326c      30c4      0         0         
+	 - PathFindFileNameA                3672                3672                2e                  
+
+gdi32.dll           31e0      3038      0         0         
+	 - CreateFontIndirectA              3692                3692                2f                  
+
+comctl32.dll        31d8      3030      0         0         
+	 - InitCommonControls               36b2                36b2                54                  
+
+
+Resources
+=========
+  [[36mDirectory[0m] ID: 03 - ICON
+    [[36mDirectory[0m] ID: 00
+      [[33mData[0m] ID: 00 - NEUTRAL/DEFAULT
+    [[36mDirectory[0m] ID: 01
+      [[33mData[0m] ID: 00 - NEUTRAL/DEFAULT
+      [[33mData[0m] ID: 1033 - ENGLISH/ENGLISH_US
+    [[36mDirectory[0m] ID: 02
+      [[33mData[0m] ID: 00 - NEUTRAL/DEFAULT
+    [[36mDirectory[0m] ID: 03
+      [[33mData[0m] ID: 00 - NEUTRAL/DEFAULT
+    [[36mDirectory[0m] ID: 04
+      [[33mData[0m] ID: 00 - NEUTRAL/DEFAULT
+    [[36mDirectory[0m] ID: 05
+      [[33mData[0m] ID: 00 - NEUTRAL/DEFAULT
+  [[36mDirectory[0m] ID: 14 - GROUP_ICON
+    [[36mDirectory[0m] [44mMAINICON[0m
+      [[33mData[0m] ID: 00 - NEUTRAL/DEFAULT
+    [[36mDirectory[0m] ID: 500
+      [[33mData[0m] ID: 1033 - ENGLISH/ENGLISH_US
+  [[36mDirectory[0m] ID: 16 - VERSION
+    [[36mDirectory[0m] ID: 01
+      [[33mData[0m] ID: 1033 - ENGLISH/ENGLISH_US
+  [[36mDirectory[0m] ID: 24 - MANIFEST
+    [[36mDirectory[0m] ID: 01
+      [[33mData[0m] ID: 1033 - ENGLISH/ENGLISH_US
+
+Types: ICON - GROUP_ICON - VERSION - MANIFEST
+
+Langs: NEUTRAL - ENGLISH
+
+Sub-langs: DEFAULT - ENGLISH_US
+
+Manifest
+========
+
+<assembly xmlns="urn:schemas-microsoft-com:asm.v1" manifestVersion="1.0"> 
+
+<assemblyIdentity 
+
+version="1.0.0.0" 
+
+processorArchitecture="X86" 
+
+name="CompanyName.ProductName.YourApp" 
+
+type="win32" 
+
+/> 
+
+<description>Your application description here.</description> 
+
+<dependency> 
+
+<dependentAssembly> 
+
+<assemblyIdentity 
+
+type="win32" 
+
+name="Microsoft.Windows.Common-Controls" 
+
+version="6.0.0.0" 
+
+processorArchitecture="X86" 
+
+publicKeyToken="6595b64144ccf1df" 
+
+language="*" 
+
+/> 
+
+</dependentAssembly> 
+
+</dependency> 
+
+</assembly>
+
+Version
+=======
+
+type: 0
+key:  VS_VERSION_INFO
+
+Fixed file info
+===============
+Signature:       feef04bd
+Struct version:  10000
+File version:    1 - 0 - 0 - 0
+Product version: 1 - 0 - 0 - 0
+File OS:         UNKNOWN
+File type:       UNKNOWN
+
+String file info
+================
+type:  1
+key:   StringFileInfo
+
+type:   1
+key:    040904E4: (ENGLISH - ENGLISH_US - WINDOWS_1252)
+Items:  
+    'FileDescription': 'Antivir Certify'
+    'FileVersion': '1.00'
+    'LegalCopyright': 'Antivir Certify'
+
+
+Var file info
+=============
+type:         1
+key:          VarFileInfo
+Translations: UTF_16/ENGLISH/ENGLISH_US
+
+
+Icon #0 : 
+ID:                              0
+Size:                            16x16 pixels
+Color count:                     0
+Reserved:                        0
+Planes:                          1
+Bit count:                       8
+Hash:                            39ec3328
+
+Icon #1 : 
+ID:                              1
+Size:                            32x32 pixels
+Color count:                     0
+Reserved:                        0
+Planes:                          1
+Bit count:                       8
+Hash:                            ffffffffa788fe7f
+
+Icon #2 : 
+ID:                              2
+Size:                            48x48 pixels
+Color count:                     0
+Reserved:                        0
+Planes:                          1
+Bit count:                       8
+Hash:                            708d06bc
+
+Icon #3 : 
+ID:                              3
+Size:                            16x16 pixels
+Color count:                     0
+Reserved:                        0
+Planes:                          1
+Bit count:                       20
+Hash:                            7d798a57
+
+Icon #4 : 
+ID:                              4
+Size:                            32x32 pixels
+Color count:                     0
+Reserved:                        0
+Planes:                          1
+Bit count:                       20
+Hash:                            73cbb285
+
+Icon #5 : 
+ID:                              5
+Size:                            48x48 pixels
+Color count:                     0
+Reserved:                        0
+Planes:                          1
+Bit count:                       20
+Hash:                            45651800
+
+Icon #6 : 
+ID:                              1
+Size:                            32x32 pixels
+Color count:                     10
+Reserved:                        0
+Planes:                          1
+Bit count:                       4
+Hash:                            ffffffffa788fe7f
+
+
+
+Symbols
+=======
+
+

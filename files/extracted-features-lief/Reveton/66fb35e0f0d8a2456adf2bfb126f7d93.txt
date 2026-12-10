@@ -1,0 +1,629 @@
+Dos Header
+==========
+Magic:                        5a4d
+Used Bytes In The LastPage:   90  
+File Size In Pages:           3   
+Number Of Relocation:         0   
+Header Size In Paragraphs:    4
+Minimum Extra Paragraphs:     0
+Maximum Extra Paragraphs:     ffff
+Initial Relative SS:          0
+Initial SP:                   b8
+Checksum:                     0
+Initial IP:                   0
+Initial Relative CS:          0
+Address Of Relocation Table:  40
+Overlay Number:               0
+OEM id:                       0
+OEM info:                     0
+Address Of New Exe Header:    c8
+
+Rich Header
+===========
+Key: d68ef853
+  - ID: 0x7800 Build ID: 0x9d76 Count: 1
+  - ID: 0x5e00 Build ID: 0xfc30 Count: 1
+  - ID: 0x6d00 Build ID: 0x9d76 Count: 36
+  - ID: 0x7d00 Build ID: 0x9d76 Count: 4
+  - ID: 0x7b00 Build ID: 0x9d76 Count: 7
+  - ID: 0x1000 Build ID: 0x0000 Count: 68
+  - ID: 0x0000 Build ID: 0x0000 Count: 0
+
+
+Header
+======
+Signature:                    50 45 0 0
+Machine:                      I386
+Number Of Sections:           5
+Pointer To Symbol Table:      0
+Number Of Symbols:            0
+Size Of Optional Header:      e0
+Characteristics:              EXECUTABLE_IMAGE - LINE_NUMS_STRIPPED - CHARA_32BIT_MACHINE - DLL
+Time Date Stamp:              54ca3bf4
+
+Optional Header
+===============
+Magic:                           10b
+Major Linker Version:            a
+Minor Linker Version:            0
+Size Of Code:                    29000
+Size Of Initialized Data:        2000
+Size Of Uninitialized Data:      0
+Address Of Entry Point:          5460
+Base Of Code:                    1000
+Base Of Data:                    2a000
+Image Base:                      b000000
+Section Alignment:               1000
+File Alignment:                  800
+Major Operating System Version:  4
+Minor Operating System Version:  0
+Major Image Version:             0
+Minor Image Version:             0
+Major Subsystem Version:         4
+Minor Subsystem Version:         0
+Win32 Version Value:             0
+Size Of Image:                   33000
+Size Of Headers:                 800
+CheckSum:                        0
+Subsystem:                       WINDOWS_GUI
+DLL Characteristics:
+- DYNAMIC_BASE
+- NX_COMPAT
+- TERMINAL_SERVER_AWARE
+Size Of Stack Reserve:           100000
+Size Of Stack Commit:            1000
+Size Of Heap Reserve:            100000
+Size Of Heap Commit:             1000
+Loader Flags:                    0
+Number Of RVA And Size:          10
+
+Data directories
+================
+Data directory "EXPORT_TABLE"
+RVA: 0x   2ab40
+Size: 0x  6c
+Section:  .rdata
+
+Data directory "IMPORT_TABLE"
+RVA: 0x   2a190
+Size: 0x  78
+Section:  .rdata
+
+Data directory "RESOURCE_TABLE"
+RVA: 0x   2c000
+Size: 0x  1f54
+Section:  .rsrc
+
+Data directory "EXCEPTION_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "CERTIFICATE_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "BASE_RELOCATION_TABLE"
+RVA: 0x   2f000
+Size: 0x  238
+Section:  .reloc
+
+Data directory "DEBUG"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "ARCHITECTURE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "GLOBAL_PTR"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "TLS_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "LOAD_CONFIG_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "BOUND_IMPORT"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "IAT"
+RVA: 0x   2a000
+Size: 0x  16c
+Section:  .rdata
+
+Data directory "DELAY_IMPORT_DESCRIPTOR"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "CLR_RUNTIME_HEADER"
+RVA: 0x   0
+Size: 0x  0
+
+
+Sections
+========
+.text     289c6     1000      29000     800       0         7.32789   CNT_CODE - MEM_EXECUTE - MEM_READ
+.rdata    bac       2a000     1000      29800     0         5.36256   CNT_INITIALIZED_DATA - MEM_READ
+.data     6cc       2b000     800       2a800     0         2.36162   CNT_INITIALIZED_DATA - MEM_READ - MEM_WRITE
+.rsrc     3000      2c000     2000      2b000     0         5.06612   CNT_INITIALIZED_DATA - MEM_READ
+.reloc    4000      2f000     800       2d000     0         2.41221   CNT_INITIALIZED_DATA - MEM_DISCARDABLE - MEM_READ     
+
+Imports
+=======
+KERNEL32.dll        2a2a4     2a09c     0         0
+         - IsDebuggerPresent                2a392               2a392               22a
+         - DebugBreak                       2a3a6               2a3a6               76
+         - InterlockedExchange              2a374               2a374               218
+
+comdlg32.dll        2a33c     2a134     0         0
+         - GetFileTitleA                    2a478               2a478               7
+         - PrintDlgW                        2a46c               2a46c               13
+         - ReplaceTextA                     2a45c               2a45c               14
+         - GetFileTitleW                    2a44c               2a44c               8
+         - GetOpenFileNameW                 2a438               2a438               a
+         - GetOpenFileNameA                 2a424               2a424               9
+         - ChooseFontW                      2a416               2a416               3
+         - PageSetupDlgA                    2a406               2a406               e
+         - PrintDlgA                        2a3fa               2a3fa               10
+         - ChooseColorW                     2a3ea               2a3ea               1
+         - FindTextA                        2a3de               2a3de               5
+         - FindTextW                        2a3d2               2a3d2               6
+         - PageSetupDlgW                    2a3c2               2a3c2               f
+
+MPRAPI.dll          2a2b4     2a0ac     0         0
+         - MprAdminMIBEntrySet              2a774               2a774               27
+         - MprAdminMIBBufferFree            2a78a               2a78a               21
+         - MprConfigServerDisconnect        2a758               2a758               55
+         - MprInfoCreate                    2a7b2               2a7b2               6a
+         - MprAdminInterfaceUpdateRoutes    2a7c2               2a7c2               1e
+         - MprAdminTransportCreate          2a7e2               2a7e2               36
+         - MprInfoBlockAdd                  2a7fc               2a7fc               65
+         - MprConfigServerInstall           2a80e               2a80e               57
+         - MprAdminInterfaceUpdatePhonebookInfo2a730               2a730               1d
+         - MprAdminEstablishDomainRasServer 2a70c               2a70c               7
+         - MprAdminPortGetInfo              2a6f6               2a6f6               2d
+         - MprAdminInterfaceDeviceSetInfo   2a6d4               2a6d4               e
+         - MprConfigTransportEnum           2a6ba               2a6ba               5c
+         - MprAdminRegisterConnectionNotification2a690               2a690               2f
+         - MprAdminInterfaceTransportAdd    2a670               2a670               19
+         - MprAdminInterfaceConnect         2a654               2a654               a
+         - MprInfoBlockSet                  2a642               2a642               69
+         - MprConfigTransportCreate         2a626               2a626               5a
+         - MprAdminInterfaceGetInfo         2a60a               2a60a               14
+         - MprAdminMIBEntryGetFirst         2a5ee               2a5ee               25
+         - MprConfigInterfaceDelete         2a5d2               2a5d2               48
+         - MprConfigServerRestore           2a5b8               2a5b8               59
+         - MprConfigInterfaceTransportGetHandle2a590               2a590               4f
+         - MprAdminInterfaceQueryUpdateResult2a56a               2a56a               15
+         - MprInfoBlockFind                 2a556               2a556               66
+         - MprAdminServerDisconnect         2a53a               2a53a               32
+         - MprConfigTransportDelete         2a51e               2a51e               5b
+         - MprAdminIsDomainRasServer        2a502               2a502               1f
+         - MprAdminInterfaceTransportSetInfo2a4de               2a4de               1c
+         - MprAdminInterfaceDelete          2a4c4               2a4c4               c
+         - MprConfigGetGuidName             2a4ac               2a4ac               46
+         - MprAdminBufferFree               2a496               2a496               1
+         - MprInfoDelete                    2a7a2               2a7a2               6b
+
+CLUSAPI.dll         2a208     2a000     0         0
+         - ClusterControl                   2a834               2a834               d
+         - ClusterGroupCloseEnum            2a846               2a846               10
+         - ClusterNodeOpenEnum              2a85e               2a85e               1f
+         - ClusterEnum                      2a874               2a874               e
+         - ClusterResourceCloseEnum         2a89a               2a89a               2d
+         - ClusterRegGetKeySecurity         2a8b6               2a8b6               27
+         - GetClusterFromGroup              2a8d2               2a8d2               41
+         - DeleteClusterResourceType        2a8e8               2a8e8               3d
+         - OpenClusterResource              2a904               2a904               64
+         - GetClusterNetworkKey             2a882               2a882               4e
+
+ESENT.dll           2a234     2a02c     0         0
+         - JetOpenTable                     2aa98               2aa98               5f
+         - JetDetachDatabase                2aa84               2aa84               25
+         - JetUpdate                        2aa78               2aa78               8e
+         - JetMakeKey                       2aa6a               2aa6a               56
+         - JetCreateIndex                   2aa58               2aa58               16
+         - JetCreateTableColumnIndex        2aa3c               2aa3c               1b
+         - JetSetSessionContext             2aa24               2aa24               80
+         - JetSetDatabaseSize               2aa0e               2aa0e               7d
+         - JetGetBookmark                   2aaa8               2aaa8               35
+         - JetAddColumn                     2a9ea               2a9ea               0
+         - JetRenameTable                   2a9d8               2a9d8               69
+         - JetGetObjectInfo                 2a9c4               2a9c4               43
+         - JetGetDatabaseInfo               2a9ae               2a9ae               3b
+         - JetGetDatabaseFileInfo           2a994               2a994               3a
+         - JetGotoBookmark                  2a982               2a982               4c
+         - JetTruncateLog                   2a970               2a970               8b
+         - JetRetrieveColumns               2a95a               2a95a               71
+         - JetComputeStats                  2a948               2a948               11
+         - JetGetIndexInfo                  2a936               2a936               3c
+         - JetGetLogInfo                    2a926               2a926               40
+         - JetGetLock                       2aaba               2aaba               3f
+         - JetStopService                   2aac8               2aac8               87
+         - JetExternalRestore               2aada               2aada               30
+         - JetAttachDatabase2               2aaf0               2aaf0               2
+         - JetBackup                        2ab06               2ab06               4
+         - JetGetTableColumnInfo            2ab12               2ab12               47
+         - JetPrepareUpdate                 2a9fa               2a9fa               64
+
+
+Relocations
+===========
+1000      14
+    - HIGHLOW   412
+    - HIGHLOW   d58
+    - HIGHLOW   d8f
+    - HIGHLOW   e3a
+    - HIGHLOW   e97
+    - ABSOLUTE  0
+
+2000      34
+    - HIGHLOW   2b4
+    - HIGHLOW   393
+    - HIGHLOW   462
+    - HIGHLOW   4df
+    - HIGHLOW   54f
+    - HIGHLOW   71f
+    - HIGHLOW   742
+    - HIGHLOW   771
+    - HIGHLOW   77e
+    - HIGHLOW   7a8
+    - HIGHLOW   7b5
+    - HIGHLOW   7da
+    - HIGHLOW   816
+    - HIGHLOW   841
+    - HIGHLOW   88a
+    - HIGHLOW   90d
+    - HIGHLOW   91a
+    - HIGHLOW   922
+    - HIGHLOW   baa
+    - HIGHLOW   bfe
+    - HIGHLOW   c65
+    - HIGHLOW   e51
+
+3000      c
+    - HIGHLOW   47
+    - HIGHLOW   5c
+
+4000      c8
+    - HIGHLOW   6d7
+    - HIGHLOW   712
+    - HIGHLOW   72a
+    - HIGHLOW   82f
+    - HIGHLOW   a23
+    - HIGHLOW   a33
+    - HIGHLOW   a43
+    - HIGHLOW   a50
+    - HIGHLOW   a5d
+    - HIGHLOW   a6d
+    - HIGHLOW   a7d
+    - HIGHLOW   a8d
+    - HIGHLOW   a9d
+    - HIGHLOW   aaa
+    - HIGHLOW   ab7
+    - HIGHLOW   ac7
+    - HIGHLOW   ad7
+    - HIGHLOW   ae7
+    - HIGHLOW   af4
+    - HIGHLOW   b01
+    - HIGHLOW   b0e
+    - HIGHLOW   b1b
+    - HIGHLOW   b2b
+    - HIGHLOW   b42
+    - HIGHLOW   b52
+    - HIGHLOW   b62
+    - HIGHLOW   b6f
+    - HIGHLOW   b7c
+    - HIGHLOW   b8c
+    - HIGHLOW   ba3
+    - HIGHLOW   bb0
+    - HIGHLOW   bc0
+    - HIGHLOW   bd0
+    - HIGHLOW   be0
+    - HIGHLOW   bf0
+    - HIGHLOW   bfd
+    - HIGHLOW   c0a
+    - HIGHLOW   c1a
+    - HIGHLOW   c2a
+    - HIGHLOW   c3a
+    - HIGHLOW   c4a
+    - HIGHLOW   c57
+    - HIGHLOW   c64
+    - HIGHLOW   c74
+    - HIGHLOW   c84
+    - HIGHLOW   c94
+    - HIGHLOW   ca1
+    - HIGHLOW   cae
+    - HIGHLOW   cbb
+    - HIGHLOW   cc5
+    - HIGHLOW   cd2
+    - HIGHLOW   ce3
+    - HIGHLOW   ced
+    - HIGHLOW   cfa
+    - HIGHLOW   d0a
+    - HIGHLOW   d1a
+    - HIGHLOW   d2a
+    - HIGHLOW   d3a
+    - HIGHLOW   d4a
+    - HIGHLOW   d5a
+    - HIGHLOW   d6a
+    - HIGHLOW   d7a
+    - HIGHLOW   d8a
+    - HIGHLOW   d9a
+    - HIGHLOW   daa
+    - HIGHLOW   db7
+    - HIGHLOW   dc4
+    - HIGHLOW   dd4
+    - HIGHLOW   de1
+    - HIGHLOW   deb
+    - HIGHLOW   df8
+    - HIGHLOW   e08
+    - HIGHLOW   e15
+    - HIGHLOW   e29
+    - HIGHLOW   e36
+    - HIGHLOW   e43
+    - HIGHLOW   e53
+    - HIGHLOW   e63
+    - HIGHLOW   e70
+    - HIGHLOW   e7d
+    - HIGHLOW   e8d
+    - HIGHLOW   e9d
+    - HIGHLOW   ea9
+    - HIGHLOW   eb5
+    - HIGHLOW   ec0
+    - HIGHLOW   ed2
+    - HIGHLOW   ee3
+    - HIGHLOW   eef
+    - HIGHLOW   f0d
+    - HIGHLOW   f1f
+    - HIGHLOW   f2b
+    - HIGHLOW   f55
+    - HIGHLOW   f67
+    - HIGHLOW   f7f
+    - HIGHLOW   fa0
+    - ABSOLUTE  0
+
+5000      28
+    - HIGHLOW   26
+    - HIGHLOW   178
+    - HIGHLOW   1e1
+    - HIGHLOW   1ec
+    - HIGHLOW   215
+    - HIGHLOW   3f2
+    - HIGHLOW   3f9
+    - HIGHLOW   487
+    - HIGHLOW   48b
+    - HIGHLOW   493
+    - HIGHLOW   49b
+    - HIGHLOW   4a3
+    - HIGHLOW   4b1
+    - HIGHLOW   4b7
+    - HIGHLOW   4bd
+    - ABSOLUTE  0
+
+29000     94
+    - HIGHLOW   824
+    - HIGHLOW   82a
+    - HIGHLOW   830
+    - HIGHLOW   836
+    - HIGHLOW   83c
+    - HIGHLOW   842
+    - HIGHLOW   848
+    - HIGHLOW   84e
+    - HIGHLOW   854
+    - HIGHLOW   85a
+    - HIGHLOW   860
+    - HIGHLOW   866
+    - HIGHLOW   86c
+    - HIGHLOW   872
+    - HIGHLOW   878
+    - HIGHLOW   87e
+    - HIGHLOW   884
+    - HIGHLOW   88a
+    - HIGHLOW   890
+    - HIGHLOW   896
+    - HIGHLOW   89c
+    - HIGHLOW   8a2
+    - HIGHLOW   8a8
+    - HIGHLOW   8ae
+    - HIGHLOW   8b4
+    - HIGHLOW   8ba
+    - HIGHLOW   8c0
+    - HIGHLOW   8c6
+    - HIGHLOW   8cc
+    - HIGHLOW   8d2
+    - HIGHLOW   8d8
+    - HIGHLOW   8de
+    - HIGHLOW   8e4
+    - HIGHLOW   8ea
+    - HIGHLOW   8f0
+    - HIGHLOW   8f6
+    - HIGHLOW   8fc
+    - HIGHLOW   902
+    - HIGHLOW   908
+    - HIGHLOW   90e
+    - HIGHLOW   914
+    - HIGHLOW   91a
+    - HIGHLOW   920
+    - HIGHLOW   926
+    - HIGHLOW   92c
+    - HIGHLOW   932
+    - HIGHLOW   938
+    - HIGHLOW   93e
+    - HIGHLOW   944
+    - HIGHLOW   94a
+    - HIGHLOW   950
+    - HIGHLOW   956
+    - HIGHLOW   95c
+    - HIGHLOW   962
+    - HIGHLOW   968
+    - HIGHLOW   96e
+    - HIGHLOW   974
+    - HIGHLOW   97a
+    - HIGHLOW   980
+    - HIGHLOW   986
+    - HIGHLOW   98c
+    - HIGHLOW   992
+    - HIGHLOW   998
+    - HIGHLOW   99e
+    - HIGHLOW   9a4
+    - HIGHLOW   9aa
+    - HIGHLOW   9b0
+    - HIGHLOW   9b6
+    - HIGHLOW   9bc
+    - HIGHLOW   9c2
+
+2b000     60
+    - HIGHLOW   24
+    - HIGHLOW   2c
+    - HIGHLOW   34
+    - HIGHLOW   3c
+    - HIGHLOW   44
+    - HIGHLOW   4c
+    - HIGHLOW   54
+    - HIGHLOW   5c
+    - HIGHLOW   64
+    - HIGHLOW   6c
+    - HIGHLOW   74
+    - HIGHLOW   7c
+    - HIGHLOW   84
+    - HIGHLOW   8c
+    - HIGHLOW   94
+    - HIGHLOW   9c
+    - HIGHLOW   a4
+    - HIGHLOW   ac
+    - HIGHLOW   b4
+    - HIGHLOW   bc
+    - HIGHLOW   c4
+    - HIGHLOW   cc
+    - HIGHLOW   d4
+    - HIGHLOW   dc
+    - HIGHLOW   e4
+    - HIGHLOW   ec
+    - HIGHLOW   f4
+    - HIGHLOW   fc
+    - HIGHLOW   104
+    - HIGHLOW   10c
+    - HIGHLOW   114
+    - HIGHLOW   11c
+    - HIGHLOW   124
+    - HIGHLOW   12c
+    - HIGHLOW   134
+    - HIGHLOW   13c
+    - HIGHLOW   144
+    - HIGHLOW   1d8
+    - HIGHLOW   1e0
+    - HIGHLOW   1e8
+    - HIGHLOW   1f0
+    - HIGHLOW   1f8
+    - HIGHLOW   200
+    - ABSOLUTE  0
+
+
+Export
+======
+CHOOSECLIP.dll
+  MoveEnhHook            1    2b2c4
+  RestoreCPStorageSacl   2    2b2c8
+
+
+Resources
+=========
+  [Directory] ID: 03 - ICON
+    [Directory] ID: 01
+      [Data] ID: 1033 - ENGLISH/ENGLISH_US
+    [Directory] ID: 02
+      [Data] ID: 1033 - ENGLISH/ENGLISH_US
+    [Directory] ID: 03
+      [Data] ID: 1033 - ENGLISH/ENGLISH_US
+  [Directory] ID: 14 - GROUP_ICON
+    [Directory] ID: 101
+      [Data] ID: 1033 - ENGLISH/ENGLISH_US
+  [Directory] ID: 16 - VERSION
+    [Directory] ID: 01
+      [Data] ID: 1033 - ENGLISH/ENGLISH_US
+
+Types: ICON - GROUP_ICON - VERSION
+
+Langs: ENGLISH
+
+Sub-langs: ENGLISH_US
+
+Version
+=======
+
+type: 0
+key:  VS_VERSION_INFO
+
+Fixed file info
+===============
+Signature:       feef04bd
+Struct version:  10000
+File version:    2 - 0 - 0 - 761
+Product version: 2 - 0 - 0 - 761
+File OS:         WINDOWS32
+File type:       APP
+
+String file info
+================
+type:  1
+key:   StringFileInfo
+
+type:   1
+key:    040904b0: (ENGLISH - ENGLISH_US - UTF_16)
+Items:
+    'Comments': 'Xfire Exception Handler'
+    'CompanyName': 'Xfire Inc.'
+    'FileDescription': 'Xfire Exception Handler'
+    'FileVersion': '˹'
+    'InternalName': 'xfire2_exception'
+    'LegalCopyright': 'Copyright (C) 2012 Xfire Inc.'
+    'OriginalFilename': 'xfire2_exception.exe'
+    'ProductName': 'Xfire'
+    'ProductVersion': '˹'
+
+
+Var file info
+=============
+type:         1
+key:          VarFileInfo
+Translations: UTF_16/ENGLISH/ENGLISH_US
+
+
+Icon #0 :
+ID:                              1
+Size:                            32x32 pixels
+Color count:                     0
+Reserved:                        0
+Planes:                          1
+Bit count:                       18
+Hash:                            ffffffffdab58a81
+
+Icon #1 :
+ID:                              2
+Size:                            32x32 pixels
+Color count:                     0
+Reserved:                        0
+Planes:                          1
+Bit count:                       8
+Hash:                            ffffffff9a5ed0fe
+
+Icon #2 :
+ID:                              3
+Size:                            16x16 pixels
+Color count:                     0
+Reserved:                        0
+Planes:                          1
+Bit count:                       8
+Hash:                            2de48019
+
+
+
+Symbols
+=======
+

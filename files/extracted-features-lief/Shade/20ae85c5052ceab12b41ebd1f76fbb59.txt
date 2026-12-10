@@ -1,0 +1,1021 @@
+Dos Header
+==========
+Magic:                        5a4d
+Used Bytes In The LastPage:   90
+File Size In Pages:           3
+Number Of Relocation:         0
+Header Size In Paragraphs:    4
+Minimum Extra Paragraphs:     0
+Maximum Extra Paragraphs:     ffff
+Initial Relative SS:          0
+Initial SP:                   b8
+Checksum:                     0
+Initial IP:                   0
+Initial Relative CS:          0
+Address Of Relocation Table:  40
+Overlay Number:               0
+OEM id:                       0
+OEM info:                     0
+Address Of New Exe Header:    e0
+
+Rich Header
+===========
+Key: bcd924b5
+  - ID: 0x9100 Build ID: 0x521e Count: 1
+  - ID: 0x9400 Build ID: 0x521e Count: 1
+  - ID: 0x0000 Build ID: 0x0000 Count: 2
+  - ID: 0x8300 Build ID: 0x521e Count: 1
+  - ID: 0x1000 Build ID: 0x0000 Count: 625
+  - ID: 0x7b00 Build ID: 0xc627 Count: 19
+  - ID: 0x0000 Build ID: 0x0000 Count: 0
+
+
+Header
+======
+Signature:                    50 45 0 0 
+Machine:                      I386
+Number Of Sections:           4
+Pointer To Symbol Table:      0
+Number Of Symbols:            0
+Size Of Optional Header:      e0
+Characteristics:              RELOCS_STRIPPED - EXECUTABLE_IMAGE - CHARA_32BIT_MACHINE
+Time Date Stamp:              5d080c0c
+
+Optional Header
+===============
+Magic:                           10b
+Major Linker Version:            9
+Minor Linker Version:            0
+Size Of Code:                    dce00
+Size Of Initialized Data:        4b400
+Size Of Uninitialized Data:      0
+Address Of Entry Point:          13b0
+Base Of Code:                    1000
+Base Of Data:                    de000
+Image Base:                      400000
+Section Alignment:               1000
+File Alignment:                  200
+Major Operating System Version:  5
+Minor Operating System Version:  0
+Major Image Version:             0
+Minor Image Version:             0
+Major Subsystem Version:         5
+Minor Subsystem Version:         0
+Win32 Version Value:             0
+Size Of Image:                   208000
+Size Of Headers:                 400
+CheckSum:                        1304a3
+Subsystem:                       WINDOWS_GUI
+DLL Characteristics:             
+- TERMINAL_SERVER_AWARE
+Size Of Stack Reserve:           100000
+Size Of Stack Commit:            1000
+Size Of Heap Reserve:            100000
+Size Of Heap Commit:             1000
+Loader Flags:                    0
+Number Of RVA And Size:          10
+
+Data directories
+================
+Data directory "EXPORT_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "IMPORT_TABLE"
+RVA: 0x   fc290
+Size: 0x  c8
+Section:  .rdata
+
+Data directory "RESOURCE_TABLE"
+RVA: 0x   101000
+Size: 0x  288e8
+Section:  .rsrc
+
+Data directory "EXCEPTION_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "CERTIFICATE_TABLE"
+RVA: 0x   128600
+Size: 0x  14b0
+Section:  .rsrc
+
+Data directory "BASE_RELOCATION_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "DEBUG"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "ARCHITECTURE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "GLOBAL_PTR"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "TLS_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "LOAD_CONFIG_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "BOUND_IMPORT"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "IAT"
+RVA: 0x   de000
+Size: 0x  9e8
+Section:  .rdata
+
+Data directory "DELAY_IMPORT_DESCRIPTOR"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "CLR_RUNTIME_HEADER"
+RVA: 0x   0
+Size: 0x  0
+
+
+Sections
+========
+.text     dcd07     1000      dce00     400       0         7.93734   CNT_CODE - MEM_EXECUTE - MEM_READ
+.rdata    21906     de000     21a00     dd200     0         5.11935   CNT_INITIALIZED_DATA - MEM_READ
+.data     f58       100000    1000      fec00     0         5.06318   CNT_INITIALIZED_DATA - MEM_READ - MEM_WRITE
+.rsrc     1068e8    101000    28a00     ffc00     0         5.04568   CNT_INITIALIZED_DATA - MEM_READ
+
+Signature
+=========
+Version:                      1
+Digest Algorithm:             SHA1
+Content Info
+============
+Content Type:                 SPC_INDIRECT_DATA_CONTEXT
+Type:                         SPC_PE_IMAGE_DATA
+Digest Algorithm:             SHA1
+
+
+Certificates
+============
+Version:                      3
+Serial Number:                25:f4:d6:68:11:17:cc:99:45:81:7b:76:86:d2:93:3a
+Signature Algorithm:          SHA_1_WITH_RSA_ENCRYPTION
+Valid from:                   2019-6-6 10:36:54
+Valid to:                     2039-12-31 23:59:59
+Issuer:                       CN=NNPPQTYSRVWDCFFNYK
+Subject:                      CN=NNPPQTYSRVWDCFFNYK
+
+Version:                      3
+Serial Number:                42:1a:f2:94:09:84:19:1f:52:0a:4b:c6:24:26:a7:4b
+Signature Algorithm:          SHA1_WITH_RSA_ENCRYPTION
+Valid from:                   2005-6-7 8:9:10
+Valid to:                     2020-5-30 10:48:38
+Issuer:                       C=SE, O=AddTrust AB, OU=AddTrust External TTP Network, CN=AddTrust External CA Root
+Subject:                      C=US, ST=UT, L=Salt Lake City, O=The USERTRUST Network, OU=http://www.usertrust.com, CN=UTN-USERFirst-Object
+
+Version:                      3
+Serial Number:                62:5c:4d:90:8c:d5:42:fb:ab:2e:a5:73:3f:f1:54:19
+Signature Algorithm:          SHA1_WITH_RSA_ENCRYPTION
+Valid from:                   2011-4-27 0:0:0
+Valid to:                     2020-5-30 10:48:38
+Issuer:                       C=US, ST=UT, L=Salt Lake City, O=The USERTRUST Network, OU=http://www.usertrust.com, CN=UTN-USERFirst-Object
+Subject:                      C=GB, ST=Greater Manchester, L=Salford, O=COMODO CA Limited, CN=COMODO Time Stamping CA
+
+Version:                      3
+Serial Number:                2b:73:db:74:63:11:4c:5a:5b:32:4a:f2:30:57:72:49
+Signature Algorithm:          SHA1_WITH_RSA_ENCRYPTION
+Valid from:                   2019-5-2 0:0:0
+Valid to:                     2020-5-30 10:48:38
+Issuer:                       C=GB, ST=Greater Manchester, L=Salford, O=COMODO CA Limited, CN=COMODO Time Stamping CA
+Subject:                      C=GB, ST=Greater Manchester, L=Salford, O=Sectigo Limited, CN=Sectigo SHA-1 Time Stamping Signer
+
+
+Signer Info
+===========
+Version:                      1
+Serial Number:                25:f4:d6:68:11:17:cc:99:45:81:7b:76:86:d2:93:3a
+Issuer DN:                    CN=NNPPQTYSRVWDCFFNYK
+Digest Algorithm:             SHA1
+Signature algorithm:          RSA_ENCRYPTION
+Content type:                 1.3.6.1.4.1.311.2.1.4
+Program name:                 N/A
+URL :                         N/A
+
+
+
+
+
+Imports
+=======
+KERNEL32.dll        fc634     de2dc     0         0         
+	 - lstrcmpiA                        fdab6               fdab6               4ac                 
+	 - lstrcpyA                         fdac2               fdac2               4af                 
+	 - lstrcpyW                         fdace               fdace               4b0                 
+	 - lstrcmpW                         fdaaa               fdaaa               4aa                 
+	 - lstrlenA                         fdae6               fdae6               4b5                 
+	 - lstrlenW                         fdaf2               fdaf2               4b6                 
+	 - lstrcmpA                         fda9e               fda9e               4a9                 
+	 - lstrcatW                         fda92               fda92               4a7                 
+	 - lstrcatA                         fda86               fda86               4a6                 
+	 - _hwrite                          fda7c               fda7c               49e                 
+	 - WritePrivateProfileStringA       fda5e               fda5e               492                 
+	 - WriteFile                        fda52               fda52               48d                 
+	 - WideCharToMultiByte              fda3c               fda3c               47a                 
+	 - WaitForSingleObject              fda26               fda26               464                 
+	 - WaitForMultipleObjects           fda0c               fda0c               462                 
+	 - VirtualQuery                     fd9fc               fd9fc               45c                 
+	 - VirtualProtect                   fd9ea               fd9ea               45a                 
+	 - VirtualFree                      fd9dc               fd9dc               457                 
+	 - UpdateResourceW                  fd9ca               fd9ca               44a                 
+	 - UnhandledExceptionFilter         fd9ae               fd9ae               43e                 
+	 - TlsSetValue                      fd9a0               fd9a0               435                 
+	 - TlsGetValue                      fd992               fd992               434                 
+	 - TlsAlloc                         fd986               fd986               432                 
+	 - TerminateThread                  fd974               fd974               42e                 
+	 - TerminateProcess                 fd960               fd960               42d                 
+	 - SwitchToThread                   fd94e               fd94e               429                 
+	 - Sleep                            fd946               fd946               421                 
+	 - SizeofResource                   fd934               fd934               420                 
+	 - SetVolumeMountPointW             fd91c               fd91c               41b                 
+	 - SetUnhandledExceptionFilter      fd8fe               fd8fe               415                 
+	 - SetThreadLocale                  fd8ec               fd8ec               409                 
+	 - SetThreadExecutionState          fd8d2               fd8d2               407                 
+	 - SetNamedPipeHandleState          fd8b8               fd8b8               3f5                 
+	 - SetMailslotInfo                  fd8a6               fd8a6               3f2                 
+	 - SetLocaleInfoW                   fd894               fd894               3f1                 
+	 - SetLastError                     fd884               fd884               3ec                 
+	 - SetFilePointerEx                 fd870               fd870               3e0                 
+	 - SetFilePointer                   fd85e               fd85e               3df                 
+	 - SetEvent                         fd852               fd852               3d3                 
+	 - SetErrorMode                     fd842               fd842               3d2                 
+	 - SetEndOfFile                     fd832               fd832               3cd                 
+	 - SetConsoleTitleW                 fd81e               fd81e               3c2                 
+	 - RtlUnwind                        fd812               fd812               392                 
+	 - RtlMoveMemory                    fd802               fd802               391                 
+	 - ResumeThread                     fd7f2               fd7f2               38d                 
+	 - ResetEvent                       fd7e4               fd7e4               38a                 
+	 - ReadFile                         fd7d8               fd7d8               368                 
+	 - ReadConsoleOutputCharacterW      fd7ba               fd7ba               364                 
+	 - RaiseException                   fd7a8               fd7a8               35a                 
+	 - QueryPerformanceCounter          fd78e               fd78e               354                 
+	 - QueryDosDeviceW                  fd77c               fd77c               34e                 
+	 - PurgeComm                        fd770               fd770               349                 
+	 - OutputDebugStringA               fd75a               fd75a               33a                 
+	 - OpenSemaphoreA                   fd748               fd748               335                 
+	 - OpenJobObjectA                   fd736               fd736               32d                 
+	 - MultiByteToWideChar              fd720               fd720               31a                 
+	 - MulDiv                           fd716               fd716               319                 
+	 - MoveFileW                        fd70a               fd70a               316                 
+	 - LockResource                     fd6fa               fd6fa               307                 
+	 - LocalUnlock                      fd6ec               fd6ec               303                 
+	 - LocalFree                        fd6e0               fd6e0               2fd                 
+	 - LocalAlloc                       fd6d2               fd6d2               2f9                 
+	 - LoadResource                     fd6c2               fd6c2               2f6                 
+	 - LoadLibraryW                     fd6b2               fd6b2               2f4                 
+	 - LoadLibraryExA                   fd6a0               fd6a0               2f2                 
+	 - LeaveCriticalSection             fd688               fd688               2ef                 
+	 - LCMapStringA                     fd678               fd678               2e1                 
+	 - IsValidLocale                    fd668               fd668               2dd                 
+	 - IsValidCodePage                  fd656               fd656               2db                 
+	 - IsDBCSLeadByte                   fd644               fd644               2cf                 
+	 - IsBadWritePtr                    fd634               fd634               2cb                 
+	 - IsBadStringPtrW                  fd622               fd622               2ca                 
+	 - IsBadReadPtr                     fd612               fd612               2c8                 
+	 - IsBadCodePtr                     fd602               fd602               2c5                 
+	 - InterlockedIncrement             fd5ea               fd5ea               2c0                 
+	 - InterlockedExchange              fd5d4               fd5d4               2bd                 
+	 - InterlockedDecrement             fd5bc               fd5bc               2bc                 
+	 - InitializeCriticalSection        fd5a0               fd5a0               2b4                 
+	 - HeapFree                         fd594               fd594               2a1                 
+	 - HeapAlloc                        fd588               fd588               29d                 
+	 - GlobalUnlock                     fd578               fd578               297                 
+	 - GlobalSize                       fd56a               fd56a               294                 
+	 - GlobalReAlloc                    fd55a               fd55a               293                 
+	 - GlobalLock                       fd54c               fd54c               290                 
+	 - GlobalHandle                     fd53c               fd53c               28f                 
+	 - GlobalFree                       fd52e               fd52e               28c                 
+	 - GlobalFindAtomA                  fd51c               fd51c               288                 
+	 - GlobalDeleteAtom                 fd508               fd508               287                 
+	 - GlobalAlloc                      fd4fa               fd4fa               285                 
+	 - GlobalAddAtomA                   fd4e8               fd4e8               283                 
+	 - GetWindowsDirectoryA             fd4d0               fd4d0               280                 
+	 - GetVolumePathNamesForVolumeNameW fd4ac               fd4ac               27f                 
+	 - GetVolumePathNameW               fd496               fd496               27d                 
+	 - GetVolumeNameForVolumeMountPointWfd472               fd472               27b                 
+	 - GetVersionExA                    fd462               fd462               275                 
+	 - GetVersion                       fd454               fd454               274                 
+	 - GetUserDefaultLCID               fd43e               fd43e               26d                 
+	 - GetTimeFormatA                   fd42c               fd42c               268                 
+	 - GetTickCount                     fd41c               fd41c               266                 
+	 - GetThreadLocale                  fd40a               fd40a               25f                 
+	 - GetTempPathA                     fd3fa               fd3fa               25a                 
+	 - GetSystemTimeAsFileTime          fd3e0               fd3e0               24f                 
+	 - GetSystemInfo                    fd3d0               fd3d0               249                 
+	 - GetSystemDirectoryW              fd3ba               fd3ba               246                 
+	 - GetSystemDirectoryA              fd3a4               fd3a4               245                 
+	 - GetSystemDefaultLangID           fd38a               fd38a               242                 
+	 - GetStringTypeW                   fd378               fd378               240                 
+	 - GetStringTypeExA                 fd364               fd364               23e                 
+	 - GetStringTypeA                   fd352               fd352               23d                 
+	 - GetStdHandle                     fd342               fd342               23b                 
+	 - GetStartupInfoA                  fd330               fd330               239                 
+	 - GetProcessHeap                   fd31e               fd31e               223                 
+	 - GetPrivateProfileStringW         fd302               fd302               21d                 
+	 - GetPrivateProfileStringA         fd2e6               fd2e6               21c                 
+	 - GetOEMCP                         fd2da               fd2da               213                 
+	 - GetModuleHandleA                 fd2c6               fd2c6               1f6                 
+	 - GetModuleFileNameW               fd2b0               fd2b0               1f5                 
+	 - GetModuleFileNameA               fd29a               fd29a               1f4                 
+	 - GetLogicalDriveStringsA          fd280               fd280               1eb                 
+	 - GetLocaleInfoA                   fd26e               fd26e               1e8                 
+	 - GetLocalTime                     fd25e               fd25e               1e7                 
+	 - GetLastError                     fd24e               fd24e               1e6                 
+	 - GetFullPathNameA                 fd23a               fd23a               1dc                 
+	 - GetFileAttributesW               fd224               fd224               1ce                 
+	 - GetFileAttributesA               fd20e               fd20e               1c9                 
+	 - GetExitCodeThread                fd1fa               fd1fa               1c6                 
+	 - GetDriveTypeW                    fd1ea               fd1ea               1bb                 
+	 - GetDiskFreeSpaceA                fd1d6               fd1d6               1b4                 
+	 - GetDevicePowerState              fd1c0               fd1c0               1b3                 
+	 - GetDateFormatA                   fd1ae               fd1ae               1ae                 
+	 - GetCurrentThreadId               fd198               fd198               1ad                 
+	 - GetCurrentThread                 fd184               fd184               1ac                 
+	 - GetCurrentProcessId              fd16e               fd16e               1aa                 
+	 - GetProcAddress                   fcd40               fcd40               220                 
+	 - GetCurrentProcess                fd15a               fd15a               1a9                 
+	 - GetCurrentDirectoryA             fd142               fd142               1a7                 
+	 - GetConsoleCursorInfo             fd12a               fd12a               189                 
+	 - GetConsoleAliasA                 fd116               fd116               179                 
+	 - GetComputerNameW                 fd102               fd102               178                 
+	 - GetComputerNameExW               fd0ec               fd0ec               177                 
+	 - GetCompressedFileSizeA           fd0d2               fd0d2               171                 
+	 - GetCommandLineA                  fd0c0               fd0c0               16f                 
+	 - GetCPInfo                        fd0b4               fd0b4               15b                 
+	 - GetACP                           fd0aa               fd0aa               152                 
+	 - FreeResource                     fd09a               fd09a               14f                 
+	 - FreeLibrary                      fd08c               fd08c               14c                 
+	 - FormatMessageW                   fd07a               fd07a               148                 
+	 - FormatMessageA                   fd068               fd068               147                 
+	 - FindVolumeClose                  fd056               fd056               13a                 
+	 - FindResourceA                    fd046               fd046               136                 
+	 - FindNextVolumeW                  fd034               fd034               135                 
+	 - FindNextChangeNotification       fd016               fd016               12d                 
+	 - FindFirstVolumeW                 fd002               fd002               12a                 
+	 - FindFirstVolumeMountPointA       fcfe4               fcfe4               128                 
+	 - FindFirstFileW                   fcfd2               fcfd2               124                 
+	 - FindFirstFileA                   fcfc0               fcfc0               11d                 
+	 - FindFirstChangeNotificationW     fcfa0               fcfa0               11c                 
+	 - FindFirstChangeNotificationA     fcf80               fcf80               11b                 
+	 - FindCloseChangeNotification      fcf62               fcf62               11a                 
+	 - FindClose                        fcf56               fcf56               119                 
+	 - FileTimeToLocalFileTime          fcf3c               fcf3c               10f                 
+	 - FileTimeToDosDateTime            fcf24               fcf24               10e                 
+	 - ExitThread                       fcf16               fcf16               105                 
+	 - ExitProcess                      fcf08               fcf08               104                 
+	 - EnumSystemCodePagesA             fcef0               fcef0               f2                  
+	 - EnumCalendarInfoA                fcedc               fcedc               da                  
+	 - EnterCriticalSection             fcec4               fcec4               d9                  
+	 - DeviceIoControl                  fceb2               fceb2               ca                  
+	 - DeleteVolumeMountPointW          fce98               fce98               c9                  
+	 - DeleteFileA                      fce8a               fce8a               c0                  
+	 - DeleteCriticalSection            fce72               fce72               be                  
+	 - DefineDosDeviceW                 fce5e               fce5e               ba                  
+	 - CreateThread                     fce4e               fce4e               a3                  
+	 - CreateSemaphoreW                 fce3a               fce3a               9c                  
+	 - CreateMutexA                     fce2a               fce2a               8b                  
+	 - CreateFileW                      fce1c               fce1c               7f                  
+	 - CreateFileA                      fce0e               fce0e               78                  
+	 - CreateEventW                     fcdfe               fcdfe               75                  
+	 - CreateEventA                     fcdee               fcdee               72                  
+	 - CopyFileExA                      fcde0               fcde0               61                  
+	 - CompareStringW                   fcdce               fcdce               55                  
+	 - CompareStringA                   fcdbc               fcdbc               52                  
+	 - CommConfigDialogW                fcda8               fcda8               4f                  
+	 - CloseHandle                      fcd9a               fcd9a               43                  
+	 - AddConsoleAliasA                 fcd86               fcd86               5                   
+	 - VirtualAlloc                     fcd76               fcd76               454                 
+	 - GetModuleHandleW                 fcd62               fcd62               1f9                 
+	 - LoadLibraryA                     fcd52               fcd52               2f1                 
+	 - lstrcpynA                        fdada               fdada               4b2                 
+
+USER32.dll          fc97c     de624     0         0         
+	 - SetWindowRgn                     fe85c               fe85c               2a8                 
+	 - SetWindowTextA                   fe86c               fe86c               2ab                 
+	 - SetWindowsHookExA                fe87e               fe87e               2af                 
+	 - ShowCursor                       fe892               fe892               2b3                 
+	 - ShowOwnedPopups                  fe8a0               fe8a0               2b4                 
+	 - ShowScrollBar                    fe8b2               fe8b2               2b5                 
+	 - ShowWindow                       fe8c2               fe8c2               2b8                 
+	 - SubtractRect                     fe8d0               fe8d0               2bf                 
+	 - SystemParametersInfoA            fe8e0               fe8e0               2c4                 
+	 - SystemParametersInfoW            fe8f8               fe8f8               2c5                 
+	 - TabbedTextOutA                   fe910               fe910               2c6                 
+	 - ToAsciiEx                        fe922               fe922               2cb                 
+	 - TrackPopupMenu                   fe92e               fe92e               2cf                 
+	 - TranslateAcceleratorA            fe940               fe940               2d2                 
+	 - TranslateAcceleratorW            fe958               fe958               2d3                 
+	 - TranslateMDISysAccel             fe970               fe970               2d4                 
+	 - TranslateMessage                 fe988               fe988               2d5                 
+	 - UnhookWindowsHookEx              fe99c               fe99c               2d9                 
+	 - UnregisterClassA                 fe9b2               fe9b2               2de                 
+	 - UpdateWindow                     fe9c6               fe9c6               2e9                 
+	 - ValidateRect                     fe9d6               fe9d6               2f2                 
+	 - WaitMessage                      fe9e6               fe9e6               2fd                 
+	 - WinHelpA                         fe9f4               fe9f4               2ff                 
+	 - WinHelpW                         fea00               fea00               300                 
+	 - WindowFromDC                     fea0c               fea0c               301                 
+	 - WindowFromPoint                  fea1c               fea1c               303                 
+	 - mouse_event                      fea2e               fea2e               306                 
+	 - wsprintfA                        fea3c               fea3c               307                 
+	 - SetCapture                       fe716               fe716               267                 
+	 - SetActiveWindow                  fe704               fe704               266                 
+	 - SendNotifyMessageA               fe6ee               fe6ee               264                 
+	 - SendMessageA                     fe6de               fe6de               25e                 
+	 - SendDlgItemMessageW              fe6c8               fe6c8               25a                 
+	 - ScrollWindowEx                   fe6b6               fe6b6               258                 
+	 - ScrollWindow                     fe6a6               fe6a6               257                 
+	 - ScreenToClient                   fe694               fe694               254                 
+	 - RemovePropA                      fe686               fe686               24f                 
+	 - RemoveMenu                       fe678               fe678               24e                 
+	 - ReleaseDC                        fe66c               fe66c               24c                 
+	 - ReleaseCapture                   fe65a               fe65a               24b                 
+	 - RegisterWindowMessageA           fe640               fe640               249                 
+	 - RegisterDeviceNotificationW      fe622               fe622               23a                 
+	 - RegisterDeviceNotificationA      fe604               fe604               239                 
+	 - RegisterClipboardFormatA         fe5e8               fe5e8               237                 
+	 - RegisterClassA                   fe5d6               fe5d6               233                 
+	 - RedrawWindow                     fe5c6               fe5c6               232                 
+	 - RealGetWindowClassA              fe5b0               fe5b0               22d                 
+	 - PtInRect                         fe5a4               fe5a4               229                 
+	 - PostThreadMessageW               fe58e               fe58e               222                 
+	 - PostQuitMessage                  fe57c               fe57c               220                 
+	 - PostMessageA                     fe56c               fe56c               21e                 
+	 - PeekMessageA                     fe55c               fe55c               21b                 
+	 - OpenClipboard                    fe54c               fe54c               20f                 
+	 - OffsetRect                       fe53e               fe53e               20e                 
+	 - OemToCharW                       fe530               fe530               20d                 
+	 - OemToCharA                       fe522               fe522               20a                 
+	 - MsgWaitForMultipleObjects        fe506               fe506               206                 
+	 - ModifyMenuA                      fe4f8               fe4f8               200                 
+	 - MessageBoxA                      fe4ea               fe4ea               1f8                 
+	 - MessageBeep                      fe4dc               fe4dc               1f7                 
+	 - MapWindowPoints                  fe4ca               fe4ca               1f3                 
+	 - MapVirtualKeyA                   fe4b8               fe4b8               1ef                 
+	 - LoadStringA                      fe4aa               fe4aa               1e3                 
+	 - LoadKeyboardLayoutA              fe494               fe494               1da                 
+	 - LoadImageA                       fe486               fe486               1d8                 
+	 - LoadIconA                        fe47a               fe47a               1d6                 
+	 - LoadCursorA                      fe46c               fe46c               1d2                 
+	 - LoadBitmapA                      fe45e               fe45e               1d0                 
+	 - KillTimer                        fe452               fe452               1cd                 
+	 - IsZoomed                         fe446               fe446               1cc                 
+	 - IsWindowVisible                  fe434               fe434               1ca                 
+	 - IsWindow                         fe428               fe428               1c5                 
+	 - IsRectEmpty                      fe41a               fe41a               1c0                 
+	 - IsIconic                         fe40e               fe40e               1bd                 
+	 - IsDialogMessageA                 fe3fa               fe3fa               1b8                 
+	 - IsChild                          fe3f0               fe3f0               1b5                 
+	 - IsCharAlphaA                     fe3e0               fe3e0               1ad                 
+	 - InvalidateRgn                    fe3d0               fe3d0               1ab                 
+	 - InvalidateRect                   fe3be               fe3be               1aa                 
+	 - IntersectRect                    fe3ae               fe3ae               1a9                 
+	 - InsertMenuItemA                  fe39c               fe39c               1a4                 
+	 - InsertMenuA                      fe38e               fe38e               1a3                 
+	 - InflateRect                      fe380               fe380               1a1                 
+	 - IMPSetIMEA                       fe360               fe360               19c                 
+	 - IMPQueryIMEA                     fe350               fe350               19a                 
+	 - GetWindowThreadProcessId         fe334               fe334               190                 
+	 - GetWindowTextA                   fe322               fe322               18c                 
+	 - GetWindowRgn                     fe312               fe312               189                 
+	 - GetWindowRect                    fe302               fe302               188                 
+	 - GetWindowPlacement               fe2ec               fe2ec               187                 
+	 - GetWindowLongA                   fe2da               fe2da               181                 
+	 - GetWindowDC                      fe2cc               fe2cc               17f                 
+	 - GetWindow                        fe2c0               fe2c0               17d                 
+	 - GetTopWindow                     fe2b0               fe2b0               175                 
+	 - GetTabbedTextExtentA             fe298               fe298               170                 
+	 - GetSystemMetrics                 fe284               fe284               16f                 
+	 - SetWindowPos                     fe84c               fe84c               2a7                 
+	 - GetSysColorBrush                 fe260               fe260               16d                 
+	 - GetSysColor                      fe252               fe252               16c                 
+	 - GetSubMenu                       fe244               fe244               16b                 
+	 - GetScrollRange                   fe232               fe232               168                 
+	 - GetScrollPos                     fe222               fe222               167                 
+	 - GetScrollInfo                    fe212               fe212               166                 
+	 - GetQueueStatus                   fe200               fe200               15d                 
+	 - GetPropA                         fe1f4               fe1f4               15b                 
+	 - GetMouseMovePointsEx             fe1dc               fe1dc               151                 
+	 - GetMessageA                      fe1ce               fe1ce               14a                 
+	 - GetMenuStringA                   fe1bc               fe1bc               148                 
+	 - GetMenuState                     fe1ac               fe1ac               147                 
+	 - GetMenuItemInfoA                 fe198               fe198               144                 
+	 - GetMenuItemID                    fe188               fe188               143                 
+	 - GetMenuItemCount                 fe174               fe174               142                 
+	 - GetMenuDefaultItem               fe15e               fe15e               140                 
+	 - GetMenu                          fe154               fe154               13c                 
+	 - GetLastActivePopup               fe13e               fe13e               138                 
+	 - GetKeyboardType                  fe12c               fe12c               137                 
+	 - GetKeyboardState                 fe118               fe118               136                 
+	 - GetKeyboardLayoutList            fe100               fe100               133                 
+	 - GetKeyboardLayout                fe0ec               fe0ec               132                 
+	 - GetKeyState                      fe0de               fe0de               131                 
+	 - GetKeyNameTextA                  fe0cc               fe0cc               12f                 
+	 - GetIconInfo                      fe0be               fe0be               128                 
+	 - GetFocus                         fe0b2               fe0b2               124                 
+	 - GetDoubleClickTime               fe09c               fe09c               123                 
+	 - GetDlgItem                       fe08e               fe08e               11f                 
+	 - GetDesktopWindow                 fe07a               fe07a               11c                 
+	 - GetDCEx                          fe070               fe070               11b                 
+	 - GetDC                            fe068               fe068               11a                 
+	 - GetCursorPos                     fe058               fe058               119                 
+	 - GetCursor                        fe04c               fe04c               116                 
+	 - GetClipboardData                 fe038               fe038               10f                 
+	 - GetClientRect                    fe028               fe028               10d                 
+	 - GetClassNameA                    fe018               fe018               10a                 
+	 - GetClassInfoA                    fe008               fe008               104                 
+	 - GetCaretPos                      fdffa               fdffa               103                 
+	 - GetCapture                       fdfec               fdfec               101                 
+	 - FrameRect                        fdfe0               fdfe0               f6                  
+	 - FindWindowA                      fdfd2               fdfd2               f0                  
+	 - FillRect                         fdfc6               fdfc6               ef                  
+	 - ExitWindowsEx                    fdfb6               fdfb6               ee                  
+	 - ExcludeUpdateRgn                 fdfa2               fdfa2               ed                  
+	 - EqualRect                        fdf96               fdf96               ec                  
+	 - EnumWindows                      fdf88               fdf88               eb                  
+	 - EnumThreadWindows                fdf74               fdf74               e8                  
+	 - EndPaint                         fdf68               fdf68               d5                  
+	 - EndDialog                        fdf5c               fdf5c               d3                  
+	 - EnableWindow                     fdf4c               fdf4c               d1                  
+	 - EnableScrollBar                  fdf3a               fdf3a               d0                  
+	 - EnableMenuItem                   fdf28               fdf28               cf                  
+	 - EmptyClipboard                   fdf16               fdf16               ce                  
+	 - DrawTextExA                      fdf08               fdf08               c6                  
+	 - DrawTextA                        fdefc               fdefc               c5                  
+	 - DrawMenuBar                      fdeee               fdeee               c1                  
+	 - DrawIconEx                       fdee0               fdee0               c0                  
+	 - DrawIcon                         fded4               fded4               bf                  
+	 - DrawFrameControl                 fdec0               fdec0               be                  
+	 - DrawFocusRect                    fdeb0               fdeb0               bc                  
+	 - DrawEdge                         fdea4               fdea4               bb                  
+	 - DrawCaption                      fde96               fde96               b8                  
+	 - DragDetect                       fde88               fde88               b5                  
+	 - DispatchMessageA                 fde74               fde74               a8                  
+	 - DestroyWindow                    fde64               fde64               a0                  
+	 - DestroyMenu                      fde56               fde56               9e                  
+	 - DestroyIcon                      fde48               fde48               9d                  
+	 - DeleteMenu                       fde3a               fde3a               98                  
+	 - DefWindowProcA                   fde28               fde28               95                  
+	 - DefMDIChildProcA                 fde14               fde14               92                  
+	 - DefFrameProcA                    fde04               fde04               90                  
+	 - DdeQueryNextServer               fddee               fddee               86                  
+	 - DdeFreeDataHandle                fddda               fddda               7a                  
+	 - DdeCmpStringHandles              fddc4               fddc4               71                  
+	 - CreateWindowExA                  fddb2               fddb2               67                  
+	 - CreatePopupMenu                  fdda0               fdda0               65                  
+	 - CreateIcon                       fdd92               fdd92               5e                  
+	 - CreateDialogIndirectParamW       fdd74               fdd74               5b                  
+	 - CopyImage                        fdd68               fdd68               4e                  
+	 - CloseClipboard                   fdd56               fdd56               47                  
+	 - ClientToScreen                   fdd44               fdd44               45                  
+	 - CheckMenuItem                    fdd34               fdd34               3d                  
+	 - CharUpperBuffA                   fdd22               fdd22               38                  
+	 - CharUpperA                       fdd14               fdd14               37                  
+	 - CharToOemA                       fdd06               fdd06               33                  
+	 - CharPrevExA                      fdcf8               fdcf8               31                  
+	 - CharNextW                        fdcec               fdcec               2f                  
+	 - CharNextA                        fdce0               fdce0               2d                  
+	 - SetWindowPlacement               fe836               fe836               2a6                 
+	 - SetWindowLongA                   fe824               fe824               2a4                 
+	 - SetTimer                         fe818               fe818               29e                 
+	 - SetScrollRange                   fe806               fe806               295                 
+	 - SetScrollPos                     fe7f6               fe7f6               294                 
+	 - SetScrollInfo                    fe7e6               fe7e6               293                 
+	 - SetRectEmpty                     fe7d6               fe7d6               292                 
+	 - SetRect                          fe7cc               fe7cc               291                 
+	 - SetPropW                         fe7c0               fe7c0               290                 
+	 - SetPropA                         fe7b4               fe7b4               28f                 
+	 - SetParent                        fe7a8               fe7a8               289                 
+	 - SetMenuItemInfoA                 fe794               fe794               284                 
+	 - SetMenu                          fe78a               fe78a               27f                 
+	 - SetKeyboardState                 fe776               fe776               27c                 
+	 - SetForegroundWindow              fe760               fe760               27a                 
+	 - SetFocus                         fe754               fe754               279                 
+	 - LoadCursorW                      fdb0c               fdb0c               1d5                 
+	 - GetParent                        fdb1a               fdb1a               155                 
+	 - IsCharAlphaNumericA              fdb26               fdb26               1ae                 
+	 - InSendMessage                    fdb3c               fdb3c               19f                 
+	 - CloseWindowStation               fdb4c               fdb4c               4a                  
+	 - IsWindowEnabled                  fdb62               fdb62               1c6                 
+	 - CreateMenu                       fdb74               fdb74               64                  
+	 - DestroyCursor                    fdb82               fdb82               9c                  
+	 - GetDlgCtrlID                     fdb92               fdb92               11e                 
+	 - SetCursor                        fe748               fe748               270                 
+	 - SetClipboardData                 fe734               fe734               26d                 
+	 - GetSystemMenu                    fe274               fe274               16e                 
+	 - SetClassLongA                    fe724               fe724               26a                 
+	 - CharLowerBuffA                   fdcce               fdcce               2a                  
+	 - CharLowerA                       fdcc0               fdcc0               29                  
+	 - CallWindowProcA                  fdcae               fdcae               1c                  
+	 - CallNextHookEx                   fdc9c               fdc9c               1b                  
+	 - BeginPaint                       fdc8e               fdc8e               e                   
+	 - AdjustWindowRectEx               fdc78               fdc78               3                   
+	 - ActivateKeyboardLayout           fdc5e               fdc5e               0                   
+	 - GetForegroundWindow              fdc48               fdc48               125                 
+	 - GetActiveWindow                  fdc36               fdc36               f9                  
+	 - EnumClipboardFormats             fdc1e               fdc1e               d9                  
+	 - GetMessagePos                    fdc0e               fdc0e               14c                 
+	 - IsClipboardFormatAvailable       fdbf0               fdbf0               1b6                 
+	 - GetOpenClipboardWindow           fdbd6               fdbd6               154                 
+	 - IsGUIThread                      fdbc8               fdbc8               1bb                 
+	 - GetAsyncKeyState                 fdbb4               fdbb4               100                 
+	 - GetListBoxInfo                   fdba2               fdba2               13b                 
+	 - InSendMessageEx                  fe36e               fe36e               1a0                 
+
+GDI32.dll           fc40c     de0b4     0         0         
+	 - EngPaint                         fed6a               fed6a               ff                  
+	 - EqualRgn                         fed76               fed76               118                 
+	 - ExcludeClipRect                  fed82               fed82               11c                 
+	 - ExtTextOutA                      fed94               fed94               122                 
+	 - FillPath                         feda2               feda2               12c                 
+	 - FillRgn                          fedae               fedae               12d                 
+	 - FrameRgn                         fedb8               fedb8               132                 
+	 - GdiGetCodePage                   fedc4               fedc4               165                 
+	 - GdiGetSpoolFileHandle            fedd6               fedd6               16d                 
+	 - GdiIsPlayMetafileDC              fedee               fedee               174                 
+	 - GetAspectRatioFilterEx           fee04               fee04               18f                 
+	 - GetBitmapBits                    fee1e               fee1e               191                 
+	 - GetBrushOrgEx                    fee2e               fee2e               197                 
+	 - GetCharWidthA                    fee3e               fee3e               1a2                 
+	 - GetClipBox                       fee4e               fee4e               1aa                 
+	 - GetClipRgn                       fee5c               fee5c               1ab                 
+	 - GetCurrentObject                 fee6a               fee6a               1ae                 
+	 - GetCurrentPositionEx             fee7e               fee7e               1af                 
+	 - GetDCOrgEx                       fee96               fee96               1b1                 
+	 - GetDIBColorTable                 feea4               feea4               1b3                 
+	 - GetDIBits                        feeb8               feeb8               1b4                 
+	 - GetDeviceCaps                    feec4               feec4               1b5                 
+	 - GetEnhMetaFileBits               feed4               feed4               1bb                 
+	 - GetEnhMetaFileHeader             feeea               feeea               1be                 
+	 - GetEnhMetaFilePaletteEntries     fef02               fef02               1bf                 
+	 - GetGlyphIndicesA                 fef22               fef22               1c7                 
+	 - GetKerningPairsW                 fef36               fef36               1d3                 
+	 - GetNearestColor                  fef4a               fef4a               1dd                 
+	 - GetNearestPaletteIndex           fef5c               fef5c               1de                 
+	 - GetObjectA                       fef76               fef76               1e2                 
+	 - GetPaletteEntries                fef84               fef84               1e7                 
+	 - GetPixel                         fef98               fef98               1eb                 
+	 - GetRgnBox                        fefa4               fefa4               1f3                 
+	 - GetStockObject                   fefb0               fefb0               1f4                 
+	 - GetSystemPaletteEntries          fefc2               fefc2               1f9                 
+	 - GetTextAlign                     fefdc               fefdc               1fb                 
+	 - GetTextColor                     fefec               fefec               1ff                 
+	 - GetTextExtentExPointA            feffc               feffc               200                 
+	 - GetTextExtentPoint32A            ff014               ff014               204                 
+	 - GetTextExtentPointA              ff02c               ff02c               206                 
+	 - GetTextFaceW                     ff042               ff042               20b                 
+	 - GetTextMetricsA                  ff052               ff052               20c                 
+	 - GetViewportOrgEx                 ff064               ff064               210                 
+	 - GetWinMetaFileBits               ff078               ff078               211                 
+	 - GetWindowOrgEx                   ff08e               ff08e               213                 
+	 - IntersectClipRect                ff0a0               ff0a0               217                 
+	 - EngCreateSemaphore               fed54               fed54               eb                  
+	 - MaskBlt                          ff0be               ff0be               21e                 
+	 - MoveToEx                         ff0c8               ff0c8               221                 
+	 - OffsetRgn                        ff0d4               ff0d4               224                 
+	 - OffsetWindowOrgEx                ff0e0               ff0e0               226                 
+	 - PATHOBJ_vEnumStart               ff0f4               ff0f4               229                 
+	 - PatBlt                           ff10a               ff10a               22d                 
+	 - PathToRegion                     ff114               ff114               22e                 
+	 - PlayEnhMetaFile                  ff124               ff124               230                 
+	 - PolyPolyline                     ff136               ff136               23a                 
+	 - Polygon                          ff146               ff146               23d                 
+	 - Polyline                         ff150               ff150               23e                 
+	 - PtInRegion                       ff15c               ff15c               240                 
+	 - RealizePalette                   ff16a               ff16a               243                 
+	 - RectVisible                      ff17c               ff17c               245                 
+	 - Rectangle                        ff18a               ff18a               246                 
+	 - ResetDCA                         ff196               ff196               24d                 
+	 - RestoreDC                        ff1a2               ff1a2               250                 
+	 - RoundRect                        ff1ae               ff1ae               251                 
+	 - STROBJ_dwGetCodePage             ff1ba               ff1ba               255                 
+	 - STROBJ_vEnumStart                ff1d2               ff1d2               256                 
+	 - SelectClipPath                   ff1e6               ff1e6               25b                 
+	 - SelectClipRgn                    ff1f8               ff1f8               25c                 
+	 - SelectObject                     ff208               ff208               25e                 
+	 - SelectPalette                    ff218               ff218               25f                 
+	 - SetBkColor                       ff228               ff228               265                 
+	 - SetBkMode                        ff236               ff236               266                 
+	 - SetBrushOrgEx                    ff242               ff242               269                 
+	 - SetDIBColorTable                 ff252               ff252               26e                 
+	 - SetDIBits                        ff266               ff266               26f                 
+	 - SetEnhMetaFileBits               ff272               ff272               272                 
+	 - SetPixel                         ff288               ff288               282                 
+	 - SetROP2                          ff294               ff294               286                 
+	 - SetRectRgn                       ff29e               ff29e               287                 
+	 - SetStretchBltMode                ff2ac               ff2ac               289                 
+	 - SetTextAlign                     ff2c0               ff2c0               28b                 
+	 - SetTextColor                     ff2d0               ff2d0               28d                 
+	 - SetTextJustification             ff2e0               ff2e0               28e                 
+	 - SetViewportOrgEx                 ff2f8               ff2f8               290                 
+	 - SetWinMetaFileBits               ff30c               ff30c               292                 
+	 - SetWindowOrgEx                   ff322               ff322               294                 
+	 - StretchBlt                       ff334               ff334               29a                 
+	 - StretchDIBits                    ff342               ff342               29b                 
+	 - StrokePath                       ff352               ff352               29d                 
+	 - TextOutA                         ff360               ff360               29f                 
+	 - TextOutW                         ff36c               ff36c               2a0                 
+	 - EngCheckAbort                    fed44               fed44               e3                  
+	 - EndPath                          fed3a               fed3a               de                  
+	 - EnableEUDC                       fed1e               fed1e               da                  
+	 - EndFormPage                      fed2c               fed2c               dc                  
+	 - Ellipse                          fed14               fed14               d9                  
+	 - DescribePixelFormat              fecfe               fecfe               d1                  
+	 - DeleteObject                     fecee               fecee               d0                  
+	 - DeleteEnhMetaFile                fecda               fecda               ce                  
+	 - DeleteDC                         fecce               fecce               cd                  
+	 - CreateSolidBrush                 fecba               fecba               52                  
+	 - CreateRoundRectRgn               feca4               feca4               4f                  
+	 - CreateRectRgnIndirect            fec8c               fec8c               4e                  
+	 - CreateRectRgn                    fec7c               fec7c               4d                  
+	 - CreatePolygonRgn                 fec68               fec68               4c                  
+	 - CreatePenIndirect                fec54               fec54               4a                  
+	 - CreatePalette                    fec44               fec44               47                  
+	 - CreateHalftonePalette            fec2c               fec2c               40                  
+	 - CreateFontIndirectA              fec16               fec16               3b                  
+	 - CreateEllipticRgn                fec02               fec02               36                  
+	 - CreateDIBitmap                   febf0               febf0               34                  
+	 - CreateDIBSection                 febdc               febdc               33                  
+	 - CreateCompatibleDC               febc6               febc6               2e                  
+	 - CreateCompatibleBitmap           febac               febac               2d                  
+	 - CreateColorSpaceW                feb98               feb98               2c                  
+	 - CreateBrushIndirect              feb82               feb82               2a                  
+	 - CreateBitmap                     feb72               feb72               28                  
+	 - CopyEnhMetaFileA                 feb5e               feb5e               24                  
+	 - CombineRgn                       feb50               feb50               21                  
+	 - CLIPOBJ_cEnumStart               feb3a               feb3a               14                  
+	 - BitBlt                           feb30               feb30               12                  
+	 - BeginPath                        feb24               feb24               11                  
+	 - Arc                              feb1e               feb1e               b                   
+	 - GetEnhMetaFileA                  feb0c               feb0c               1ba                 
+	 - GetSystemPaletteUse              feaf6               feaf6               1fa                 
+	 - UnrealizeObject                  feae4               feae4               2a3                 
+	 - CreatePatternBrush               feace               feace               48                  
+	 - AbortDoc                         feac2               feac2               0                   
+	 - GetTextCharacterExtra            feaaa               feaaa               1fc                 
+	 - GetBkColor                       fea9c               fea9c               193                 
+	 - SaveDC                           fea92               fea92               257                 
+	 - GdiFlush                         fea86               fea86               160                 
+	 - EndPage                          fea7c               fea7c               dd                  
+	 - AddFontResourceW                 fea68               fea68               7                   
+	 - LineTo                           ff0b4               ff0b4               21d                 
+	 - CloseEnhMetaFile                 fea54               fea54               1c                  
+
+COMDLG32.dll        fc3fc     de0a4     0         0         
+	 - GetSaveFileNameA                 ff396               ff396               d                   
+	 - GetOpenFileNameA                 ff382               ff382               b                   
+	 - GetSaveFileNameW                 ff3aa               ff3aa               e                   
+
+ADVAPI32.dll        fc358     de000     0         0         
+	 - RegOpenKeyA                      ff3cc               ff3cc               259                 
+	 - OpenSCManagerA                   ff3f0               ff3f0               1f2                 
+	 - OpenServiceA                     ff402               ff402               1f4                 
+	 - QueryServiceStatus               ff412               ff412               222                 
+	 - RegCloseKey                      ff428               ff428               22a                 
+	 - RegCreateKeyExA                  ff436               ff436               232                 
+	 - RegDeleteKeyA                    ff448               ff448               237                 
+	 - RegFlushKey                      ff458               ff458               24d                 
+	 - RegOpenKeyExA                    ff466               ff466               25a                 
+	 - RegOpenKeyExW                    ff476               ff476               25b                 
+	 - RegQueryValueA                   ff486               ff486               266                 
+	 - RegQueryValueExA                 ff498               ff498               267                 
+	 - RegSetValueExA                   ff4ac               ff4ac               277                 
+	 - CloseServiceHandle               ff3da               ff3da               53                  
+
+SHELL32.dll         fc92c     de5d4     0         0         
+	 - SHFileOperation                  ff590               ff590               a7                  
+	 - Shell_NotifyIconA                ff4e0               ff4e0               122                 
+	 - ShellExecuteA                    ff4f4               ff4f4               114                 
+	 - DragQueryFileA                   ff5f8               ff5f8               1e                  
+	 - DuplicateIcon                    ff5e8               ff5e8               23                  
+	 - ExtractAssociatedIconExA         ff5cc               ff5cc               25                  
+	 - SHAppBarMessage                  ff5ba               ff5ba               70                  
+	 - SHCreateDirectoryExW             ff5a2               ff5a2               8a                  
+	 - Shell_NotifyIconW                ff4cc               ff4cc               123                 
+	 - SHFileOperationW                 ff57c               ff57c               a9                  
+	 - SHGetDataFromIDListW             ff564               ff564               b2                  
+	 - SHGetFolderLocation              ff54e               ff54e               bb                  
+	 - SHGetInstanceExplorer            ff536               ff536               c5                  
+	 - SHGetPathFromIDListW             ff51e               ff51e               d1                  
+	 - SHInvokePrinterCommandA          ff504               ff504               e3                  
+
+ole32.dll           fcd1c     de9c4     0         0         
+	 - StringFromGUID2                  ff68e               ff68e               13b                 
+	 - StringFromCLSID                  ff67c               ff67c               13a                 
+	 - IsEqualGUID                      ff66e               ff66e               ce                  
+	 - CoUninitialize                   ff65c               ff65c               6b                  
+	 - CoTaskMemFree                    ff64c               ff64c               67                  
+	 - CoInitializeEx                   ff63a               ff63a               3e                  
+	 - CoInitialize                     ff62a               ff62a               3d                  
+	 - CoCreateInstance                 ff616               ff616               10                  
+
+SHLWAPI.dll         fc96c     de614     0         0         
+	 - PathIsUNCW                       ff6bc               ff6bc               71                  
+	 - PathIsRelativeW                  ff6aa               ff6aa               65                  
+	 - StrRChrIA                        ff6ca               ff6ca               134                 
+
+COMCTL32.dll        fc394     de03c     0         0         
+	 - ImageList_DrawEx                 ff7a0               ff7a0               5a                  
+	 - ImageList_Draw                   ff78e               ff78e               59                  
+	 - ImageList_DragShowNolock         ff772               ff772               58                  
+	 - ImageList_DragMove               ff75c               ff75c               57                  
+	 - ImageList_EndDrag                ff7b4               ff7b4               5d                  
+	 - ImageList_DragEnter              ff730               ff730               55                  
+	 - ImageList_Destroy                ff71c               ff71c               54                  
+	 - ImageList_Create                 ff708               ff708               53                  
+	 - ImageList_BeginDrag              ff6f2               ff6f2               50                  
+	 - ImageList_Add                    ff6e2               ff6e2               4d                  
+	 - ImageList_GetBkColor             ff7c8               ff7c8               5e                  
+	 - ImageList_GetDragImage           ff7e0               ff7e0               5f                  
+	 - ImageList_GetIconSize            ff7fa               ff7fa               62                  
+	 - ImageList_GetImageCount          ff812               ff812               63                  
+	 - ImageList_LoadImageA             ff82c               ff82c               67                  
+	 - ImageList_Read                   ff844               ff844               6a                  
+	 - ImageList_Remove                 ff856               ff856               6c                  
+	 - ImageList_Replace                ff86a               ff86a               6d                  
+	 - ImageList_ReplaceIcon            ff87e               ff87e               6e                  
+	 - ImageList_SetBkColor             ff896               ff896               70                  
+	 - ImageList_SetDragCursorImage     ff8ae               ff8ae               71                  
+	 - ImageList_SetIconSize            ff8ce               ff8ce               74                  
+	 - ImageList_Write                  ff8e6               ff8e6               77                  
+	 - ImageList_DragLeave              ff746               ff746               56                  
+	 - 80000011            80000011            0                   
+
+
+Resources
+=========
+  [[36mDirectory[0m] [44mREGISTRY[0m
+    [[36mDirectory[0m] ID: 100
+      [[33mData[0m] ID: 1033 - ENGLISH/ENGLISH_US
+  [[36mDirectory[0m] [44mTYPELIB[0m
+    [[36mDirectory[0m] ID: 01
+      [[33mData[0m] ID: 1033 - ENGLISH/ENGLISH_US
+  [[36mDirectory[0m] ID: 03 - ICON
+    [[36mDirectory[0m] ID: 01
+      [[33mData[0m] ID: 1033 - ENGLISH/ENGLISH_US
+    [[36mDirectory[0m] ID: 02
+      [[33mData[0m] ID: 1033 - ENGLISH/ENGLISH_US
+    [[36mDirectory[0m] ID: 03
+      [[33mData[0m] ID: 1033 - ENGLISH/ENGLISH_US
+    [[36mDirectory[0m] ID: 04
+      [[33mData[0m] ID: 1033 - ENGLISH/ENGLISH_US
+    [[36mDirectory[0m] ID: 05
+      [[33mData[0m] ID: 1033 - ENGLISH/ENGLISH_US
+    [[36mDirectory[0m] ID: 06
+      [[33mData[0m] ID: 1033 - ENGLISH/ENGLISH_US
+    [[36mDirectory[0m] ID: 07
+      [[33mData[0m] ID: 1033 - ENGLISH/ENGLISH_US
+    [[36mDirectory[0m] ID: 08
+      [[33mData[0m] ID: 1033 - ENGLISH/ENGLISH_US
+  [[36mDirectory[0m] ID: 06 - STRING
+    [[36mDirectory[0m] ID: 07
+      [[33mData[0m] ID: 1033 - ENGLISH/ENGLISH_US
+  [[36mDirectory[0m] ID: 10 - RCDATA
+    [[36mDirectory[0m] ID: 01
+      [[33mData[0m] ID: 1033 - ENGLISH/ENGLISH_US
+  [[36mDirectory[0m] ID: 14 - GROUP_ICON
+    [[36mDirectory[0m] ID: 100
+      [[33mData[0m] ID: 1033 - ENGLISH/ENGLISH_US
+  [[36mDirectory[0m] ID: 16 - VERSION
+    [[36mDirectory[0m] ID: 01
+      [[33mData[0m] ID: 1033 - ENGLISH/ENGLISH_US
+
+Types: ICON - STRING - RCDATA - GROUP_ICON - VERSION
+
+Langs: ENGLISH
+
+Sub-langs: ENGLISH_US
+
+Version
+=======
+
+type: 0
+key:  VS_VERSION_INFO
+
+Fixed file info
+===============
+Signature:       feef04bd
+Struct version:  10000
+File version:    2 - 1 - 2370 - 0
+Product version: 2 - 1 - 2370 - 0
+File OS:         WINDOWS32
+File type:       APP
+
+String file info
+================
+type:  1
+key:   StringFileInfo
+
+type:   1
+key:    040904B0: (ENGLISH - ENGLISH_US - UTF_16)
+Items:  
+    'CompanyName': 'Slacker'
+    'FileDescription': 'Slacker Portable Service'
+    'FileVersion': '2.1.2370.0000'
+    'InternalName': 'portableservice'
+    'LegalCopyright': 'Copyright © Slacker, Inc. 2006-2010.'
+    'OLESelfRegister': 'D'
+    'OriginalFilename': 'slacker.portable.service.exe'
+    'ProductName': 'Slacker Software Player'
+    'ProductVersion': '2.1.2370.0000'
+
+
+Var file info
+=============
+type:         1
+key:          VarFileInfo
+Translations: UTF_16/ENGLISH/ENGLISH_US
+
+
+Icon #0 : 
+ID:                              1
+Size:                            128x128 pixels
+Color count:                     0
+Reserved:                        0
+Planes:                          1
+Bit count:                       20
+Hash:                            1b8b8bd2
+
+Icon #1 : 
+ID:                              2
+Size:                            96x96 pixels
+Color count:                     0
+Reserved:                        0
+Planes:                          1
+Bit count:                       20
+Hash:                            3c8d765c
+
+Icon #2 : 
+ID:                              3
+Size:                            72x72 pixels
+Color count:                     0
+Reserved:                        0
+Planes:                          1
+Bit count:                       20
+Hash:                            ffffffffb318b41b
+
+Icon #3 : 
+ID:                              4
+Size:                            64x64 pixels
+Color count:                     0
+Reserved:                        0
+Planes:                          1
+Bit count:                       20
+Hash:                            6ad94bc2
+
+Icon #4 : 
+ID:                              5
+Size:                            48x48 pixels
+Color count:                     0
+Reserved:                        0
+Planes:                          1
+Bit count:                       20
+Hash:                            1275815b
+
+Icon #5 : 
+ID:                              6
+Size:                            32x32 pixels
+Color count:                     0
+Reserved:                        0
+Planes:                          1
+Bit count:                       20
+Hash:                            ffffffffddd63043
+
+Icon #6 : 
+ID:                              7
+Size:                            24x24 pixels
+Color count:                     0
+Reserved:                        0
+Planes:                          1
+Bit count:                       20
+Hash:                            73f657b0
+
+Icon #7 : 
+ID:                              8
+Size:                            16x16 pixels
+Color count:                     0
+Reserved:                        0
+Planes:                          1
+Bit count:                       20
+Hash:                            ffffffff82d259c2
+
+
+
+Symbols
+=======
+
+

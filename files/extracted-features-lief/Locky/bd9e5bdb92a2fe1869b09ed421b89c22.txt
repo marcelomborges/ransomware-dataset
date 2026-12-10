@@ -1,0 +1,472 @@
+Dos Header
+==========
+Magic:                        5a4d
+Used Bytes In The LastPage:   90
+File Size In Pages:           3
+Number Of Relocation:         0
+Header Size In Paragraphs:    4
+Minimum Extra Paragraphs:     0
+Maximum Extra Paragraphs:     ffff
+Initial Relative SS:          0
+Initial SP:                   b8
+Checksum:                     0
+Initial IP:                   0
+Initial Relative CS:          0
+Address Of Relocation Table:  40
+Overlay Number:               0
+OEM id:                       0
+OEM info:                     0
+Address Of New Exe Header:    f0
+
+Rich Header
+===========
+Key: 4162d6e0
+  - ID: 0x9100 Build ID: 0x7809 Count: 1
+  - ID: 0x9400 Build ID: 0x7809 Count: 1
+  - ID: 0x1000 Build ID: 0x0000 Count: 795
+  - ID: 0x9300 Build ID: 0x7809 Count: 31
+  - ID: 0x7e00 Build ID: 0xc627 Count: 1
+  - ID: 0x8400 Build ID: 0x7809 Count: 49
+  - ID: 0x8300 Build ID: 0x7809 Count: 93
+  - ID: 0x9500 Build ID: 0x7809 Count: 6
+  - ID: 0x0000 Build ID: 0x0000 Count: 0
+
+
+Header
+======
+Signature:                    50 45 0 0 
+Machine:                      I386
+Number Of Sections:           5
+Pointer To Symbol Table:      0
+Number Of Symbols:            0
+Size Of Optional Header:      e0
+Characteristics:              RELOCS_STRIPPED - EXECUTABLE_IMAGE - CHARA_32BIT_MACHINE
+Time Date Stamp:              56c5aed0
+
+Optional Header
+===============
+Magic:                           10b
+Major Linker Version:            9
+Minor Linker Version:            0
+Size Of Code:                    ea00
+Size Of Initialized Data:        1ae00
+Size Of Uninitialized Data:      0
+Address Of Entry Point:          69f8
+Base Of Code:                    1000
+Base Of Data:                    10000
+Image Base:                      400000
+Section Alignment:               1000
+File Alignment:                  200
+Major Operating System Version:  5
+Minor Operating System Version:  1
+Major Image Version:             0
+Minor Image Version:             0
+Major Subsystem Version:         5
+Minor Subsystem Version:         1
+Win32 Version Value:             0
+Size Of Image:                   2d000
+Size Of Headers:                 1000
+CheckSum:                        0
+Subsystem:                       WINDOWS_GUI
+DLL Characteristics:             
+- TERMINAL_SERVER_AWARE
+Size Of Stack Reserve:           100000
+Size Of Stack Commit:            1000
+Size Of Heap Reserve:            100000
+Size Of Heap Commit:             1000
+Loader Flags:                    0
+Number Of RVA And Size:          10
+
+Data directories
+================
+Data directory "EXPORT_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "IMPORT_TABLE"
+RVA: 0x   139f0
+Size: 0x  dc
+Section:  .rdata
+
+Data directory "RESOURCE_TABLE"
+RVA: 0x   18000
+Size: 0x  13730
+Section:  .rsrc
+
+Data directory "EXCEPTION_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "CERTIFICATE_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "BASE_RELOCATION_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "DEBUG"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "ARCHITECTURE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "GLOBAL_PTR"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "TLS_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "LOAD_CONFIG_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "BOUND_IMPORT"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "IAT"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "DELAY_IMPORT_DESCRIPTOR"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "CLR_RUNTIME_HEADER"
+RVA: 0x   0
+Size: 0x  0
+
+
+Sections
+========
+.text     e856      1000      ea00      400       0         7.01606   CNT_CODE - MEM_EXECUTE - MEM_READ
+.rdata    47b4      10000     4800      ee00      0         6.98432   CNT_INITIALIZED_DATA - MEM_READ
+.data     2098      15000     1000      13600     0         7.05787   CNT_INITIALIZED_DATA - MEM_READ - MEM_WRITE
+.rsrc     13730     18000     13800     14600     0         6.39489   CNT_INITIALIZED_DATA - MEM_READ
+.reloc    bf8       2c000     c00       27e00     0         -0        CNT_INITIALIZED_DATA - MEM_DISCARDABLE - MEM_READ
+
+Imports
+=======
+KERNEL32.DLL        0         100e4     0         0         
+	 - CloseHandle                      13dc8               13dc8               0                   
+	 - WideCharToMultiByte              13db2               13db2               0                   
+	 - FreeLibrary                      13dd6               13dd6               0                   
+	 - GetModuleHandleA                 13d92               13d92               0                   
+	 - GetFullPathNameA                 13d7e               13d7e               0                   
+	 - MultiByteToWideChar              13de4               13de4               0                   
+	 - lstrcpyA                         13dfa               13dfa               0                   
+	 - GetProcAddress                   13e06               13e06               0                   
+	 - AreFileApisANSI                  13e18               13e18               0                   
+	 - GetLastError                     13e2a               13e2a               0                   
+	 - LoadLibraryA                     13e3a               13e3a               0                   
+	 - GetModuleFileNameA               13e4a               13e4a               0                   
+	 - GlobalAlloc                      13e60               13e60               0                   
+	 - CreateMutexA                     13e6e               13e6e               0                   
+	 - lstrlenW                         13e7e               13e7e               0                   
+	 - GetFileAttributesA               13e8a               13e8a               0                   
+	 - InterlockedDecrement             13ea0               13ea0               0                   
+	 - GetStartupInfoA                  13eb8               13eb8               0                   
+	 - CreateProcessA                   13eca               13eca               0                   
+	 - SetLastError                     13edc               13edc               0                   
+	 - GlobalFree                       13eec               13eec               0                   
+	 - GetACP                           13efa               13efa               0                   
+	 - GetOEMCP                         13f04               13f04               0                   
+	 - LocalFree                        13d50               13d50               0                   
+	 - VirtualProtect                   13f10               13f10               0                   
+	 - OutputDebugStringA               13d68               13d68               0                   
+	 - lstrlenA                         13d5c               13d5c               0                   
+	 - lstrcpynA                        13da6               13da6               0                   
+
+ADVAPI32.dll        0         10000     0         0         
+	 - CryptDecrypt                     1437e               1437e               0                   
+	 - CryptDestroyHash                 14228               14228               0                   
+	 - LsaClose                         1421c               1421c               0                   
+	 - RegCloseKey                      1424e               1424e               0                   
+	 - RegOpenKeyExW                    1425c               1425c               0                   
+	 - CryptDeriveKey                   1426c               1426c               0                   
+	 - RegOpenKeyExA                    1427e               1427e               0                   
+	 - RegDeleteValueA                  1428e               1428e               0                   
+	 - RegDeleteValueW                  142a0               142a0               0                   
+	 - CryptEncrypt                     142b2               142b2               0                   
+	 - RegEnumValueA                    142c2               142c2               0                   
+	 - CryptAcquireContextA             142d2               142d2               0                   
+	 - LsaOpenPolicy                    142ea               142ea               0                   
+	 - EqualSid                         142fa               142fa               0                   
+	 - CryptReleaseContext              14306               14306               0                   
+	 - RegEnumValueW                    1431c               1431c               0                   
+	 - RegCreateKeyExA                  1432c               1432c               0                   
+	 - FreeSid                          1433e               1433e               0                   
+	 - RegCreateKeyExW                  14348               14348               0                   
+	 - CryptCreateHash                  1435a               1435a               0                   
+	 - CryptDestroyKey                  1436c               1436c               0                   
+	 - RegSetValueExW                   1423c               1423c               0                   
+	 - LsaFreeMemory                    1438e               1438e               0                   
+	 - RegQueryValueExW                 1439e               1439e               0                   
+	 - IsTextUnicode                    143b2               143b2               0                   
+	 - RegQueryValueExA                 143c2               143c2               0                   
+	 - RegDeleteKeyW                    143d6               143d6               0                   
+	 - RegOpenCurrentUser               143e6               143e6               0                   
+	 - RegEnumKeyW                      143fc               143fc               0                   
+	 - CryptHashData                    1440a               1440a               0                   
+	 - RegSetValueExA                   1441a               1441a               0                   
+	 - RegOpenKeyW                      1442c               1442c               0                   
+
+COMCTL32.dll        0         10084     0         0         
+	 - _TrackMouseEvent                 14514               14514               0                   
+	 - InitCommonControlsEx             14528               14528               0                   
+
+GDI32.dll           0         10090     0         0         
+	 - AddFontMemResourceEx             141e8               141e8               0                   
+	 - AbortDoc                         141dc               141dc               0                   
+	 - RectVisible                      141ce               141ce               0                   
+	 - LPtoDP                           141c4               141c4               0                   
+	 - SetRectRgn                       141b6               141b6               0                   
+	 - BitBlt                           141ac               141ac               0                   
+	 - TextOutA                         141a0               141a0               0                   
+	 - CreateFontIndirectA              1418a               1418a               0                   
+	 - DPtoLP                           14180               14180               0                   
+	 - CreatePolygonRgn                 1416c               1416c               0                   
+	 - GetTextColor                     1415c               1415c               0                   
+	 - CombineRgn                       1414e               1414e               0                   
+	 - Polyline                         14142               14142               0                   
+	 - CreatePalette                    14132               14132               0                   
+	 - CreateRectRgn                    14122               14122               0                   
+	 - PtInRegion                       14114               14114               0                   
+	 - GetObjectA                       14106               14106               0                   
+	 - SetPixel                         140fa               140fa               0                   
+	 - PtVisible                        140ee               140ee               0                   
+	 - AnimatePalette                   14200               14200               0                   
+
+msvcrt.dll          0         101ec     0         0         
+	 - _XcptFilter                      146fa               146fa               0                   
+	 - _CIcos                           14744               14744               0                   
+	 - _onexit                          14708               14708               0                   
+	 - calloc                           1472e               1472e               0                   
+	 - _mbscmp                          14724               14724               0                   
+	 - __set_app_type                   14712               14712               0                   
+	 - _initterm                        146ee               146ee               0                   
+	 - _vsnprintf                       146e0               146e0               0                   
+	 - ??1type_info@@UAE@XZ             145b6               145b6               0                   
+	 - _controlfp                       145ce               145ce               0                   
+	 - __CxxFrameHandler                145dc               145dc               0                   
+	 - ?terminate@@YAXXZ                145f0               145f0               0                   
+	 - __setusermatherr                 14604               14604               0                   
+	 - free                             14618               14618               0                   
+	 - __p__commode                     14620               14620               0                   
+	 - _mbsicmp                         14630               14630               0                   
+	 - __getmainargs                    1463c               1463c               0                   
+	 - _strdup                          1464c               1464c               0                   
+	 - __p__fmode                       14656               14656               0                   
+	 - _setmbcp                         14664               14664               0                   
+	 - _except_handler3                 14670               14670               0                   
+	 - _splitpath                       14684               14684               0                   
+	 - _adjust_fdiv                     14692               14692               0                   
+	 - _CxxThrowException               146a2               146a2               0                   
+	 - exit                             146b8               146b8               0                   
+	 - _exit                            146c0               146c0               0                   
+	 - _acmdln                          146c8               146c8               0                   
+	 - __dllonexit                      146d2               146d2               0                   
+
+ole32.dll           0         10260     0         0         
+	 - CoInitialize                     144d4               144d4               0                   
+	 - CLSIDFromProgID                  144a0               144a0               0                   
+	 - CoCreateInstance                 144e4               144e4               0                   
+	 - StringFromCLSID                  144f8               144f8               0                   
+	 - CoTaskMemFree                    144c4               144c4               0                   
+	 - CoUninitialize                   144b2               144b2               0                   
+
+oledlg.dll          0         1027c     0         0         
+	 - OleUIBusyW                       1459c               1459c               0                   
+
+SHELL32.dll         0         10158     0         0         
+	 - ShellExecuteA                    1446e               1446e               0                   
+	 - SHGetPathFromIDListA             14456               14456               0                   
+	 - SHGetMalloc                      14448               14448               0                   
+	 - SHGetDesktopFolder               1447e               1447e               0                   
+
+USER32.dll          0         1016c     0         0         
+	 - GetKeyboardLayout                140b8               140b8               0                   
+	 - GetDesktopWindow                 140a4               140a4               0                   
+	 - GetDlgCtrlID                     14094               14094               0                   
+	 - SetWindowTextA                   14082               14082               0                   
+	 - SetForegroundWindow              1406c               1406c               0                   
+	 - DrawTextA                        14060               14060               0                   
+	 - GetSystemMetrics                 1404c               1404c               0                   
+	 - IsWindow                         14040               14040               0                   
+	 - UpdateWindow                     14030               14030               0                   
+	 - SendMessageA                     14020               14020               0                   
+	 - IsZoomed                         14008               14008               0                   
+	 - SetCapture                       13ffa               13ffa               0                   
+	 - GetWindowRect                    13fea               13fea               0                   
+	 - GetWindowTextA                   13fd8               13fd8               0                   
+	 - TabbedTextOutA                   13fc6               13fc6               0                   
+	 - PtInRect                         13fba               13fba               0                   
+	 - GrayStringA                      13fac               13fac               0                   
+	 - DefWindowProcA                   13f9a               13f9a               0                   
+	 - EnumChildWindows                 13f86               13f86               0                   
+	 - GetParent                        13f7a               13f7a               0                   
+	 - EnableWindow                     13f6a               13f6a               0                   
+	 - GetSystemMenu                    13f5a               13f5a               0                   
+	 - GetDoubleClickTime               140cc               140cc               0                   
+	 - FillRect                         14014               14014               0                   
+	 - OffsetRect                       13f30               13f30               0                   
+	 - ReleaseCapture                   13f3e               13f3e               0                   
+	 - SetRect                          13f50               13f50               0                   
+
+VERSION.dll         0         101dc     0         0         
+	 - GetFileVersionInfoSizeA          14564               14564               0                   
+	 - GetFileVersionInfoA              1454e               1454e               0                   
+	 - VerQueryValueA                   1457e               1457e               0                   
+
+
+Resources
+=========
+  [[36mDirectory[0m] ID: 02 - BITMAP
+    [[36mDirectory[0m] [44m2178+111[0m
+      [[33mData[0m] ID: 1033 - ENGLISH/ENGLISH_US
+    [[36mDirectory[0m] ID: 2178
+      [[33mData[0m] ID: 1033 - ENGLISH/ENGLISH_US
+  [[36mDirectory[0m] ID: 03 - ICON
+    [[36mDirectory[0m] ID: 01
+      [[33mData[0m] ID: 1033 - ENGLISH/ENGLISH_US
+    [[36mDirectory[0m] ID: 02
+      [[33mData[0m] ID: 1033 - ENGLISH/ENGLISH_US
+    [[36mDirectory[0m] ID: 03
+      [[33mData[0m] ID: 1033 - ENGLISH/ENGLISH_US
+    [[36mDirectory[0m] ID: 04
+      [[33mData[0m] ID: 1033 - ENGLISH/ENGLISH_US
+    [[36mDirectory[0m] ID: 05
+      [[33mData[0m] ID: 1033 - ENGLISH/ENGLISH_US
+    [[36mDirectory[0m] ID: 06
+      [[33mData[0m] ID: 1033 - ENGLISH/ENGLISH_US
+    [[36mDirectory[0m] ID: 07
+      [[33mData[0m] ID: 1033 - ENGLISH/ENGLISH_US
+  [[36mDirectory[0m] ID: 14 - GROUP_ICON
+    [[36mDirectory[0m] [44mIDI_ICON3[0m
+      [[33mData[0m] ID: 1033 - ENGLISH/ENGLISH_US
+    [[36mDirectory[0m] [44mIDI_ICON4[0m
+      [[33mData[0m] ID: 1033 - ENGLISH/ENGLISH_US
+  [[36mDirectory[0m] ID: 16 - VERSION
+    [[36mDirectory[0m] ID: 01
+      [[33mData[0m] ID: 1033 - ENGLISH/ENGLISH_US
+
+Types: BITMAP - ICON - GROUP_ICON - VERSION
+
+Langs: ENGLISH
+
+Sub-langs: ENGLISH_US
+
+Version
+=======
+
+type: 0
+key:  VS_VERSION_INFO
+
+Fixed file info
+===============
+Signature:       feef04bd
+Struct version:  10000
+File version:    5 - 0 - 5 - 0
+Product version: 5 - 0 - 6 - 0
+File OS:         WINDOWS32
+File type:       APP
+
+String file info
+================
+type:  1
+key:   StringFileInfo
+
+type:   1
+key:    040904E4: (ENGLISH - ENGLISH_US - WINDOWS_1252)
+Items:  
+    'CompanyName': 'Info-ZIP'
+    'FileDescription': 'Info-2Ij 2ij for 1inme 2qnjole'
+    'FileVersion': '5.2'
+    'InternalName': '!2z'
+    'LegalCopyright': 'Copyright © Info-ZIP 1997 - 2008'
+    'OriginalFilename': 'm1c2.dll'
+    'ProductName': 'Zip'
+    'ProductVersion': '5.5'
+
+
+Var file info
+=============
+type:         1
+key:          VarFileInfo
+Translations: WINDOWS_1252/ENGLISH/ENGLISH_US
+
+
+Icon #0 : 
+ID:                              1
+Size:                            32x32 pixels
+Color count:                     0
+Reserved:                        0
+Planes:                          1
+Bit count:                       20
+Hash:                            ffffffffed87eae7
+
+Icon #1 : 
+ID:                              2
+Size:                            24x24 pixels
+Color count:                     0
+Reserved:                        0
+Planes:                          1
+Bit count:                       20
+Hash:                            ffffffffb2e0c971
+
+Icon #2 : 
+ID:                              3
+Size:                            16x16 pixels
+Color count:                     0
+Reserved:                        0
+Planes:                          1
+Bit count:                       20
+Hash:                            2369fbc5
+
+Icon #3 : 
+ID:                              4
+Size:                            64x64 pixels
+Color count:                     0
+Reserved:                        0
+Planes:                          1
+Bit count:                       20
+Hash:                            725967b4
+
+Icon #4 : 
+ID:                              5
+Size:                            20x20 pixels
+Color count:                     0
+Reserved:                        0
+Planes:                          1
+Bit count:                       20
+Hash:                            ffffffffb0615f0e
+
+Icon #5 : 
+ID:                              6
+Size:                            48x48 pixels
+Color count:                     0
+Reserved:                        0
+Planes:                          1
+Bit count:                       8
+Hash:                            ffffffffe08d7792
+
+Icon #6 : 
+ID:                              7
+Size:                            48x48 pixels
+Color count:                     0
+Reserved:                        0
+Planes:                          1
+Bit count:                       20
+Hash:                            7803b884
+
+
+
+Symbols
+=======
+
+

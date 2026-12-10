@@ -1,0 +1,1145 @@
+Dos Header
+==========
+Magic:                        5a4d
+Used Bytes In The LastPage:   90
+File Size In Pages:           3
+Number Of Relocation:         0
+Header Size In Paragraphs:    4
+Minimum Extra Paragraphs:     0
+Maximum Extra Paragraphs:     ffff
+Initial Relative SS:          0
+Initial SP:                   b8
+Checksum:                     0
+Initial IP:                   0
+Initial Relative CS:          0
+Address Of Relocation Table:  40
+Overlay Number:               0
+OEM id:                       0
+OEM info:                     0
+Address Of New Exe Header:    f8
+
+Rich Header
+===========
+Key: ed7789cc
+  - ID: 0x9d00 Build ID: 0x766f Count: 1
+  - ID: 0x9a00 Build ID: 0x766f Count: 1
+  - ID: 0x9b00 Build ID: 0x766f Count: 1
+  - ID: 0xaf00 Build ID: 0x766f Count: 1
+  - ID: 0x1000 Build ID: 0x0000 Count: 113
+  - ID: 0x9300 Build ID: 0x7809 Count: 11
+  - ID: 0xaa00 Build ID: 0x766f Count: 74
+  - ID: 0x9e00 Build ID: 0x766f Count: 9
+  - ID: 0xab00 Build ID: 0x766f Count: 14
+  - ID: 0x0000 Build ID: 0x0000 Count: 0
+
+
+Header
+======
+Signature:                    50 45 0 0 
+Machine:                      I386
+Number Of Sections:           5
+Pointer To Symbol Table:      0
+Number Of Symbols:            0
+Size Of Optional Header:      e0
+Characteristics:              EXECUTABLE_IMAGE - CHARA_32BIT_MACHINE
+Time Date Stamp:              5be53ef2
+
+Optional Header
+===============
+Magic:                           10b
+Major Linker Version:            a
+Minor Linker Version:            0
+Size Of Code:                    7600
+Size Of Initialized Data:        3346c00
+Size Of Uninitialized Data:      0
+Address Of Entry Point:          7aa0
+Base Of Code:                    1000
+Base Of Data:                    9000
+Image Base:                      400000
+Section Alignment:               1000
+File Alignment:                  200
+Major Operating System Version:  5
+Minor Operating System Version:  1
+Major Image Version:             0
+Minor Image Version:             0
+Major Subsystem Version:         5
+Minor Subsystem Version:         1
+Win32 Version Value:             0
+Size Of Image:                   3352000
+Size Of Headers:                 400
+CheckSum:                        b2cae
+Subsystem:                       WINDOWS_GUI
+DLL Characteristics:             
+- TERMINAL_SERVER_AWARE
+Size Of Stack Reserve:           100000
+Size Of Stack Commit:            1000
+Size Of Heap Reserve:            100000
+Size Of Heap Commit:             1000
+Loader Flags:                    0
+Number Of RVA And Size:          10
+
+Data directories
+================
+Data directory "EXPORT_TABLE"
+RVA: 0x   8400
+Size: 0x  4c
+Section:  .text
+
+Data directory "IMPORT_TABLE"
+RVA: 0x   7d6c
+Size: 0x  64
+Section:  .text
+
+Data directory "RESOURCE_TABLE"
+RVA: 0x   3343000
+Size: 0x  ac48
+Section:  .rsrc
+
+Data directory "EXCEPTION_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "CERTIFICATE_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "BASE_RELOCATION_TABLE"
+RVA: 0x   334e000
+Size: 0x  5cc
+Section:  .reloc
+
+Data directory "DEBUG"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "ARCHITECTURE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "GLOBAL_PTR"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "TLS_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "LOAD_CONFIG_TABLE"
+RVA: 0x   2838
+Size: 0x  40
+Section:  .text
+
+Data directory "BOUND_IMPORT"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "IAT"
+RVA: 0x   1000
+Size: 0x  11c
+Section:  .text
+
+Data directory "DELAY_IMPORT_DESCRIPTOR"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "CLR_RUNTIME_HEADER"
+RVA: 0x   0
+Size: 0x  0
+
+
+Sections
+========
+.text     744c      1000      7600      400       0         6.30324   CNT_CODE - MEM_EXECUTE - MEM_READ
+.data     3335ac4   9000      92400     7a00      0         7.99172   CNT_INITIALIZED_DATA - MEM_READ - MEM_WRITE
+.rajatuh  3800      333f000   2a00      99e00     0         -0        CNT_INITIALIZED_DATA - MEM_READ - MEM_WRITE
+.rsrc     ac48      3343000   ae00      9c800     0         4.52902   CNT_INITIALIZED_DATA - MEM_READ
+.reloc    3708      334e000   3800      a7600     0         1.13213   CNT_INITIALIZED_DATA - MEM_DISCARDABLE - MEM_READ
+
+Imports
+=======
+KERNEL32.dll        7dd0      1000      0         0         
+	 - GetUserDefaultLCID               7f5c                7f5c                29b                 
+	 - GetTickCount                     7f72                7f72                293                 
+	 - FindActCtxSectionStringA         7f82                7f82                12a                 
+	 - GlobalAlloc                      7f9e                7f9e                2b3                 
+	 - SetCommConfig                    7fac                7fac                423                 
+	 - SetConsoleMode                   7fbc                7fbc                43d                 
+	 - TerminateProcess                 7fce                7fce                4c0                 
+	 - GetStringTypeExA                 7fe2                7fe2                267                 
+	 - ResetEvent                       800c                800c                40f                 
+	 - LoadLibraryA                     801a                801a                33c                 
+	 - CreateEventW                     802a                802a                85                  
+	 - GetOEMCP                         803a                803a                237                 
+	 - VirtualProtect                   8046                8046                4ef                 
+	 - GetCurrentThreadId               8058                8058                1c5                 
+	 - _lwrite                          7f52                7f52                53c                 
+	 - UpdateResourceA                  7f40                7f40                4de                 
+	 - GetProcessIoCounters             7f28                7f28                24e                 
+	 - FindFirstChangeNotificationW     7f08                7f08                131                 
+	 - GetNumaNodeProcessorMask         7eec                7eec                22b                 
+	 - EnumDateFormatsExA               7ff6                7ff6                f5                  
+	 - GetCurrentProcess                80d4                80d4                1c0                 
+	 - UnhandledExceptionFilter         80e8                80e8                4d3                 
+	 - SetUnhandledExceptionFilter      8104                8104                4a5                 
+	 - IsDebuggerPresent                8122                8122                300                 
+	 - EnterCriticalSection             8136                8136                ee                  
+	 - LeaveCriticalSection             814e                814e                339                 
+	 - GetStdHandle                     8166                8166                264                 
+	 - InitializeCriticalSectionAndSpinCount8176                8176                2e3                 
+	 - DeleteCriticalSection            819e                819e                d1                  
+	 - EncodePointer                    81b6                81b6                ea                  
+	 - DecodePointer                    81c6                81c6                ca                  
+	 - GetLastError                     81d6                81d6                202                 
+	 - HeapFree                         81e6                81e6                2cf                 
+	 - CloseHandle                      81f2                81f2                52                  
+	 - Sleep                            8200                8200                4b2                 
+	 - GetProcAddress                   8208                8208                245                 
+	 - GetModuleHandleW                 821a                821a                218                 
+	 - ExitProcess                      822e                822e                119                 
+	 - MultiByteToWideChar              823c                823c                367                 
+	 - ReadFile                         8252                8252                3c0                 
+	 - TlsGetValue                      825e                825e                4c7                 
+	 - TlsSetValue                      826c                826c                4c8                 
+	 - InterlockedIncrement             827a                827a                2ef                 
+	 - SetLastError                     8292                8292                473                 
+	 - InterlockedDecrement             82a2                82a2                2eb                 
+	 - RtlUnwind                        82ba                82ba                418                 
+	 - SetStdHandle                     82c6                82c6                487                 
+	 - WriteFile                        82d6                82d6                525                 
+	 - WideCharToMultiByte              82e2                82e2                511                 
+	 - GetConsoleCP                     82f8                82f8                19a                 
+	 - GetConsoleMode                   8308                8308                1ac                 
+	 - FlushFileBuffers                 831a                831a                157                 
+	 - HeapAlloc                        832e                832e                2cb                 
+	 - LoadLibraryW                     833a                833a                33f                 
+	 - GetModuleFileNameW               834a                834a                214                 
+	 - SetFilePointer                   8360                8360                466                 
+	 - IsProcessorFeaturePresent        8372                8372                304                 
+	 - GetCPInfo                        838e                838e                172                 
+	 - GetACP                           839a                839a                168                 
+	 - IsValidCodePage                  83a4                83a4                30a                 
+	 - WriteConsoleW                    83b6                83b6                524                 
+	 - LCMapStringW                     83c6                83c6                32d                 
+	 - GetStringTypeW                   83d6                83d6                269                 
+	 - CreateFileW                      83e8                83e8                8f                  
+
+USER32.dll          7edc      110c      0         0         
+	 - GetCursor                        807c                807c                11d                 
+
+WINHTTP.dll         7ee4      1114      0         0         
+	 - WinHttpCloseHandle               8094                8094                7                   
+
+MSIMG32.dll         7ed4      1104      0         0         
+	 - TransparentBlt                   80b6                80b6                3                   
+
+
+Relocations
+===========
+1000      48        
+    - HIGHLOW   128   
+    - HIGHLOW   12c   
+    - HIGHLOW   130   
+    - HIGHLOW   134   
+    - HIGHLOW   138   
+    - HIGHLOW   14c   
+    - HIGHLOW   150   
+    - HIGHLOW   160   
+    - HIGHLOW   164   
+    - HIGHLOW   a34   
+    - HIGHLOW   a3c   
+    - HIGHLOW   a44   
+    - HIGHLOW   a4c   
+    - HIGHLOW   a54   
+    - HIGHLOW   a5c   
+    - HIGHLOW   a64   
+    - HIGHLOW   a6c   
+    - HIGHLOW   a74   
+    - HIGHLOW   a7c   
+    - HIGHLOW   a84   
+    - HIGHLOW   a8c   
+    - HIGHLOW   a94   
+    - HIGHLOW   a9c   
+    - HIGHLOW   aa4   
+    - HIGHLOW   aac   
+    - HIGHLOW   ab4   
+    - HIGHLOW   abc   
+    - HIGHLOW   ac4   
+    - HIGHLOW   acc   
+    - HIGHLOW   ad4   
+    - HIGHLOW   adc   
+    - ABSOLUTE  0     
+
+2000      98        
+    - HIGHLOW   874   
+    - HIGHLOW   878   
+    - HIGHLOW   880   
+    - HIGHLOW   884   
+    - HIGHLOW   888   
+    - HIGHLOW   88c   
+    - HIGHLOW   8c2   
+    - HIGHLOW   8d2   
+    - HIGHLOW   959   
+    - HIGHLOW   960   
+    - HIGHLOW   982   
+    - HIGHLOW   989   
+    - HIGHLOW   a77   
+    - HIGHLOW   af4   
+    - HIGHLOW   afa   
+    - HIGHLOW   b00   
+    - HIGHLOW   b06   
+    - HIGHLOW   b0c   
+    - HIGHLOW   b12   
+    - HIGHLOW   b19   
+    - HIGHLOW   b20   
+    - HIGHLOW   b27   
+    - HIGHLOW   b2e   
+    - HIGHLOW   b35   
+    - HIGHLOW   b3c   
+    - HIGHLOW   b43   
+    - HIGHLOW   b4b   
+    - HIGHLOW   b53   
+    - HIGHLOW   b5b   
+    - HIGHLOW   b67   
+    - HIGHLOW   b70   
+    - HIGHLOW   b75   
+    - HIGHLOW   b7b   
+    - HIGHLOW   b85   
+    - HIGHLOW   b8e   
+    - HIGHLOW   b99   
+    - HIGHLOW   ba5   
+    - HIGHLOW   baa   
+    - HIGHLOW   bba   
+    - HIGHLOW   bbf   
+    - HIGHLOW   bc5   
+    - HIGHLOW   bcb   
+    - HIGHLOW   be1   
+    - HIGHLOW   be8   
+    - HIGHLOW   bef   
+    - HIGHLOW   c09   
+    - HIGHLOW   c18   
+    - HIGHLOW   c25   
+    - HIGHLOW   c31   
+    - HIGHLOW   c41   
+    - HIGHLOW   c48   
+    - HIGHLOW   c57   
+    - HIGHLOW   c63   
+    - HIGHLOW   c70   
+    - HIGHLOW   c94   
+    - HIGHLOW   ca6   
+    - HIGHLOW   cb4   
+    - HIGHLOW   cc9   
+    - HIGHLOW   cd3   
+    - HIGHLOW   cf9   
+    - HIGHLOW   d2c   
+    - HIGHLOW   d3b   
+    - HIGHLOW   d44   
+    - HIGHLOW   d68   
+    - HIGHLOW   d97   
+    - HIGHLOW   e52   
+    - HIGHLOW   e69   
+    - HIGHLOW   ef1   
+    - HIGHLOW   fd1   
+    - HIGHLOW   fdb   
+    - HIGHLOW   fe8   
+    - ABSOLUTE  0     
+
+3000      b4        
+    - HIGHLOW   26    
+    - HIGHLOW   2d    
+    - HIGHLOW   3a    
+    - HIGHLOW   40    
+    - HIGHLOW   7d    
+    - HIGHLOW   99    
+    - HIGHLOW   bc    
+    - HIGHLOW   cf    
+    - HIGHLOW   101   
+    - HIGHLOW   11e   
+    - HIGHLOW   172   
+    - HIGHLOW   24c   
+    - HIGHLOW   254   
+    - HIGHLOW   26c   
+    - HIGHLOW   287   
+    - HIGHLOW   2de   
+    - HIGHLOW   301   
+    - HIGHLOW   307   
+    - HIGHLOW   319   
+    - HIGHLOW   340   
+    - HIGHLOW   37d   
+    - HIGHLOW   387   
+    - HIGHLOW   39f   
+    - HIGHLOW   3c8   
+    - HIGHLOW   3fa   
+    - HIGHLOW   422   
+    - HIGHLOW   56d   
+    - HIGHLOW   590   
+    - HIGHLOW   59b   
+    - HIGHLOW   5be   
+    - HIGHLOW   60d   
+    - HIGHLOW   64f   
+    - HIGHLOW   66f   
+    - HIGHLOW   678   
+    - HIGHLOW   684   
+    - HIGHLOW   6bb   
+    - HIGHLOW   6c4   
+    - HIGHLOW   6d0   
+    - HIGHLOW   6e9   
+    - HIGHLOW   70a   
+    - HIGHLOW   713   
+    - HIGHLOW   73a   
+    - HIGHLOW   747   
+    - HIGHLOW   74c   
+    - HIGHLOW   75a   
+    - HIGHLOW   788   
+    - HIGHLOW   78e   
+    - HIGHLOW   797   
+    - HIGHLOW   79e   
+    - HIGHLOW   7c0   
+    - HIGHLOW   7c8   
+    - HIGHLOW   7e2   
+    - HIGHLOW   7ed   
+    - HIGHLOW   7f5   
+    - HIGHLOW   805   
+    - HIGHLOW   80b   
+    - HIGHLOW   81c   
+    - HIGHLOW   855   
+    - HIGHLOW   85f   
+    - HIGHLOW   885   
+    - HIGHLOW   88c   
+    - HIGHLOW   8a6   
+    - HIGHLOW   8ad   
+    - HIGHLOW   8d8   
+    - HIGHLOW   944   
+    - HIGHLOW   94a   
+    - HIGHLOW   953   
+    - HIGHLOW   966   
+    - HIGHLOW   98a   
+    - HIGHLOW   9ca   
+    - HIGHLOW   a1e   
+    - HIGHLOW   a3e   
+    - HIGHLOW   a85   
+    - HIGHLOW   ab6   
+    - HIGHLOW   c3b   
+    - HIGHLOW   cf1   
+    - HIGHLOW   cfb   
+    - HIGHLOW   daf   
+    - HIGHLOW   dbe   
+    - HIGHLOW   e35   
+    - HIGHLOW   e42   
+    - HIGHLOW   f17   
+    - HIGHLOW   f21   
+    - HIGHLOW   fc1   
+    - HIGHLOW   fff   
+    - ABSOLUTE  0     
+
+4000      94        
+    - HIGHLOW   31    
+    - HIGHLOW   59    
+    - HIGHLOW   f9    
+    - HIGHLOW   160   
+    - HIGHLOW   1be   
+    - HIGHLOW   1c8   
+    - HIGHLOW   1ce   
+    - HIGHLOW   1da   
+    - HIGHLOW   1e0   
+    - HIGHLOW   1e9   
+    - HIGHLOW   1ef   
+    - HIGHLOW   1fa   
+    - HIGHLOW   204   
+    - HIGHLOW   20a   
+    - HIGHLOW   214   
+    - HIGHLOW   236   
+    - HIGHLOW   24b   
+    - HIGHLOW   271   
+    - HIGHLOW   2b1   
+    - HIGHLOW   2b7   
+    - HIGHLOW   2e1   
+    - HIGHLOW   2e7   
+    - HIGHLOW   2ed   
+    - HIGHLOW   303   
+    - HIGHLOW   31b   
+    - HIGHLOW   355   
+    - HIGHLOW   361   
+    - HIGHLOW   46c   
+    - HIGHLOW   538   
+    - HIGHLOW   53d   
+    - HIGHLOW   54f   
+    - HIGHLOW   56d   
+    - HIGHLOW   581   
+    - HIGHLOW   587   
+    - HIGHLOW   5ff   
+    - HIGHLOW   612   
+    - HIGHLOW   62a   
+    - HIGHLOW   64a   
+    - HIGHLOW   69d   
+    - HIGHLOW   6c5   
+    - HIGHLOW   6de   
+    - HIGHLOW   6fa   
+    - HIGHLOW   727   
+    - HIGHLOW   754   
+    - HIGHLOW   75f   
+    - HIGHLOW   78d   
+    - HIGHLOW   79b   
+    - HIGHLOW   7b1   
+    - HIGHLOW   810   
+    - HIGHLOW   8b3   
+    - HIGHLOW   8d3   
+    - HIGHLOW   9c3   
+    - HIGHLOW   9ec   
+    - HIGHLOW   a45   
+    - HIGHLOW   bb3   
+    - HIGHLOW   c8d   
+    - HIGHLOW   d5d   
+    - HIGHLOW   d8e   
+    - HIGHLOW   da4   
+    - HIGHLOW   de5   
+    - HIGHLOW   e04   
+    - HIGHLOW   ea1   
+    - HIGHLOW   ed3   
+    - HIGHLOW   efb   
+    - HIGHLOW   f75   
+    - HIGHLOW   f9f   
+    - HIGHLOW   fbf   
+    - HIGHLOW   ff5   
+    - HIGHLOW   fff   
+    - ABSOLUTE  0     
+
+5000      bc        
+    - HIGHLOW   5d    
+    - HIGHLOW   8c    
+    - HIGHLOW   92    
+    - HIGHLOW   a1    
+    - HIGHLOW   11e   
+    - HIGHLOW   124   
+    - HIGHLOW   12e   
+    - HIGHLOW   164   
+    - HIGHLOW   1a4   
+    - HIGHLOW   1d3   
+    - HIGHLOW   1d9   
+    - HIGHLOW   1e1   
+    - HIGHLOW   228   
+    - HIGHLOW   22d   
+    - HIGHLOW   267   
+    - HIGHLOW   26c   
+    - HIGHLOW   273   
+    - HIGHLOW   278   
+    - HIGHLOW   27f   
+    - HIGHLOW   284   
+    - HIGHLOW   292   
+    - HIGHLOW   2f3   
+    - HIGHLOW   2fc   
+    - HIGHLOW   302   
+    - HIGHLOW   388   
+    - HIGHLOW   38e   
+    - HIGHLOW   3bc   
+    - HIGHLOW   3c1   
+    - HIGHLOW   3c6   
+    - HIGHLOW   3e7   
+    - HIGHLOW   3fa   
+    - HIGHLOW   40c   
+    - HIGHLOW   453   
+    - HIGHLOW   46b   
+    - HIGHLOW   475   
+    - HIGHLOW   490   
+    - HIGHLOW   498   
+    - HIGHLOW   49e   
+    - HIGHLOW   4ac   
+    - HIGHLOW   4e0   
+    - HIGHLOW   4ed   
+    - HIGHLOW   502   
+    - HIGHLOW   533   
+    - HIGHLOW   550   
+    - HIGHLOW   59c   
+    - HIGHLOW   5ca   
+    - HIGHLOW   62c   
+    - HIGHLOW   639   
+    - HIGHLOW   652   
+    - HIGHLOW   72b   
+    - HIGHLOW   730   
+    - HIGHLOW   740   
+    - HIGHLOW   78c   
+    - HIGHLOW   7db   
+    - HIGHLOW   823   
+    - HIGHLOW   877   
+    - HIGHLOW   93a   
+    - HIGHLOW   968   
+    - HIGHLOW   9e0   
+    - HIGHLOW   9fa   
+    - HIGHLOW   a0b   
+    - HIGHLOW   a44   
+    - HIGHLOW   ad2   
+    - HIGHLOW   b0f   
+    - HIGHLOW   b26   
+    - HIGHLOW   c96   
+    - HIGHLOW   ca7   
+    - HIGHLOW   ce1   
+    - HIGHLOW   cee   
+    - HIGHLOW   cf8   
+    - HIGHLOW   d06   
+    - HIGHLOW   d0f   
+    - HIGHLOW   d19   
+    - HIGHLOW   d61   
+    - HIGHLOW   d69   
+    - HIGHLOW   d7e   
+    - HIGHLOW   d89   
+    - HIGHLOW   dd4   
+    - HIGHLOW   ddf   
+    - HIGHLOW   de9   
+    - HIGHLOW   e02   
+    - HIGHLOW   e0c   
+    - HIGHLOW   e1f   
+    - HIGHLOW   e43   
+    - HIGHLOW   e7a   
+    - HIGHLOW   eaf   
+    - HIGHLOW   ec2   
+    - HIGHLOW   f32   
+    - HIGHLOW   f4f   
+    - HIGHLOW   f98   
+
+6000      e0        
+    - HIGHLOW   7     
+    - HIGHLOW   26    
+    - HIGHLOW   9b    
+    - HIGHLOW   a7    
+    - HIGHLOW   ba    
+    - HIGHLOW   cc    
+    - HIGHLOW   e7    
+    - HIGHLOW   ef    
+    - HIGHLOW   f7    
+    - HIGHLOW   10e   
+    - HIGHLOW   127   
+    - HIGHLOW   143   
+    - HIGHLOW   14c   
+    - HIGHLOW   152   
+    - HIGHLOW   15b   
+    - HIGHLOW   160   
+    - HIGHLOW   16f   
+    - HIGHLOW   196   
+    - HIGHLOW   1bf   
+    - HIGHLOW   1d0   
+    - HIGHLOW   1ec   
+    - HIGHLOW   251   
+    - HIGHLOW   25d   
+    - HIGHLOW   2d5   
+    - HIGHLOW   2ef   
+    - HIGHLOW   2f8   
+    - HIGHLOW   31f   
+    - HIGHLOW   32c   
+    - HIGHLOW   34b   
+    - HIGHLOW   3f3   
+    - HIGHLOW   461   
+    - HIGHLOW   4f6   
+    - HIGHLOW   519   
+    - HIGHLOW   56e   
+    - HIGHLOW   5ba   
+    - HIGHLOW   5ec   
+    - HIGHLOW   604   
+    - HIGHLOW   60b   
+    - HIGHLOW   613   
+    - HIGHLOW   618   
+    - HIGHLOW   61c   
+    - HIGHLOW   620   
+    - HIGHLOW   649   
+    - HIGHLOW   66f   
+    - HIGHLOW   68d   
+    - HIGHLOW   694   
+    - HIGHLOW   698   
+    - HIGHLOW   69c   
+    - HIGHLOW   6a0   
+    - HIGHLOW   6a4   
+    - HIGHLOW   6a8   
+    - HIGHLOW   6ac   
+    - HIGHLOW   6b0   
+    - HIGHLOW   6fa   
+    - HIGHLOW   700   
+    - HIGHLOW   704   
+    - HIGHLOW   708   
+    - HIGHLOW   70c   
+    - HIGHLOW   772   
+    - HIGHLOW   77d   
+    - HIGHLOW   798   
+    - HIGHLOW   79f   
+    - HIGHLOW   7a4   
+    - HIGHLOW   7a8   
+    - HIGHLOW   7ac   
+    - HIGHLOW   7cd   
+    - HIGHLOW   7f7   
+    - HIGHLOW   829   
+    - HIGHLOW   830   
+    - HIGHLOW   834   
+    - HIGHLOW   838   
+    - HIGHLOW   83c   
+    - HIGHLOW   840   
+    - HIGHLOW   844   
+    - HIGHLOW   848   
+    - HIGHLOW   84c   
+    - HIGHLOW   896   
+    - HIGHLOW   89c   
+    - HIGHLOW   8a0   
+    - HIGHLOW   8a4   
+    - HIGHLOW   8a8   
+    - HIGHLOW   9b4   
+    - HIGHLOW   9d7   
+    - HIGHLOW   9e2   
+    - HIGHLOW   9e8   
+    - HIGHLOW   9f8   
+    - HIGHLOW   9fd   
+    - HIGHLOW   a0e   
+    - HIGHLOW   a16   
+    - HIGHLOW   a1c   
+    - HIGHLOW   a26   
+    - HIGHLOW   a2c   
+    - HIGHLOW   a36   
+    - HIGHLOW   a3c   
+    - HIGHLOW   a46   
+    - HIGHLOW   a4f   
+    - HIGHLOW   a5a   
+    - HIGHLOW   a5f   
+    - HIGHLOW   a68   
+    - HIGHLOW   a72   
+    - HIGHLOW   a7d   
+    - HIGHLOW   ab8   
+    - HIGHLOW   ad2   
+    - HIGHLOW   aec   
+    - HIGHLOW   cee   
+    - HIGHLOW   cf5   
+    - HIGHLOW   cfb   
+    - ABSOLUTE  0     
+
+7000      f8        
+    - HIGHLOW   9e    
+    - HIGHLOW   b0    
+    - HIGHLOW   c2    
+    - HIGHLOW   d4    
+    - HIGHLOW   e6    
+    - HIGHLOW   10c   
+    - HIGHLOW   11e   
+    - HIGHLOW   130   
+    - HIGHLOW   142   
+    - HIGHLOW   154   
+    - HIGHLOW   166   
+    - HIGHLOW   178   
+    - HIGHLOW   18a   
+    - HIGHLOW   19c   
+    - HIGHLOW   1ae   
+    - HIGHLOW   1c0   
+    - HIGHLOW   1d2   
+    - HIGHLOW   1e4   
+    - HIGHLOW   1fd   
+    - HIGHLOW   246   
+    - HIGHLOW   2df   
+    - HIGHLOW   3af   
+    - HIGHLOW   429   
+    - HIGHLOW   44c   
+    - HIGHLOW   4e5   
+    - HIGHLOW   58b   
+    - HIGHLOW   591   
+    - HIGHLOW   5a7   
+    - HIGHLOW   5ad   
+    - HIGHLOW   5b2   
+    - HIGHLOW   5b8   
+    - HIGHLOW   5c9   
+    - HIGHLOW   70e   
+    - HIGHLOW   732   
+    - HIGHLOW   741   
+    - HIGHLOW   750   
+    - HIGHLOW   756   
+    - HIGHLOW   760   
+    - HIGHLOW   76a   
+    - HIGHLOW   77f   
+    - HIGHLOW   7a2   
+    - HIGHLOW   7b1   
+    - HIGHLOW   7b7   
+    - HIGHLOW   7bf   
+    - HIGHLOW   7c8   
+    - HIGHLOW   7d0   
+    - HIGHLOW   7d9   
+    - HIGHLOW   7df   
+    - HIGHLOW   7e5   
+    - HIGHLOW   7f3   
+    - HIGHLOW   802   
+    - HIGHLOW   80c   
+    - HIGHLOW   815   
+    - HIGHLOW   825   
+    - HIGHLOW   856   
+    - HIGHLOW   869   
+    - HIGHLOW   881   
+    - HIGHLOW   8a1   
+    - HIGHLOW   8a8   
+    - HIGHLOW   8af   
+    - HIGHLOW   8ba   
+    - HIGHLOW   8c8   
+    - HIGHLOW   8d4   
+    - HIGHLOW   8e7   
+    - HIGHLOW   8f2   
+    - HIGHLOW   903   
+    - HIGHLOW   91f   
+    - HIGHLOW   93a   
+    - HIGHLOW   940   
+    - HIGHLOW   945   
+    - HIGHLOW   977   
+    - HIGHLOW   985   
+    - HIGHLOW   98a   
+    - HIGHLOW   997   
+    - HIGHLOW   9a9   
+    - HIGHLOW   9b7   
+    - HIGHLOW   9bd   
+    - HIGHLOW   9c3   
+    - HIGHLOW   9c8   
+    - HIGHLOW   9cd   
+    - HIGHLOW   9dd   
+    - HIGHLOW   9e3   
+    - HIGHLOW   a09   
+    - HIGHLOW   a1e   
+    - HIGHLOW   a30   
+    - HIGHLOW   a3c   
+    - HIGHLOW   a44   
+    - HIGHLOW   a62   
+    - HIGHLOW   a68   
+    - HIGHLOW   a76   
+    - HIGHLOW   aa2   
+    - HIGHLOW   aae   
+    - HIGHLOW   ac2   
+    - HIGHLOW   adc   
+    - HIGHLOW   aea   
+    - HIGHLOW   af0   
+    - HIGHLOW   af6   
+    - HIGHLOW   b02   
+    - HIGHLOW   b38   
+    - HIGHLOW   b58   
+    - HIGHLOW   b78   
+    - HIGHLOW   b98   
+    - HIGHLOW   ba4   
+    - HIGHLOW   bc0   
+    - HIGHLOW   be0   
+    - HIGHLOW   c00   
+    - HIGHLOW   c20   
+    - HIGHLOW   c40   
+    - HIGHLOW   c4c   
+    - HIGHLOW   c64   
+    - HIGHLOW   c68   
+    - HIGHLOW   c88   
+    - HIGHLOW   ca8   
+    - HIGHLOW   cc8   
+    - HIGHLOW   ce4   
+    - HIGHLOW   ce8   
+    - HIGHLOW   d08   
+    - HIGHLOW   d28   
+    - HIGHLOW   d48   
+    - HIGHLOW   d68   
+
+9000      110       
+    - HIGHLOW   8     
+    - HIGHLOW   10    
+    - HIGHLOW   670   
+    - HIGHLOW   674   
+    - HIGHLOW   678   
+    - HIGHLOW   67c   
+    - HIGHLOW   680   
+    - HIGHLOW   684   
+    - HIGHLOW   688   
+    - HIGHLOW   68c   
+    - HIGHLOW   690   
+    - HIGHLOW   694   
+    - HIGHLOW   6a0   
+    - HIGHLOW   6a4   
+    - HIGHLOW   6a8   
+    - HIGHLOW   6ac   
+    - HIGHLOW   6b0   
+    - HIGHLOW   6b4   
+    - HIGHLOW   6b8   
+    - HIGHLOW   6bc   
+    - HIGHLOW   6c0   
+    - HIGHLOW   6c4   
+    - HIGHLOW   6c8   
+    - HIGHLOW   6cc   
+    - HIGHLOW   6d0   
+    - HIGHLOW   6d4   
+    - HIGHLOW   6d8   
+    - HIGHLOW   6dc   
+    - HIGHLOW   6e0   
+    - HIGHLOW   6e4   
+    - HIGHLOW   6e8   
+    - HIGHLOW   6ec   
+    - HIGHLOW   6f0   
+    - HIGHLOW   6f4   
+    - HIGHLOW   6f8   
+    - HIGHLOW   6fc   
+    - HIGHLOW   700   
+    - HIGHLOW   704   
+    - HIGHLOW   708   
+    - HIGHLOW   70c   
+    - HIGHLOW   710   
+    - HIGHLOW   714   
+    - HIGHLOW   718   
+    - HIGHLOW   71c   
+    - HIGHLOW   720   
+    - HIGHLOW   724   
+    - HIGHLOW   728   
+    - HIGHLOW   72c   
+    - HIGHLOW   730   
+    - HIGHLOW   734   
+    - HIGHLOW   738   
+    - HIGHLOW   73c   
+    - HIGHLOW   740   
+    - HIGHLOW   744   
+    - HIGHLOW   748   
+    - HIGHLOW   758   
+    - HIGHLOW   75c   
+    - HIGHLOW   760   
+    - HIGHLOW   764   
+    - HIGHLOW   768   
+    - HIGHLOW   76c   
+    - HIGHLOW   770   
+    - HIGHLOW   774   
+    - HIGHLOW   778   
+    - HIGHLOW   77c   
+    - HIGHLOW   780   
+    - HIGHLOW   784   
+    - HIGHLOW   788   
+    - HIGHLOW   78c   
+    - HIGHLOW   790   
+    - HIGHLOW   794   
+    - HIGHLOW   798   
+    - HIGHLOW   79c   
+    - HIGHLOW   7a0   
+    - HIGHLOW   7a4   
+    - HIGHLOW   7a8   
+    - HIGHLOW   7ac   
+    - HIGHLOW   7b0   
+    - HIGHLOW   7b4   
+    - HIGHLOW   7b8   
+    - HIGHLOW   7bc   
+    - HIGHLOW   7c0   
+    - HIGHLOW   7c4   
+    - HIGHLOW   7c8   
+    - HIGHLOW   7cc   
+    - HIGHLOW   7d0   
+    - HIGHLOW   7d4   
+    - HIGHLOW   7d8   
+    - HIGHLOW   7dc   
+    - HIGHLOW   7e0   
+    - HIGHLOW   7e4   
+    - HIGHLOW   7e8   
+    - HIGHLOW   7ec   
+    - HIGHLOW   7f0   
+    - HIGHLOW   7f4   
+    - HIGHLOW   7f8   
+    - HIGHLOW   7fc   
+    - HIGHLOW   800   
+    - HIGHLOW   860   
+    - HIGHLOW   870   
+    - HIGHLOW   880   
+    - HIGHLOW   890   
+    - HIGHLOW   8a0   
+    - HIGHLOW   8c4   
+    - HIGHLOW   8d0   
+    - HIGHLOW   8d4   
+    - HIGHLOW   8d8   
+    - HIGHLOW   8dc   
+    - HIGHLOW   8e0   
+    - HIGHLOW   d10   
+    - HIGHLOW   e48   
+    - HIGHLOW   e4c   
+    - HIGHLOW   e50   
+    - HIGHLOW   e54   
+    - HIGHLOW   e58   
+    - HIGHLOW   e5c   
+    - HIGHLOW   e60   
+    - HIGHLOW   e64   
+    - HIGHLOW   e68   
+    - HIGHLOW   e6c   
+    - HIGHLOW   e78   
+    - HIGHLOW   e7c   
+    - HIGHLOW   e80   
+    - HIGHLOW   e84   
+    - HIGHLOW   e88   
+    - HIGHLOW   e8c   
+    - HIGHLOW   e90   
+    - HIGHLOW   e94   
+    - HIGHLOW   e98   
+    - HIGHLOW   ea0   
+    - HIGHLOW   ea4   
+    - ABSOLUTE  0     
+
+
+Export
+======
+lagisofave.exe
+  @Sticky@16             1    7830      
+
+
+Resources
+=========
+  [[36mDirectory[0m] ID: 01 - CURSOR
+    [[36mDirectory[0m] ID: 09
+      [[33mData[0m] ID: 00 - NEUTRAL/DEFAULT
+  [[36mDirectory[0m] ID: 03 - ICON
+    [[36mDirectory[0m] ID: 01
+      [[33mData[0m] ID: 1044 - NORWEGIAN/NORWEGIAN_BOKMAL
+    [[36mDirectory[0m] ID: 02
+      [[33mData[0m] ID: 1044 - NORWEGIAN/NORWEGIAN_BOKMAL
+    [[36mDirectory[0m] ID: 03
+      [[33mData[0m] ID: 1044 - NORWEGIAN/NORWEGIAN_BOKMAL
+    [[36mDirectory[0m] ID: 04
+      [[33mData[0m] ID: 1044 - NORWEGIAN/NORWEGIAN_BOKMAL
+    [[36mDirectory[0m] ID: 05
+      [[33mData[0m] ID: 1044 - NORWEGIAN/NORWEGIAN_BOKMAL
+    [[36mDirectory[0m] ID: 06
+      [[33mData[0m] ID: 1044 - NORWEGIAN/NORWEGIAN_BOKMAL
+    [[36mDirectory[0m] ID: 07
+      [[33mData[0m] ID: 1044 - NORWEGIAN/NORWEGIAN_BOKMAL
+    [[36mDirectory[0m] ID: 08
+      [[33mData[0m] ID: 1044 - NORWEGIAN/NORWEGIAN_BOKMAL
+  [[36mDirectory[0m] ID: 06 - STRING
+    [[36mDirectory[0m] ID: 09
+      [[33mData[0m] ID: 00 - NEUTRAL/DEFAULT
+    [[36mDirectory[0m] ID: 10
+      [[33mData[0m] ID: 00 - NEUTRAL/DEFAULT
+    [[36mDirectory[0m] ID: 11
+      [[33mData[0m] ID: 00 - NEUTRAL/DEFAULT
+    [[36mDirectory[0m] ID: 12
+      [[33mData[0m] ID: 00 - NEUTRAL/DEFAULT
+    [[36mDirectory[0m] ID: 13
+      [[33mData[0m] ID: 00 - NEUTRAL/DEFAULT
+    [[36mDirectory[0m] ID: 14
+      [[33mData[0m] ID: 00 - NEUTRAL/DEFAULT
+    [[36mDirectory[0m] ID: 15
+      [[33mData[0m] ID: 00 - NEUTRAL/DEFAULT
+    [[36mDirectory[0m] ID: 16
+      [[33mData[0m] ID: 00 - NEUTRAL/DEFAULT
+    [[36mDirectory[0m] ID: 17
+      [[33mData[0m] ID: 00 - NEUTRAL/DEFAULT
+    [[36mDirectory[0m] ID: 18
+      [[33mData[0m] ID: 00 - NEUTRAL/DEFAULT
+  [[36mDirectory[0m] ID: 12 - GROUP_CURSOR
+    [[36mDirectory[0m] ID: 2344
+      [[33mData[0m] ID: 00 - NEUTRAL/DEFAULT
+  [[36mDirectory[0m] ID: 14 - GROUP_ICON
+    [[36mDirectory[0m] ID: 118
+      [[33mData[0m] ID: 1044 - NORWEGIAN/NORWEGIAN_BOKMAL
+  [[36mDirectory[0m] ID: 16 - VERSION
+    [[36mDirectory[0m] ID: 01
+      [[33mData[0m] ID: 00 - NEUTRAL/DEFAULT
+
+Types: CURSOR - ICON - STRING - GROUP_CURSOR - GROUP_ICON - VERSION
+
+Langs: NEUTRAL - NORWEGIAN
+
+Sub-langs: DEFAULT - NORWEGIAN_BOKMAL
+
+Version
+=======
+
+type: 0
+key:  VS_VERSION_INFO
+
+Fixed file info
+===============
+Signature:       feef04bd
+Struct version:  10000
+File version:    28 - 0 - 0 - 0
+Product version: 28 - 0 - 0 - 0
+File OS:         NT_WINDOWS32
+File type:       APP
+
+
+Icon #0 : 
+ID:                              1
+Size:                            48x48 pixels
+Color count:                     0
+Reserved:                        0
+Planes:                          1
+Bit count:                       8
+Hash:                            214509d7
+
+Icon #1 : 
+ID:                              2
+Size:                            32x32 pixels
+Color count:                     0
+Reserved:                        0
+Planes:                          1
+Bit count:                       8
+Hash:                            fffffffff9b0eb7a
+
+Icon #2 : 
+ID:                              3
+Size:                            24x24 pixels
+Color count:                     0
+Reserved:                        0
+Planes:                          1
+Bit count:                       8
+Hash:                            56ed453a
+
+Icon #3 : 
+ID:                              4
+Size:                            16x16 pixels
+Color count:                     0
+Reserved:                        0
+Planes:                          1
+Bit count:                       8
+Hash:                            d238682
+
+Icon #4 : 
+ID:                              5
+Size:                            48x48 pixels
+Color count:                     0
+Reserved:                        0
+Planes:                          1
+Bit count:                       20
+Hash:                            4e4f31f6
+
+Icon #5 : 
+ID:                              6
+Size:                            32x32 pixels
+Color count:                     0
+Reserved:                        0
+Planes:                          1
+Bit count:                       20
+Hash:                            74d5e7a3
+
+Icon #6 : 
+ID:                              7
+Size:                            24x24 pixels
+Color count:                     0
+Reserved:                        0
+Planes:                          1
+Bit count:                       20
+Hash:                            ffffffffa74f466e
+
+Icon #7 : 
+ID:                              8
+Size:                            16x16 pixels
+Color count:                     0
+Reserved:                        0
+Planes:                          1
+Bit count:                       20
+Hash:                            656f6078
+
+
+
+Symbols
+=======
+
+Load Configuration
+==================
+Version:                                     UNKNOWN
+Characteristics:                             0x48
+Timedatestamp:                               0
+Major version:                               0
+Minor version:                               0
+Global flags clear:                          0
+Global flags set:                            0
+Critical section default timeout:            0
+Decommit free block threshold:               0
+Decommit total free threshold:               0
+Lock prefix table:                           0
+Maximum allocation size:                     0
+Virtual memory threshold:                    0
+Process affinity mask:                       0
+Process heap flags:                          0
+CSD Version:                                 0
+Reserved 1:                                  0
+Edit list:                                   0
+Security cookie:                             0x409000
+
+

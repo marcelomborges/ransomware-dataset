@@ -1,0 +1,213 @@
+Dos Header
+==========
+Magic:                        5a4d
+Used Bytes In The LastPage:   90
+File Size In Pages:           3
+Number Of Relocation:         0
+Header Size In Paragraphs:    4
+Minimum Extra Paragraphs:     0
+Maximum Extra Paragraphs:     ffff
+Initial Relative SS:          0
+Initial SP:                   b8
+Checksum:                     0
+Initial IP:                   0
+Initial Relative CS:          0
+Address Of Relocation Table:  40
+Overlay Number:               0
+OEM id:                       0
+OEM info:                     0
+Address Of New Exe Header:    f8
+
+Rich Header
+===========
+Key: 582a7e63
+  - ID: 0x1020 Build ID: 0x5e97 Count: 1
+  - ID: 0x1040 Build ID: 0x5e97 Count: 27
+  - ID: 0xd000 Build ID: 0xffdd Count: 1
+  - ID: 0x1000 Build ID: 0x0000 Count: 24
+  - ID: 0xcb00 Build ID: 0xffdd Count: 3
+  - ID: 0xce00 Build ID: 0xffdd Count: 1
+  - ID: 0x1040 Build ID: 0x5e3b Count: 1
+  - ID: 0x1030 Build ID: 0x5e3b Count: 3
+  - ID: 0x1050 Build ID: 0x5e3b Count: 1
+  - ID: 0x0000 Build ID: 0x0000 Count: 0
+
+
+Header
+======
+Signature:                    50 45 0 0 
+Machine:                      I386
+Number Of Sections:           5
+Pointer To Symbol Table:      0
+Number Of Symbols:            0
+Size Of Optional Header:      e0
+Characteristics:              EXECUTABLE_IMAGE - CHARA_32BIT_MACHINE
+Time Date Stamp:              5d6fd463
+
+Optional Header
+===============
+Magic:                           10b
+Major Linker Version:            e
+Minor Linker Version:            0
+Size Of Code:                    d000
+Size Of Initialized Data:        1fa00
+Size Of Uninitialized Data:      0
+Address Of Entry Point:          459a
+Base Of Code:                    1000
+Base Of Data:                    e000
+Image Base:                      400000
+Section Alignment:               1000
+File Alignment:                  200
+Major Operating System Version:  5
+Minor Operating System Version:  1
+Major Image Version:             0
+Minor Image Version:             0
+Major Subsystem Version:         5
+Minor Subsystem Version:         1
+Win32 Version Value:             0
+Size Of Image:                   2f000
+Size Of Headers:                 400
+CheckSum:                        0
+Subsystem:                       WINDOWS_CUI
+DLL Characteristics:             
+- DYNAMIC_BASE
+- TERMINAL_SERVER_AWARE
+Size Of Stack Reserve:           100000
+Size Of Stack Commit:            1000
+Size Of Heap Reserve:            100000
+Size Of Heap Commit:             1000
+Loader Flags:                    0
+Number Of RVA And Size:          10
+
+Data directories
+================
+Data directory "EXPORT_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "IMPORT_TABLE"
+RVA: 0x   11a94
+Size: 0x  28
+Section:  .rdata
+
+Data directory "RESOURCE_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "EXCEPTION_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "CERTIFICATE_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "BASE_RELOCATION_TABLE"
+RVA: 0x   2e000
+Size: 0x  a00
+Section:  .reloc
+
+Data directory "DEBUG"
+RVA: 0x   11a00
+Size: 0x  38
+Section:  .rdata
+
+Data directory "ARCHITECTURE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "GLOBAL_PTR"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "TLS_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "LOAD_CONFIG_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "BOUND_IMPORT"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "IAT"
+RVA: 0x   e000
+Size: 0x  70
+Section:  .rdata
+
+Data directory "DELAY_IMPORT_DESCRIPTOR"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "CLR_RUNTIME_HEADER"
+RVA: 0x   0
+Size: 0x  0
+
+
+Sections
+========
+.text     cf44      1000      d000      400       0         6.561     CNT_CODE - MEM_EXECUTE - MEM_READ
+.rdata    3d0e      e000      3e00      d400      0         7.36768   CNT_INITIALIZED_DATA - MEM_READ
+.data     e858      12000     e600      11200     0         7.98964   CNT_INITIALIZED_DATA - MEM_READ - MEM_WRITE
+.9v3o1    c800      21000     c800      1f800     0         5.08332   CNT_INITIALIZED_DATA - MEM_READ - MEM_WRITE
+.reloc    a00       2e000     a00       2c000     0         6.72897   CNT_INITIALIZED_DATA - MEM_DISCARDABLE - MEM_READ
+
+Imports
+=======
+KERNEL32.dll        11abc     e000      0         0         
+	 - EnterCriticalSection             11b20               11b20               125                 
+	 - LeaveCriticalSection             11b38               11b38               3a2                 
+	 - SetErrorMode                     11b50               11b50               4ef                 
+	 - GetStdHandle                     11b60               11b60               2c0                 
+	 - CreateFileW                      11b70               11b70               c2                  
+	 - WriteFile                        11b7e               11b7e               5e1                 
+	 - OutputDebugStringW               11b8a               11b8a               3fa                 
+	 - QueryPerformanceCounter          11ba0               11ba0               42d                 
+	 - QueryPerformanceFrequency        11bba               11bba               42e                 
+	 - HeapAlloc                        11bd6               11bd6               32f                 
+	 - HeapFree                         11be2               11be2               333                 
+	 - GetProcessHeap                   11bee               11bee               2a2                 
+	 - InitializeCriticalSection        11c00               11c00               347                 
+	 - DeleteCriticalSection            11c1c               11c1c               105                 
+	 - ExitProcess                      11c34               11c34               151                 
+	 - GetCurrentThread                 11c42               11c42               20d                 
+	 - GetProcAddress                   11c56               11c56               29d                 
+	 - SetThreadAffinityMask            11c68               11c68               52b                 
+	 - lstrlenW                         11c80               11c80               60b                 
+	 - LoadLibraryA                     11c8c               11c8c               3a5                 
+	 - GetConsoleScreenBufferInfo       11c9c               11c9c               1f4                 
+	 - SetConsoleTextAttribute          11cba               11cba               4dc                 
+	 - WriteConsoleW                    11cd4               11cd4               5e0                 
+	 - IsProcessorFeaturePresent        11cf2               11cf2               36d                 
+
+
+Debug
+=====
+Characteristics:    0
+Timestamp:          5d6fd463
+Major version:      0
+Minor version:      0
+Type:               CODEVIEW
+Size of data:       48
+Address of rawdata: 11a38
+Pointer to rawdata: 10e38
+
+Code View Signature:  PDB_70
+
+
+Characteristics:    0
+Timestamp:          5d6fd463
+Major version:      0
+Minor version:      0
+Type:               VC_FEATURE
+Size of data:       14
+Address of rawdata: 11a80
+Pointer to rawdata: 10e80
+
+
+Symbols
+=======
+
+

@@ -1,0 +1,839 @@
+{
+  "data_directories": [
+    {
+      "RVA": 17344,
+      "section": ".rdata",
+      "size": 70,
+      "type": "EXPORT_TABLE"
+    },
+    {
+      "RVA": 16632,
+      "section": ".rdata",
+      "size": 80,
+      "type": "IMPORT_TABLE"
+    },
+    {
+      "RVA": 0,
+      "size": 0,
+      "type": "RESOURCE_TABLE"
+    },
+    {
+      "RVA": 4096,
+      "section": ".text",
+      "size": 512,
+      "type": "EXCEPTION_TABLE"
+    },
+    {
+      "RVA": 0,
+      "size": 0,
+      "type": "CERTIFICATE_TABLE"
+    },
+    {
+      "RVA": 176128,
+      "section": ".reloc",
+      "size": 168,
+      "type": "BASE_RELOCATION_TABLE"
+    },
+    {
+      "RVA": 0,
+      "size": 0,
+      "type": "DEBUG"
+    },
+    {
+      "RVA": 0,
+      "size": 0,
+      "type": "ARCHITECTURE"
+    },
+    {
+      "RVA": 0,
+      "size": 0,
+      "type": "GLOBAL_PTR"
+    },
+    {
+      "RVA": 0,
+      "size": 0,
+      "type": "TLS_TABLE"
+    },
+    {
+      "RVA": 0,
+      "size": 0,
+      "type": "LOAD_CONFIG_TABLE"
+    },
+    {
+      "RVA": 0,
+      "size": 0,
+      "type": "BOUND_IMPORT"
+    },
+    {
+      "RVA": 16384,
+      "section": ".rdata",
+      "size": 120,
+      "type": "IAT"
+    },
+    {
+      "RVA": 0,
+      "size": 0,
+      "type": "DELAY_IMPORT_DESCRIPTOR"
+    },
+    {
+      "RVA": 0,
+      "size": 0,
+      "type": "CLR_RUNTIME_HEADER"
+    }
+  ],
+  "dos_header": {
+    "addressof_new_exeheader": 224,
+    "addressof_relocation_table": 64,
+    "checksum": 0,
+    "file_size_in_pages": 3,
+    "header_size_in_paragraphs": 4,
+    "initial_ip": 0,
+    "initial_relative_cs": 0,
+    "initial_relative_ss": 0,
+    "initial_sp": 184,
+    "magic": 23117,
+    "maximum_extra_paragraphs": 65535,
+    "minimum_extra_paragraphs": 0,
+    "numberof_relocation": 0,
+    "oem_id": 0,
+    "oem_info": 0,
+    "overlay_number": 0,
+    "used_bytes_in_last_page": 144
+  },
+  "entrypoint": 268443248,
+  "export": {
+    "entries": [
+      {
+        "address": 8272,
+        "name": "_init@0",
+        "ordinal": 1
+      }
+    ],
+    "name": "crypted.dll"
+  },
+  "header": {
+    "characteristics": 8462,
+    "machine": "I386",
+    "numberof_sections": 4,
+    "numberof_symbols": 0,
+    "pointerto_symbol_table": 0,
+    "signature": [
+      80,
+      69,
+      0,
+      0
+    ],
+    "sizeof_optional_header": 224,
+    "time_date_stamp": 1480923059
+  },
+  "imports": [
+    {
+      "entries": [
+        {
+          "data": 16832,
+          "hint": 114,
+          "iat_value": 16832,
+          "name": "CoWaitForMultipleHandles"
+        }
+      ],
+      "forwarder_chain": 0,
+      "import_address_table_rva": 16496,
+      "import_lookup_table_rva": 16824,
+      "name": "ole32.dll",
+      "timedatestamp": 0
+    },
+    {
+      "entries": [
+        {
+          "data": 17096,
+          "hint": 745,
+          "iat_value": 17096,
+          "name": "InterlockedCompareExchange"
+        },
+        {
+          "data": 17206,
+          "hint": 536,
+          "iat_value": 17206,
+          "name": "GetModuleHandleW"
+        },
+        {
+          "data": 16870,
+          "hint": 1257,
+          "iat_value": 16870,
+          "name": "VirtualAlloc"
+        },
+        {
+          "data": 16886,
+          "hint": 581,
+          "iat_value": 16886,
+          "name": "GetProcAddress"
+        },
+        {
+          "data": 16904,
+          "hint": 828,
+          "iat_value": 16904,
+          "name": "LoadLibraryA"
+        },
+        {
+          "data": 16920,
+          "hint": 1127,
+          "iat_value": 16920,
+          "name": "SetFilePointerEx"
+        },
+        {
+          "data": 16940,
+          "hint": 82,
+          "iat_value": 16940,
+          "name": "CloseHandle"
+        },
+        {
+          "data": 16954,
+          "hint": 871,
+          "iat_value": 16954,
+          "name": "MultiByteToWideChar"
+        },
+        {
+          "data": 16976,
+          "hint": 676,
+          "iat_value": 16976,
+          "name": "GetVersionExW"
+        },
+        {
+          "data": 16992,
+          "hint": 533,
+          "iat_value": 16992,
+          "name": "GetModuleHandleA"
+        },
+        {
+          "data": 17012,
+          "hint": 514,
+          "iat_value": 17012,
+          "name": "GetLastError"
+        },
+        {
+          "data": 17028,
+          "hint": 675,
+          "iat_value": 17028,
+          "name": "GetVersionExA"
+        },
+        {
+          "data": 17044,
+          "hint": 1317,
+          "iat_value": 17044,
+          "name": "WriteFile"
+        },
+        {
+          "data": 17056,
+          "hint": 238,
+          "iat_value": 17056,
+          "name": "EnterCriticalSection"
+        },
+        {
+          "data": 17080,
+          "hint": 1139,
+          "iat_value": 17080,
+          "name": "SetLastError"
+        },
+        {
+          "data": 17192,
+          "hint": 354,
+          "iat_value": 17192,
+          "name": "FreeLibrary"
+        },
+        {
+          "data": 17126,
+          "hint": 748,
+          "iat_value": 17126,
+          "name": "InterlockedExchange"
+        },
+        {
+          "data": 17148,
+          "hint": 209,
+          "iat_value": 17148,
+          "name": "DeleteCriticalSection"
+        },
+        {
+          "data": 17172,
+          "hint": 1216,
+          "iat_value": 17172,
+          "name": "TerminateProcess"
+        }
+      ],
+      "forwarder_chain": 0,
+      "import_address_table_rva": 16384,
+      "import_lookup_table_rva": 16712,
+      "name": "KERNEL32.dll",
+      "timedatestamp": 0
+    },
+    {
+      "entries": [
+        {
+          "data": 17308,
+          "hint": 85,
+          "iat_value": 17308,
+          "name": "__dllonexit"
+        },
+        {
+          "data": 17322,
+          "hint": 390,
+          "iat_value": 17322,
+          "name": "_onexit"
+        },
+        {
+          "data": 17240,
+          "hint": 663,
+          "iat_value": 17240,
+          "name": "memcpy"
+        },
+        {
+          "data": 17262,
+          "hint": 606,
+          "iat_value": 17262,
+          "name": "free"
+        },
+        {
+          "data": 17270,
+          "hint": 271,
+          "iat_value": 17270,
+          "name": "_initterm"
+        },
+        {
+          "data": 17282,
+          "hint": 657,
+          "iat_value": 17282,
+          "name": "malloc"
+        },
+        {
+          "data": 17292,
+          "hint": 157,
+          "iat_value": 17292,
+          "name": "_adjust_fdiv"
+        }
+      ],
+      "forwarder_chain": 0,
+      "import_address_table_rva": 16464,
+      "import_lookup_table_rva": 16792,
+      "name": "MSVCRT.dll",
+      "timedatestamp": 0
+    }
+  ],
+  "optional_header": {
+    "addressof_entrypoint": 7792,
+    "baseof_code": 4096,
+    "baseof_data": 16384,
+    "checksum": 0,
+    "dll_characteristics": 0,
+    "file_alignment": 4096,
+    "imagebase": 268435456,
+    "loader_flags": 0,
+    "magic": "PE32",
+    "major_image_version": 0,
+    "major_linker_version": 7,
+    "major_operating_system_version": 4,
+    "major_subsystem_version": 4,
+    "minor_image_version": 0,
+    "minor_linker_version": 10,
+    "minor_operating_system_version": 0,
+    "minor_subsystem_version": 0,
+    "numberof_rva_and_size": 16,
+    "section_alignment": 4096,
+    "sizeof_code": 12288,
+    "sizeof_headers": 4096,
+    "sizeof_heap_commit": 4096,
+    "sizeof_heap_reserve": 1048576,
+    "sizeof_image": 180224,
+    "sizeof_initialized_data": 163840,
+    "sizeof_stack_commit": 4096,
+    "sizeof_stack_reserve": 1048576,
+    "sizeof_uninitialized_data": 0,
+    "subsystem": "WINDOWS_GUI",
+    "win32_version_value": 0
+  },
+  "relocations": [
+    {
+      "block_size": 52,
+      "entries": [
+        {
+          "data": 12424,
+          "position": 136,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 12984,
+          "position": 696,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 13926,
+          "position": 1638,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 13973,
+          "position": 1685,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14117,
+          "position": 1829,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14246,
+          "position": 1958,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 15496,
+          "position": 3208,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 15502,
+          "position": 3214,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 15523,
+          "position": 3235,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 15533,
+          "position": 3245,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 15992,
+          "position": 3704,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 15998,
+          "position": 3710,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 16004,
+          "position": 3716,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 16010,
+          "position": 3722,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 16106,
+          "position": 3818,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 16123,
+          "position": 3835,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 16224,
+          "position": 3936,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 16229,
+          "position": 3941,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 16257,
+          "position": 3969,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 16357,
+          "position": 4069,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 16369,
+          "position": 4081,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 16378,
+          "position": 4090,
+          "type": "HIGHLOW"
+        }
+      ],
+      "virtual_address": 4096
+    },
+    {
+      "block_size": 12,
+      "entries": [
+        {
+          "data": 12344,
+          "position": 56,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 0,
+          "position": 0,
+          "type": "ABSOLUTE"
+        }
+      ],
+      "virtual_address": 8192
+    },
+    {
+      "block_size": 104,
+      "entries": [
+        {
+          "data": 14076,
+          "position": 1788,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14082,
+          "position": 1794,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14088,
+          "position": 1800,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14094,
+          "position": 1806,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14100,
+          "position": 1812,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14106,
+          "position": 1818,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14112,
+          "position": 1824,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14118,
+          "position": 1830,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14124,
+          "position": 1836,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14130,
+          "position": 1842,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14136,
+          "position": 1848,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14142,
+          "position": 1854,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14148,
+          "position": 1860,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14154,
+          "position": 1866,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14160,
+          "position": 1872,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14166,
+          "position": 1878,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14172,
+          "position": 1884,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14178,
+          "position": 1890,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14184,
+          "position": 1896,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14190,
+          "position": 1902,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14196,
+          "position": 1908,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14210,
+          "position": 1922,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14218,
+          "position": 1930,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14224,
+          "position": 1936,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14235,
+          "position": 1947,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14248,
+          "position": 1960,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14256,
+          "position": 1968,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14270,
+          "position": 1982,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14275,
+          "position": 1987,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14280,
+          "position": 1992,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14285,
+          "position": 1997,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14296,
+          "position": 2008,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14309,
+          "position": 2021,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14319,
+          "position": 2031,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14340,
+          "position": 2052,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14352,
+          "position": 2064,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14358,
+          "position": 2070,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14392,
+          "position": 2104,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14410,
+          "position": 2122,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14502,
+          "position": 2214,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14530,
+          "position": 2242,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14536,
+          "position": 2248,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14542,
+          "position": 2254,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14555,
+          "position": 2267,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14562,
+          "position": 2274,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14567,
+          "position": 2279,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14604,
+          "position": 2316,
+          "type": "HIGHLOW"
+        },
+        {
+          "data": 14610,
+          "position": 2322,
+          "type": "HIGHLOW"
+        }
+      ],
+      "virtual_address": 12288
+    }
+  ],
+  "rich_header": {
+    "entries": [
+      {
+        "build_id": 49232,
+        "count": 1,
+        "id": 23040
+      },
+      {
+        "build_id": 49232,
+        "count": 1,
+        "id": 23552
+      },
+      {
+        "build_id": 49232,
+        "count": 1,
+        "id": 24576
+      },
+      {
+        "build_id": 0,
+        "count": 27,
+        "id": 4096
+      },
+      {
+        "build_id": 50727,
+        "count": 3,
+        "id": 31488
+      },
+      {
+        "build_id": 30729,
+        "count": 2,
+        "id": 37632
+      },
+      {
+        "build_id": 8047,
+        "count": 4,
+        "id": 40960
+      },
+      {
+        "build_id": 8047,
+        "count": 2,
+        "id": 16384
+      },
+      {
+        "build_id": 0,
+        "count": 0,
+        "id": 0
+      }
+    ],
+    "key": 2438597191
+  },
+  "sections": [
+    {
+      "characteristics": [
+        "CNT_CODE",
+        "MEM_EXECUTE",
+        "MEM_READ"
+      ],
+      "entropy": 6.08086,
+      "name": ".text",
+      "offset": 4096,
+      "pointerto_relocation": 0,
+      "size": 12288,
+      "virtual_address": 4096,
+      "virtual_size": 10518
+    },
+    {
+      "characteristics": [
+        "CNT_INITIALIZED_DATA",
+        "MEM_READ"
+      ],
+      "entropy": 4.84176,
+      "name": ".rdata",
+      "offset": 16384,
+      "pointerto_relocation": 0,
+      "size": 4096,
+      "virtual_address": 16384,
+      "virtual_size": 1030
+    },
+    {
+      "characteristics": [
+        "CNT_INITIALIZED_DATA",
+        "MEM_READ",
+        "MEM_WRITE"
+      ],
+      "entropy": 5.49861,
+      "name": ".data",
+      "offset": 20480,
+      "pointerto_relocation": 0,
+      "size": 155648,
+      "virtual_address": 20480,
+      "virtual_size": 155188
+    },
+    {
+      "characteristics": [
+        "CNT_INITIALIZED_DATA",
+        "MEM_DISCARDABLE",
+        "MEM_READ"
+      ],
+      "entropy": 2.17019,
+      "name": ".reloc",
+      "offset": 176128,
+      "pointerto_relocation": 0,
+      "size": 4096,
+      "virtual_address": 176128,
+      "virtual_size": 562
+    }
+  ]
+}

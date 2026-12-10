@@ -1,0 +1,306 @@
+Dos Header
+==========
+Magic:                        5a4d
+Used Bytes In The LastPage:   90
+File Size In Pages:           3
+Number Of Relocation:         0
+Header Size In Paragraphs:    4
+Minimum Extra Paragraphs:     0
+Maximum Extra Paragraphs:     ffff
+Initial Relative SS:          0
+Initial SP:                   b8
+Checksum:                     0
+Initial IP:                   0
+Initial Relative CS:          0
+Address Of Relocation Table:  40
+Overlay Number:               0
+OEM id:                       0
+OEM info:                     0
+Address Of New Exe Header:    80
+
+Header
+======
+Signature:                    50 45 0 0 
+Machine:                      I386
+Number Of Sections:           4
+Pointer To Symbol Table:      0
+Number Of Symbols:            0
+Size Of Optional Header:      e0
+Characteristics:              RELOCS_STRIPPED - EXECUTABLE_IMAGE - CHARA_32BIT_MACHINE
+Time Date Stamp:              51314fc7
+
+Optional Header
+===============
+Magic:                           10b
+Major Linker Version:            5
+Minor Linker Version:            0
+Size Of Code:                    ce00
+Size Of Initialized Data:        8a400
+Size Of Uninitialized Data:      0
+Address Of Entry Point:          5ea9
+Base Of Code:                    1000
+Base Of Data:                    e000
+Image Base:                      400000
+Section Alignment:               1000
+File Alignment:                  200
+Major Operating System Version:  4
+Minor Operating System Version:  0
+Major Image Version:             0
+Minor Image Version:             0
+Major Subsystem Version:         4
+Minor Subsystem Version:         0
+Win32 Version Value:             0
+Size Of Image:                   da000
+Size Of Headers:                 400
+CheckSum:                        0
+Subsystem:                       WINDOWS_GUI
+DLL Characteristics:             
+- TERMINAL_SERVER_AWARE
+Size Of Stack Reserve:           100000
+Size Of Stack Commit:            1000
+Size Of Heap Reserve:            100000
+Size Of Heap Commit:             1000
+Loader Flags:                    0
+Number Of RVA And Size:          10
+
+Data directories
+================
+Data directory "EXPORT_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "IMPORT_TABLE"
+RVA: 0x   94900
+Size: 0x  b4
+Section:  .rdata
+
+Data directory "RESOURCE_TABLE"
+RVA: 0x   d6000
+Size: 0x  3070
+Section:  .rsrc
+
+Data directory "EXCEPTION_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "CERTIFICATE_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "BASE_RELOCATION_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "DEBUG"
+RVA: 0x   96004
+Size: 0x  1c
+Section:  .dec
+
+Data directory "ARCHITECTURE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "GLOBAL_PTR"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "TLS_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "LOAD_CONFIG_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "BOUND_IMPORT"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "IAT"
+RVA: 0x   947b0
+Size: 0x  14c
+Section:  .rdata
+
+Data directory "DELAY_IMPORT_DESCRIPTOR"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "CLR_RUNTIME_HEADER"
+RVA: 0x   0
+Size: 0x  0
+
+
+Sections
+========
+.text     cc79      1000      ce00      400       0         5.0743    CNT_CODE - MEM_EXECUTE
+.rdata    8709c     e000      87200     d200      0         7.9078    CNT_INITIALIZED_DATA - MEM_EXECUTE - MEM_READ - MEM_WRITE
+.dec      40000     96000     200       94400     0         0.734338  MEM_READ - MEM_WRITE
+.rsrc     3070      d6000     3200      94600     0         6.65661   CNT_INITIALIZED_DATA - MEM_READ
+
+Imports
+=======
+certcli.dll         949b4     947b0     0         0         
+	 - CACloseCertType                  94b10               94b10               ed                  
+	 - CAEnumNextCA                     94b00               94b00               119                 
+
+cfgmgr32.dll        949c0     947bc     0         0         
+	 - CM_Add_Empty_Log_Conf            94b2e               94b2e               b                   
+	 - CMP_Report_LogOn                 94b64               94b64               5                   
+	 - CM_Add_IDA                       94b56               94b56               d                   
+	 - CM_Add_Range                     94b46               94b46               11                  
+
+user32.dll          949d4     947d0     0         0         
+	 - wsprintfA                        94c24               94c24               91b                 
+	 - LoadBitmapA                      94c30               94c30               7cb                 
+	 - IsDialogMessageA                 94be2               94be2               7b2                 
+	 - DispatchMessageW                 94bf6               94bf6               6b3                 
+	 - PostMessageA                     94c3e               94c3e               81f                 
+	 - CharToOemA                       94b86               94b86               61a                 
+	 - LoadIconA                        94c18               94c18               7d4                 
+	 - IsCharLowerW                     94bb2               94bb2               7ab                 
+	 - DialogBoxParamA                  94bc2               94bc2               690                 
+	 - MessageBoxA                      94bd4               94bd4               6e0                 
+	 - GetClassLongA                    94c4e               94c4e               6f4                 
+	 - DrawStateW                       94ba4               94ba4               7c0                 
+	 - PeekMessageW                     94b94               94b94               81b                 
+	 - InsertMenuW                      94c0a               94c0a               79c                 
+
+comsvcs.dll         94a10     9480c     0         0         
+	 - CoEnterServiceDomain             94c6a               94c6a               9                   
+	 - CoLoadServices                   94c82               94c82               b                   
+
+kernel32.dll        94a1c     94818     0         0         
+	 - GetCommandLineW                  94df6               94df6               2af                 
+	 - InterlockedIncrement             94e08               94e08               353                 
+	 - CreateNamedPipeW                 94d78               94d78               db                  
+	 - GetEnvironmentVariableW          94e5a               94e5a               3a0                 
+	 - WaitForSingleObject              94e44               94e44               4b6                 
+	 - GetLocalTime                     94e20               94e20               296                 
+	 - CreateThread                     94de6               94de6               491                 
+	 - GetComputerNameExA               94e74               94e74               262                 
+	 - CloseHandle                      94d9e               94d9e               465                 
+	 - FindResourceExW                  94dc0               94dc0               18a                 
+	 - OpenThread                       94d14               94d14               4f1                 
+	 - GlobalAddAtomW                   94ca0               94ca0               316                 
+	 - GetConsoleTitleW                 94e30               94e30               1fa                 
+	 - SetPriorityClass                 94dd2               94dd2               ce                  
+	 - FindNextFileA                    94cd6               94cd6               254                 
+	 - CreateFileMappingW               94d62               94d62               1b4                 
+	 - FindFirstFileA                   94d3c               94d3c               40b                 
+	 - FormatMessageW                   94d02               94d02               1a4                 
+	 - TlsGetValue                      94ea4               94ea4               2e1                 
+	 - GetLogicalDriveStringsW          94d22               94d22               303                 
+	 - GetProcAddress                   94d8c               94d8c               cd                  
+	 - GetPrivateProfileStringA         94ce6               94ce6               2c3                 
+	 - CreateDirectoryW                 94dac               94dac               28c                 
+	 - CreateSemaphoreA                 94d4e               94d4e               206                 
+	 - LoadLibraryA                     94cc6               94cc6               560                 
+	 - SetEnvironmentVariableA          94e8a               94e8a               457                 
+	 - GetModuleHandleA                 94cb2               94cb2               218                 
+
+shlwapi.dll         94a8c     94888     0         0         
+	 - UrlGetPartA                      94ef0               94ef0               389                 
+	 - PathCompactPathW                 94f36               94f36               28b                 
+	 - UrlCreateFromPathA               94f20               94f20               383                 
+	 - UrlCombineA                      94f90               94f90               37f                 
+	 - UrlEscapeW                       94ec0               94ec0               385                 
+	 - UrlCompareW                      94f58               94f58               381                 
+	 - UrlUnescapeW                     94ece               94ece               393                 
+	 - PathIsRootW                      94f4a               94f4a               2b4                 
+	 - UrlHashW                         94f84               94f84               38b                 
+	 - UrlIsNoHistoryA                  94f0e               94f0e               38e                 
+	 - UrlGetLocationW                  94ede               94ede               387                 
+	 - PathCommonPrefixW                94f70               94f70               289                 
+	 - UrlIsW                           94f66               94f66               38d                 
+	 - PathCombineW                     94efe               94efe               287                 
+
+resutils.dll        94ac8     948c4     0         0         
+	 - ClusWorkerStart                  94faa               94faa               3                   
+	 - ClusWorkerTerminate              94fbc               94fbc               4                   
+
+shell32.dll         94ad4     948d0     0         0         
+	 - SHFree                           95038               95038               180                 
+	 - DllCanUnloadNow                  9506a               9506a               117                 
+	 - DragQueryFileA                   95042               95042               118                 
+	 - DllGetVersion                    9501e               9501e               113                 
+	 - SHBrowseForFolderW               95054               95054               11d                 
+	 - SHGetFolderPathA                 9507c               9507c               168                 
+	 - StrChrA                          9502e               9502e               1bd                 
+	 - ExtractIconA                     94fe0               94fe0               122                 
+	 - SHEmptyRecycleBinW               95008               95008               116                 
+	 - SHCreateDirectoryExW             94ff0               94ff0               169                 
+
+
+Debug
+=====
+Characteristics:    0
+Timestamp:          52314fc7
+Major version:      0
+Minor version:      0
+Type:               CODEVIEW
+Size of data:       22
+Address of rawdata: ffffffff
+Pointer to rawdata: 95420
+
+
+Resources
+=========
+  [[36mDirectory[0m] [44mASQ[0m
+    [[36mDirectory[0m] ID: 01
+      [[33mData[0m] ID: 1033 - ENGLISH/ENGLISH_US
+    [[36mDirectory[0m] ID: 02
+      [[33mData[0m] ID: 1033 - ENGLISH/ENGLISH_US
+    [[36mDirectory[0m] ID: 03
+      [[33mData[0m] ID: 1033 - ENGLISH/ENGLISH_US
+    [[36mDirectory[0m] ID: 04
+      [[33mData[0m] ID: 1033 - ENGLISH/ENGLISH_US
+    [[36mDirectory[0m] ID: 05
+      [[33mData[0m] ID: 1033 - ENGLISH/ENGLISH_US
+    [[36mDirectory[0m] ID: 06
+      [[33mData[0m] ID: 1033 - ENGLISH/ENGLISH_US
+    [[36mDirectory[0m] ID: 07
+      [[33mData[0m] ID: 1033 - ENGLISH/ENGLISH_US
+    [[36mDirectory[0m] ID: 08
+      [[33mData[0m] ID: 1033 - ENGLISH/ENGLISH_US
+    [[36mDirectory[0m] ID: 09
+      [[33mData[0m] ID: 1033 - ENGLISH/ENGLISH_US
+    [[36mDirectory[0m] ID: 10
+      [[33mData[0m] ID: 1033 - ENGLISH/ENGLISH_US
+    [[36mDirectory[0m] ID: 11
+      [[33mData[0m] ID: 1033 - ENGLISH/ENGLISH_US
+    [[36mDirectory[0m] ID: 12
+      [[33mData[0m] ID: 1033 - ENGLISH/ENGLISH_US
+    [[36mDirectory[0m] ID: 13
+      [[33mData[0m] ID: 1033 - ENGLISH/ENGLISH_US
+    [[36mDirectory[0m] ID: 14
+      [[33mData[0m] ID: 1033 - ENGLISH/ENGLISH_US
+    [[36mDirectory[0m] ID: 15
+      [[33mData[0m] ID: 1033 - ENGLISH/ENGLISH_US
+    [[36mDirectory[0m] ID: 16
+      [[33mData[0m] ID: 1033 - ENGLISH/ENGLISH_US
+    [[36mDirectory[0m] ID: 17
+      [[33mData[0m] ID: 1033 - ENGLISH/ENGLISH_US
+    [[36mDirectory[0m] ID: 18
+      [[33mData[0m] ID: 1033 - ENGLISH/ENGLISH_US
+    [[36mDirectory[0m] ID: 19
+      [[33mData[0m] ID: 1033 - ENGLISH/ENGLISH_US
+    [[36mDirectory[0m] ID: 20
+      [[33mData[0m] ID: 1033 - ENGLISH/ENGLISH_US
+    [[36mDirectory[0m] ID: 21
+      [[33mData[0m] ID: 1033 - ENGLISH/ENGLISH_US
+  [[36mDirectory[0m] ID: 06 - STRING
+    [[36mDirectory[0m] ID: 01
+      [[33mData[0m] ID: 00 - NEUTRAL/DEFAULT
+
+Types: STRING
+
+Langs: NEUTRAL - ENGLISH
+
+Sub-langs: DEFAULT - ENGLISH_US
+
+
+
+Symbols
+=======
+
+

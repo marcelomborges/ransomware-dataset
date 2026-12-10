@@ -1,0 +1,326 @@
+Dos Header
+==========
+Magic:                        5a4d
+Used Bytes In The LastPage:   90
+File Size In Pages:           3
+Number Of Relocation:         0
+Header Size In Paragraphs:    4
+Minimum Extra Paragraphs:     0
+Maximum Extra Paragraphs:     ffff
+Initial Relative SS:          0
+Initial SP:                   b8
+Checksum:                     0
+Initial IP:                   0
+Initial Relative CS:          0
+Address Of Relocation Table:  40
+Overlay Number:               0
+OEM id:                       0
+OEM info:                     0
+Address Of New Exe Header:    e0
+
+Rich Header
+===========
+Key: 9e1342df
+  - ID: 0xa000 Build ID: 0x2306 Count: 1
+  - ID: 0xc000 Build ID: 0x1c7b Count: 19
+  - ID: 0x1900 Build ID: 0x23fa Count: 7
+  - ID: 0x1000 Build ID: 0x0000 Count: 168
+  - ID: 0x5f00 Build ID: 0xc050 Count: 17
+  - ID: 0x1d00 Build ID: 0x24fa Count: 33
+  - ID: 0x6000 Build ID: 0xc050 Count: 69
+  - ID: 0x0000 Build ID: 0x0000 Count: 0
+
+
+Header
+======
+Signature:                    50 45 0 0 
+Machine:                      I386
+Number Of Sections:           4
+Pointer To Symbol Table:      0
+Number Of Symbols:            0
+Size Of Optional Header:      e0
+Characteristics:              EXECUTABLE_IMAGE - CHARA_32BIT_MACHINE
+Time Date Stamp:              4b4c9998
+
+Optional Header
+===============
+Magic:                           10b
+Major Linker Version:            6
+Minor Linker Version:            1
+Size Of Code:                    e200
+Size Of Initialized Data:        9c00
+Size Of Uninitialized Data:      0
+Address Of Entry Point:          91d1
+Base Of Code:                    1000
+Base Of Data:                    10000
+Image Base:                      400000
+Section Alignment:               1000
+File Alignment:                  200
+Major Operating System Version:  5
+Minor Operating System Version:  1
+Major Image Version:             0
+Minor Image Version:             0
+Major Subsystem Version:         5
+Minor Subsystem Version:         1
+Win32 Version Value:             0
+Size Of Image:                   1b000
+Size Of Headers:                 1000
+CheckSum:                        0
+Subsystem:                       WINDOWS_GUI
+DLL Characteristics:             
+- DYNAMIC_BASE
+- NX_COMPAT
+- TERMINAL_SERVER_AWARE
+Size Of Stack Reserve:           40000
+Size Of Stack Commit:            1000
+Size Of Heap Reserve:            100000
+Size Of Heap Commit:             1000
+Loader Flags:                    0
+Number Of RVA And Size:          10
+
+Data directories
+================
+Data directory "EXPORT_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "IMPORT_TABLE"
+RVA: 0x   14f7c
+Size: 0x  b4
+Section:  .rdata
+
+Data directory "RESOURCE_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "EXCEPTION_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "CERTIFICATE_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "BASE_RELOCATION_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "DEBUG"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "ARCHITECTURE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "GLOBAL_PTR"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "TLS_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "LOAD_CONFIG_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "BOUND_IMPORT"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "IAT"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "DELAY_IMPORT_DESCRIPTOR"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "CLR_RUNTIME_HEADER"
+RVA: 0x   0
+Size: 0x  0
+
+
+Sections
+========
+.text     e10e      1000      e200      400       0         6.54574   CNT_CODE - MEM_EXECUTE - MEM_READ
+.rdata    5e00      10000     5e00      e600      0         4.52273   CNT_INITIALIZED_DATA - MEM_READ
+.data     1b64      16000     e00       14400     0         2.72728   CNT_INITIALIZED_DATA - MEM_READ - MEM_WRITE
+.reloc    2094      18000     2200      15200     0         -0        CNT_INITIALIZED_DATA - MEM_DISCARDABLE - MEM_READ
+
+Imports
+=======
+KERNEL32.DLL        0         1009c     0         0         
+	 - FindNextFileW                    1530c               1530c               0                   
+	 - GetLogicalDrives                 1531c               1531c               0                   
+	 - GetDriveTypeW                    1532e               1532e               0                   
+	 - GetCurrentThread                 1533e               1533e               0                   
+	 - LCMapStringW                     15350               15350               0                   
+	 - LoadLibraryW                     1535e               1535e               0                   
+	 - Sleep                            1536c               1536c               0                   
+	 - LeaveCriticalSection             15374               15374               0                   
+	 - EnterCriticalSection             1538a               1538a               0                   
+	 - DeleteCriticalSection            153a0               153a0               0                   
+	 - InitializeCriticalSection        153b8               153b8               0                   
+	 - GetSystemTime                    153d4               153d4               0                   
+	 - GetTempFileNameW                 153e4               153e4               0                   
+	 - CreateProcessW                   153f6               153f6               0                   
+	 - GetModuleHandleA                 15406               15406               0                   
+	 - GetProcAddress                   15418               15418               0                   
+	 - GetVolumeNameForVolumeMountPointA15428               15428               0                   
+	 - GetCurrentProcess                1544c               1544c               0                   
+	 - GetWindowsDirectoryA             15460               15460               0                   
+	 - GetLocaleInfoA                   15476               15476               0                   
+	 - GetUserDefaultUILanguage         15486               15486               0                   
+	 - FindClose                        154a0               154a0               0                   
+	 - FindFirstFileW                   154ac               154ac               0                   
+	 - MultiByteToWideChar              154bc               154bc               0                   
+	 - WideCharToMultiByte              154d2               154d2               0                   
+	 - WaitForSingleObject              154e8               154e8               0                   
+	 - CopyFileW                        154fe               154fe               0                   
+	 - GetTempPathW                     1550a               1550a               0                   
+	 - SetUnhandledExceptionFilter      15518               15518               0                   
+	 - SetErrorMode                     15536               15536               0                   
+	 - MulDiv                           15544               15544               0                   
+	 - GetVersionExA                    1554c               1554c               0                   
+	 - CreateThread                     1555c               1555c               0                   
+	 - ExitProcess                      1556a               1556a               0                   
+	 - GetModuleFileNameW               15578               15578               0                   
+	 - FlushFileBuffers                 1558c               1558c               0                   
+	 - GetLastError                     1559e               1559e               0                   
+	 - SetFileTime                      155ac               155ac               0                   
+	 - GetSystemTimeAsFileTime          155ba               155ba               0                   
+	 - SetFilePointer                   155d4               155d4               0                   
+	 - ReadFile                         155e4               155e4               0                   
+	 - SetFileAttributesW               155ee               155ee               0                   
+	 - GetFileAttributesExW             15602               15602               0                   
+	 - DeleteFileW                      15618               15618               0                   
+	 - MoveFileExW                      15626               15626               0                   
+	 - WriteFile                        15634               15634               0                   
+	 - GetFileSizeEx                    15640               15640               0                   
+	 - CreateFileW                      15650               15650               0                   
+	 - CloseHandle                      1565e               1565e               0                   
+	 - GetStringTypeW                   1566c               1566c               0                   
+	 - HeapReAlloc                      1567c               1567c               0                   
+	 - RtlUnwind                        1568a               1568a               0                   
+	 - GetCurrentProcessId              15696               15696               0                   
+	 - GetTickCount                     156ac               156ac               0                   
+	 - QueryPerformanceCounter          156ba               156ba               0                   
+	 - GetFileType                      156d4               156d4               0                   
+	 - InitializeCriticalSectionAndSpinCount156e2               156e2               0                   
+	 - SetHandleCount                   1570a               1570a               0                   
+	 - GetEnvironmentStringsW           1571a               1571a               0                   
+	 - FreeEnvironmentStringsW          15732               15732               0                   
+	 - GetModuleFileNameA               1574c               1574c               0                   
+	 - HeapCreate                       15760               15760               0                   
+	 - GetStdHandle                     1576c               1576c               0                   
+	 - TerminateProcess                 1577a               1577a               0                   
+	 - IsDebuggerPresent                1578c               1578c               0                   
+	 - UnhandledExceptionFilter         157a0               157a0               0                   
+	 - GetCurrentThreadId               157ba               157ba               0                   
+	 - SetLastError                     157ce               157ce               0                   
+	 - TlsFree                          157dc               157dc               0                   
+	 - TlsSetValue                      157e6               157e6               0                   
+	 - TlsGetValue                      157f4               157f4               0                   
+	 - TlsAlloc                         15802               15802               0                   
+	 - HeapAlloc                        1580c               1580c               0                   
+	 - HeapFree                         15818               15818               0                   
+	 - GetCommandLineA                  15822               15822               0                   
+	 - HeapSetInformation               15834               15834               0                   
+	 - GetStartupInfoW                  15848               15848               0                   
+	 - RaiseException                   1585a               1585a               0                   
+	 - IsProcessorFeaturePresent        1586a               1586a               0                   
+	 - HeapSize                         15886               15886               0                   
+	 - GetModuleHandleW                 15890               15890               0                   
+	 - GetCPInfo                        158a2               158a2               0                   
+	 - InterlockedIncrement             158ae               158ae               0                   
+	 - InterlockedDecrement             158c4               158c4               0                   
+	 - GetACP                           158da               158da               0                   
+	 - GetOEMCP                         158e2               158e2               0                   
+	 - IsValidCodePage                  158ec               158ec               0                   
+
+ADVAPI32.dll        0         10000     0         0         
+	 - CryptDestroyHash                 158fe               158fe               0                   
+	 - AccessCheck                      15910               15910               0                   
+	 - MapGenericMask                   1591e               1591e               0                   
+	 - DuplicateToken                   1592e               1592e               0                   
+	 - OpenThreadToken                  1593e               1593e               0                   
+	 - GetFileSecurityW                 15950               15950               0                   
+	 - CryptHashData                    15962               15962               0                   
+	 - SetTokenInformation              15972               15972               0                   
+	 - OpenProcessToken                 15988               15988               0                   
+	 - CryptCreateHash                  1599a               1599a               0                   
+	 - CryptGetHashParam                159ac               159ac               0                   
+	 - RegSetValueExW                   159c0               159c0               0                   
+	 - RegQueryValueExA                 159d0               159d0               0                   
+	 - RegDeleteValueA                  159e2               159e2               0                   
+	 - RegSetValueExA                   159f4               159f4               0                   
+	 - RegCreateKeyExA                  15a04               15a04               0                   
+	 - RegCloseKey                      15a16               15a16               0                   
+	 - RegOpenKeyExA                    15a24               15a24               0                   
+	 - CryptAcquireContextA             15a34               15a34               0                   
+	 - CryptGenRandom                   15a4a               15a4a               0                   
+	 - CryptReleaseContext              15a5a               15a5a               0                   
+	 - CryptEncrypt                     15a70               15a70               0                   
+	 - CryptSetKeyParam                 15a7e               15a7e               0                   
+	 - CryptImportKey                   15a90               15a90               0                   
+	 - CryptDestroyKey                  15aa0               15aa0               0                   
+
+GDI32.dll           0         10068     0         0         
+	 - GetObjectA                       15ab2               15ab2               0                   
+	 - GetDIBits                        15abe               15abe               0                   
+	 - SetBkMode                        15aca               15aca               0                   
+	 - SetTextColor                     15ad6               15ad6               0                   
+	 - CreateSolidBrush                 15ae4               15ae4               0                   
+	 - CreateCompatibleBitmap           15af6               15af6               0                   
+	 - SelectObject                     15b0e               15b0e               0                   
+	 - CreateFontA                      15b1c               15b1c               0                   
+	 - DeleteObject                     15b2a               15b2a               0                   
+	 - GetDeviceCaps                    15b38               15b38               0                   
+	 - CreateCompatibleDC               15b48               15b48               0                   
+	 - DeleteDC                         15b5c               15b5c               0                   
+
+MPR.dll             0         101fc     0         0         
+	 - WNetEnumResourceW                15b66               15b66               0                   
+	 - WNetCloseEnum                    15b7a               15b7a               0                   
+	 - WNetAddConnection2W              15b8a               15b8a               0                   
+	 - WNetOpenEnumW                    15ba0               15ba0               0                   
+
+NETAPI32.dll        0         10210     0         0         
+	 - DsRoleGetPrimaryDomainInformation15bb0               15bb0               0                   
+	 - DsRoleFreeMemory                 15bd4               15bd4               0                   
+
+SHELL32.dll         0         1021c     0         0         
+	 - SHGetFolderPathW                 15be6               15be6               0                   
+	 - ShellExecuteW                    15bf8               15bf8               0                   
+
+USER32.dll          0         10228     0         0         
+	 - DrawTextW                        15c08               15c08               0                   
+	 - SystemParametersInfoW            15c14               15c14               0                   
+	 - ReleaseDC                        15c2c               15c2c               0                   
+	 - FrameRect                        15c38               15c38               0                   
+	 - FillRect                         15c44               15c44               0                   
+	 - GetSystemMetrics                 15c4e               15c4e               0                   
+	 - GetDC                            15c60               15c60               0                   
+
+WININET.dll         0         10248     0         0         
+	 - InternetOpenA                    15c68               15c68               0                   
+	 - InternetCloseHandle              15c78               15c78               0                   
+	 - InternetSetOptionA               15c8e               15c8e               0                   
+	 - HttpOpenRequestA                 15ca2               15ca2               0                   
+	 - InternetQueryOptionA             15cb4               15cb4               0                   
+	 - HttpSendRequestExA               15cca               15cca               0                   
+	 - InternetWriteFile                15cde               15cde               0                   
+	 - HttpEndRequestA                  15cf2               15cf2               0                   
+	 - HttpSendRequestA                 15d04               15d04               0                   
+	 - HttpQueryInfoA                   15d16               15d16               0                   
+	 - InternetCrackUrlA                15d26               15d26               0                   
+	 - InternetReadFile                 15d3a               15d3a               0                   
+	 - InternetConnectA                 15d4c               15d4c               0                   
+
+
+Symbols
+=======
+
+

@@ -1,0 +1,168 @@
+Dos Header
+==========
+Magic:                        5a4d
+Used Bytes In The LastPage:   90
+File Size In Pages:           3
+Number Of Relocation:         0
+Header Size In Paragraphs:    4
+Minimum Extra Paragraphs:     0
+Maximum Extra Paragraphs:     ffff
+Initial Relative SS:          0
+Initial SP:                   b8
+Checksum:                     0
+Initial IP:                   0
+Initial Relative CS:          0
+Address Of Relocation Table:  40
+Overlay Number:               0
+OEM id:                       0
+OEM info:                     0
+Address Of New Exe Header:    f8
+
+Rich Header
+===========
+Key: 541d04b7
+  - ID: 0x1020 Build ID: 0x5e97 Count: 1
+  - ID: 0x1040 Build ID: 0x5e97 Count: 27
+  - ID: 0xd000 Build ID: 0xffdd Count: 1
+  - ID: 0x1000 Build ID: 0x0000 Count: 22
+  - ID: 0xcb00 Build ID: 0xffdd Count: 3
+  - ID: 0xce00 Build ID: 0xffdd Count: 1
+  - ID: 0x1040 Build ID: 0x5e3b Count: 1
+  - ID: 0x1030 Build ID: 0x5e3b Count: 2
+  - ID: 0x1050 Build ID: 0x5e3b Count: 1
+  - ID: 0x0000 Build ID: 0x0000 Count: 0
+
+
+Header
+======
+Signature:                    50 45 0 0 
+Machine:                      I386
+Number Of Sections:           5
+Pointer To Symbol Table:      0
+Number Of Symbols:            0
+Size Of Optional Header:      e0
+Characteristics:              EXECUTABLE_IMAGE - CHARA_32BIT_MACHINE
+Time Date Stamp:              5dd5375e
+
+Optional Header
+===============
+Magic:                           10b
+Major Linker Version:            e
+Minor Linker Version:            0
+Size Of Code:                    ae00
+Size Of Initialized Data:        1e400
+Size Of Uninitialized Data:      0
+Address Of Entry Point:          3cc4
+Base Of Code:                    1000
+Base Of Data:                    c000
+Image Base:                      1e0000
+Section Alignment:               1000
+File Alignment:                  200
+Major Operating System Version:  5
+Minor Operating System Version:  1
+Major Image Version:             0
+Minor Image Version:             0
+Major Subsystem Version:         5
+Minor Subsystem Version:         1
+Win32 Version Value:             0
+Size Of Image:                   2c000
+Size Of Headers:                 400
+CheckSum:                        0
+Subsystem:                       WINDOWS_GUI
+DLL Characteristics:             
+- DYNAMIC_BASE
+- TERMINAL_SERVER_AWARE
+Size Of Stack Reserve:           100000
+Size Of Stack Commit:            1000
+Size Of Heap Reserve:            100000
+Size Of Heap Commit:             1000
+Loader Flags:                    0
+Number Of RVA And Size:          10
+
+Data directories
+================
+Data directory "EXPORT_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "IMPORT_TABLE"
+RVA: 0x   eae0
+Size: 0x  28
+Section:  .rdata
+
+Data directory "RESOURCE_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "EXCEPTION_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "CERTIFICATE_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "BASE_RELOCATION_TABLE"
+RVA: 0x   2b000
+Size: 0x  5dc
+Section:  .reloc
+
+Data directory "DEBUG"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "ARCHITECTURE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "GLOBAL_PTR"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "TLS_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "LOAD_CONFIG_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "BOUND_IMPORT"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "IAT"
+RVA: 0x   c000
+Size: 0x  8
+Section:  .rdata
+
+Data directory "DELAY_IMPORT_DESCRIPTOR"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "CLR_RUNTIME_HEADER"
+RVA: 0x   0
+Size: 0x  0
+
+
+Sections
+========
+.text     ac24      1000      ae00      400       0         6.58826   CNT_CODE - MEM_EXECUTE - MEM_READ
+.rdata    2b2e      c000      2c00      b200      0         7.94293   CNT_INITIALIZED_DATA - MEM_READ
+.data     e9a8      f000      e800      de00      0         1.98526   CNT_INITIALIZED_DATA - MEM_READ - MEM_WRITE
+.raimo    c800      1e000     c800      1c600     0         5.06852   CNT_INITIALIZED_DATA - MEM_READ - MEM_WRITE
+.reloc    5dc       2b000     600       28e00     0         -0        CNT_INITIALIZED_DATA - MEM_DISCARDABLE - MEM_READ
+
+Imports
+=======
+KERNEL32.dll        eb08      c000      0         0         
+	 - SetErrorMode                     eb10                77951ad0            4ef                 
+
+
+Relocations
+===========
+
+Symbols
+=======
+
+

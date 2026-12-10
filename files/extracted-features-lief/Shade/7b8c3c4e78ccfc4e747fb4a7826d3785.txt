@@ -1,0 +1,373 @@
+Dos Header
+==========
+Magic:                        5a4d
+Used Bytes In The LastPage:   90
+File Size In Pages:           3
+Number Of Relocation:         0
+Header Size In Paragraphs:    4
+Minimum Extra Paragraphs:     0
+Maximum Extra Paragraphs:     ffff
+Initial Relative SS:          0
+Initial SP:                   b8
+Checksum:                     0
+Initial IP:                   0
+Initial Relative CS:          0
+Address Of Relocation Table:  40
+Overlay Number:               0
+OEM id:                       0
+OEM info:                     0
+Address Of New Exe Header:    d8
+
+Rich Header
+===========
+Key: c32d6ed5
+  - ID: 0x9100 Build ID: 0x521e Count: 1
+  - ID: 0x9400 Build ID: 0x521e Count: 1
+  - ID: 0x0000 Build ID: 0x0000 Count: 4
+  - ID: 0x8300 Build ID: 0x521e Count: 1
+  - ID: 0x1000 Build ID: 0x0000 Count: 46
+  - ID: 0x7b00 Build ID: 0xc627 Count: 9
+  - ID: 0x0000 Build ID: 0x0000 Count: 0
+
+
+Header
+======
+Signature:                    50 45 0 0 
+Machine:                      I386
+Number Of Sections:           4
+Pointer To Symbol Table:      0
+Number Of Symbols:            0
+Size Of Optional Header:      e0
+Characteristics:              RELOCS_STRIPPED - EXECUTABLE_IMAGE - CHARA_32BIT_MACHINE
+Time Date Stamp:              5bea8730
+
+Optional Header
+===============
+Magic:                           10b
+Major Linker Version:            9
+Minor Linker Version:            0
+Size Of Code:                    1600
+Size Of Initialized Data:        148000
+Size Of Uninitialized Data:      0
+Address Of Entry Point:          1980
+Base Of Code:                    1000
+Base Of Data:                    3000
+Image Base:                      400000
+Section Alignment:               1000
+File Alignment:                  200
+Major Operating System Version:  5
+Minor Operating System Version:  0
+Major Image Version:             0
+Minor Image Version:             0
+Major Subsystem Version:         5
+Minor Subsystem Version:         0
+Win32 Version Value:             0
+Size Of Image:                   207000
+Size Of Headers:                 400
+CheckSum:                        14fad4
+Subsystem:                       WINDOWS_GUI
+DLL Characteristics:             
+- TERMINAL_SERVER_AWARE
+Size Of Stack Reserve:           100000
+Size Of Stack Commit:            1000
+Size Of Heap Reserve:            100000
+Size Of Heap Commit:             1000
+Loader Flags:                    0
+Number Of RVA And Size:          10
+
+Data directories
+================
+Data directory "EXPORT_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "IMPORT_TABLE"
+RVA: 0x   326c
+Size: 0x  64
+Section:  .rdata
+
+Data directory "RESOURCE_TABLE"
+RVA: 0x   14b000
+Size: 0x  14c8
+Section:  .rsrc
+
+Data directory "EXCEPTION_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "CERTIFICATE_TABLE"
+RVA: 0x   149a00
+Size: 0x  d08
+Section:  .data
+
+Data directory "BASE_RELOCATION_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "DEBUG"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "ARCHITECTURE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "GLOBAL_PTR"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "TLS_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "LOAD_CONFIG_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "BOUND_IMPORT"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "IAT"
+RVA: 0x   3000
+Size: 0x  c8
+Section:  .rdata
+
+Data directory "DELAY_IMPORT_DESCRIPTOR"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "CLR_RUNTIME_HEADER"
+RVA: 0x   0
+Size: 0x  0
+
+
+Sections
+========
+.text     152c      1000      1600      400       0         6.52507   CNT_CODE - MEM_EXECUTE - MEM_READ
+.rdata    702       3000      800       1a00      0         5.20964   CNT_INITIALIZED_DATA - MEM_READ
+.data     146154    4000      146200    2200      0         6.11775   CNT_INITIALIZED_DATA - MEM_READ - MEM_WRITE
+.rsrc     bb4c8     14b000    1600      148400    0         2.87231   CNT_INITIALIZED_DATA - MEM_READ
+
+Signature
+=========
+Version:                      1
+Digest Algorithm:             SHA_256
+Content Info
+============
+Content Type:                 SPC_INDIRECT_DATA_CONTEXT
+Type:                         SPC_PE_IMAGE_DATA
+Digest Algorithm:             SHA_256
+
+
+Certificates
+============
+Version:                      3
+Serial Number:                aa:0b:6c:7e:76:f2:ee:9d:47:0a:56:1c:06:95:e6:85
+Signature Algorithm:          SHA_1_WITH_RSA_ENCRYPTION
+Valid from:                   2018-11-11 12:46:28
+Valid to:                     2039-12-31 23:59:59
+Issuer:                       CN=LYQQIJPU
+Subject:                      CN=LYQQIJPU
+
+
+Signer Info
+===========
+Version:                      1
+Serial Number:                aa:0b:6c:7e:76:f2:ee:9d:47:0a:56:1c:06:95:e6:85
+Issuer DN:                    CN=LYQQIJPU
+Digest Algorithm:             SHA_256
+Signature algorithm:          SHA256_WITH_RSA_ENCRYPTION
+Content type:                 1.2.840.113549.1.7.1
+Program name:                 N/A
+URL :                         N/A
+
+
+
+
+
+Imports
+=======
+KERNEL32.dll        3304      3034      0         0         
+	 - InterlockedExchangeAdd           34ae                34ae                2be                 
+	 - InterlockedIncrement             34c8                34c8                2c0                 
+	 - LeaveCriticalSection             34e0                34e0                2ef                 
+	 - InterlockedExchange              3498                3498                2bd                 
+	 - Sleep                            3502                3502                421                 
+	 - InterlockedDecrement             3480                3480                2bc                 
+	 - InterlockedCompareExchange       3462                3462                2ba                 
+	 - InitializeCriticalSection        3446                3446                2b4                 
+	 - GetModuleHandleW                 3432                3432                1f9                 
+	 - GetCurrentThreadId               341c                341c                1ad                 
+	 - FreeLibrary                      340e                340e                14c                 
+	 - GetModuleHandleA                 3398                3398                1f6                 
+	 - EnterCriticalSection             33f6                33f6                d9                  
+	 - DeleteCriticalSection            33de                33de                be                  
+	 - LoadLibraryA                     33ce                33ce                2f1                 
+	 - GetProcAddress                   33bc                33bc                220                 
+	 - VirtualAlloc                     33ac                33ac                454                 
+	 - MulDiv                           34f8                34f8                319                 
+
+USER32.dll          3350      3080      0         0         
+	 - GetListBoxInfo                   35f8                35f8                13b                 
+	 - GetAsyncKeyState                 360a                360a                100                 
+	 - GetWindowDC                      361e                361e                17f                 
+	 - LoadIconA                        362c                362c                1d6                 
+	 - GetSystemMetrics                 35e4                35e4                16f                 
+	 - GetWindowContextHelpId           35ca                35ca                17e                 
+	 - DrawMenuBar                      35bc                35bc                c1                  
+	 - GetTopWindow                     35ac                35ac                175                 
+	 - GetSysColor                      359e                359e                16c                 
+	 - GetFocus                         3592                3592                124                 
+	 - CharLowerW                       3574                3574                2c                  
+	 - GetCapture                       3566                3566                101                 
+	 - GetClipboardOwner                3552                3552                112                 
+	 - CharUpperA                       3544                3544                37                  
+	 - GetOpenClipboardWindow           352a                352a                154                 
+	 - CreatePopupMenu                  3518                3518                65                  
+	 - InSendMessage                    3582                3582                19f                 
+
+GDI32.dll           32d8      3008      0         0         
+	 - CreateMetaFileW                  365c                365c                45                  
+	 - GetSystemPaletteUse              366e                366e                1fa                 
+	 - DeleteDC                         3684                3684                cd                  
+	 - GetROP2                          3690                3690                1ee                 
+	 - BeginPath                        3650                3650                11                  
+	 - GetPixelFormat                   36ac                36ac                1ec                 
+	 - SwapBuffers                      36be                36be                29e                 
+	 - SetMetaRgn                       36cc                36cc                27e                 
+	 - GetStockObject                   369a                369a                1f4                 
+	 - GetBkMode                        3644                3644                194                 
+
+ADVAPI32.dll        32d0      3000      0         0         
+	 - RegOpenKeyExW                    36e4                36e4                25b                 
+
+
+Resources
+=========
+  [[36mDirectory[0m] ID: 03 - ICON
+    [[36mDirectory[0m] ID: 01
+      [[33mData[0m] ID: 1033 - ENGLISH/ENGLISH_US
+    [[36mDirectory[0m] ID: 02
+      [[33mData[0m] ID: 1033 - ENGLISH/ENGLISH_US
+    [[36mDirectory[0m] ID: 03
+      [[33mData[0m] ID: 1033 - ENGLISH/ENGLISH_US
+    [[36mDirectory[0m] ID: 04
+      [[33mData[0m] ID: 1033 - ENGLISH/ENGLISH_US
+    [[36mDirectory[0m] ID: 05
+      [[33mData[0m] ID: 1033 - ENGLISH/ENGLISH_US
+    [[36mDirectory[0m] ID: 06
+      [[33mData[0m] ID: 1033 - ENGLISH/ENGLISH_US
+  [[36mDirectory[0m] ID: 14 - GROUP_ICON
+    [[36mDirectory[0m] ID: 200
+      [[33mData[0m] ID: 1033 - ENGLISH/ENGLISH_US
+  [[36mDirectory[0m] ID: 16 - VERSION
+    [[36mDirectory[0m] ID: 01
+      [[33mData[0m] ID: 1033 - ENGLISH/ENGLISH_US
+
+Types: ICON - GROUP_ICON - VERSION
+
+Langs: ENGLISH
+
+Sub-langs: ENGLISH_US
+
+Version
+=======
+
+type: 0
+key:  VS_VERSION_INFO
+
+Fixed file info
+===============
+Signature:       feef04bd
+Struct version:  10000
+File version:    0 - 68 - 0 - 0
+Product version: 0 - 68 - 0 - 0
+File OS:         WINDOWS32
+File type:       APP
+
+String file info
+================
+type:  1
+key:   StringFileInfo
+
+type:   1
+key:    080904B0: (ENGLISH - ENGLISH_UK - UTF_16)
+Items:  
+    'CompanyName': 'Simon Tatham'
+    'FileDescription': 'Command-line SCP/SFTP client'
+    'FileVersion': 'Release 0.68'
+    'InternalName': 'PSCP'
+    'LegalCopyright': 'Copyright © 1997-2017 Simon Tatham.'
+    'OriginalFilename': 'PSCP'
+    'ProductName': 'PuTTY suite'
+    'ProductVersion': 'Release 0.68'
+
+
+Var file info
+=============
+type:         1
+key:          VarFileInfo
+Translations: UTF_16/ENGLISH/ENGLISH_UK
+
+
+Icon #0 : 
+ID:                              1
+Size:                            16x16 pixels
+Color count:                     0
+Reserved:                        0
+Planes:                          1
+Bit count:                       4
+Hash:                            fffffffff86d3325
+
+Icon #1 : 
+ID:                              2
+Size:                            32x32 pixels
+Color count:                     0
+Reserved:                        0
+Planes:                          1
+Bit count:                       4
+Hash:                            21d1bd8b
+
+Icon #2 : 
+ID:                              3
+Size:                            48x48 pixels
+Color count:                     0
+Reserved:                        0
+Planes:                          1
+Bit count:                       4
+Hash:                            ffffffffc5adc24c
+
+Icon #3 : 
+ID:                              4
+Size:                            16x16 pixels
+Color count:                     0
+Reserved:                        0
+Planes:                          1
+Bit count:                       1
+Hash:                            73698728
+
+Icon #4 : 
+ID:                              5
+Size:                            32x32 pixels
+Color count:                     0
+Reserved:                        0
+Planes:                          1
+Bit count:                       1
+Hash:                            ffffffffc241dd35
+
+Icon #5 : 
+ID:                              6
+Size:                            48x48 pixels
+Color count:                     0
+Reserved:                        0
+Planes:                          1
+Bit count:                       1
+Hash:                            724dc8c3
+
+
+
+Symbols
+=======
+
+

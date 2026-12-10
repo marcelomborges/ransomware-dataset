@@ -1,0 +1,264 @@
+Dos Header
+==========
+Magic:                        5a4d
+Used Bytes In The LastPage:   90  
+File Size In Pages:           3   
+Number Of Relocation:         0   
+Header Size In Paragraphs:    4
+Minimum Extra Paragraphs:     0
+Maximum Extra Paragraphs:     ffff
+Initial Relative SS:          0
+Initial SP:                   b8
+Checksum:                     0
+Initial IP:                   0
+Initial Relative CS:          0
+Address Of Relocation Table:  40
+Overlay Number:               0
+OEM id:                       0
+OEM info:                     0
+Address Of New Exe Header:    80
+
+Header
+======
+Signature:                    50 45 0 0
+Machine:                      I386
+Number Of Sections:           3
+Pointer To Symbol Table:      0
+Number Of Symbols:            0
+Size Of Optional Header:      e0
+Characteristics:              EXECUTABLE_IMAGE - CHARA_32BIT_MACHINE
+Time Date Stamp:              5bf13bdb
+
+Optional Header
+===============
+Magic:                           10b
+Major Linker Version:            b
+Minor Linker Version:            0
+Size Of Code:                    1ea00
+Size Of Initialized Data:        29c00
+Size Of Uninitialized Data:      0
+Address Of Entry Point:          208de
+Base Of Code:                    2000
+Base Of Data:                    22000
+Image Base:                      400000
+Section Alignment:               2000
+File Alignment:                  200
+Major Operating System Version:  4
+Minor Operating System Version:  0
+Major Image Version:             0
+Minor Image Version:             0
+Major Subsystem Version:         6
+Minor Subsystem Version:         0
+Win32 Version Value:             0
+Size Of Image:                   4e000
+Size Of Headers:                 200
+CheckSum:                        0
+Subsystem:                       WINDOWS_GUI
+DLL Characteristics:
+- HIGH_ENTROPY_VA
+- DYNAMIC_BASE
+- NX_COMPAT
+- NO_SEH
+- TERMINAL_SERVER_AWARE
+Size Of Stack Reserve:           100000
+Size Of Stack Commit:            1000
+Size Of Heap Reserve:            100000
+Size Of Heap Commit:             1000
+Loader Flags:                    0
+Number Of RVA And Size:          10
+
+Data directories
+================
+Data directory "EXPORT_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "IMPORT_TABLE"
+RVA: 0x   20884
+Size: 0x  57
+Section:  .text
+
+Data directory "RESOURCE_TABLE"
+RVA: 0x   22000
+Size: 0x  299d0
+Section:  .rsrc
+
+Data directory "EXCEPTION_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "CERTIFICATE_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "BASE_RELOCATION_TABLE"
+RVA: 0x   4c000
+Size: 0x  c
+Section:  .reloc
+
+Data directory "DEBUG"
+RVA: 0x   2074c
+Size: 0x  1c
+Section:  .text
+
+Data directory "ARCHITECTURE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "GLOBAL_PTR"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "TLS_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "LOAD_CONFIG_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "BOUND_IMPORT"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "IAT"
+RVA: 0x   2000
+Size: 0x  8
+Section:  .text
+
+Data directory "DELAY_IMPORT_DESCRIPTOR"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "CLR_RUNTIME_HEADER"
+RVA: 0x   2008
+Size: 0x  48
+Section:  .text
+
+
+Sections
+========
+.text     1e8e4     2000      1ea00     200       0         4.89482   CNT_CODE - MEM_EXECUTE - MEM_READ
+.rsrc     299d0     22000     29a00     1ec00     0         4.04982   CNT_INITIALIZED_DATA - MEM_READ
+.reloc    c         4c000     200       48600     0         1.58496   CNT_INITIALIZED_DATA - MEM_DISCARDABLE - MEM_READ     
+
+Imports
+=======
+mscoree.dll         208ac     2000      0         0
+         - _CorExeMain                      208c0               208c0               0
+
+
+Debug
+=====
+Characteristics:    0
+Timestamp:          5bf13bdb
+Major version:      0
+Minor version:      0
+Type:               CODEVIEW
+Size of data:       11c
+Address of rawdata: 20768
+Pointer to rawdata: 1e968
+
+Code View Signature:  PDB_70
+
+
+
+Relocations
+===========
+20000     c
+    - HIGHLOW   8e0
+    - ABSOLUTE  0
+
+
+Resources
+=========
+  [Directory] ID: 03 - ICON
+    [Directory] ID: 02
+      [Data] ID: 00 - NEUTRAL/DEFAULT
+  [Directory] ID: 14 - GROUP_ICON
+    [Directory] ID: 32512
+      [Data] ID: 00 - NEUTRAL/DEFAULT
+  [Directory] ID: 16 - VERSION
+    [Directory] ID: 01
+      [Data] ID: 00 - NEUTRAL/DEFAULT
+  [Directory] ID: 24 - MANIFEST
+    [Directory] ID: 01
+      [Data] ID: 00 - NEUTRAL/DEFAULT
+
+Types: ICON - GROUP_ICON - VERSION - MANIFEST
+
+Langs: NEUTRAL
+
+Sub-langs: DEFAULT
+
+Manifest
+========
+
+﻿<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<assembly xmlns="urn:schemas-microsoft-com:asm.v1" manifestVersion="1.0">
+  <assemblyIdentity version="1.0.0.0" name="MyApplication.app"/>
+  <trustInfo xmlns="urn:schemas-microsoft-com:asm.v2">
+    <security>
+      <requestedPrivileges xmlns="urn:schemas-microsoft-com:asm.v3">
+        <requestedExecutionLevel level="asInvoker" uiAccess="false"/>
+      </requestedPrivileges>
+    </security>
+  </trustInfo>
+</assembly>
+
+
+Version
+=======
+
+type: 0
+key:  VS_VERSION_INFO
+
+Fixed file info
+===============
+Signature:       feef04bd
+Struct version:  10000
+File version:    1 - 0 - 0 - 0
+Product version: 1 - 0 - 0 - 0
+File OS:         WINDOWS32
+File type:       APP
+
+String file info
+================
+type:  1
+key:   StringFileInfo
+
+type:   1
+key:    000004b0: (NEUTRAL - DEFAULT - UTF_16)
+Items:
+    'Assembly Version': '1.0.0.0'
+    'FileDescription': 'Gendarmerie B.V.3'
+    'FileVersion': '1.0.0.0'
+    'InternalName': 'firefox.exe'
+    'LegalCopyright': 'Copyright ©  2017'
+    'OriginalFilename': 'firefox.exe'
+    'ProductName': 'Gendarmerie B.V.3'
+    'ProductVersion': '1.0.0.0'
+
+
+Var file info
+=============
+type:         1
+key:          VarFileInfo
+Translations: Out of range/Out of range/DEFAULT - Out of range/Out of range/DEFAULT - Out of range/Out of range/DEFAULT - Out of range/Out of range/DEFAULT - Out of range/Out of range/DEFAULT - Out of range/NEUTRAL/DEFAULT - UTF_16/NEUTRAL/DEFAULT 
+- Out of range/Out of range/DEFAULT - Out of range/ARABIC/DEFAULT
+
+
+Icon #0 :
+ID:                              2
+Size:                            202x202 pixels
+Color count:                     0
+Reserved:                        0
+Planes:                          1
+Bit count:                       20
+Hash:                            ffffffffd393aca2
+
+
+
+Symbols
+=======
+

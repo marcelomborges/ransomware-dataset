@@ -1,0 +1,4977 @@
+{
+  "data_directories": [
+    {
+      "RVA": 0,
+      "size": 0,
+      "type": "EXPORT_TABLE"
+    },
+    {
+      "RVA": 131788,
+      "section": ".rdata",
+      "size": 120,
+      "type": "IMPORT_TABLE"
+    },
+    {
+      "RVA": 0,
+      "size": 0,
+      "type": "RESOURCE_TABLE"
+    },
+    {
+      "RVA": 2965504,
+      "section": ".pdata",
+      "size": 4296,
+      "type": "EXCEPTION_TABLE"
+    },
+    {
+      "RVA": 0,
+      "size": 0,
+      "type": "CERTIFICATE_TABLE"
+    },
+    {
+      "RVA": 2977792,
+      "section": ".reloc",
+      "size": 1596,
+      "type": "BASE_RELOCATION_TABLE"
+    },
+    {
+      "RVA": 126464,
+      "section": ".rdata",
+      "size": 56,
+      "type": "DEBUG"
+    },
+    {
+      "RVA": 0,
+      "size": 0,
+      "type": "ARCHITECTURE"
+    },
+    {
+      "RVA": 0,
+      "size": 0,
+      "type": "GLOBAL_PTR"
+    },
+    {
+      "RVA": 0,
+      "size": 0,
+      "type": "TLS_TABLE"
+    },
+    {
+      "RVA": 126528,
+      "section": ".rdata",
+      "size": 148,
+      "type": "LOAD_CONFIG_TABLE"
+    },
+    {
+      "RVA": 0,
+      "size": 0,
+      "type": "BOUND_IMPORT"
+    },
+    {
+      "RVA": 90112,
+      "section": ".rdata",
+      "size": 984,
+      "type": "IAT"
+    },
+    {
+      "RVA": 0,
+      "size": 0,
+      "type": "DELAY_IMPORT_DESCRIPTOR"
+    },
+    {
+      "RVA": 0,
+      "size": 0,
+      "type": "CLR_RUNTIME_HEADER"
+    }
+  ],
+  "debug": [
+    {
+      "addressof_rawdata": 127180,
+      "characteristics": 0,
+      "major_version": 0,
+      "minor_version": 0,
+      "pogo_signature": "LCTG",
+      "pointerto_rawdata": 121548,
+      "sizeof_data": 736,
+      "timestamp": 1568659477,
+      "type": "POGO"
+    },
+    {
+      "addressof_rawdata": 0,
+      "characteristics": 0,
+      "major_version": 0,
+      "minor_version": 0,
+      "pointerto_rawdata": 0,
+      "sizeof_data": 0,
+      "timestamp": 1568659477,
+      "type": "ILTCG"
+    }
+  ],
+  "dos_header": {
+    "addressof_new_exeheader": 248,
+    "addressof_relocation_table": 64,
+    "checksum": 0,
+    "file_size_in_pages": 3,
+    "header_size_in_paragraphs": 4,
+    "initial_ip": 0,
+    "initial_relative_cs": 0,
+    "initial_relative_ss": 0,
+    "initial_sp": 184,
+    "magic": 23117,
+    "maximum_extra_paragraphs": 65535,
+    "minimum_extra_paragraphs": 0,
+    "numberof_relocation": 0,
+    "oem_id": 0,
+    "oem_info": 0,
+    "overlay_number": 0,
+    "used_bytes_in_last_page": 144
+  },
+  "entrypoint": 5368733856,
+  "header": {
+    "characteristics": 34,
+    "machine": "AMD64",
+    "numberof_sections": 6,
+    "numberof_symbols": 0,
+    "pointerto_symbol_table": 0,
+    "signature": [
+      80,
+      69,
+      0,
+      0
+    ],
+    "sizeof_optional_header": 240,
+    "time_date_stamp": 1568659477
+  },
+  "imports": [
+    {
+      "entries": [
+        {
+          "data": 132954,
+          "hint": 92,
+          "iat_value": 132954,
+          "name": "GetIpNetTable"
+        },
+        {
+          "data": 132930,
+          "hint": 62,
+          "iat_value": 132930,
+          "name": "GetAdaptersAddresses"
+        },
+        {
+          "data": 132912,
+          "hint": 132,
+          "iat_value": 132912,
+          "name": "IcmpCloseHandle"
+        },
+        {
+          "data": 132970,
+          "hint": 133,
+          "iat_value": 132970,
+          "name": "IcmpCreateFile"
+        },
+        {
+          "data": 132896,
+          "hint": 135,
+          "iat_value": 132896,
+          "name": "IcmpSendEcho"
+        }
+      ],
+      "forwarder_chain": 0,
+      "import_address_table_rva": 90192,
+      "import_lookup_table_rva": 131992,
+      "name": "IPHLPAPI.DLL",
+      "timedatestamp": 0
+    },
+    {
+      "entries": [
+        {
+          "data": 133302,
+          "hint": 520,
+          "iat_value": 133302,
+          "name": "GetLastError"
+        },
+        {
+          "data": 133318,
+          "hint": 922,
+          "iat_value": 133318,
+          "name": "Process32NextW"
+        },
+        {
+          "data": 133336,
+          "hint": 458,
+          "iat_value": 133336,
+          "name": "GetCurrentThread"
+        },
+        {
+          "data": 133356,
+          "hint": 830,
+          "iat_value": 133356,
+          "name": "LoadLibraryA"
+        },
+        {
+          "data": 133372,
+          "hint": 699,
+          "iat_value": 133372,
+          "name": "GlobalAlloc"
+        },
+        {
+          "data": 133386,
+          "hint": 215,
+          "iat_value": 133386,
+          "name": "DeleteFileW"
+        },
+        {
+          "data": 133400,
+          "hint": 920,
+          "iat_value": 133400,
+          "name": "Process32FirstW"
+        },
+        {
+          "data": 133418,
+          "hint": 706,
+          "iat_value": 133418,
+          "name": "GlobalFree"
+        },
+        {
+          "data": 133294,
+          "hint": 1216,
+          "iat_value": 133294,
+          "name": "Sleep"
+        },
+        {
+          "data": 133446,
+          "hint": 180,
+          "iat_value": 133446,
+          "name": "CreateThread"
+        },
+        {
+          "data": 133462,
+          "hint": 723,
+          "iat_value": 133462,
+          "name": "HeapAlloc"
+        },
+        {
+          "data": 133474,
+          "hint": 695,
+          "iat_value": 133474,
+          "name": "GetWindowsDirectoryW"
+        },
+        {
+          "data": 133498,
+          "hint": 588,
+          "iat_value": 133498,
+          "name": "GetProcAddress"
+        },
+        {
+          "data": 133516,
+          "hint": 1273,
+          "iat_value": 133516,
+          "name": "VirtualAllocEx"
+        },
+        {
+          "data": 133534,
+          "hint": 842,
+          "iat_value": 133534,
+          "name": "LocalFree"
+        },
+        {
+          "data": 133546,
+          "hint": 287,
+          "iat_value": 133546,
+          "name": "ExitProcess"
+        },
+        {
+          "data": 133560,
+          "hint": 593,
+          "iat_value": 133560,
+          "name": "GetProcessHeap"
+        },
+        {
+          "data": 133578,
+          "hint": 360,
+          "iat_value": 133578,
+          "name": "FreeLibrary"
+        },
+        {
+          "data": 133592,
+          "hint": 117,
+          "iat_value": 133592,
+          "name": "CopyFileW"
+        },
+        {
+          "data": 133604,
+          "hint": 169,
+          "iat_value": 133604,
+          "name": "CreateRemoteThread"
+        },
+        {
+          "data": 133626,
+          "hint": 1276,
+          "iat_value": 133626,
+          "name": "VirtualFreeEx"
+        },
+        {
+          "data": 133642,
+          "hint": 666,
+          "iat_value": 133642,
+          "name": "GetTickCount"
+        },
+        {
+          "data": 133266,
+          "hint": 189,
+          "iat_value": 133266,
+          "name": "CreateToolhelp32Snapshot"
+        },
+        {
+          "data": 133252,
+          "hint": 898,
+          "iat_value": 133252,
+          "name": "OpenProcess"
+        },
+        {
+          "data": 133232,
+          "hint": 539,
+          "iat_value": 133232,
+          "name": "GetModuleHandleA"
+        },
+        {
+          "data": 133216,
+          "hint": 684,
+          "iat_value": 133216,
+          "name": "GetVersionExW"
+        },
+        {
+          "data": 133202,
+          "hint": 143,
+          "iat_value": 133202,
+          "name": "CreateFileW"
+        },
+        {
+          "data": 133186,
+          "hint": 652,
+          "iat_value": 133186,
+          "name": "GetTempPathW"
+        },
+        {
+          "data": 133168,
+          "hint": 1140,
+          "iat_value": 133168,
+          "name": "SetFilePointer"
+        },
+        {
+          "data": 133142,
+          "hint": 1286,
+          "iat_value": 133142,
+          "name": "WaitForMultipleObjects"
+        },
+        {
+          "data": 133120,
+          "hint": 538,
+          "iat_value": 133120,
+          "name": "GetModuleFileNameW"
+        },
+        {
+          "data": 133104,
+          "hint": 1272,
+          "iat_value": 133104,
+          "name": "VirtualAlloc"
+        },
+        {
+          "data": 133084,
+          "hint": 454,
+          "iat_value": 133084,
+          "name": "GetCurrentProcess"
+        },
+        {
+          "data": 133066,
+          "hint": 397,
+          "iat_value": 133066,
+          "name": "GetCommandLineW"
+        },
+        {
+          "data": 133052,
+          "hint": 1275,
+          "iat_value": 133052,
+          "name": "VirtualFree"
+        },
+        {
+          "data": 133036,
+          "hint": 1152,
+          "iat_value": 133036,
+          "name": "SetLastError"
+        },
+        {
+          "data": 133024,
+          "hint": 727,
+          "iat_value": 133024,
+          "name": "HeapFree"
+        },
+        {
+          "data": 133002,
+          "hint": 1341,
+          "iat_value": 133002,
+          "name": "WriteProcessMemory"
+        },
+        {
+          "data": 133432,
+          "hint": 82,
+          "iat_value": 133432,
+          "name": "CloseHandle"
+        },
+        {
+          "data": 134922,
+          "hint": 1141,
+          "iat_value": 134922,
+          "name": "SetFilePointerEx"
+        },
+        {
+          "data": 134908,
+          "hint": 730,
+          "iat_value": 134908,
+          "name": "HeapReAlloc"
+        },
+        {
+          "data": 134896,
+          "hint": 732,
+          "iat_value": 134896,
+          "name": "HeapSize"
+        },
+        {
+          "data": 134878,
+          "hint": 434,
+          "iat_value": 134878,
+          "name": "GetConsoleMode"
+        },
+        {
+          "data": 134862,
+          "hint": 416,
+          "iat_value": 134862,
+          "name": "GetConsoleCP"
+        },
+        {
+          "data": 134842,
+          "hint": 349,
+          "iat_value": 134842,
+          "name": "FlushFileBuffers"
+        },
+        {
+          "data": 134826,
+          "hint": 1172,
+          "iat_value": 134826,
+          "name": "SetStdHandle"
+        },
+        {
+          "data": 134942,
+          "hint": 1331,
+          "iat_value": 134942,
+          "name": "WriteConsoleW"
+        },
+        {
+          "data": 134800,
+          "hint": 359,
+          "iat_value": 134800,
+          "name": "FreeEnvironmentStringsW"
+        },
+        {
+          "data": 134774,
+          "hint": 481,
+          "iat_value": 134774,
+          "name": "GetEnvironmentStringsW"
+        },
+        {
+          "data": 134756,
+          "hint": 396,
+          "iat_value": 134756,
+          "name": "GetCommandLineA"
+        },
+        {
+          "data": 133934,
+          "hint": 937,
+          "iat_value": 133934,
+          "name": "QueryPerformanceCounter"
+        },
+        {
+          "data": 133960,
+          "hint": 455,
+          "iat_value": 133960,
+          "name": "GetCurrentProcessId"
+        },
+        {
+          "data": 133982,
+          "hint": 459,
+          "iat_value": 133982,
+          "name": "GetCurrentThreadId"
+        },
+        {
+          "data": 134004,
+          "hint": 640,
+          "iat_value": 134004,
+          "name": "GetSystemTimeAsFileTime"
+        },
+        {
+          "data": 134030,
+          "hint": 751,
+          "iat_value": 134030,
+          "name": "InitializeSListHead"
+        },
+        {
+          "data": 134052,
+          "hint": 1048,
+          "iat_value": 134052,
+          "name": "RtlCaptureContext"
+        },
+        {
+          "data": 134072,
+          "hint": 1055,
+          "iat_value": 134072,
+          "name": "RtlLookupFunctionEntry"
+        },
+        {
+          "data": 134098,
+          "hint": 1062,
+          "iat_value": 134098,
+          "name": "RtlVirtualUnwind"
+        },
+        {
+          "data": 134118,
+          "hint": 770,
+          "iat_value": 134118,
+          "name": "IsDebuggerPresent"
+        },
+        {
+          "data": 134138,
+          "hint": 1250,
+          "iat_value": 134138,
+          "name": "UnhandledExceptionFilter"
+        },
+        {
+          "data": 134166,
+          "hint": 1203,
+          "iat_value": 134166,
+          "name": "SetUnhandledExceptionFilter"
+        },
+        {
+          "data": 134196,
+          "hint": 618,
+          "iat_value": 134196,
+          "name": "GetStartupInfoW"
+        },
+        {
+          "data": 134214,
+          "hint": 774,
+          "iat_value": 134214,
+          "name": "IsProcessorFeaturePresent"
+        },
+        {
+          "data": 134242,
+          "hint": 542,
+          "iat_value": 134242,
+          "name": "GetModuleHandleW"
+        },
+        {
+          "data": 134262,
+          "hint": 1061,
+          "iat_value": 134262,
+          "name": "RtlUnwindEx"
+        },
+        {
+          "data": 134276,
+          "hint": 1057,
+          "iat_value": 134276,
+          "name": "RtlPcToFileHeader"
+        },
+        {
+          "data": 134296,
+          "hint": 948,
+          "iat_value": 134296,
+          "name": "RaiseException"
+        },
+        {
+          "data": 134314,
+          "hint": 242,
+          "iat_value": 134314,
+          "name": "EnterCriticalSection"
+        },
+        {
+          "data": 134338,
+          "hint": 827,
+          "iat_value": 134338,
+          "name": "LeaveCriticalSection"
+        },
+        {
+          "data": 134362,
+          "hint": 210,
+          "iat_value": 134362,
+          "name": "DeleteCriticalSection"
+        },
+        {
+          "data": 134386,
+          "hint": 747,
+          "iat_value": 134386,
+          "name": "InitializeCriticalSectionAndSpinCount"
+        },
+        {
+          "data": 134426,
+          "hint": 1235,
+          "iat_value": 134426,
+          "name": "TlsAlloc"
+        },
+        {
+          "data": 134438,
+          "hint": 1237,
+          "iat_value": 134438,
+          "name": "TlsGetValue"
+        },
+        {
+          "data": 134452,
+          "hint": 1238,
+          "iat_value": 134452,
+          "name": "TlsSetValue"
+        },
+        {
+          "data": 134466,
+          "hint": 1236,
+          "iat_value": 134466,
+          "name": "TlsFree"
+        },
+        {
+          "data": 134476,
+          "hint": 832,
+          "iat_value": 134476,
+          "name": "LoadLibraryExW"
+        },
+        {
+          "data": 134494,
+          "hint": 1230,
+          "iat_value": 134494,
+          "name": "TerminateProcess"
+        },
+        {
+          "data": 134514,
+          "hint": 541,
+          "iat_value": 134514,
+          "name": "GetModuleHandleExW"
+        },
+        {
+          "data": 134536,
+          "hint": 619,
+          "iat_value": 134536,
+          "name": "GetStdHandle"
+        },
+        {
+          "data": 134552,
+          "hint": 1332,
+          "iat_value": 134552,
+          "name": "WriteFile"
+        },
+        {
+          "data": 134564,
+          "hint": 873,
+          "iat_value": 134564,
+          "name": "MultiByteToWideChar"
+        },
+        {
+          "data": 134586,
+          "hint": 1312,
+          "iat_value": 134586,
+          "name": "WideCharToMultiByte"
+        },
+        {
+          "data": 134608,
+          "hint": 366,
+          "iat_value": 134608,
+          "name": "GetACP"
+        },
+        {
+          "data": 134618,
+          "hint": 815,
+          "iat_value": 134618,
+          "name": "LCMapStringW"
+        },
+        {
+          "data": 134634,
+          "hint": 624,
+          "iat_value": 134634,
+          "name": "GetStringTypeW"
+        },
+        {
+          "data": 134652,
+          "hint": 506,
+          "iat_value": 134652,
+          "name": "GetFileType"
+        },
+        {
+          "data": 134666,
+          "hint": 308,
+          "iat_value": 134666,
+          "name": "FindClose"
+        },
+        {
+          "data": 134678,
+          "hint": 314,
+          "iat_value": 134678,
+          "name": "FindFirstFileExW"
+        },
+        {
+          "data": 134698,
+          "hint": 331,
+          "iat_value": 134698,
+          "name": "FindNextFileW"
+        },
+        {
+          "data": 134714,
+          "hint": 780,
+          "iat_value": 134714,
+          "name": "IsValidCodePage"
+        },
+        {
+          "data": 134732,
+          "hint": 574,
+          "iat_value": 134732,
+          "name": "GetOEMCP"
+        },
+        {
+          "data": 134744,
+          "hint": 376,
+          "iat_value": 134744,
+          "name": "GetCPInfo"
+        }
+      ],
+      "forwarder_chain": 0,
+      "import_address_table_rva": 90240,
+      "import_lookup_table_rva": 132040,
+      "name": "KERNEL32.dll",
+      "timedatestamp": 0
+    },
+    {
+      "entries": [
+        {
+          "data": 133694,
+          "hint": 401,
+          "iat_value": 133694,
+          "name": "LookupAccountSidW"
+        },
+        {
+          "data": 133714,
+          "hint": 508,
+          "iat_value": 133714,
+          "name": "OpenThreadToken"
+        },
+        {
+          "data": 133732,
+          "hint": 258,
+          "iat_value": 133732,
+          "name": "EnumServicesStatusW"
+        },
+        {
+          "data": 133834,
+          "hint": 407,
+          "iat_value": 133834,
+          "name": "LookupPrivilegeValueW"
+        },
+        {
+          "data": 133810,
+          "hint": 31,
+          "iat_value": 133810,
+          "name": "AdjustTokenPrivileges"
+        },
+        {
+          "data": 133792,
+          "hint": 505,
+          "iat_value": 133792,
+          "name": "OpenSCManagerW"
+        },
+        {
+          "data": 133774,
+          "hint": 373,
+          "iat_value": 133774,
+          "name": "ImpersonateSelf"
+        },
+        {
+          "data": 133754,
+          "hint": 503,
+          "iat_value": 133754,
+          "name": "OpenProcessToken"
+        },
+        {
+          "data": 133672,
+          "hint": 346,
+          "iat_value": 133672,
+          "name": "GetTokenInformation"
+        }
+      ],
+      "forwarder_chain": 0,
+      "import_address_table_rva": 90112,
+      "import_lookup_table_rva": 131912,
+      "name": "ADVAPI32.dll",
+      "timedatestamp": 0
+    },
+    {
+      "entries": [
+        {
+          "data": 133872,
+          "hint": 290,
+          "iat_value": 133872,
+          "name": "ShellExecuteW"
+        },
+        {
+          "data": 133888,
+          "hint": 6,
+          "iat_value": 133888,
+          "name": "CommandLineToArgvW"
+        }
+      ],
+      "forwarder_chain": 0,
+      "import_address_table_rva": 90984,
+      "import_lookup_table_rva": 132784,
+      "name": "SHELL32.dll",
+      "timedatestamp": 0
+    },
+    {
+      "entries": [
+        {
+          "data": 9223372036854775811,
+          "hint": 0,
+          "iat_value": 9223372036854775811,
+          "name": "",
+          "ordinal": 3
+        },
+        {
+          "data": 9223372036854775923,
+          "hint": 0,
+          "iat_value": 9223372036854775923,
+          "name": "",
+          "ordinal": 115
+        },
+        {
+          "data": 9223372036854775831,
+          "hint": 0,
+          "iat_value": 9223372036854775831,
+          "name": "",
+          "ordinal": 23
+        },
+        {
+          "data": 9223372036854775810,
+          "hint": 0,
+          "iat_value": 9223372036854775810,
+          "name": "",
+          "ordinal": 2
+        },
+        {
+          "data": 9223372036854775817,
+          "hint": 0,
+          "iat_value": 9223372036854775817,
+          "name": "",
+          "ordinal": 9
+        },
+        {
+          "data": 9223372036854775828,
+          "hint": 0,
+          "iat_value": 9223372036854775828,
+          "name": "",
+          "ordinal": 20
+        },
+        {
+          "data": 9223372036854775829,
+          "hint": 0,
+          "iat_value": 9223372036854775829,
+          "name": "",
+          "ordinal": 21
+        },
+        {
+          "data": 9223372036854775924,
+          "hint": 0,
+          "iat_value": 9223372036854775924,
+          "name": "",
+          "ordinal": 116
+        },
+        {
+          "data": 9223372036854775816,
+          "hint": 0,
+          "iat_value": 9223372036854775816,
+          "name": "",
+          "ordinal": 8
+        },
+        {
+          "data": 9223372036854775819,
+          "hint": 0,
+          "iat_value": 9223372036854775819,
+          "name": "",
+          "ordinal": 11
+        }
+      ],
+      "forwarder_chain": 0,
+      "import_address_table_rva": 91008,
+      "import_lookup_table_rva": 132808,
+      "name": "WS2_32.dll",
+      "timedatestamp": 0
+    }
+  ],
+  "load_configuration": {
+    "characteristics": 148,
+    "critical_section_default_timeout": 0,
+    "csd_version": 0,
+    "decommit_free_block_threshold": 0,
+    "decommit_total_free_threshold": 0,
+    "editlist": 0,
+    "global_flags_clear": 0,
+    "global_flags_set": 0,
+    "guard_cf_check_function_pointer": 5368800216,
+    "guard_cf_dispatch_function_pointer": 5368800224,
+    "guard_cf_function_count": 0,
+    "guard_cf_function_table": 0,
+    "guard_flags": 256,
+    "lock_prefix_table": 0,
+    "major_version": 0,
+    "maximum_allocation_size": 0,
+    "minor_version": 0,
+    "process_affinity_mask": 0,
+    "process_heap_flags": 0,
+    "reserved1": 0,
+    "se_handler_count": 0,
+    "se_handler_table": 0,
+    "security_cookie": 1073877016,
+    "timedatestamp": 0,
+    "version": "WIN_8_1",
+    "virtual_memory_threshold": 0
+  },
+  "optional_header": {
+    "addressof_entrypoint": 24736,
+    "baseof_code": 4096,
+    "baseof_data": 0,
+    "checksum": 0,
+    "dll_characteristics": 33120,
+    "file_alignment": 512,
+    "imagebase": 5368709120,
+    "loader_flags": 0,
+    "magic": "PE32_PLUS",
+    "major_image_version": 0,
+    "major_linker_version": 14,
+    "major_operating_system_version": 5,
+    "major_subsystem_version": 5,
+    "minor_image_version": 0,
+    "minor_linker_version": 0,
+    "minor_operating_system_version": 2,
+    "minor_subsystem_version": 2,
+    "numberof_rva_and_size": 16,
+    "section_alignment": 4096,
+    "sizeof_code": 83456,
+    "sizeof_headers": 1024,
+    "sizeof_heap_commit": 4096,
+    "sizeof_heap_reserve": 1048576,
+    "sizeof_image": 2981888,
+    "sizeof_initialized_data": 2878976,
+    "sizeof_stack_commit": 4096,
+    "sizeof_stack_reserve": 1048576,
+    "sizeof_uninitialized_data": 0,
+    "subsystem": "WINDOWS_GUI",
+    "win32_version_value": 0
+  },
+  "relocations": [
+    {
+      "block_size": 260,
+      "entries": [
+        {
+          "data": 41944,
+          "position": 984,
+          "type": "DIR64"
+        },
+        {
+          "data": 41952,
+          "position": 992,
+          "type": "DIR64"
+        },
+        {
+          "data": 41968,
+          "position": 1008,
+          "type": "DIR64"
+        },
+        {
+          "data": 41992,
+          "position": 1032,
+          "type": "DIR64"
+        },
+        {
+          "data": 42000,
+          "position": 1040,
+          "type": "DIR64"
+        },
+        {
+          "data": 42008,
+          "position": 1048,
+          "type": "DIR64"
+        },
+        {
+          "data": 42016,
+          "position": 1056,
+          "type": "DIR64"
+        },
+        {
+          "data": 42024,
+          "position": 1064,
+          "type": "DIR64"
+        },
+        {
+          "data": 42048,
+          "position": 1088,
+          "type": "DIR64"
+        },
+        {
+          "data": 42056,
+          "position": 1096,
+          "type": "DIR64"
+        },
+        {
+          "data": 42064,
+          "position": 1104,
+          "type": "DIR64"
+        },
+        {
+          "data": 42096,
+          "position": 1136,
+          "type": "DIR64"
+        },
+        {
+          "data": 42104,
+          "position": 1144,
+          "type": "DIR64"
+        },
+        {
+          "data": 42112,
+          "position": 1152,
+          "type": "DIR64"
+        },
+        {
+          "data": 42144,
+          "position": 1184,
+          "type": "DIR64"
+        },
+        {
+          "data": 42152,
+          "position": 1192,
+          "type": "DIR64"
+        },
+        {
+          "data": 42160,
+          "position": 1200,
+          "type": "DIR64"
+        },
+        {
+          "data": 42184,
+          "position": 1224,
+          "type": "DIR64"
+        },
+        {
+          "data": 42192,
+          "position": 1232,
+          "type": "DIR64"
+        },
+        {
+          "data": 42200,
+          "position": 1240,
+          "type": "DIR64"
+        },
+        {
+          "data": 42232,
+          "position": 1272,
+          "type": "DIR64"
+        },
+        {
+          "data": 42240,
+          "position": 1280,
+          "type": "DIR64"
+        },
+        {
+          "data": 42320,
+          "position": 1360,
+          "type": "DIR64"
+        },
+        {
+          "data": 42328,
+          "position": 1368,
+          "type": "DIR64"
+        },
+        {
+          "data": 42336,
+          "position": 1376,
+          "type": "DIR64"
+        },
+        {
+          "data": 42344,
+          "position": 1384,
+          "type": "DIR64"
+        },
+        {
+          "data": 42656,
+          "position": 1696,
+          "type": "DIR64"
+        },
+        {
+          "data": 42664,
+          "position": 1704,
+          "type": "DIR64"
+        },
+        {
+          "data": 42672,
+          "position": 1712,
+          "type": "DIR64"
+        },
+        {
+          "data": 42680,
+          "position": 1720,
+          "type": "DIR64"
+        },
+        {
+          "data": 42688,
+          "position": 1728,
+          "type": "DIR64"
+        },
+        {
+          "data": 42696,
+          "position": 1736,
+          "type": "DIR64"
+        },
+        {
+          "data": 42704,
+          "position": 1744,
+          "type": "DIR64"
+        },
+        {
+          "data": 42712,
+          "position": 1752,
+          "type": "DIR64"
+        },
+        {
+          "data": 42720,
+          "position": 1760,
+          "type": "DIR64"
+        },
+        {
+          "data": 42728,
+          "position": 1768,
+          "type": "DIR64"
+        },
+        {
+          "data": 42736,
+          "position": 1776,
+          "type": "DIR64"
+        },
+        {
+          "data": 42744,
+          "position": 1784,
+          "type": "DIR64"
+        },
+        {
+          "data": 42752,
+          "position": 1792,
+          "type": "DIR64"
+        },
+        {
+          "data": 42760,
+          "position": 1800,
+          "type": "DIR64"
+        },
+        {
+          "data": 42768,
+          "position": 1808,
+          "type": "DIR64"
+        },
+        {
+          "data": 42776,
+          "position": 1816,
+          "type": "DIR64"
+        },
+        {
+          "data": 42784,
+          "position": 1824,
+          "type": "DIR64"
+        },
+        {
+          "data": 42792,
+          "position": 1832,
+          "type": "DIR64"
+        },
+        {
+          "data": 42800,
+          "position": 1840,
+          "type": "DIR64"
+        },
+        {
+          "data": 42808,
+          "position": 1848,
+          "type": "DIR64"
+        },
+        {
+          "data": 42816,
+          "position": 1856,
+          "type": "DIR64"
+        },
+        {
+          "data": 42824,
+          "position": 1864,
+          "type": "DIR64"
+        },
+        {
+          "data": 42832,
+          "position": 1872,
+          "type": "DIR64"
+        },
+        {
+          "data": 42840,
+          "position": 1880,
+          "type": "DIR64"
+        },
+        {
+          "data": 42848,
+          "position": 1888,
+          "type": "DIR64"
+        },
+        {
+          "data": 42856,
+          "position": 1896,
+          "type": "DIR64"
+        },
+        {
+          "data": 42864,
+          "position": 1904,
+          "type": "DIR64"
+        },
+        {
+          "data": 42872,
+          "position": 1912,
+          "type": "DIR64"
+        },
+        {
+          "data": 42880,
+          "position": 1920,
+          "type": "DIR64"
+        },
+        {
+          "data": 42888,
+          "position": 1928,
+          "type": "DIR64"
+        },
+        {
+          "data": 42896,
+          "position": 1936,
+          "type": "DIR64"
+        },
+        {
+          "data": 42904,
+          "position": 1944,
+          "type": "DIR64"
+        },
+        {
+          "data": 42912,
+          "position": 1952,
+          "type": "DIR64"
+        },
+        {
+          "data": 42920,
+          "position": 1960,
+          "type": "DIR64"
+        },
+        {
+          "data": 42928,
+          "position": 1968,
+          "type": "DIR64"
+        },
+        {
+          "data": 42936,
+          "position": 1976,
+          "type": "DIR64"
+        },
+        {
+          "data": 42944,
+          "position": 1984,
+          "type": "DIR64"
+        },
+        {
+          "data": 42952,
+          "position": 1992,
+          "type": "DIR64"
+        },
+        {
+          "data": 42960,
+          "position": 2000,
+          "type": "DIR64"
+        },
+        {
+          "data": 42968,
+          "position": 2008,
+          "type": "DIR64"
+        },
+        {
+          "data": 42976,
+          "position": 2016,
+          "type": "DIR64"
+        },
+        {
+          "data": 42984,
+          "position": 2024,
+          "type": "DIR64"
+        },
+        {
+          "data": 42992,
+          "position": 2032,
+          "type": "DIR64"
+        },
+        {
+          "data": 43000,
+          "position": 2040,
+          "type": "DIR64"
+        },
+        {
+          "data": 43008,
+          "position": 2048,
+          "type": "DIR64"
+        },
+        {
+          "data": 43016,
+          "position": 2056,
+          "type": "DIR64"
+        },
+        {
+          "data": 43024,
+          "position": 2064,
+          "type": "DIR64"
+        },
+        {
+          "data": 43032,
+          "position": 2072,
+          "type": "DIR64"
+        },
+        {
+          "data": 43040,
+          "position": 2080,
+          "type": "DIR64"
+        },
+        {
+          "data": 43048,
+          "position": 2088,
+          "type": "DIR64"
+        },
+        {
+          "data": 43056,
+          "position": 2096,
+          "type": "DIR64"
+        },
+        {
+          "data": 43064,
+          "position": 2104,
+          "type": "DIR64"
+        },
+        {
+          "data": 43072,
+          "position": 2112,
+          "type": "DIR64"
+        },
+        {
+          "data": 43080,
+          "position": 2120,
+          "type": "DIR64"
+        },
+        {
+          "data": 43088,
+          "position": 2128,
+          "type": "DIR64"
+        },
+        {
+          "data": 43096,
+          "position": 2136,
+          "type": "DIR64"
+        },
+        {
+          "data": 43104,
+          "position": 2144,
+          "type": "DIR64"
+        },
+        {
+          "data": 43112,
+          "position": 2152,
+          "type": "DIR64"
+        },
+        {
+          "data": 43120,
+          "position": 2160,
+          "type": "DIR64"
+        },
+        {
+          "data": 43128,
+          "position": 2168,
+          "type": "DIR64"
+        },
+        {
+          "data": 43136,
+          "position": 2176,
+          "type": "DIR64"
+        },
+        {
+          "data": 43144,
+          "position": 2184,
+          "type": "DIR64"
+        },
+        {
+          "data": 43152,
+          "position": 2192,
+          "type": "DIR64"
+        },
+        {
+          "data": 43160,
+          "position": 2200,
+          "type": "DIR64"
+        },
+        {
+          "data": 43168,
+          "position": 2208,
+          "type": "DIR64"
+        },
+        {
+          "data": 43176,
+          "position": 2216,
+          "type": "DIR64"
+        },
+        {
+          "data": 43184,
+          "position": 2224,
+          "type": "DIR64"
+        },
+        {
+          "data": 43192,
+          "position": 2232,
+          "type": "DIR64"
+        },
+        {
+          "data": 43200,
+          "position": 2240,
+          "type": "DIR64"
+        },
+        {
+          "data": 43208,
+          "position": 2248,
+          "type": "DIR64"
+        },
+        {
+          "data": 43216,
+          "position": 2256,
+          "type": "DIR64"
+        },
+        {
+          "data": 43224,
+          "position": 2264,
+          "type": "DIR64"
+        },
+        {
+          "data": 43232,
+          "position": 2272,
+          "type": "DIR64"
+        },
+        {
+          "data": 43240,
+          "position": 2280,
+          "type": "DIR64"
+        },
+        {
+          "data": 43248,
+          "position": 2288,
+          "type": "DIR64"
+        },
+        {
+          "data": 43256,
+          "position": 2296,
+          "type": "DIR64"
+        },
+        {
+          "data": 43264,
+          "position": 2304,
+          "type": "DIR64"
+        },
+        {
+          "data": 43272,
+          "position": 2312,
+          "type": "DIR64"
+        },
+        {
+          "data": 43280,
+          "position": 2320,
+          "type": "DIR64"
+        },
+        {
+          "data": 43288,
+          "position": 2328,
+          "type": "DIR64"
+        },
+        {
+          "data": 43296,
+          "position": 2336,
+          "type": "DIR64"
+        },
+        {
+          "data": 43304,
+          "position": 2344,
+          "type": "DIR64"
+        },
+        {
+          "data": 43312,
+          "position": 2352,
+          "type": "DIR64"
+        },
+        {
+          "data": 43320,
+          "position": 2360,
+          "type": "DIR64"
+        },
+        {
+          "data": 43328,
+          "position": 2368,
+          "type": "DIR64"
+        },
+        {
+          "data": 43336,
+          "position": 2376,
+          "type": "DIR64"
+        },
+        {
+          "data": 43344,
+          "position": 2384,
+          "type": "DIR64"
+        },
+        {
+          "data": 43352,
+          "position": 2392,
+          "type": "DIR64"
+        },
+        {
+          "data": 43360,
+          "position": 2400,
+          "type": "DIR64"
+        },
+        {
+          "data": 43368,
+          "position": 2408,
+          "type": "DIR64"
+        },
+        {
+          "data": 43376,
+          "position": 2416,
+          "type": "DIR64"
+        },
+        {
+          "data": 43384,
+          "position": 2424,
+          "type": "DIR64"
+        },
+        {
+          "data": 43392,
+          "position": 2432,
+          "type": "DIR64"
+        },
+        {
+          "data": 43400,
+          "position": 2440,
+          "type": "DIR64"
+        },
+        {
+          "data": 43408,
+          "position": 2448,
+          "type": "DIR64"
+        },
+        {
+          "data": 43416,
+          "position": 2456,
+          "type": "DIR64"
+        },
+        {
+          "data": 43424,
+          "position": 2464,
+          "type": "DIR64"
+        },
+        {
+          "data": 43432,
+          "position": 2472,
+          "type": "DIR64"
+        },
+        {
+          "data": 43440,
+          "position": 2480,
+          "type": "DIR64"
+        },
+        {
+          "data": 43448,
+          "position": 2488,
+          "type": "DIR64"
+        }
+      ],
+      "virtual_address": 90112
+    },
+    {
+      "block_size": 272,
+      "entries": [
+        {
+          "data": 41376,
+          "position": 416,
+          "type": "DIR64"
+        },
+        {
+          "data": 41392,
+          "position": 432,
+          "type": "DIR64"
+        },
+        {
+          "data": 41408,
+          "position": 448,
+          "type": "DIR64"
+        },
+        {
+          "data": 41416,
+          "position": 456,
+          "type": "DIR64"
+        },
+        {
+          "data": 41424,
+          "position": 464,
+          "type": "DIR64"
+        },
+        {
+          "data": 41432,
+          "position": 472,
+          "type": "DIR64"
+        },
+        {
+          "data": 41440,
+          "position": 480,
+          "type": "DIR64"
+        },
+        {
+          "data": 41448,
+          "position": 488,
+          "type": "DIR64"
+        },
+        {
+          "data": 41456,
+          "position": 496,
+          "type": "DIR64"
+        },
+        {
+          "data": 41464,
+          "position": 504,
+          "type": "DIR64"
+        },
+        {
+          "data": 41480,
+          "position": 520,
+          "type": "DIR64"
+        },
+        {
+          "data": 41488,
+          "position": 528,
+          "type": "DIR64"
+        },
+        {
+          "data": 41496,
+          "position": 536,
+          "type": "DIR64"
+        },
+        {
+          "data": 41504,
+          "position": 544,
+          "type": "DIR64"
+        },
+        {
+          "data": 41512,
+          "position": 552,
+          "type": "DIR64"
+        },
+        {
+          "data": 41520,
+          "position": 560,
+          "type": "DIR64"
+        },
+        {
+          "data": 41528,
+          "position": 568,
+          "type": "DIR64"
+        },
+        {
+          "data": 41536,
+          "position": 576,
+          "type": "DIR64"
+        },
+        {
+          "data": 41560,
+          "position": 600,
+          "type": "DIR64"
+        },
+        {
+          "data": 41576,
+          "position": 616,
+          "type": "DIR64"
+        },
+        {
+          "data": 41584,
+          "position": 624,
+          "type": "DIR64"
+        },
+        {
+          "data": 41592,
+          "position": 632,
+          "type": "DIR64"
+        },
+        {
+          "data": 41600,
+          "position": 640,
+          "type": "DIR64"
+        },
+        {
+          "data": 41608,
+          "position": 648,
+          "type": "DIR64"
+        },
+        {
+          "data": 41616,
+          "position": 656,
+          "type": "DIR64"
+        },
+        {
+          "data": 41624,
+          "position": 664,
+          "type": "DIR64"
+        },
+        {
+          "data": 41632,
+          "position": 672,
+          "type": "DIR64"
+        },
+        {
+          "data": 41640,
+          "position": 680,
+          "type": "DIR64"
+        },
+        {
+          "data": 41648,
+          "position": 688,
+          "type": "DIR64"
+        },
+        {
+          "data": 41656,
+          "position": 696,
+          "type": "DIR64"
+        },
+        {
+          "data": 41664,
+          "position": 704,
+          "type": "DIR64"
+        },
+        {
+          "data": 41672,
+          "position": 712,
+          "type": "DIR64"
+        },
+        {
+          "data": 41680,
+          "position": 720,
+          "type": "DIR64"
+        },
+        {
+          "data": 41688,
+          "position": 728,
+          "type": "DIR64"
+        },
+        {
+          "data": 41696,
+          "position": 736,
+          "type": "DIR64"
+        },
+        {
+          "data": 41704,
+          "position": 744,
+          "type": "DIR64"
+        },
+        {
+          "data": 41712,
+          "position": 752,
+          "type": "DIR64"
+        },
+        {
+          "data": 41720,
+          "position": 760,
+          "type": "DIR64"
+        },
+        {
+          "data": 41728,
+          "position": 768,
+          "type": "DIR64"
+        },
+        {
+          "data": 41736,
+          "position": 776,
+          "type": "DIR64"
+        },
+        {
+          "data": 41744,
+          "position": 784,
+          "type": "DIR64"
+        },
+        {
+          "data": 41752,
+          "position": 792,
+          "type": "DIR64"
+        },
+        {
+          "data": 41760,
+          "position": 800,
+          "type": "DIR64"
+        },
+        {
+          "data": 41768,
+          "position": 808,
+          "type": "DIR64"
+        },
+        {
+          "data": 43072,
+          "position": 2112,
+          "type": "DIR64"
+        },
+        {
+          "data": 43080,
+          "position": 2120,
+          "type": "DIR64"
+        },
+        {
+          "data": 43088,
+          "position": 2128,
+          "type": "DIR64"
+        },
+        {
+          "data": 43096,
+          "position": 2136,
+          "type": "DIR64"
+        },
+        {
+          "data": 43104,
+          "position": 2144,
+          "type": "DIR64"
+        },
+        {
+          "data": 43112,
+          "position": 2152,
+          "type": "DIR64"
+        },
+        {
+          "data": 43120,
+          "position": 2160,
+          "type": "DIR64"
+        },
+        {
+          "data": 43128,
+          "position": 2168,
+          "type": "DIR64"
+        },
+        {
+          "data": 43136,
+          "position": 2176,
+          "type": "DIR64"
+        },
+        {
+          "data": 43144,
+          "position": 2184,
+          "type": "DIR64"
+        },
+        {
+          "data": 43152,
+          "position": 2192,
+          "type": "DIR64"
+        },
+        {
+          "data": 43160,
+          "position": 2200,
+          "type": "DIR64"
+        },
+        {
+          "data": 43168,
+          "position": 2208,
+          "type": "DIR64"
+        },
+        {
+          "data": 43176,
+          "position": 2216,
+          "type": "DIR64"
+        },
+        {
+          "data": 43184,
+          "position": 2224,
+          "type": "DIR64"
+        },
+        {
+          "data": 43192,
+          "position": 2232,
+          "type": "DIR64"
+        },
+        {
+          "data": 43200,
+          "position": 2240,
+          "type": "DIR64"
+        },
+        {
+          "data": 43208,
+          "position": 2248,
+          "type": "DIR64"
+        },
+        {
+          "data": 43216,
+          "position": 2256,
+          "type": "DIR64"
+        },
+        {
+          "data": 43224,
+          "position": 2264,
+          "type": "DIR64"
+        },
+        {
+          "data": 43232,
+          "position": 2272,
+          "type": "DIR64"
+        },
+        {
+          "data": 43240,
+          "position": 2280,
+          "type": "DIR64"
+        },
+        {
+          "data": 43248,
+          "position": 2288,
+          "type": "DIR64"
+        },
+        {
+          "data": 43256,
+          "position": 2296,
+          "type": "DIR64"
+        },
+        {
+          "data": 43264,
+          "position": 2304,
+          "type": "DIR64"
+        },
+        {
+          "data": 43272,
+          "position": 2312,
+          "type": "DIR64"
+        },
+        {
+          "data": 43280,
+          "position": 2320,
+          "type": "DIR64"
+        },
+        {
+          "data": 43288,
+          "position": 2328,
+          "type": "DIR64"
+        },
+        {
+          "data": 43296,
+          "position": 2336,
+          "type": "DIR64"
+        },
+        {
+          "data": 43304,
+          "position": 2344,
+          "type": "DIR64"
+        },
+        {
+          "data": 43312,
+          "position": 2352,
+          "type": "DIR64"
+        },
+        {
+          "data": 43320,
+          "position": 2360,
+          "type": "DIR64"
+        },
+        {
+          "data": 43328,
+          "position": 2368,
+          "type": "DIR64"
+        },
+        {
+          "data": 43336,
+          "position": 2376,
+          "type": "DIR64"
+        },
+        {
+          "data": 43344,
+          "position": 2384,
+          "type": "DIR64"
+        },
+        {
+          "data": 43352,
+          "position": 2392,
+          "type": "DIR64"
+        },
+        {
+          "data": 43360,
+          "position": 2400,
+          "type": "DIR64"
+        },
+        {
+          "data": 43368,
+          "position": 2408,
+          "type": "DIR64"
+        },
+        {
+          "data": 43376,
+          "position": 2416,
+          "type": "DIR64"
+        },
+        {
+          "data": 43384,
+          "position": 2424,
+          "type": "DIR64"
+        },
+        {
+          "data": 43392,
+          "position": 2432,
+          "type": "DIR64"
+        },
+        {
+          "data": 43400,
+          "position": 2440,
+          "type": "DIR64"
+        },
+        {
+          "data": 43408,
+          "position": 2448,
+          "type": "DIR64"
+        },
+        {
+          "data": 43424,
+          "position": 2464,
+          "type": "DIR64"
+        },
+        {
+          "data": 43432,
+          "position": 2472,
+          "type": "DIR64"
+        },
+        {
+          "data": 43440,
+          "position": 2480,
+          "type": "DIR64"
+        },
+        {
+          "data": 43448,
+          "position": 2488,
+          "type": "DIR64"
+        },
+        {
+          "data": 43456,
+          "position": 2496,
+          "type": "DIR64"
+        },
+        {
+          "data": 43464,
+          "position": 2504,
+          "type": "DIR64"
+        },
+        {
+          "data": 43472,
+          "position": 2512,
+          "type": "DIR64"
+        },
+        {
+          "data": 43480,
+          "position": 2520,
+          "type": "DIR64"
+        },
+        {
+          "data": 43488,
+          "position": 2528,
+          "type": "DIR64"
+        },
+        {
+          "data": 43496,
+          "position": 2536,
+          "type": "DIR64"
+        },
+        {
+          "data": 43504,
+          "position": 2544,
+          "type": "DIR64"
+        },
+        {
+          "data": 43512,
+          "position": 2552,
+          "type": "DIR64"
+        },
+        {
+          "data": 43520,
+          "position": 2560,
+          "type": "DIR64"
+        },
+        {
+          "data": 43528,
+          "position": 2568,
+          "type": "DIR64"
+        },
+        {
+          "data": 43536,
+          "position": 2576,
+          "type": "DIR64"
+        },
+        {
+          "data": 43544,
+          "position": 2584,
+          "type": "DIR64"
+        },
+        {
+          "data": 43552,
+          "position": 2592,
+          "type": "DIR64"
+        },
+        {
+          "data": 43560,
+          "position": 2600,
+          "type": "DIR64"
+        },
+        {
+          "data": 43568,
+          "position": 2608,
+          "type": "DIR64"
+        },
+        {
+          "data": 43576,
+          "position": 2616,
+          "type": "DIR64"
+        },
+        {
+          "data": 43584,
+          "position": 2624,
+          "type": "DIR64"
+        },
+        {
+          "data": 43592,
+          "position": 2632,
+          "type": "DIR64"
+        },
+        {
+          "data": 43600,
+          "position": 2640,
+          "type": "DIR64"
+        },
+        {
+          "data": 43608,
+          "position": 2648,
+          "type": "DIR64"
+        },
+        {
+          "data": 43616,
+          "position": 2656,
+          "type": "DIR64"
+        },
+        {
+          "data": 43624,
+          "position": 2664,
+          "type": "DIR64"
+        },
+        {
+          "data": 43632,
+          "position": 2672,
+          "type": "DIR64"
+        },
+        {
+          "data": 43640,
+          "position": 2680,
+          "type": "DIR64"
+        },
+        {
+          "data": 43648,
+          "position": 2688,
+          "type": "DIR64"
+        },
+        {
+          "data": 43656,
+          "position": 2696,
+          "type": "DIR64"
+        },
+        {
+          "data": 43664,
+          "position": 2704,
+          "type": "DIR64"
+        },
+        {
+          "data": 43672,
+          "position": 2712,
+          "type": "DIR64"
+        },
+        {
+          "data": 43680,
+          "position": 2720,
+          "type": "DIR64"
+        },
+        {
+          "data": 43688,
+          "position": 2728,
+          "type": "DIR64"
+        },
+        {
+          "data": 43696,
+          "position": 2736,
+          "type": "DIR64"
+        },
+        {
+          "data": 43704,
+          "position": 2744,
+          "type": "DIR64"
+        },
+        {
+          "data": 43712,
+          "position": 2752,
+          "type": "DIR64"
+        },
+        {
+          "data": 43720,
+          "position": 2760,
+          "type": "DIR64"
+        },
+        {
+          "data": 43728,
+          "position": 2768,
+          "type": "DIR64"
+        },
+        {
+          "data": 43736,
+          "position": 2776,
+          "type": "DIR64"
+        },
+        {
+          "data": 43744,
+          "position": 2784,
+          "type": "DIR64"
+        },
+        {
+          "data": 43752,
+          "position": 2792,
+          "type": "DIR64"
+        },
+        {
+          "data": 43760,
+          "position": 2800,
+          "type": "DIR64"
+        },
+        {
+          "data": 43768,
+          "position": 2808,
+          "type": "DIR64"
+        },
+        {
+          "data": 0,
+          "position": 0,
+          "type": "ABSOLUTE"
+        }
+      ],
+      "virtual_address": 94208
+    },
+    {
+      "block_size": 240,
+      "entries": [
+        {
+          "data": 43152,
+          "position": 2192,
+          "type": "DIR64"
+        },
+        {
+          "data": 43160,
+          "position": 2200,
+          "type": "DIR64"
+        },
+        {
+          "data": 43168,
+          "position": 2208,
+          "type": "DIR64"
+        },
+        {
+          "data": 43176,
+          "position": 2216,
+          "type": "DIR64"
+        },
+        {
+          "data": 43272,
+          "position": 2312,
+          "type": "DIR64"
+        },
+        {
+          "data": 43288,
+          "position": 2328,
+          "type": "DIR64"
+        },
+        {
+          "data": 43304,
+          "position": 2344,
+          "type": "DIR64"
+        },
+        {
+          "data": 43320,
+          "position": 2360,
+          "type": "DIR64"
+        },
+        {
+          "data": 43336,
+          "position": 2376,
+          "type": "DIR64"
+        },
+        {
+          "data": 43352,
+          "position": 2392,
+          "type": "DIR64"
+        },
+        {
+          "data": 43368,
+          "position": 2408,
+          "type": "DIR64"
+        },
+        {
+          "data": 43384,
+          "position": 2424,
+          "type": "DIR64"
+        },
+        {
+          "data": 43400,
+          "position": 2440,
+          "type": "DIR64"
+        },
+        {
+          "data": 43416,
+          "position": 2456,
+          "type": "DIR64"
+        },
+        {
+          "data": 43432,
+          "position": 2472,
+          "type": "DIR64"
+        },
+        {
+          "data": 43448,
+          "position": 2488,
+          "type": "DIR64"
+        },
+        {
+          "data": 43464,
+          "position": 2504,
+          "type": "DIR64"
+        },
+        {
+          "data": 43480,
+          "position": 2520,
+          "type": "DIR64"
+        },
+        {
+          "data": 43496,
+          "position": 2536,
+          "type": "DIR64"
+        },
+        {
+          "data": 43512,
+          "position": 2552,
+          "type": "DIR64"
+        },
+        {
+          "data": 43528,
+          "position": 2568,
+          "type": "DIR64"
+        },
+        {
+          "data": 43544,
+          "position": 2584,
+          "type": "DIR64"
+        },
+        {
+          "data": 43560,
+          "position": 2600,
+          "type": "DIR64"
+        },
+        {
+          "data": 43576,
+          "position": 2616,
+          "type": "DIR64"
+        },
+        {
+          "data": 43592,
+          "position": 2632,
+          "type": "DIR64"
+        },
+        {
+          "data": 43608,
+          "position": 2648,
+          "type": "DIR64"
+        },
+        {
+          "data": 43624,
+          "position": 2664,
+          "type": "DIR64"
+        },
+        {
+          "data": 43640,
+          "position": 2680,
+          "type": "DIR64"
+        },
+        {
+          "data": 43656,
+          "position": 2696,
+          "type": "DIR64"
+        },
+        {
+          "data": 43672,
+          "position": 2712,
+          "type": "DIR64"
+        },
+        {
+          "data": 43688,
+          "position": 2728,
+          "type": "DIR64"
+        },
+        {
+          "data": 43704,
+          "position": 2744,
+          "type": "DIR64"
+        },
+        {
+          "data": 43720,
+          "position": 2760,
+          "type": "DIR64"
+        },
+        {
+          "data": 43736,
+          "position": 2776,
+          "type": "DIR64"
+        },
+        {
+          "data": 43752,
+          "position": 2792,
+          "type": "DIR64"
+        },
+        {
+          "data": 43768,
+          "position": 2808,
+          "type": "DIR64"
+        },
+        {
+          "data": 43784,
+          "position": 2824,
+          "type": "DIR64"
+        },
+        {
+          "data": 43800,
+          "position": 2840,
+          "type": "DIR64"
+        },
+        {
+          "data": 43816,
+          "position": 2856,
+          "type": "DIR64"
+        },
+        {
+          "data": 43832,
+          "position": 2872,
+          "type": "DIR64"
+        },
+        {
+          "data": 43848,
+          "position": 2888,
+          "type": "DIR64"
+        },
+        {
+          "data": 43864,
+          "position": 2904,
+          "type": "DIR64"
+        },
+        {
+          "data": 43880,
+          "position": 2920,
+          "type": "DIR64"
+        },
+        {
+          "data": 43896,
+          "position": 2936,
+          "type": "DIR64"
+        },
+        {
+          "data": 43912,
+          "position": 2952,
+          "type": "DIR64"
+        },
+        {
+          "data": 43928,
+          "position": 2968,
+          "type": "DIR64"
+        },
+        {
+          "data": 43944,
+          "position": 2984,
+          "type": "DIR64"
+        },
+        {
+          "data": 43960,
+          "position": 3000,
+          "type": "DIR64"
+        },
+        {
+          "data": 43976,
+          "position": 3016,
+          "type": "DIR64"
+        },
+        {
+          "data": 43992,
+          "position": 3032,
+          "type": "DIR64"
+        },
+        {
+          "data": 44008,
+          "position": 3048,
+          "type": "DIR64"
+        },
+        {
+          "data": 44024,
+          "position": 3064,
+          "type": "DIR64"
+        },
+        {
+          "data": 44040,
+          "position": 3080,
+          "type": "DIR64"
+        },
+        {
+          "data": 44056,
+          "position": 3096,
+          "type": "DIR64"
+        },
+        {
+          "data": 44072,
+          "position": 3112,
+          "type": "DIR64"
+        },
+        {
+          "data": 44088,
+          "position": 3128,
+          "type": "DIR64"
+        },
+        {
+          "data": 44104,
+          "position": 3144,
+          "type": "DIR64"
+        },
+        {
+          "data": 44120,
+          "position": 3160,
+          "type": "DIR64"
+        },
+        {
+          "data": 44136,
+          "position": 3176,
+          "type": "DIR64"
+        },
+        {
+          "data": 44152,
+          "position": 3192,
+          "type": "DIR64"
+        },
+        {
+          "data": 44168,
+          "position": 3208,
+          "type": "DIR64"
+        },
+        {
+          "data": 44184,
+          "position": 3224,
+          "type": "DIR64"
+        },
+        {
+          "data": 44200,
+          "position": 3240,
+          "type": "DIR64"
+        },
+        {
+          "data": 44216,
+          "position": 3256,
+          "type": "DIR64"
+        },
+        {
+          "data": 44232,
+          "position": 3272,
+          "type": "DIR64"
+        },
+        {
+          "data": 44248,
+          "position": 3288,
+          "type": "DIR64"
+        },
+        {
+          "data": 44264,
+          "position": 3304,
+          "type": "DIR64"
+        },
+        {
+          "data": 44280,
+          "position": 3320,
+          "type": "DIR64"
+        },
+        {
+          "data": 44296,
+          "position": 3336,
+          "type": "DIR64"
+        },
+        {
+          "data": 44312,
+          "position": 3352,
+          "type": "DIR64"
+        },
+        {
+          "data": 44328,
+          "position": 3368,
+          "type": "DIR64"
+        },
+        {
+          "data": 44344,
+          "position": 3384,
+          "type": "DIR64"
+        },
+        {
+          "data": 44360,
+          "position": 3400,
+          "type": "DIR64"
+        },
+        {
+          "data": 44376,
+          "position": 3416,
+          "type": "DIR64"
+        },
+        {
+          "data": 44392,
+          "position": 3432,
+          "type": "DIR64"
+        },
+        {
+          "data": 44408,
+          "position": 3448,
+          "type": "DIR64"
+        },
+        {
+          "data": 44424,
+          "position": 3464,
+          "type": "DIR64"
+        },
+        {
+          "data": 44440,
+          "position": 3480,
+          "type": "DIR64"
+        },
+        {
+          "data": 44456,
+          "position": 3496,
+          "type": "DIR64"
+        },
+        {
+          "data": 44472,
+          "position": 3512,
+          "type": "DIR64"
+        },
+        {
+          "data": 44488,
+          "position": 3528,
+          "type": "DIR64"
+        },
+        {
+          "data": 44504,
+          "position": 3544,
+          "type": "DIR64"
+        },
+        {
+          "data": 44520,
+          "position": 3560,
+          "type": "DIR64"
+        },
+        {
+          "data": 44536,
+          "position": 3576,
+          "type": "DIR64"
+        },
+        {
+          "data": 44552,
+          "position": 3592,
+          "type": "DIR64"
+        },
+        {
+          "data": 44568,
+          "position": 3608,
+          "type": "DIR64"
+        },
+        {
+          "data": 44584,
+          "position": 3624,
+          "type": "DIR64"
+        },
+        {
+          "data": 44600,
+          "position": 3640,
+          "type": "DIR64"
+        },
+        {
+          "data": 44616,
+          "position": 3656,
+          "type": "DIR64"
+        },
+        {
+          "data": 44632,
+          "position": 3672,
+          "type": "DIR64"
+        },
+        {
+          "data": 44648,
+          "position": 3688,
+          "type": "DIR64"
+        },
+        {
+          "data": 44664,
+          "position": 3704,
+          "type": "DIR64"
+        },
+        {
+          "data": 44680,
+          "position": 3720,
+          "type": "DIR64"
+        },
+        {
+          "data": 44696,
+          "position": 3736,
+          "type": "DIR64"
+        },
+        {
+          "data": 44712,
+          "position": 3752,
+          "type": "DIR64"
+        },
+        {
+          "data": 44728,
+          "position": 3768,
+          "type": "DIR64"
+        },
+        {
+          "data": 44744,
+          "position": 3784,
+          "type": "DIR64"
+        },
+        {
+          "data": 44760,
+          "position": 3800,
+          "type": "DIR64"
+        },
+        {
+          "data": 44776,
+          "position": 3816,
+          "type": "DIR64"
+        },
+        {
+          "data": 44792,
+          "position": 3832,
+          "type": "DIR64"
+        },
+        {
+          "data": 44808,
+          "position": 3848,
+          "type": "DIR64"
+        },
+        {
+          "data": 44824,
+          "position": 3864,
+          "type": "DIR64"
+        },
+        {
+          "data": 44840,
+          "position": 3880,
+          "type": "DIR64"
+        },
+        {
+          "data": 44856,
+          "position": 3896,
+          "type": "DIR64"
+        },
+        {
+          "data": 44872,
+          "position": 3912,
+          "type": "DIR64"
+        },
+        {
+          "data": 44888,
+          "position": 3928,
+          "type": "DIR64"
+        },
+        {
+          "data": 44904,
+          "position": 3944,
+          "type": "DIR64"
+        },
+        {
+          "data": 44920,
+          "position": 3960,
+          "type": "DIR64"
+        },
+        {
+          "data": 44936,
+          "position": 3976,
+          "type": "DIR64"
+        },
+        {
+          "data": 44952,
+          "position": 3992,
+          "type": "DIR64"
+        },
+        {
+          "data": 44968,
+          "position": 4008,
+          "type": "DIR64"
+        },
+        {
+          "data": 44984,
+          "position": 4024,
+          "type": "DIR64"
+        },
+        {
+          "data": 45000,
+          "position": 4040,
+          "type": "DIR64"
+        },
+        {
+          "data": 45016,
+          "position": 4056,
+          "type": "DIR64"
+        },
+        {
+          "data": 45032,
+          "position": 4072,
+          "type": "DIR64"
+        },
+        {
+          "data": 45048,
+          "position": 4088,
+          "type": "DIR64"
+        }
+      ],
+      "virtual_address": 98304
+    },
+    {
+      "block_size": 240,
+      "entries": [
+        {
+          "data": 40968,
+          "position": 8,
+          "type": "DIR64"
+        },
+        {
+          "data": 40984,
+          "position": 24,
+          "type": "DIR64"
+        },
+        {
+          "data": 41000,
+          "position": 40,
+          "type": "DIR64"
+        },
+        {
+          "data": 41016,
+          "position": 56,
+          "type": "DIR64"
+        },
+        {
+          "data": 41032,
+          "position": 72,
+          "type": "DIR64"
+        },
+        {
+          "data": 41048,
+          "position": 88,
+          "type": "DIR64"
+        },
+        {
+          "data": 41064,
+          "position": 104,
+          "type": "DIR64"
+        },
+        {
+          "data": 41080,
+          "position": 120,
+          "type": "DIR64"
+        },
+        {
+          "data": 41096,
+          "position": 136,
+          "type": "DIR64"
+        },
+        {
+          "data": 41112,
+          "position": 152,
+          "type": "DIR64"
+        },
+        {
+          "data": 41128,
+          "position": 168,
+          "type": "DIR64"
+        },
+        {
+          "data": 41144,
+          "position": 184,
+          "type": "DIR64"
+        },
+        {
+          "data": 41160,
+          "position": 200,
+          "type": "DIR64"
+        },
+        {
+          "data": 41176,
+          "position": 216,
+          "type": "DIR64"
+        },
+        {
+          "data": 41192,
+          "position": 232,
+          "type": "DIR64"
+        },
+        {
+          "data": 41208,
+          "position": 248,
+          "type": "DIR64"
+        },
+        {
+          "data": 41224,
+          "position": 264,
+          "type": "DIR64"
+        },
+        {
+          "data": 41240,
+          "position": 280,
+          "type": "DIR64"
+        },
+        {
+          "data": 41256,
+          "position": 296,
+          "type": "DIR64"
+        },
+        {
+          "data": 41272,
+          "position": 312,
+          "type": "DIR64"
+        },
+        {
+          "data": 41288,
+          "position": 328,
+          "type": "DIR64"
+        },
+        {
+          "data": 41304,
+          "position": 344,
+          "type": "DIR64"
+        },
+        {
+          "data": 41320,
+          "position": 360,
+          "type": "DIR64"
+        },
+        {
+          "data": 41336,
+          "position": 376,
+          "type": "DIR64"
+        },
+        {
+          "data": 41352,
+          "position": 392,
+          "type": "DIR64"
+        },
+        {
+          "data": 41368,
+          "position": 408,
+          "type": "DIR64"
+        },
+        {
+          "data": 41384,
+          "position": 424,
+          "type": "DIR64"
+        },
+        {
+          "data": 41400,
+          "position": 440,
+          "type": "DIR64"
+        },
+        {
+          "data": 41416,
+          "position": 456,
+          "type": "DIR64"
+        },
+        {
+          "data": 41432,
+          "position": 472,
+          "type": "DIR64"
+        },
+        {
+          "data": 41448,
+          "position": 488,
+          "type": "DIR64"
+        },
+        {
+          "data": 41464,
+          "position": 504,
+          "type": "DIR64"
+        },
+        {
+          "data": 41480,
+          "position": 520,
+          "type": "DIR64"
+        },
+        {
+          "data": 41496,
+          "position": 536,
+          "type": "DIR64"
+        },
+        {
+          "data": 41512,
+          "position": 552,
+          "type": "DIR64"
+        },
+        {
+          "data": 41528,
+          "position": 568,
+          "type": "DIR64"
+        },
+        {
+          "data": 41544,
+          "position": 584,
+          "type": "DIR64"
+        },
+        {
+          "data": 41560,
+          "position": 600,
+          "type": "DIR64"
+        },
+        {
+          "data": 41576,
+          "position": 616,
+          "type": "DIR64"
+        },
+        {
+          "data": 41592,
+          "position": 632,
+          "type": "DIR64"
+        },
+        {
+          "data": 41608,
+          "position": 648,
+          "type": "DIR64"
+        },
+        {
+          "data": 41624,
+          "position": 664,
+          "type": "DIR64"
+        },
+        {
+          "data": 41640,
+          "position": 680,
+          "type": "DIR64"
+        },
+        {
+          "data": 41656,
+          "position": 696,
+          "type": "DIR64"
+        },
+        {
+          "data": 41672,
+          "position": 712,
+          "type": "DIR64"
+        },
+        {
+          "data": 41688,
+          "position": 728,
+          "type": "DIR64"
+        },
+        {
+          "data": 41704,
+          "position": 744,
+          "type": "DIR64"
+        },
+        {
+          "data": 41720,
+          "position": 760,
+          "type": "DIR64"
+        },
+        {
+          "data": 41736,
+          "position": 776,
+          "type": "DIR64"
+        },
+        {
+          "data": 41752,
+          "position": 792,
+          "type": "DIR64"
+        },
+        {
+          "data": 41768,
+          "position": 808,
+          "type": "DIR64"
+        },
+        {
+          "data": 41784,
+          "position": 824,
+          "type": "DIR64"
+        },
+        {
+          "data": 41800,
+          "position": 840,
+          "type": "DIR64"
+        },
+        {
+          "data": 41816,
+          "position": 856,
+          "type": "DIR64"
+        },
+        {
+          "data": 41832,
+          "position": 872,
+          "type": "DIR64"
+        },
+        {
+          "data": 41848,
+          "position": 888,
+          "type": "DIR64"
+        },
+        {
+          "data": 41864,
+          "position": 904,
+          "type": "DIR64"
+        },
+        {
+          "data": 41880,
+          "position": 920,
+          "type": "DIR64"
+        },
+        {
+          "data": 41896,
+          "position": 936,
+          "type": "DIR64"
+        },
+        {
+          "data": 41912,
+          "position": 952,
+          "type": "DIR64"
+        },
+        {
+          "data": 41928,
+          "position": 968,
+          "type": "DIR64"
+        },
+        {
+          "data": 41944,
+          "position": 984,
+          "type": "DIR64"
+        },
+        {
+          "data": 41960,
+          "position": 1000,
+          "type": "DIR64"
+        },
+        {
+          "data": 41976,
+          "position": 1016,
+          "type": "DIR64"
+        },
+        {
+          "data": 41992,
+          "position": 1032,
+          "type": "DIR64"
+        },
+        {
+          "data": 42008,
+          "position": 1048,
+          "type": "DIR64"
+        },
+        {
+          "data": 42024,
+          "position": 1064,
+          "type": "DIR64"
+        },
+        {
+          "data": 42040,
+          "position": 1080,
+          "type": "DIR64"
+        },
+        {
+          "data": 42056,
+          "position": 1096,
+          "type": "DIR64"
+        },
+        {
+          "data": 42072,
+          "position": 1112,
+          "type": "DIR64"
+        },
+        {
+          "data": 42088,
+          "position": 1128,
+          "type": "DIR64"
+        },
+        {
+          "data": 42104,
+          "position": 1144,
+          "type": "DIR64"
+        },
+        {
+          "data": 42120,
+          "position": 1160,
+          "type": "DIR64"
+        },
+        {
+          "data": 42136,
+          "position": 1176,
+          "type": "DIR64"
+        },
+        {
+          "data": 42152,
+          "position": 1192,
+          "type": "DIR64"
+        },
+        {
+          "data": 42168,
+          "position": 1208,
+          "type": "DIR64"
+        },
+        {
+          "data": 42184,
+          "position": 1224,
+          "type": "DIR64"
+        },
+        {
+          "data": 42200,
+          "position": 1240,
+          "type": "DIR64"
+        },
+        {
+          "data": 42216,
+          "position": 1256,
+          "type": "DIR64"
+        },
+        {
+          "data": 42232,
+          "position": 1272,
+          "type": "DIR64"
+        },
+        {
+          "data": 42248,
+          "position": 1288,
+          "type": "DIR64"
+        },
+        {
+          "data": 42264,
+          "position": 1304,
+          "type": "DIR64"
+        },
+        {
+          "data": 42280,
+          "position": 1320,
+          "type": "DIR64"
+        },
+        {
+          "data": 42296,
+          "position": 1336,
+          "type": "DIR64"
+        },
+        {
+          "data": 42312,
+          "position": 1352,
+          "type": "DIR64"
+        },
+        {
+          "data": 42328,
+          "position": 1368,
+          "type": "DIR64"
+        },
+        {
+          "data": 42344,
+          "position": 1384,
+          "type": "DIR64"
+        },
+        {
+          "data": 42360,
+          "position": 1400,
+          "type": "DIR64"
+        },
+        {
+          "data": 42376,
+          "position": 1416,
+          "type": "DIR64"
+        },
+        {
+          "data": 42392,
+          "position": 1432,
+          "type": "DIR64"
+        },
+        {
+          "data": 42408,
+          "position": 1448,
+          "type": "DIR64"
+        },
+        {
+          "data": 42424,
+          "position": 1464,
+          "type": "DIR64"
+        },
+        {
+          "data": 42440,
+          "position": 1480,
+          "type": "DIR64"
+        },
+        {
+          "data": 42456,
+          "position": 1496,
+          "type": "DIR64"
+        },
+        {
+          "data": 42472,
+          "position": 1512,
+          "type": "DIR64"
+        },
+        {
+          "data": 42488,
+          "position": 1528,
+          "type": "DIR64"
+        },
+        {
+          "data": 42504,
+          "position": 1544,
+          "type": "DIR64"
+        },
+        {
+          "data": 42520,
+          "position": 1560,
+          "type": "DIR64"
+        },
+        {
+          "data": 42536,
+          "position": 1576,
+          "type": "DIR64"
+        },
+        {
+          "data": 42552,
+          "position": 1592,
+          "type": "DIR64"
+        },
+        {
+          "data": 42568,
+          "position": 1608,
+          "type": "DIR64"
+        },
+        {
+          "data": 42584,
+          "position": 1624,
+          "type": "DIR64"
+        },
+        {
+          "data": 42600,
+          "position": 1640,
+          "type": "DIR64"
+        },
+        {
+          "data": 42616,
+          "position": 1656,
+          "type": "DIR64"
+        },
+        {
+          "data": 42632,
+          "position": 1672,
+          "type": "DIR64"
+        },
+        {
+          "data": 42648,
+          "position": 1688,
+          "type": "DIR64"
+        },
+        {
+          "data": 42664,
+          "position": 1704,
+          "type": "DIR64"
+        },
+        {
+          "data": 42680,
+          "position": 1720,
+          "type": "DIR64"
+        },
+        {
+          "data": 42696,
+          "position": 1736,
+          "type": "DIR64"
+        },
+        {
+          "data": 42712,
+          "position": 1752,
+          "type": "DIR64"
+        },
+        {
+          "data": 42728,
+          "position": 1768,
+          "type": "DIR64"
+        },
+        {
+          "data": 42744,
+          "position": 1784,
+          "type": "DIR64"
+        },
+        {
+          "data": 42760,
+          "position": 1800,
+          "type": "DIR64"
+        },
+        {
+          "data": 42776,
+          "position": 1816,
+          "type": "DIR64"
+        },
+        {
+          "data": 42792,
+          "position": 1832,
+          "type": "DIR64"
+        },
+        {
+          "data": 42808,
+          "position": 1848,
+          "type": "DIR64"
+        }
+      ],
+      "virtual_address": 102400
+    },
+    {
+      "block_size": 416,
+      "entries": [
+        {
+          "data": 41808,
+          "position": 848,
+          "type": "DIR64"
+        },
+        {
+          "data": 41824,
+          "position": 864,
+          "type": "DIR64"
+        },
+        {
+          "data": 41840,
+          "position": 880,
+          "type": "DIR64"
+        },
+        {
+          "data": 41856,
+          "position": 896,
+          "type": "DIR64"
+        },
+        {
+          "data": 41872,
+          "position": 912,
+          "type": "DIR64"
+        },
+        {
+          "data": 41888,
+          "position": 928,
+          "type": "DIR64"
+        },
+        {
+          "data": 41904,
+          "position": 944,
+          "type": "DIR64"
+        },
+        {
+          "data": 41920,
+          "position": 960,
+          "type": "DIR64"
+        },
+        {
+          "data": 41936,
+          "position": 976,
+          "type": "DIR64"
+        },
+        {
+          "data": 41952,
+          "position": 992,
+          "type": "DIR64"
+        },
+        {
+          "data": 41968,
+          "position": 1008,
+          "type": "DIR64"
+        },
+        {
+          "data": 41984,
+          "position": 1024,
+          "type": "DIR64"
+        },
+        {
+          "data": 42000,
+          "position": 1040,
+          "type": "DIR64"
+        },
+        {
+          "data": 42016,
+          "position": 1056,
+          "type": "DIR64"
+        },
+        {
+          "data": 42032,
+          "position": 1072,
+          "type": "DIR64"
+        },
+        {
+          "data": 42048,
+          "position": 1088,
+          "type": "DIR64"
+        },
+        {
+          "data": 42064,
+          "position": 1104,
+          "type": "DIR64"
+        },
+        {
+          "data": 42080,
+          "position": 1120,
+          "type": "DIR64"
+        },
+        {
+          "data": 42096,
+          "position": 1136,
+          "type": "DIR64"
+        },
+        {
+          "data": 42112,
+          "position": 1152,
+          "type": "DIR64"
+        },
+        {
+          "data": 42128,
+          "position": 1168,
+          "type": "DIR64"
+        },
+        {
+          "data": 42144,
+          "position": 1184,
+          "type": "DIR64"
+        },
+        {
+          "data": 42160,
+          "position": 1200,
+          "type": "DIR64"
+        },
+        {
+          "data": 42176,
+          "position": 1216,
+          "type": "DIR64"
+        },
+        {
+          "data": 42192,
+          "position": 1232,
+          "type": "DIR64"
+        },
+        {
+          "data": 42208,
+          "position": 1248,
+          "type": "DIR64"
+        },
+        {
+          "data": 42224,
+          "position": 1264,
+          "type": "DIR64"
+        },
+        {
+          "data": 42240,
+          "position": 1280,
+          "type": "DIR64"
+        },
+        {
+          "data": 42256,
+          "position": 1296,
+          "type": "DIR64"
+        },
+        {
+          "data": 42272,
+          "position": 1312,
+          "type": "DIR64"
+        },
+        {
+          "data": 42288,
+          "position": 1328,
+          "type": "DIR64"
+        },
+        {
+          "data": 42304,
+          "position": 1344,
+          "type": "DIR64"
+        },
+        {
+          "data": 42320,
+          "position": 1360,
+          "type": "DIR64"
+        },
+        {
+          "data": 42336,
+          "position": 1376,
+          "type": "DIR64"
+        },
+        {
+          "data": 42352,
+          "position": 1392,
+          "type": "DIR64"
+        },
+        {
+          "data": 42368,
+          "position": 1408,
+          "type": "DIR64"
+        },
+        {
+          "data": 42384,
+          "position": 1424,
+          "type": "DIR64"
+        },
+        {
+          "data": 42400,
+          "position": 1440,
+          "type": "DIR64"
+        },
+        {
+          "data": 42416,
+          "position": 1456,
+          "type": "DIR64"
+        },
+        {
+          "data": 42432,
+          "position": 1472,
+          "type": "DIR64"
+        },
+        {
+          "data": 42448,
+          "position": 1488,
+          "type": "DIR64"
+        },
+        {
+          "data": 42464,
+          "position": 1504,
+          "type": "DIR64"
+        },
+        {
+          "data": 42480,
+          "position": 1520,
+          "type": "DIR64"
+        },
+        {
+          "data": 42496,
+          "position": 1536,
+          "type": "DIR64"
+        },
+        {
+          "data": 42512,
+          "position": 1552,
+          "type": "DIR64"
+        },
+        {
+          "data": 42528,
+          "position": 1568,
+          "type": "DIR64"
+        },
+        {
+          "data": 42544,
+          "position": 1584,
+          "type": "DIR64"
+        },
+        {
+          "data": 42560,
+          "position": 1600,
+          "type": "DIR64"
+        },
+        {
+          "data": 42576,
+          "position": 1616,
+          "type": "DIR64"
+        },
+        {
+          "data": 42592,
+          "position": 1632,
+          "type": "DIR64"
+        },
+        {
+          "data": 42608,
+          "position": 1648,
+          "type": "DIR64"
+        },
+        {
+          "data": 42624,
+          "position": 1664,
+          "type": "DIR64"
+        },
+        {
+          "data": 42640,
+          "position": 1680,
+          "type": "DIR64"
+        },
+        {
+          "data": 42656,
+          "position": 1696,
+          "type": "DIR64"
+        },
+        {
+          "data": 42672,
+          "position": 1712,
+          "type": "DIR64"
+        },
+        {
+          "data": 42688,
+          "position": 1728,
+          "type": "DIR64"
+        },
+        {
+          "data": 42704,
+          "position": 1744,
+          "type": "DIR64"
+        },
+        {
+          "data": 42720,
+          "position": 1760,
+          "type": "DIR64"
+        },
+        {
+          "data": 42736,
+          "position": 1776,
+          "type": "DIR64"
+        },
+        {
+          "data": 42752,
+          "position": 1792,
+          "type": "DIR64"
+        },
+        {
+          "data": 42768,
+          "position": 1808,
+          "type": "DIR64"
+        },
+        {
+          "data": 42784,
+          "position": 1824,
+          "type": "DIR64"
+        },
+        {
+          "data": 42800,
+          "position": 1840,
+          "type": "DIR64"
+        },
+        {
+          "data": 42816,
+          "position": 1856,
+          "type": "DIR64"
+        },
+        {
+          "data": 42832,
+          "position": 1872,
+          "type": "DIR64"
+        },
+        {
+          "data": 42848,
+          "position": 1888,
+          "type": "DIR64"
+        },
+        {
+          "data": 42864,
+          "position": 1904,
+          "type": "DIR64"
+        },
+        {
+          "data": 42880,
+          "position": 1920,
+          "type": "DIR64"
+        },
+        {
+          "data": 42896,
+          "position": 1936,
+          "type": "DIR64"
+        },
+        {
+          "data": 42912,
+          "position": 1952,
+          "type": "DIR64"
+        },
+        {
+          "data": 42928,
+          "position": 1968,
+          "type": "DIR64"
+        },
+        {
+          "data": 42944,
+          "position": 1984,
+          "type": "DIR64"
+        },
+        {
+          "data": 42960,
+          "position": 2000,
+          "type": "DIR64"
+        },
+        {
+          "data": 42976,
+          "position": 2016,
+          "type": "DIR64"
+        },
+        {
+          "data": 42992,
+          "position": 2032,
+          "type": "DIR64"
+        },
+        {
+          "data": 43008,
+          "position": 2048,
+          "type": "DIR64"
+        },
+        {
+          "data": 43024,
+          "position": 2064,
+          "type": "DIR64"
+        },
+        {
+          "data": 43040,
+          "position": 2080,
+          "type": "DIR64"
+        },
+        {
+          "data": 43056,
+          "position": 2096,
+          "type": "DIR64"
+        },
+        {
+          "data": 43072,
+          "position": 2112,
+          "type": "DIR64"
+        },
+        {
+          "data": 43088,
+          "position": 2128,
+          "type": "DIR64"
+        },
+        {
+          "data": 43104,
+          "position": 2144,
+          "type": "DIR64"
+        },
+        {
+          "data": 43120,
+          "position": 2160,
+          "type": "DIR64"
+        },
+        {
+          "data": 43136,
+          "position": 2176,
+          "type": "DIR64"
+        },
+        {
+          "data": 43152,
+          "position": 2192,
+          "type": "DIR64"
+        },
+        {
+          "data": 43168,
+          "position": 2208,
+          "type": "DIR64"
+        },
+        {
+          "data": 43184,
+          "position": 2224,
+          "type": "DIR64"
+        },
+        {
+          "data": 43200,
+          "position": 2240,
+          "type": "DIR64"
+        },
+        {
+          "data": 43216,
+          "position": 2256,
+          "type": "DIR64"
+        },
+        {
+          "data": 43232,
+          "position": 2272,
+          "type": "DIR64"
+        },
+        {
+          "data": 43248,
+          "position": 2288,
+          "type": "DIR64"
+        },
+        {
+          "data": 43264,
+          "position": 2304,
+          "type": "DIR64"
+        },
+        {
+          "data": 43280,
+          "position": 2320,
+          "type": "DIR64"
+        },
+        {
+          "data": 43296,
+          "position": 2336,
+          "type": "DIR64"
+        },
+        {
+          "data": 43312,
+          "position": 2352,
+          "type": "DIR64"
+        },
+        {
+          "data": 43328,
+          "position": 2368,
+          "type": "DIR64"
+        },
+        {
+          "data": 43344,
+          "position": 2384,
+          "type": "DIR64"
+        },
+        {
+          "data": 43360,
+          "position": 2400,
+          "type": "DIR64"
+        },
+        {
+          "data": 43376,
+          "position": 2416,
+          "type": "DIR64"
+        },
+        {
+          "data": 43392,
+          "position": 2432,
+          "type": "DIR64"
+        },
+        {
+          "data": 43408,
+          "position": 2448,
+          "type": "DIR64"
+        },
+        {
+          "data": 43424,
+          "position": 2464,
+          "type": "DIR64"
+        },
+        {
+          "data": 43440,
+          "position": 2480,
+          "type": "DIR64"
+        },
+        {
+          "data": 43456,
+          "position": 2496,
+          "type": "DIR64"
+        },
+        {
+          "data": 43472,
+          "position": 2512,
+          "type": "DIR64"
+        },
+        {
+          "data": 43488,
+          "position": 2528,
+          "type": "DIR64"
+        },
+        {
+          "data": 43504,
+          "position": 2544,
+          "type": "DIR64"
+        },
+        {
+          "data": 43520,
+          "position": 2560,
+          "type": "DIR64"
+        },
+        {
+          "data": 43536,
+          "position": 2576,
+          "type": "DIR64"
+        },
+        {
+          "data": 43552,
+          "position": 2592,
+          "type": "DIR64"
+        },
+        {
+          "data": 43568,
+          "position": 2608,
+          "type": "DIR64"
+        },
+        {
+          "data": 43584,
+          "position": 2624,
+          "type": "DIR64"
+        },
+        {
+          "data": 43600,
+          "position": 2640,
+          "type": "DIR64"
+        },
+        {
+          "data": 43616,
+          "position": 2656,
+          "type": "DIR64"
+        },
+        {
+          "data": 43632,
+          "position": 2672,
+          "type": "DIR64"
+        },
+        {
+          "data": 43648,
+          "position": 2688,
+          "type": "DIR64"
+        },
+        {
+          "data": 43664,
+          "position": 2704,
+          "type": "DIR64"
+        },
+        {
+          "data": 43680,
+          "position": 2720,
+          "type": "DIR64"
+        },
+        {
+          "data": 43696,
+          "position": 2736,
+          "type": "DIR64"
+        },
+        {
+          "data": 43712,
+          "position": 2752,
+          "type": "DIR64"
+        },
+        {
+          "data": 43728,
+          "position": 2768,
+          "type": "DIR64"
+        },
+        {
+          "data": 43744,
+          "position": 2784,
+          "type": "DIR64"
+        },
+        {
+          "data": 43760,
+          "position": 2800,
+          "type": "DIR64"
+        },
+        {
+          "data": 43776,
+          "position": 2816,
+          "type": "DIR64"
+        },
+        {
+          "data": 43792,
+          "position": 2832,
+          "type": "DIR64"
+        },
+        {
+          "data": 43808,
+          "position": 2848,
+          "type": "DIR64"
+        },
+        {
+          "data": 43824,
+          "position": 2864,
+          "type": "DIR64"
+        },
+        {
+          "data": 43840,
+          "position": 2880,
+          "type": "DIR64"
+        },
+        {
+          "data": 43856,
+          "position": 2896,
+          "type": "DIR64"
+        },
+        {
+          "data": 43872,
+          "position": 2912,
+          "type": "DIR64"
+        },
+        {
+          "data": 43888,
+          "position": 2928,
+          "type": "DIR64"
+        },
+        {
+          "data": 43904,
+          "position": 2944,
+          "type": "DIR64"
+        },
+        {
+          "data": 43920,
+          "position": 2960,
+          "type": "DIR64"
+        },
+        {
+          "data": 43936,
+          "position": 2976,
+          "type": "DIR64"
+        },
+        {
+          "data": 43952,
+          "position": 2992,
+          "type": "DIR64"
+        },
+        {
+          "data": 43968,
+          "position": 3008,
+          "type": "DIR64"
+        },
+        {
+          "data": 43984,
+          "position": 3024,
+          "type": "DIR64"
+        },
+        {
+          "data": 44000,
+          "position": 3040,
+          "type": "DIR64"
+        },
+        {
+          "data": 44016,
+          "position": 3056,
+          "type": "DIR64"
+        },
+        {
+          "data": 44032,
+          "position": 3072,
+          "type": "DIR64"
+        },
+        {
+          "data": 44048,
+          "position": 3088,
+          "type": "DIR64"
+        },
+        {
+          "data": 44064,
+          "position": 3104,
+          "type": "DIR64"
+        },
+        {
+          "data": 44080,
+          "position": 3120,
+          "type": "DIR64"
+        },
+        {
+          "data": 44096,
+          "position": 3136,
+          "type": "DIR64"
+        },
+        {
+          "data": 44112,
+          "position": 3152,
+          "type": "DIR64"
+        },
+        {
+          "data": 44128,
+          "position": 3168,
+          "type": "DIR64"
+        },
+        {
+          "data": 44144,
+          "position": 3184,
+          "type": "DIR64"
+        },
+        {
+          "data": 44160,
+          "position": 3200,
+          "type": "DIR64"
+        },
+        {
+          "data": 44176,
+          "position": 3216,
+          "type": "DIR64"
+        },
+        {
+          "data": 44192,
+          "position": 3232,
+          "type": "DIR64"
+        },
+        {
+          "data": 44208,
+          "position": 3248,
+          "type": "DIR64"
+        },
+        {
+          "data": 44224,
+          "position": 3264,
+          "type": "DIR64"
+        },
+        {
+          "data": 44240,
+          "position": 3280,
+          "type": "DIR64"
+        },
+        {
+          "data": 44256,
+          "position": 3296,
+          "type": "DIR64"
+        },
+        {
+          "data": 44272,
+          "position": 3312,
+          "type": "DIR64"
+        },
+        {
+          "data": 44288,
+          "position": 3328,
+          "type": "DIR64"
+        },
+        {
+          "data": 44304,
+          "position": 3344,
+          "type": "DIR64"
+        },
+        {
+          "data": 44320,
+          "position": 3360,
+          "type": "DIR64"
+        },
+        {
+          "data": 44336,
+          "position": 3376,
+          "type": "DIR64"
+        },
+        {
+          "data": 44352,
+          "position": 3392,
+          "type": "DIR64"
+        },
+        {
+          "data": 44368,
+          "position": 3408,
+          "type": "DIR64"
+        },
+        {
+          "data": 44384,
+          "position": 3424,
+          "type": "DIR64"
+        },
+        {
+          "data": 44400,
+          "position": 3440,
+          "type": "DIR64"
+        },
+        {
+          "data": 44416,
+          "position": 3456,
+          "type": "DIR64"
+        },
+        {
+          "data": 44432,
+          "position": 3472,
+          "type": "DIR64"
+        },
+        {
+          "data": 44448,
+          "position": 3488,
+          "type": "DIR64"
+        },
+        {
+          "data": 44464,
+          "position": 3504,
+          "type": "DIR64"
+        },
+        {
+          "data": 44480,
+          "position": 3520,
+          "type": "DIR64"
+        },
+        {
+          "data": 44496,
+          "position": 3536,
+          "type": "DIR64"
+        },
+        {
+          "data": 44512,
+          "position": 3552,
+          "type": "DIR64"
+        },
+        {
+          "data": 44528,
+          "position": 3568,
+          "type": "DIR64"
+        },
+        {
+          "data": 44544,
+          "position": 3584,
+          "type": "DIR64"
+        },
+        {
+          "data": 44560,
+          "position": 3600,
+          "type": "DIR64"
+        },
+        {
+          "data": 44576,
+          "position": 3616,
+          "type": "DIR64"
+        },
+        {
+          "data": 44592,
+          "position": 3632,
+          "type": "DIR64"
+        },
+        {
+          "data": 44608,
+          "position": 3648,
+          "type": "DIR64"
+        },
+        {
+          "data": 44624,
+          "position": 3664,
+          "type": "DIR64"
+        },
+        {
+          "data": 44640,
+          "position": 3680,
+          "type": "DIR64"
+        },
+        {
+          "data": 44656,
+          "position": 3696,
+          "type": "DIR64"
+        },
+        {
+          "data": 44672,
+          "position": 3712,
+          "type": "DIR64"
+        },
+        {
+          "data": 44688,
+          "position": 3728,
+          "type": "DIR64"
+        },
+        {
+          "data": 44704,
+          "position": 3744,
+          "type": "DIR64"
+        },
+        {
+          "data": 44720,
+          "position": 3760,
+          "type": "DIR64"
+        },
+        {
+          "data": 44736,
+          "position": 3776,
+          "type": "DIR64"
+        },
+        {
+          "data": 44752,
+          "position": 3792,
+          "type": "DIR64"
+        },
+        {
+          "data": 44768,
+          "position": 3808,
+          "type": "DIR64"
+        },
+        {
+          "data": 44784,
+          "position": 3824,
+          "type": "DIR64"
+        },
+        {
+          "data": 44800,
+          "position": 3840,
+          "type": "DIR64"
+        },
+        {
+          "data": 44816,
+          "position": 3856,
+          "type": "DIR64"
+        },
+        {
+          "data": 44832,
+          "position": 3872,
+          "type": "DIR64"
+        },
+        {
+          "data": 44848,
+          "position": 3888,
+          "type": "DIR64"
+        },
+        {
+          "data": 44864,
+          "position": 3904,
+          "type": "DIR64"
+        },
+        {
+          "data": 44880,
+          "position": 3920,
+          "type": "DIR64"
+        },
+        {
+          "data": 44896,
+          "position": 3936,
+          "type": "DIR64"
+        },
+        {
+          "data": 44912,
+          "position": 3952,
+          "type": "DIR64"
+        },
+        {
+          "data": 44928,
+          "position": 3968,
+          "type": "DIR64"
+        },
+        {
+          "data": 44944,
+          "position": 3984,
+          "type": "DIR64"
+        },
+        {
+          "data": 44960,
+          "position": 4000,
+          "type": "DIR64"
+        },
+        {
+          "data": 44976,
+          "position": 4016,
+          "type": "DIR64"
+        },
+        {
+          "data": 44992,
+          "position": 4032,
+          "type": "DIR64"
+        },
+        {
+          "data": 45008,
+          "position": 4048,
+          "type": "DIR64"
+        },
+        {
+          "data": 45024,
+          "position": 4064,
+          "type": "DIR64"
+        },
+        {
+          "data": 45040,
+          "position": 4080,
+          "type": "DIR64"
+        },
+        {
+          "data": 0,
+          "position": 0,
+          "type": "ABSOLUTE"
+        }
+      ],
+      "virtual_address": 106496
+    },
+    {
+      "block_size": 60,
+      "entries": [
+        {
+          "data": 40960,
+          "position": 0,
+          "type": "DIR64"
+        },
+        {
+          "data": 40976,
+          "position": 16,
+          "type": "DIR64"
+        },
+        {
+          "data": 40992,
+          "position": 32,
+          "type": "DIR64"
+        },
+        {
+          "data": 41008,
+          "position": 48,
+          "type": "DIR64"
+        },
+        {
+          "data": 41024,
+          "position": 64,
+          "type": "DIR64"
+        },
+        {
+          "data": 41040,
+          "position": 80,
+          "type": "DIR64"
+        },
+        {
+          "data": 41056,
+          "position": 96,
+          "type": "DIR64"
+        },
+        {
+          "data": 41072,
+          "position": 112,
+          "type": "DIR64"
+        },
+        {
+          "data": 41088,
+          "position": 128,
+          "type": "DIR64"
+        },
+        {
+          "data": 41104,
+          "position": 144,
+          "type": "DIR64"
+        },
+        {
+          "data": 41120,
+          "position": 160,
+          "type": "DIR64"
+        },
+        {
+          "data": 41136,
+          "position": 176,
+          "type": "DIR64"
+        },
+        {
+          "data": 41152,
+          "position": 192,
+          "type": "DIR64"
+        },
+        {
+          "data": 41168,
+          "position": 208,
+          "type": "DIR64"
+        },
+        {
+          "data": 41184,
+          "position": 224,
+          "type": "DIR64"
+        },
+        {
+          "data": 41200,
+          "position": 240,
+          "type": "DIR64"
+        },
+        {
+          "data": 41216,
+          "position": 256,
+          "type": "DIR64"
+        },
+        {
+          "data": 41232,
+          "position": 272,
+          "type": "DIR64"
+        },
+        {
+          "data": 41248,
+          "position": 288,
+          "type": "DIR64"
+        },
+        {
+          "data": 41264,
+          "position": 304,
+          "type": "DIR64"
+        },
+        {
+          "data": 41280,
+          "position": 320,
+          "type": "DIR64"
+        },
+        {
+          "data": 41296,
+          "position": 336,
+          "type": "DIR64"
+        },
+        {
+          "data": 41312,
+          "position": 352,
+          "type": "DIR64"
+        },
+        {
+          "data": 41328,
+          "position": 368,
+          "type": "DIR64"
+        },
+        {
+          "data": 41344,
+          "position": 384,
+          "type": "DIR64"
+        },
+        {
+          "data": 0,
+          "position": 0,
+          "type": "ABSOLUTE"
+        }
+      ],
+      "virtual_address": 110592
+    },
+    {
+      "block_size": 20,
+      "entries": [
+        {
+          "data": 41120,
+          "position": 160,
+          "type": "DIR64"
+        },
+        {
+          "data": 41128,
+          "position": 168,
+          "type": "DIR64"
+        },
+        {
+          "data": 44696,
+          "position": 3736,
+          "type": "DIR64"
+        },
+        {
+          "data": 44720,
+          "position": 3760,
+          "type": "DIR64"
+        },
+        {
+          "data": 44728,
+          "position": 3768,
+          "type": "DIR64"
+        },
+        {
+          "data": 0,
+          "position": 0,
+          "type": "ABSOLUTE"
+        }
+      ],
+      "virtual_address": 122880
+    },
+    {
+      "block_size": 72,
+      "entries": [
+        {
+          "data": 41296,
+          "position": 336,
+          "type": "DIR64"
+        },
+        {
+          "data": 41368,
+          "position": 408,
+          "type": "DIR64"
+        },
+        {
+          "data": 41400,
+          "position": 440,
+          "type": "DIR64"
+        },
+        {
+          "data": 41432,
+          "position": 472,
+          "type": "DIR64"
+        },
+        {
+          "data": 41464,
+          "position": 504,
+          "type": "DIR64"
+        },
+        {
+          "data": 41496,
+          "position": 536,
+          "type": "DIR64"
+        },
+        {
+          "data": 41544,
+          "position": 584,
+          "type": "DIR64"
+        },
+        {
+          "data": 41568,
+          "position": 608,
+          "type": "DIR64"
+        },
+        {
+          "data": 41576,
+          "position": 616,
+          "type": "DIR64"
+        },
+        {
+          "data": 41584,
+          "position": 624,
+          "type": "DIR64"
+        },
+        {
+          "data": 41640,
+          "position": 680,
+          "type": "DIR64"
+        },
+        {
+          "data": 41648,
+          "position": 688,
+          "type": "DIR64"
+        },
+        {
+          "data": 41672,
+          "position": 712,
+          "type": "DIR64"
+        },
+        {
+          "data": 42296,
+          "position": 1336,
+          "type": "DIR64"
+        },
+        {
+          "data": 43088,
+          "position": 2128,
+          "type": "DIR64"
+        },
+        {
+          "data": 43096,
+          "position": 2136,
+          "type": "DIR64"
+        },
+        {
+          "data": 43104,
+          "position": 2144,
+          "type": "DIR64"
+        },
+        {
+          "data": 43112,
+          "position": 2152,
+          "type": "DIR64"
+        },
+        {
+          "data": 43120,
+          "position": 2160,
+          "type": "DIR64"
+        },
+        {
+          "data": 43128,
+          "position": 2168,
+          "type": "DIR64"
+        },
+        {
+          "data": 43136,
+          "position": 2176,
+          "type": "DIR64"
+        },
+        {
+          "data": 43144,
+          "position": 2184,
+          "type": "DIR64"
+        },
+        {
+          "data": 43152,
+          "position": 2192,
+          "type": "DIR64"
+        },
+        {
+          "data": 43160,
+          "position": 2200,
+          "type": "DIR64"
+        },
+        {
+          "data": 43176,
+          "position": 2216,
+          "type": "DIR64"
+        },
+        {
+          "data": 43184,
+          "position": 2224,
+          "type": "DIR64"
+        },
+        {
+          "data": 43192,
+          "position": 2232,
+          "type": "DIR64"
+        },
+        {
+          "data": 43200,
+          "position": 2240,
+          "type": "DIR64"
+        },
+        {
+          "data": 43208,
+          "position": 2248,
+          "type": "DIR64"
+        },
+        {
+          "data": 43216,
+          "position": 2256,
+          "type": "DIR64"
+        },
+        {
+          "data": 43224,
+          "position": 2264,
+          "type": "DIR64"
+        },
+        {
+          "data": 43232,
+          "position": 2272,
+          "type": "DIR64"
+        }
+      ],
+      "virtual_address": 135168
+    },
+    {
+      "block_size": 16,
+      "entries": [
+        {
+          "data": 41024,
+          "position": 64,
+          "type": "DIR64"
+        },
+        {
+          "data": 41064,
+          "position": 104,
+          "type": "DIR64"
+        },
+        {
+          "data": 41104,
+          "position": 144,
+          "type": "DIR64"
+        },
+        {
+          "data": 41152,
+          "position": 192,
+          "type": "DIR64"
+        }
+      ],
+      "virtual_address": 200704
+    }
+  ],
+  "rich_header": {
+    "entries": [
+      {
+        "build_id": 24215,
+        "count": 1,
+        "id": 4128
+      },
+      {
+        "build_id": 24215,
+        "count": 2,
+        "id": 4240
+      },
+      {
+        "build_id": 0,
+        "count": 149,
+        "id": 4096
+      },
+      {
+        "build_id": 30729,
+        "count": 11,
+        "id": 37632
+      },
+      {
+        "build_id": 24123,
+        "count": 20,
+        "id": 4160
+      },
+      {
+        "build_id": 24123,
+        "count": 34,
+        "id": 4176
+      },
+      {
+        "build_id": 24123,
+        "count": 6,
+        "id": 4144
+      },
+      {
+        "build_id": 40116,
+        "count": 13,
+        "id": 61952
+      },
+      {
+        "build_id": 40116,
+        "count": 123,
+        "id": 62208
+      },
+      {
+        "build_id": 40116,
+        "count": 4,
+        "id": 61696
+      },
+      {
+        "build_id": 0,
+        "count": 0,
+        "id": 0
+      }
+    ],
+    "key": 1435415555
+  },
+  "sections": [
+    {
+      "characteristics": [
+        "CNT_CODE",
+        "MEM_EXECUTE",
+        "MEM_READ"
+      ],
+      "entropy": 6.49549,
+      "name": ".text",
+      "offset": 1024,
+      "pointerto_relocation": 0,
+      "size": 83456,
+      "virtual_address": 4096,
+      "virtual_size": 83152
+    },
+    {
+      "characteristics": [
+        "CNT_INITIALIZED_DATA",
+        "MEM_READ"
+      ],
+      "entropy": 5.19009,
+      "name": ".rdata",
+      "offset": 84480,
+      "pointerto_relocation": 0,
+      "size": 45056,
+      "virtual_address": 90112,
+      "virtual_size": 44846
+    },
+    {
+      "characteristics": [
+        "CNT_INITIALIZED_DATA",
+        "MEM_READ",
+        "MEM_WRITE"
+      ],
+      "entropy": 1.21448,
+      "name": ".data",
+      "offset": 129536,
+      "pointerto_relocation": 0,
+      "size": 66048,
+      "virtual_address": 135168,
+      "virtual_size": 2826416
+    },
+    {
+      "characteristics": [
+        "CNT_INITIALIZED_DATA",
+        "MEM_READ"
+      ],
+      "entropy": 5.00102,
+      "name": ".pdata",
+      "offset": 195584,
+      "pointerto_relocation": 0,
+      "size": 4608,
+      "virtual_address": 2965504,
+      "virtual_size": 4296
+    },
+    {
+      "characteristics": [
+        "CNT_INITIALIZED_DATA",
+        "MEM_READ"
+      ],
+      "entropy": 3.25425,
+      "name": ".gfids",
+      "offset": 200192,
+      "pointerto_relocation": 0,
+      "size": 512,
+      "virtual_address": 2973696,
+      "virtual_size": 188
+    },
+    {
+      "characteristics": [
+        "CNT_INITIALIZED_DATA",
+        "MEM_DISCARDABLE",
+        "MEM_READ"
+      ],
+      "entropy": 5.38767,
+      "name": ".reloc",
+      "offset": 200704,
+      "pointerto_relocation": 0,
+      "size": 2048,
+      "virtual_address": 2977792,
+      "virtual_size": 1596
+    }
+  ]
+}

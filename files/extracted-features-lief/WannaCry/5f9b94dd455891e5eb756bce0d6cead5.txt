@@ -1,0 +1,259 @@
+Dos Header
+==========
+Magic:                        5a4d
+Used Bytes In The LastPage:   90
+File Size In Pages:           3
+Number Of Relocation:         0
+Header Size In Paragraphs:    4
+Minimum Extra Paragraphs:     0
+Maximum Extra Paragraphs:     ffff
+Initial Relative SS:          0
+Initial SP:                   b8
+Checksum:                     0
+Initial IP:                   0
+Initial Relative CS:          0
+Address Of Relocation Table:  40
+Overlay Number:               0
+OEM id:                       0
+OEM info:                     0
+Address Of New Exe Header:    e0
+
+Rich Header
+===========
+Key: 72c7526f
+  - ID: 0x6000 Build ID: 0x6c70 Count: 1
+  - ID: 0xb000 Build ID: 0x2636 Count: 2
+  - ID: 0x1000 Build ID: 0x0000 Count: 85
+  - ID: 0x1300 Build ID: 0x1f62 Count: 11
+  - ID: 0x4000 Build ID: 0x1f6f Count: 2
+  - ID: 0xa000 Build ID: 0x1f6f Count: 11
+  - ID: 0xe000 Build ID: 0x1c83 Count: 2
+  - ID: 0x0000 Build ID: 0x0000 Count: 0
+
+
+Header
+======
+Signature:                    50 45 0 0 
+Machine:                      I386
+Number Of Sections:           4
+Pointer To Symbol Table:      0
+Number Of Symbols:            0
+Size Of Optional Header:      e0
+Characteristics:              RELOCS_STRIPPED - EXECUTABLE_IMAGE - LINE_NUMS_STRIPPED - LOCAL_SYMS_STRIPPED - CHARA_32BIT_MACHINE
+Time Date Stamp:              590be4c6
+
+Optional Header
+===============
+Magic:                           10b
+Major Linker Version:            6
+Minor Linker Version:            0
+Size Of Code:                    5000
+Size Of Initialized Data:        4b3000
+Size Of Uninitialized Data:      0
+Address Of Entry Point:          51c0
+Base Of Code:                    1000
+Base Of Data:                    6000
+Image Base:                      400000
+Section Alignment:               1000
+File Alignment:                  1000
+Major Operating System Version:  4
+Minor Operating System Version:  0
+Major Image Version:             0
+Minor Image Version:             0
+Major Subsystem Version:         4
+Minor Subsystem Version:         0
+Win32 Version Value:             0
+Size Of Image:                   4b9000
+Size Of Headers:                 1000
+CheckSum:                        0
+Subsystem:                       WINDOWS_GUI
+DLL Characteristics:             
+Size Of Stack Reserve:           100000
+Size Of Stack Commit:            1000
+Size Of Heap Reserve:            100000
+Size Of Heap Commit:             1000
+Loader Flags:                    0
+Number Of RVA And Size:          10
+
+Data directories
+================
+Data directory "EXPORT_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "IMPORT_TABLE"
+RVA: 0x   6270
+Size: 0x  8c
+Section:  .rdata
+
+Data directory "RESOURCE_TABLE"
+RVA: 0x   50000
+Size: 0x  4685a8
+Section:  .rsrc
+
+Data directory "EXCEPTION_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "CERTIFICATE_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "BASE_RELOCATION_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "DEBUG"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "ARCHITECTURE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "GLOBAL_PTR"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "TLS_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "LOAD_CONFIG_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "BOUND_IMPORT"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "IAT"
+RVA: 0x   6000
+Size: 0x  164
+Section:  .rdata
+
+Data directory "DELAY_IMPORT_DESCRIPTOR"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "CLR_RUNTIME_HEADER"
+RVA: 0x   0
+Size: 0x  0
+
+
+Sections
+========
+.text     436a      1000      5000      1000      0         6.61428   CNT_CODE - MEM_EXECUTE - MEM_READ
+.rdata    95e       6000      1000      6000      0         4.80386   CNT_INITIALIZED_DATA - MEM_READ
+.data     48e84     7000      49000     7000      0         7.30404   CNT_INITIALIZED_DATA - MEM_READ - MEM_WRITE
+.rsrc     4685a8    50000     469000    50000     0         7.98233   CNT_INITIALIZED_DATA - MEM_READ
+
+Imports
+=======
+KERNEL32.dll        6334      6038      0         0         
+	 - TerminateThread                  6554                6554                29f                 
+	 - WaitForSingleObject              6566                6566                2ce                 
+	 - GetCurrentThreadId               657c                657c                fa                  
+	 - GetCurrentThread                 6592                6592                f9                  
+	 - GetTickCount                     65a6                65a6                16d                 
+	 - ExitProcess                      65b6                65b6                7d                  
+	 - WideCharToMultiByte              65c4                65c4                2d2                 
+	 - Sleep                            654c                654c                296                 
+	 - GetLocalTime                     65f0                65f0                11b                 
+	 - GetProcAddress                   6600                6600                13e                 
+	 - GetLastError                     6612                6612                11a                 
+	 - LoadLibraryA                     6622                6622                1c2                 
+	 - GetFileAttributesA               6632                6632                10d                 
+	 - CopyFileA                        6648                6648                28                  
+	 - CreateDirectoryA                 6654                6654                2d                  
+	 - EnterCriticalSection             6534                6534                66                  
+	 - LeaveCriticalSection             651c                651c                1c1                 
+	 - InitializeCriticalSection        6500                6500                1aa                 
+	 - CreateProcessA                   64ee                64ee                44                  
+	 - MoveFileExA                      64e0                64e0                1de                 
+	 - FindResourceA                    64d0                64d0                a3                  
+	 - LoadResource                     64c0                64c0                1c7                 
+	 - LockResource                     64b0                64b0                1d5                 
+	 - SizeofResource                   649e                649e                295                 
+	 - CreateFileA                      6490                6490                34                  
+	 - WriteFile                        6484                6484                2df                 
+	 - CloseHandle                      6476                6476                1b                  
+	 - MultiByteToWideChar              65da                65da                1e4                 
+	 - GetModuleFileNameA               6460                6460                124                 
+	 - GetModuleHandleA                 6938                6938                126                 
+	 - GetStartupInfoA                  694c                694c                150                 
+
+ADVAPI32.dll        62fc      6000      0         0         
+	 - ControlService                   6760                6760                35                  
+	 - StartServiceA                    6750                6750                1b2                 
+	 - DeleteService                    6740                6740                78                  
+	 - OpenSCManagerA                   672e                672e                145                 
+	 - OpenServiceA                     671e                671e                147                 
+	 - CloseServiceHandle               6708                6708                34                  
+	 - StartServiceCtrlDispatcherA      66ea                66ea                1b3                 
+	 - RegisterServiceCtrlHandlerA      66cc                66cc                18e                 
+	 - ChangeServiceConfig2A            66b4                66b4                2b                  
+	 - SetServiceStatus                 66a0                66a0                1ae                 
+	 - CryptGenRandom                   668e                668e                5f                  
+	 - CryptAcquireContextA             6676                6676                4e                  
+	 - CreateServiceA                   6772                6772                4c                  
+
+WS2_32.dll          6428      612c      0         0         
+	 - 80000013            80000013            0                   
+	 - 80000010            80000010            0                   
+	 - 8000006f            8000006f            0                   
+	 - 8000000f            8000000f            0                   
+	 - 8000000b            8000000b            0                   
+	 - 8000000c            8000000c            0                   
+	 - 80000009            80000009            0                   
+	 - 80000017            80000017            0                   
+	 - 8000000a            8000000a            0                   
+	 - 80000004            80000004            0                   
+	 - 80000012            80000012            0                   
+	 - 80000073            80000073            0                   
+	 - 80000003            80000003            0                   
+
+NETAPI32.dll        641c      6120      0         0         
+	 - NetUserEnum                      67b2                67b2                c1                  
+	 - NetApiBufferFree                 679e                679e                48                  
+
+MPR.dll             63b4      60b8      0         0         
+	 - WNetCancelConnection2A           67ce                67ce                c                   
+	 - WNetAddConnection2A              67e8                67e8                6                   
+
+MSVCRT.dll          63c0      60c4      0         0         
+	 - _except_handler3                 6916                6916                ca                  
+	 - __set_app_type                   6904                6904                81                  
+	 - __p__fmode                       68f6                68f6                6f                  
+	 - __p__commode                     68e6                68e6                6a                  
+	 - _controlfp                       692a                692a                b7                  
+	 - __setusermatherr                 68c2                68c2                83                  
+	 - _initterm                        68b6                68b6                10f                 
+	 - __getmainargs                    68a6                68a6                58                  
+	 - _acmdln                          689c                689c                8f                  
+	 - exit                             6894                6894                249                 
+	 - _XcptFilter                      6886                6886                48                  
+	 - _adjust_fdiv                     68d6                68d6                9d                  
+	 - _beginthreadex                   6832                6832                a6                  
+	 - _endthreadex                     6806                6806                c5                  
+	 - strncpy                          6816                6816                2c1                 
+	 - sprintf                          6820                6820                2b2                 
+	 - rand                             682a                682a                2a6                 
+	 - _exit                            687e                687e                d3                  
+	 - srand                            6844                6844                2b4                 
+	 - time                             684c                684c                2d0                 
+	 - __CxxFrameHandler                6854                6854                49                  
+	 - printf                           6868                6868                29e                 
+
+
+Resources
+=========
+  [[36mDirectory[0m] [44mT[0m
+    [[36mDirectory[0m] ID: 101
+
+
+
+Symbols
+=======
+
+

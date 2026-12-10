@@ -1,0 +1,560 @@
+{
+  "data_directories": [
+    {
+      "RVA": 0,
+      "size": 0,
+      "type": "EXPORT_TABLE"
+    },
+    {
+      "RVA": 29452,
+      "section": ".rdata",
+      "size": 80,
+      "type": "IMPORT_TABLE"
+    },
+    {
+      "RVA": 0,
+      "size": 0,
+      "type": "RESOURCE_TABLE"
+    },
+    {
+      "RVA": 0,
+      "size": 0,
+      "type": "EXCEPTION_TABLE"
+    },
+    {
+      "RVA": 0,
+      "size": 0,
+      "type": "CERTIFICATE_TABLE"
+    },
+    {
+      "RVA": 110592,
+      "section": ".reloc",
+      "size": 768,
+      "type": "BASE_RELOCATION_TABLE"
+    },
+    {
+      "RVA": 0,
+      "size": 0,
+      "type": "DEBUG"
+    },
+    {
+      "RVA": 0,
+      "size": 0,
+      "type": "ARCHITECTURE"
+    },
+    {
+      "RVA": 0,
+      "size": 0,
+      "type": "GLOBAL_PTR"
+    },
+    {
+      "RVA": 0,
+      "size": 0,
+      "type": "TLS_TABLE"
+    },
+    {
+      "RVA": 29288,
+      "section": ".rdata",
+      "size": 64,
+      "type": "LOAD_CONFIG_TABLE"
+    },
+    {
+      "RVA": 0,
+      "size": 0,
+      "type": "BOUND_IMPORT"
+    },
+    {
+      "RVA": 24576,
+      "section": ".rdata",
+      "size": 184,
+      "type": "IAT"
+    },
+    {
+      "RVA": 0,
+      "size": 0,
+      "type": "DELAY_IMPORT_DESCRIPTOR"
+    },
+    {
+      "RVA": 0,
+      "size": 0,
+      "type": "CLR_RUNTIME_HEADER"
+    }
+  ],
+  "dos_header": {
+    "addressof_new_exeheader": 216,
+    "addressof_relocation_table": 64,
+    "checksum": 0,
+    "file_size_in_pages": 3,
+    "header_size_in_paragraphs": 4,
+    "initial_ip": 0,
+    "initial_relative_cs": 0,
+    "initial_relative_ss": 0,
+    "initial_sp": 184,
+    "magic": 23117,
+    "maximum_extra_paragraphs": 65535,
+    "minimum_extra_paragraphs": 0,
+    "numberof_relocation": 0,
+    "oem_id": 0,
+    "oem_info": 0,
+    "overlay_number": 0,
+    "used_bytes_in_last_page": 144
+  },
+  "entrypoint": 4199353,
+  "header": {
+    "characteristics": 258,
+    "machine": "I386",
+    "numberof_sections": 4,
+    "numberof_symbols": 0,
+    "pointerto_symbol_table": 0,
+    "signature": [
+      80,
+      69,
+      0,
+      0
+    ],
+    "sizeof_optional_header": 224,
+    "time_date_stamp": 1487878104
+  },
+  "imports": [
+    {
+      "entries": [
+        {
+          "data": 30102,
+          "hint": 920,
+          "iat_value": 30102,
+          "name": "Process32NextW"
+        },
+        {
+          "data": 30120,
+          "hint": 190,
+          "iat_value": 30120,
+          "name": "CreateToolhelp32Snapshot"
+        },
+        {
+          "data": 30148,
+          "hint": 646,
+          "iat_value": 30148,
+          "name": "GetThreadContext"
+        },
+        {
+          "data": 30168,
+          "hint": 1032,
+          "iat_value": 30168,
+          "name": "RemoveVectoredExceptionHandler"
+        },
+        {
+          "data": 30202,
+          "hint": 1189,
+          "iat_value": 30202,
+          "name": "SetUnhandledExceptionFilter"
+        },
+        {
+          "data": 30232,
+          "hint": 831,
+          "iat_value": 30232,
+          "name": "LoadLibraryW"
+        },
+        {
+          "data": 30248,
+          "hint": 14,
+          "iat_value": 30248,
+          "name": "AddVectoredExceptionHandler"
+        },
+        {
+          "data": 30084,
+          "hint": 918,
+          "iat_value": 30084,
+          "name": "Process32FirstW"
+        },
+        {
+          "data": 30064,
+          "hint": 1216,
+          "iat_value": 30064,
+          "name": "TerminateProcess"
+        },
+        {
+          "data": 30050,
+          "hint": 896,
+          "iat_value": 30050,
+          "name": "OpenProcess"
+        },
+        {
+          "data": 30032,
+          "hint": 168,
+          "iat_value": 30032,
+          "name": "CreateProcessW"
+        },
+        {
+          "data": 30016,
+          "hint": 1265,
+          "iat_value": 30016,
+          "name": "VirtualQuery"
+        },
+        {
+          "data": 29996,
+          "hint": 536,
+          "iat_value": 29996,
+          "name": "GetModuleHandleW"
+        },
+        {
+          "data": 29976,
+          "hint": 448,
+          "iat_value": 29976,
+          "name": "GetCurrentProcess"
+        },
+        {
+          "data": 29958,
+          "hint": 586,
+          "iat_value": 29958,
+          "name": "GetProcessHeap"
+        },
+        {
+          "data": 29946,
+          "hint": 719,
+          "iat_value": 29946,
+          "name": "HeapFree"
+        },
+        {
+          "data": 29934,
+          "hint": 715,
+          "iat_value": 29934,
+          "name": "HeapAlloc"
+        },
+        {
+          "data": 29914,
+          "hint": 533,
+          "iat_value": 29914,
+          "name": "GetModuleHandleA"
+        },
+        {
+          "data": 29896,
+          "hint": 581,
+          "iat_value": 29896,
+          "name": "GetProcAddress"
+        },
+        {
+          "data": 29874,
+          "hint": 532,
+          "iat_value": 29874,
+          "name": "GetModuleFileNameW"
+        },
+        {
+          "data": 29866,
+          "hint": 1202,
+          "iat_value": 29866,
+          "name": "Sleep"
+        },
+        {
+          "data": 29848,
+          "hint": 391,
+          "iat_value": 29848,
+          "name": "GetCommandLineW"
+        },
+        {
+          "data": 29834,
+          "hint": 281,
+          "iat_value": 29834,
+          "name": "ExitProcess"
+        },
+        {
+          "data": 29820,
+          "hint": 214,
+          "iat_value": 29820,
+          "name": "DeleteFileW"
+        },
+        {
+          "data": 29806,
+          "hint": 82,
+          "iat_value": 29806,
+          "name": "CloseHandle"
+        },
+        {
+          "data": 29790,
+          "hint": 1257,
+          "iat_value": 29790,
+          "name": "VirtualAlloc"
+        },
+        {
+          "data": 29776,
+          "hint": 143,
+          "iat_value": 29776,
+          "name": "CreateFileW"
+        },
+        {
+          "data": 29764,
+          "hint": 960,
+          "iat_value": 29764,
+          "name": "ReadFile"
+        },
+        {
+          "data": 29750,
+          "hint": 1260,
+          "iat_value": 29750,
+          "name": "VirtualFree"
+        },
+        {
+          "data": 29730,
+          "hint": 452,
+          "iat_value": 29730,
+          "name": "GetCurrentThread"
+        },
+        {
+          "data": 29716,
+          "hint": 496,
+          "iat_value": 29716,
+          "name": "GetFileSize"
+        },
+        {
+          "data": 30528,
+          "hint": 1235,
+          "iat_value": 30528,
+          "name": "UnhandledExceptionFilter"
+        },
+        {
+          "data": 30500,
+          "hint": 772,
+          "iat_value": 30500,
+          "name": "IsProcessorFeaturePresent"
+        },
+        {
+          "data": 30480,
+          "hint": 768,
+          "iat_value": 30480,
+          "name": "IsDebuggerPresent"
+        },
+        {
+          "data": 30468,
+          "hint": 1048,
+          "iat_value": 30468,
+          "name": "RtlUnwind"
+        }
+      ],
+      "forwarder_chain": 0,
+      "import_address_table_rva": 24608,
+      "import_lookup_table_rva": 29564,
+      "name": "KERNEL32.dll",
+      "timedatestamp": 0
+    },
+    {
+      "entries": [
+        {
+          "data": 30292,
+          "hint": 250,
+          "iat_value": 30292,
+          "name": "FindWindowW"
+        }
+      ],
+      "forwarder_chain": 0,
+      "import_address_table_rva": 24752,
+      "import_lookup_table_rva": 29708,
+      "name": "USER32.dll",
+      "timedatestamp": 0
+    },
+    {
+      "entries": [
+        {
+          "data": 30338,
+          "hint": 177,
+          "iat_value": 30338,
+          "name": "CryptAcquireContextW"
+        },
+        {
+          "data": 30438,
+          "hint": 357,
+          "iat_value": 30438,
+          "name": "GetUserNameW"
+        },
+        {
+          "data": 30422,
+          "hint": 200,
+          "iat_value": 30422,
+          "name": "CryptHashData"
+        },
+        {
+          "data": 30402,
+          "hint": 182,
+          "iat_value": 30402,
+          "name": "CryptDestroyHash"
+        },
+        {
+          "data": 30384,
+          "hint": 179,
+          "iat_value": 30384,
+          "name": "CryptCreateHash"
+        },
+        {
+          "data": 30362,
+          "hint": 203,
+          "iat_value": 30362,
+          "name": "CryptReleaseContext"
+        },
+        {
+          "data": 30318,
+          "hint": 196,
+          "iat_value": 30318,
+          "name": "CryptGetHashParam"
+        }
+      ],
+      "forwarder_chain": 0,
+      "import_address_table_rva": 24576,
+      "import_lookup_table_rva": 29532,
+      "name": "ADVAPI32.dll",
+      "timedatestamp": 0
+    }
+  ],
+  "load_configuration": {
+    "characteristics": 72,
+    "critical_section_default_timeout": 0,
+    "csd_version": 0,
+    "decommit_free_block_threshold": 0,
+    "decommit_total_free_threshold": 0,
+    "editlist": 0,
+    "global_flags_clear": 0,
+    "global_flags_set": 0,
+    "lock_prefix_table": 0,
+    "major_version": 0,
+    "maximum_allocation_size": 0,
+    "minor_version": 0,
+    "process_affinity_mask": 0,
+    "process_heap_flags": 0,
+    "reserved1": 0,
+    "security_cookie": 4302800,
+    "timedatestamp": 0,
+    "version": "UNKNOWN",
+    "virtual_memory_threshold": 0
+  },
+  "optional_header": {
+    "addressof_entrypoint": 5049,
+    "baseof_code": 4096,
+    "baseof_data": 24576,
+    "checksum": 0,
+    "dll_characteristics": 33024,
+    "file_alignment": 512,
+    "imagebase": 4194304,
+    "loader_flags": 0,
+    "magic": "PE32",
+    "major_image_version": 1,
+    "major_linker_version": 12,
+    "major_operating_system_version": 5,
+    "major_subsystem_version": 5,
+    "minor_image_version": 0,
+    "minor_linker_version": 0,
+    "minor_operating_system_version": 1,
+    "minor_subsystem_version": 1,
+    "numberof_rva_and_size": 16,
+    "section_alignment": 4096,
+    "sizeof_code": 18432,
+    "sizeof_headers": 1024,
+    "sizeof_heap_commit": 4096,
+    "sizeof_heap_reserve": 1048576,
+    "sizeof_image": 114688,
+    "sizeof_initialized_data": 84992,
+    "sizeof_stack_commit": 4096,
+    "sizeof_stack_reserve": 1048576,
+    "sizeof_uninitialized_data": 0,
+    "subsystem": "WINDOWS_GUI",
+    "win32_version_value": 0
+  },
+  "rich_header": {
+    "entries": [
+      {
+        "build_id": 21005,
+        "count": 1,
+        "id": 56832
+      },
+      {
+        "build_id": 21005,
+        "count": 17,
+        "id": 58624
+      },
+      {
+        "build_id": 20806,
+        "count": 10,
+        "id": 57344
+      },
+      {
+        "build_id": 20806,
+        "count": 4,
+        "id": 57088
+      },
+      {
+        "build_id": 0,
+        "count": 123,
+        "id": 4096
+      },
+      {
+        "build_id": 30729,
+        "count": 11,
+        "id": 37632
+      },
+      {
+        "build_id": 0,
+        "count": 1,
+        "id": 0
+      },
+      {
+        "build_id": 0,
+        "count": 0,
+        "id": 0
+      }
+    ],
+    "key": 1495291500
+  },
+  "sections": [
+    {
+      "characteristics": [
+        "CNT_CODE",
+        "MEM_EXECUTE",
+        "MEM_READ"
+      ],
+      "entropy": 6.27537,
+      "name": ".text",
+      "offset": 1024,
+      "pointerto_relocation": 0,
+      "size": 18432,
+      "virtual_address": 4096,
+      "virtual_size": 18129
+    },
+    {
+      "characteristics": [
+        "CNT_INITIALIZED_DATA",
+        "MEM_READ"
+      ],
+      "entropy": 6.19947,
+      "name": ".rdata",
+      "offset": 19456,
+      "pointerto_relocation": 0,
+      "size": 6144,
+      "virtual_address": 24576,
+      "virtual_size": 5980
+    },
+    {
+      "characteristics": [
+        "CNT_INITIALIZED_DATA",
+        "MEM_READ",
+        "MEM_WRITE"
+      ],
+      "entropy": 3.99993,
+      "name": ".data",
+      "offset": 25600,
+      "pointerto_relocation": 0,
+      "size": 75776,
+      "virtual_address": 32768,
+      "virtual_size": 77808
+    },
+    {
+      "characteristics": [
+        "CNT_INITIALIZED_DATA",
+        "MEM_DISCARDABLE",
+        "MEM_READ"
+      ],
+      "entropy": -0.0,
+      "name": ".reloc",
+      "offset": 101376,
+      "pointerto_relocation": 0,
+      "size": 1024,
+      "virtual_address": 110592,
+      "virtual_size": 768
+    }
+  ]
+}

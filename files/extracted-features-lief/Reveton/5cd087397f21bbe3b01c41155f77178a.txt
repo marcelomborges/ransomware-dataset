@@ -1,0 +1,547 @@
+Dos Header
+==========
+Magic:                        5a4d
+Used Bytes In The LastPage:   90
+File Size In Pages:           3
+Number Of Relocation:         0
+Header Size In Paragraphs:    4
+Minimum Extra Paragraphs:     0
+Maximum Extra Paragraphs:     ffff
+Initial Relative SS:          0
+Initial SP:                   b8
+Checksum:                     0
+Initial IP:                   0
+Initial Relative CS:          0
+Address Of Relocation Table:  40
+Overlay Number:               0
+OEM id:                       0
+OEM info:                     0
+Address Of New Exe Header:    e0
+
+Rich Header
+===========
+Key: c97da981
+  - ID: 0x5a00 Build ID: 0x8830 Count: 1
+  - ID: 0x5e00 Build ID: 0x8830 Count: 1
+  - ID: 0x5f00 Build ID: 0x88e0 Count: 17
+  - ID: 0x1000 Build ID: 0x0000 Count: 52
+  - ID: 0x5d00 Build ID: 0x8830 Count: 7
+  - ID: 0xf000 Build ID: 0x8830 Count: 1
+  - ID: 0x0000 Build ID: 0x0000 Count: 0
+
+
+Header
+======
+Signature:                    50 45 0 0 
+Machine:                      I386
+Number Of Sections:           5
+Pointer To Symbol Table:      0
+Number Of Symbols:            0
+Size Of Optional Header:      e0
+Characteristics:              EXECUTABLE_IMAGE - CHARA_32BIT_MACHINE - DLL
+Time Date Stamp:              3d50f733
+
+Optional Header
+===============
+Magic:                           10b
+Major Linker Version:            7
+Minor Linker Version:            a
+Size Of Code:                    14000
+Size Of Initialized Data:        4e000
+Size Of Uninitialized Data:      0
+Address Of Entry Point:          28a0
+Base Of Code:                    1000
+Base Of Data:                    15000
+Image Base:                      400000
+Section Alignment:               1000
+File Alignment:                  1000
+Major Operating System Version:  4
+Minor Operating System Version:  0
+Major Image Version:             0
+Minor Image Version:             0
+Major Subsystem Version:         4
+Minor Subsystem Version:         0
+Win32 Version Value:             0
+Size Of Image:                   63000
+Size Of Headers:                 1000
+CheckSum:                        3c87e
+Subsystem:                       WINDOWS_GUI
+DLL Characteristics:             
+Size Of Stack Reserve:           100000
+Size Of Stack Commit:            1000
+Size Of Heap Reserve:            100000
+Size Of Heap Commit:             1000
+Loader Flags:                    0
+Number Of RVA And Size:          10
+
+Data directories
+================
+Data directory "EXPORT_TABLE"
+RVA: 0x   251f0
+Size: 0x  d9
+Section:  .rdata
+
+Data directory "IMPORT_TABLE"
+RVA: 0x   24eb0
+Size: 0x  3c
+Section:  .rdata
+
+Data directory "RESOURCE_TABLE"
+RVA: 0x   61000
+Size: 0x  8b8
+Section:  .rsrc
+
+Data directory "EXCEPTION_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "CERTIFICATE_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "BASE_RELOCATION_TABLE"
+RVA: 0x   62000
+Size: 0x  1c8
+Section:  .reloc
+
+Data directory "DEBUG"
+RVA: 0x   15090
+Size: 0x  1c
+Section:  .rdata
+
+Data directory "ARCHITECTURE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "GLOBAL_PTR"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "TLS_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "LOAD_CONFIG_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "BOUND_IMPORT"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "IAT"
+RVA: 0x   15000
+Size: 0x  90
+Section:  .rdata
+
+Data directory "DELAY_IMPORT_DESCRIPTOR"
+RVA: 0x   24de8
+Size: 0x  40
+Section:  .rdata
+
+Data directory "CLR_RUNTIME_HEADER"
+RVA: 0x   0
+Size: 0x  0
+
+
+Sections
+========
+.text     133c9     1000      14000     1000      0         7.82969   CNT_CODE - MEM_EXECUTE - MEM_READ
+.rdata    102c9     15000     11000     15000     0         7.1865    CNT_INITIALIZED_DATA - MEM_READ
+.data     3a300     26000     12000     26000     0         7.02132   CNT_INITIALIZED_DATA - MEM_READ - MEM_WRITE
+.rsrc     8b8       61000     1000      38000     0         4.44647   CNT_INITIALIZED_DATA - MEM_READ
+.reloc    5f8       62000     1000      39000     0         2.64814   CNT_INITIALIZED_DATA - MEM_DISCARDABLE - MEM_READ
+
+Imports
+=======
+KERNEL32.dll        24eec     15000     0         0         
+	 - Sleep                            24f7c               24f7c               33e                 
+	 - GetSystemInfo                    24f84               24f84               1b8                 
+	 - VirtualProtect                   24f94               24f94               370                 
+	 - GetVersionExW                    24fa6               24fa6               1dc                 
+	 - UnhandledExceptionFilter         24fb6               24fb6               357                 
+	 - GetCurrentProcess                24fd2               24fd2               13b                 
+	 - GetSystemTimeAsFileTime          24fe6               24fe6               1bd                 
+	 - GetCurrentThreadId               25000               25000               13e                 
+	 - GetTickCount                     25016               25016               1d1                 
+	 - QueryPerformanceCounter          25026               25026               291                 
+	 - lstrcpyW                         25040               25040               3ae                 
+	 - FindResourceW                    2504c               2504c               e2                  
+	 - LoadResource                     2505c               2505c               246                 
+	 - SizeofResource                   2506c               2506c               33d                 
+	 - lstrlenA                         2507e               2507e               3b3                 
+	 - GetProcAddress                   2508a               2508a               197                 
+	 - FreeLibrary                      2509c               2509c               f0                  
+	 - GetModuleFileNameW               250aa               250aa               174                 
+	 - HeapDestroy                      250c0               250c0               206                 
+	 - lstrcpynW                        250ce               250ce               3b1                 
+	 - InitializeCriticalSection        250da               250da               215                 
+	 - LeaveCriticalSection             250f6               250f6               240                 
+	 - EnterCriticalSection             2510e               2510e               96                  
+	 - GetLastError                     25126               25126               168                 
+	 - ExitThread                       25136               25136               b7                  
+	 - IsBadReadPtr                     25144               25144               224                 
+	 - PulseEvent                       25154               25154               289                 
+	 - WriteFile                        25162               25162               38b                 
+	 - FormatMessageW                   2516e               2516e               ec                  
+	 - LoadLibraryA                     251ce               251ce               241                 
+	 - InterlockedExchange              251b8               251b8               21a                 
+	 - LocalAlloc                       251aa               251aa               247                 
+	 - RaiseException                   251de               251de               296                 
+
+SHLWAPI.dll         24f74     15088     0         0         
+	 - PathCombineW                     2518e               2518e               23                  
+
+
+Debug
+=====
+Characteristics:    0
+Timestamp:          3fdd0dda
+Major version:      0
+Minor version:      0
+Type:               CODEVIEW
+Size of data:       21
+Address of rawdata: 1a22c
+Pointer to rawdata: 1a22c
+
+Code View Signature:  PDB_70
+
+
+
+Relocations
+===========
+2000      a4        
+    - HIGHLOW   6a3   
+    - HIGHLOW   6bf   
+    - HIGHLOW   79d   
+    - HIGHLOW   851   
+    - HIGHLOW   861   
+    - HIGHLOW   871   
+    - HIGHLOW   877   
+    - HIGHLOW   882   
+    - HIGHLOW   888   
+    - HIGHLOW   891   
+    - HIGHLOW   897   
+    - HIGHLOW   8e1   
+    - HIGHLOW   8e7   
+    - HIGHLOW   8f5   
+    - HIGHLOW   901   
+    - HIGHLOW   90f   
+    - HIGHLOW   944   
+    - HIGHLOW   953   
+    - HIGHLOW   974   
+    - HIGHLOW   97e   
+    - HIGHLOW   98a   
+    - HIGHLOW   998   
+    - HIGHLOW   9ac   
+    - HIGHLOW   9b3   
+    - HIGHLOW   9be   
+    - HIGHLOW   9c5   
+    - HIGHLOW   9d5   
+    - HIGHLOW   9db   
+    - HIGHLOW   9ea   
+    - HIGHLOW   9f6   
+    - HIGHLOW   9fd   
+    - HIGHLOW   a18   
+    - HIGHLOW   a21   
+    - HIGHLOW   a29   
+    - HIGHLOW   a32   
+    - HIGHLOW   a4a   
+    - HIGHLOW   a51   
+    - HIGHLOW   a5b   
+    - HIGHLOW   a61   
+    - HIGHLOW   a68   
+    - HIGHLOW   a73   
+    - HIGHLOW   a86   
+    - HIGHLOW   a8d   
+    - HIGHLOW   a96   
+    - HIGHLOW   aba   
+    - HIGHLOW   ac1   
+    - HIGHLOW   ad8   
+    - HIGHLOW   ae5   
+    - HIGHLOW   aed   
+    - HIGHLOW   af9   
+    - HIGHLOW   b00   
+    - HIGHLOW   b39   
+    - HIGHLOW   b45   
+    - HIGHLOW   b4c   
+    - HIGHLOW   b54   
+    - HIGHLOW   b5b   
+    - HIGHLOW   b8b   
+    - HIGHLOW   b95   
+    - HIGHLOW   bba   
+    - HIGHLOW   bdd   
+    - HIGHLOW   be3   
+    - HIGHLOW   bf2   
+    - HIGHLOW   c03   
+    - HIGHLOW   c10   
+    - HIGHLOW   c34   
+    - HIGHLOW   c3b   
+    - HIGHLOW   c56   
+    - HIGHLOW   c60   
+    - HIGHLOW   c90   
+    - HIGHLOW   cc2   
+    - HIGHLOW   cc9   
+    - HIGHLOW   cd2   
+    - HIGHLOW   ce0   
+    - HIGHLOW   cec   
+    - HIGHLOW   cf2   
+    - HIGHLOW   d00   
+    - HIGHLOW   d10   
+    - HIGHLOW   d34   
+
+3000      10c       
+    - HIGHLOW   56    
+    - HIGHLOW   60    
+    - HIGHLOW   6e    
+    - HIGHLOW   7d    
+    - HIGHLOW   a7    
+    - HIGHLOW   cc    
+    - HIGHLOW   d3    
+    - HIGHLOW   dc    
+    - HIGHLOW   e3    
+    - HIGHLOW   ef    
+    - HIGHLOW   fc    
+    - HIGHLOW   105   
+    - HIGHLOW   115   
+    - HIGHLOW   121   
+    - HIGHLOW   12a   
+    - HIGHLOW   130   
+    - HIGHLOW   13f   
+    - HIGHLOW   14b   
+    - HIGHLOW   154   
+    - HIGHLOW   15a   
+    - HIGHLOW   160   
+    - HIGHLOW   16e   
+    - HIGHLOW   187   
+    - HIGHLOW   194   
+    - HIGHLOW   1b7   
+    - HIGHLOW   1d5   
+    - HIGHLOW   1ee   
+    - HIGHLOW   1fc   
+    - HIGHLOW   206   
+    - HIGHLOW   20c   
+    - HIGHLOW   214   
+    - HIGHLOW   22e   
+    - HIGHLOW   249   
+    - HIGHLOW   265   
+    - HIGHLOW   26e   
+    - HIGHLOW   27a   
+    - HIGHLOW   285   
+    - HIGHLOW   294   
+    - HIGHLOW   29d   
+    - HIGHLOW   2c6   
+    - HIGHLOW   2cd   
+    - HIGHLOW   2dd   
+    - HIGHLOW   2e4   
+    - HIGHLOW   304   
+    - HIGHLOW   31a   
+    - HIGHLOW   326   
+    - HIGHLOW   32d   
+    - HIGHLOW   33c   
+    - HIGHLOW   383   
+    - HIGHLOW   39f   
+    - HIGHLOW   3bb   
+    - HIGHLOW   3c1   
+    - HIGHLOW   3c8   
+    - HIGHLOW   3d3   
+    - HIGHLOW   3df   
+    - HIGHLOW   409   
+    - HIGHLOW   418   
+    - HIGHLOW   41e   
+    - HIGHLOW   424   
+    - HIGHLOW   432   
+    - HIGHLOW   445   
+    - HIGHLOW   44b   
+    - HIGHLOW   452   
+    - HIGHLOW   45a   
+    - HIGHLOW   466   
+    - HIGHLOW   46d   
+    - HIGHLOW   477   
+    - HIGHLOW   47d   
+    - HIGHLOW   48c   
+    - HIGHLOW   498   
+    - HIGHLOW   49f   
+    - HIGHLOW   4af   
+    - HIGHLOW   4b6   
+    - HIGHLOW   4c0   
+    - HIGHLOW   4ce   
+    - HIGHLOW   4da   
+    - HIGHLOW   4e0   
+    - HIGHLOW   4fd   
+    - HIGHLOW   52a   
+    - HIGHLOW   537   
+    - HIGHLOW   546   
+    - HIGHLOW   577   
+    - HIGHLOW   590   
+    - HIGHLOW   7de   
+    - HIGHLOW   7f5   
+    - HIGHLOW   7ff   
+    - HIGHLOW   807   
+    - HIGHLOW   80f   
+    - HIGHLOW   82d   
+    - HIGHLOW   832   
+    - HIGHLOW   837   
+    - HIGHLOW   83d   
+    - HIGHLOW   845   
+    - HIGHLOW   8a5   
+    - HIGHLOW   8b2   
+    - HIGHLOW   8d9   
+    - HIGHLOW   8df   
+    - HIGHLOW   8e8   
+    - HIGHLOW   8fe   
+    - HIGHLOW   904   
+    - HIGHLOW   930   
+    - HIGHLOW   93c   
+    - HIGHLOW   ccf   
+    - HIGHLOW   cdc   
+    - HIGHLOW   cea   
+    - HIGHLOW   cf4   
+    - HIGHLOW   cfe   
+    - HIGHLOW   d08   
+    - HIGHLOW   d12   
+    - HIGHLOW   d25   
+    - HIGHLOW   d96   
+    - HIGHLOW   dc7   
+    - HIGHLOW   dd4   
+    - HIGHLOW   df8   
+    - HIGHLOW   e13   
+    - HIGHLOW   e1f   
+    - HIGHLOW   e27   
+    - HIGHLOW   e52   
+    - HIGHLOW   e64   
+    - HIGHLOW   e78   
+    - HIGHLOW   e85   
+    - HIGHLOW   e8c   
+    - HIGHLOW   e95   
+    - HIGHLOW   e9a   
+    - HIGHLOW   eea   
+    - HIGHLOW   ef6   
+    - HIGHLOW   efe   
+    - HIGHLOW   f28   
+    - HIGHLOW   f35   
+    - ABSOLUTE  0     
+
+2c000     18        
+    - HIGHLOW   52c   
+    - HIGHLOW   530   
+    - HIGHLOW   534   
+    - HIGHLOW   538   
+    - HIGHLOW   53c   
+    - HIGHLOW   540   
+    - HIGHLOW   544   
+    - ABSOLUTE  0     
+
+
+Export
+======
+and.dll
+  AsAppearAValue         1    2d5f      
+  ExamineName            2    3c3d      
+  ExceptionWhitespa...   3    287f      
+  InformationValue       4    37a2      
+  IsIs                   5    37a3      
+  MustCaseSeparator      6    25f5      
+  WithinThe              7    2426      
+
+
+Resources
+=========
+  [[36mDirectory[0m] ID: 03 - ICON
+    [[36mDirectory[0m] ID: 01
+      [[33mData[0m] ID: 1033 - ENGLISH/ENGLISH_US
+  [[36mDirectory[0m] ID: 14 - GROUP_ICON
+    [[36mDirectory[0m] ID: 1000
+      [[33mData[0m] ID: 1033 - ENGLISH/ENGLISH_US
+  [[36mDirectory[0m] ID: 16 - VERSION
+    [[36mDirectory[0m] ID: 01
+      [[33mData[0m] ID: 1033 - ENGLISH/ENGLISH_US
+  [[36mDirectory[0m] ID: 24 - MANIFEST
+    [[36mDirectory[0m] ID: 01
+      [[33mData[0m] ID: 1033 - ENGLISH/ENGLISH_US
+
+Types: ICON - GROUP_ICON - VERSION - MANIFEST
+
+Langs: ENGLISH
+
+Sub-langs: ENGLISH_US
+
+Manifest
+========
+
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<!-- Copyright © 1981-2001 Microsoft Corporation -->
+<assembly xmlns="urn:schemas-microsoft-com:asm.v1" manifestVersion="1.0">
+<assemblyIdentity name="ctfmon" processorArchitecture="x86" version="5.1.0.0" type="win32"/>
+<description>Ctfmon</description>
+<dependency>
+    <dependentAssembly>
+        <assemblyIdentity
+            type="win32"
+            name="Microsoft.Windows.Common-Controls"
+            version="6.0.0.0"
+            processorArchitecture="x86" 
+            publicKeyToken="6595b64144ccf1df"
+            language="*"
+        />
+    </dependentAssembly>
+</dependency>
+</assembly>
+
+
+Version
+=======
+
+type: 0
+key:  VS_VERSION_INFO
+
+Fixed file info
+===============
+Signature:       feef04bd
+Struct version:  10000
+File version:    5 - 2 - 3790 - 1830
+Product version: 5 - 2 - 3790 - 1830
+File OS:         NT_WINDOWS32
+File type:       DLL
+
+String file info
+================
+type:  1
+key:   StringFileInfo
+
+type:   1
+key:    040904B0: (ENGLISH - ENGLISH_US - UTF_16)
+Items:  
+    'CompanyName': 'Microsoft Corporation'
+    'FileDescription': 'CTF Loader'
+    'FileVersion': '5.2.3790.1830 (srv03_sp1_rtm.050324-1447)'
+    'InternalName': 'CTFMON'
+    'LegalCopyright': '© Microsoft Corporation. All rights reserved.'
+    'OleSelfRegister': ''
+    'OriginalFilename': 'CTFMON.EXE'
+    'ProductName': 'Microsoft® Windows® Operating System'
+    'ProductVersion': '5.2.3790.1830'
+
+
+Var file info
+=============
+type:         1
+key:          VarFileInfo
+Translations: UTF_16/ENGLISH/ENGLISH_US
+
+
+Icon #0 : 
+ID:                              1
+Size:                            16x16 pixels
+Color count:                     10
+Reserved:                        0
+Planes:                          1
+Bit count:                       4
+Hash:                            568ca5fc
+
+
+
+Symbols
+=======
+
+

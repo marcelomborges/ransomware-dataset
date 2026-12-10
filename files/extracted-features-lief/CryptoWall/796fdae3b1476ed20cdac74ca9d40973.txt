@@ -1,0 +1,576 @@
+Dos Header
+==========
+Magic:                        5a4d
+Used Bytes In The LastPage:   90
+File Size In Pages:           3
+Number Of Relocation:         0
+Header Size In Paragraphs:    4
+Minimum Extra Paragraphs:     0
+Maximum Extra Paragraphs:     ffff
+Initial Relative SS:          0
+Initial SP:                   b8
+Checksum:                     0
+Initial IP:                   0
+Initial Relative CS:          0
+Address Of Relocation Table:  40
+Overlay Number:               0
+OEM id:                       0
+OEM info:                     0
+Address Of New Exe Header:    f0
+
+Rich Header
+===========
+Key: 3782cf19
+  - ID: 0x6000 Build ID: 0x6c70 Count: 1
+  - ID: 0xb000 Build ID: 0x1fe8 Count: 3
+  - ID: 0x1000 Build ID: 0x1000 Count: 145
+  - ID: 0x4000 Build ID: 0x2636 Count: 3
+  - ID: 0xb000 Build ID: 0x2636 Count: 3
+  - ID: 0x4000 Build ID: 0x1f6f Count: 2
+  - ID: 0xa000 Build ID: 0x1f6f Count: 11
+  - ID: 0xe000 Build ID: 0x1c83 Count: 2
+  - ID: 0x5d00 Build ID: 0xfc30 Count: 8
+  - ID: 0x0000 Build ID: 0x0000 Count: 0
+
+
+Header
+======
+Signature:                    50 45 0 0
+Machine:                      I386
+Number Of Sections:           6
+Pointer To Symbol Table:      4
+Number Of Symbols:            0
+Size Of Optional Header:      e0
+Characteristics:              EXECUTABLE_IMAGE - LINE_NUMS_STRIPPED - LOCAL_SYMS_STRIPPED - DEBUG_STRIPPED
+Time Date Stamp:              544fc342
+
+Optional Header
+===============
+Magic:                           10b
+Major Linker Version:            8
+Minor Linker Version:            0
+Size Of Code:                    2000
+Size Of Initialized Data:        3a000
+Size Of Uninitialized Data:      0
+Address Of Entry Point:          204f
+Base Of Code:                    1000
+Base Of Data:                    3000
+Image Base:                      400000
+Section Alignment:               1000
+File Alignment:                  1000
+Major Operating System Version:  4
+Minor Operating System Version:  0
+Major Image Version:             0
+Minor Image Version:             0
+Major Subsystem Version:         4
+Minor Subsystem Version:         0
+Win32 Version Value:             0
+Size Of Image:                   3d000
+Size Of Headers:                 1000
+CheckSum:                        0
+Subsystem:                       WINDOWS_GUI
+DLL Characteristics:
+Size Of Stack Reserve:           100000
+Size Of Stack Commit:            1000
+Size Of Heap Reserve:            100000
+Size Of Heap Commit:             1000
+Loader Flags:                    0
+Number Of RVA And Size:          10
+
+Data directories
+================
+Data directory "EXPORT_TABLE"
+RVA: 0x   1000
+Size: 0x  128
+Section:  .text
+
+Data directory "IMPORT_TABLE"
+RVA: 0x   5000
+Size: 0x  8e
+Section:  .idata
+
+Data directory "RESOURCE_TABLE"
+RVA: 0x   6000
+Size: 0x  3535c
+Section:  .rsrc
+
+Data directory "EXCEPTION_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "CERTIFICATE_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "BASE_RELOCATION_TABLE"
+RVA: 0x   3c000
+Size: 0x  c
+Section:  .reloc
+
+Data directory "DEBUG"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "ARCHITECTURE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "GLOBAL_PTR"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "TLS_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "LOAD_CONFIG_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "BOUND_IMPORT"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "IAT"
+RVA: 0x   52e8
+Size: 0x  25c
+Section:  .idata
+
+Data directory "DELAY_IMPORT_DESCRIPTOR"
+RVA: 0x   1040
+Size: 0x  40
+Section:  .text
+
+Data directory "CLR_RUNTIME_HEADER"
+RVA: 0x   0
+Size: 0x  0
+
+
+Sections
+========
+.text     14d1      1000      2000      1000      0         5.80913   CNT_CODE - MEM_EXECUTE - MEM_READ
+.rdata    4ed       3000      1000      3000      0         3.17664   CNT_INITIALIZED_DATA - MEM_READ
+.data     153       4000      1000      4000      0         1.13786   CNT_INITIALIZED_DATA - MEM_READ - MEM_WRITE
+.idata    79b       5000      1000      5000      0         5.08223   CNT_CODE - MEM_READ - MEM_WRITE
+.rsrc     3535c     6000      36000     6000      0         7.94897   CNT_INITIALIZED_DATA - CNT_UNINITIALIZED_DATA - MEM_READ
+.reloc    31d       3c000     1000      3c000     0         5.9412    CNT_INITIALIZED_DATA - MEM_DISCARDABLE - MEM_READ     
+
+Imports
+=======
+MFC42.DLL           10050b0   530c      0         0
+         - 8000144f            8000144f            0
+         - 8000095c            8000095c            0
+         - 80000d12            80000d12            0
+         - 800014b4            800014b4            0
+         - 800014b6            800014b6            0
+         - 80000aa5            80000aa5            0
+         - 80000fef            80000fef            0
+         - 8000125a            8000125a            0
+         - 800014bb            800014bb            0
+         - 800014a9            800014a9            0
+         - 80001652            80001652            0
+         - 80000ba6            80000ba6            0
+         - 80000c4b            80000c4b            0
+         - 80000cbb            80000cbb            0
+         - 80001171            80001171            0
+         - 80000c40            80000c40            0
+         - 80000cbe            80000cbe            0
+         - 80000ba9            80000ba9            0
+         - 80000c09            80000c09            0
+         - 80000ba0            80000ba0            0
+         - 80000ef6            80000ef6            0
+         - 80000ef7            80000ef7            0
+         - 80000ef1            80000ef1            0
+         - 80000c07            80000c07            0
+         - 80000ff0            80000ff0            0
+         - 8000120e            8000120e            0
+         - 80001148            80001148            0
+         - 80000e9a            80000e9a            0
+         - 80000231            80000231            0
+         - 80000339            80000339            0
+         - 8000032f            8000032f            0
+         - 80000281            80000281            0
+         - 800009d2            800009d2            0
+         - 80000a3d            80000a3d            0
+         - 8000046e            8000046e            0
+         - 800004df            800004df            0
+         - 80001491            80001491            0
+         - 80001118            80001118            0
+         - 800012f5            800012f5            0
+         - 80001386            80001386            0
+         - 80001266            80001266            0
+         - 800017a4            800017a4            0
+         - 80000441            80000441            0
+         - 800006ef            800006ef            0
+         - 80001137            80001137            0
+         - 80001479            80001479            0
+         - 80000951            80000951            0
+         - 8000142b            8000142b            0
+         - 800018e6            800018e6            0
+         - 80001101            80001101            0
+         - 800014a0            800014a0            0
+         - 80000ed6            80000ed6            0
+         - 800012e5            800012e5            0
+         - 80001159            80001159            0
+         - 80000a58            80000a58            0
+         - 80000807            80000807            0
+         - 800018e8            800018e8            0
+         - 80000ea5            80000ea5            0
+         - 800013c9            800013c9            0
+         - 800006bf            800006bf            0
+         - 8000148d            8000148d            0
+         - 8000098e            8000098e            0
+         - 8000084c            8000084c            0
+         - 8000149d            8000149d            0
+         - 80001213            80001213            0
+         - 80001149            80001149            0
+         - 80000e0d            80000e0d            0
+         - 80000144            80000144            0
+         - 8000108a            8000108a            0
+         - 8000047a            8000047a            0
+         - 80000490            80000490            0
+         - 80000337            80000337            0
+         - 80000320            80000320            0
+         - 80001040            80001040            0
+         - 8000021c            8000021c            0
+         - 80000b2f            80000b2f            0
+         - 8000094b            8000094b            0
+         - 800002f3            800002f3            0
+         - 800001d6            800001d6            0
+         - 80001741            80001741            0
+         - 800003ab            800003ab            0
+         - 800003ad            800003ad            0
+         - 80000c19            80000c19            0
+         - 80000219            80000219            0
+         - 80000c14            80000c14            0
+         - 80000f52            80000f52            0
+         - 80001663            80001663            0
+         - 800009d0            800009d0            0
+         - 800009fa            800009fa            0
+         - 80001186            80001186            0
+         - 800018e7            800018e7            0
+         - 800010b2            800010b2            0
+         - 80000fee            80000fee            0
+         - 80001241            80001241            0
+         - 80000628            80000628            0
+
+MSVCRT.dll          5230      548c      0         0
+         - _exit                            55c6                55c6                d3
+         - _XcptFilter                      55ce                55ce                48
+         - exit                             55dc                55dc                249
+         - _acmdln                          55e4                55e4                8f
+         - __getmainargs                    55ee                55ee                58
+         - _initterm                        55fe                55fe                10f
+         - __setusermatherr                 560a                560a                83
+         - _adjust_fdiv                     561e                561e                9d
+         - __p__commode                     562e                562e                6a
+         - __p__fmode                       563e                563e                6f
+         - __set_app_type                   564c                564c                81
+         - _except_handler3                 565e                565e                ca
+         - _controlfp                       5672                5672                b7
+         - __dllonexit                      55a2                55a2                55
+         - sprintf                          5598                5598                2b2
+         - _wfopen                          558e                558e                203
+         - fseek                            5586                5586                262
+         - ftell                            557e                557e                264
+         - rewind                           5574                5574                2aa
+         - fread                            556c                556c                25d
+         - fclose                           5562                5562                24c
+         - __CxxFrameHandler                554e                554e                49
+         - _setmbcp                         57e8                57e8                1aa
+         - _onexit                          55b0                55b0                186
+
+KERNEL32.dll        508c      52e8      0         0
+         - OpenProcess                      5680                5680                286
+         - CloseHandle                      56a4                56a4                34
+         - CreateThread                     56b2                56b2                6f
+         - GetProcAddress                   56c2                56c2                1a0
+         - LoadLibraryA                     56d4                56d4                252
+         - GetModuleHandleA                 56e4                56e4                17f
+         - GetStartupInfoA                  56f8                56f8                1b7
+         - GetCurrentProcessId              568e                568e                143
+
+USER32.dll          529c      54f8      0         0
+         - DrawIcon                         5752                5752                b6
+         - GetClientRect                    575e                575e                ff
+         - GetSystemMetrics                 576e                576e                15d
+         - IsIconic                         5782                5782                1a6
+         - GetSystemMenu                    5742                5742                15c
+         - EnableWindow                     579e                579e                c4
+         - LoadIconA                        5718                5718                1be
+         - SendMessageA                     5724                5724                23b
+         - AppendMenuA                      5734                5734                8
+         - PostMessageA                     578e                578e                202
+
+WSOCK32.dll         52c8      5524      0         0
+         - 8000000b            8000000b            0
+         - 80000011            80000011            0
+         - 80000009            80000009            0
+         - 80000008            80000008            0
+         - 80000003            80000003            0
+         - 80000002            80000002            0
+         - 80000017            80000017            0
+
+PSAPI.DLL           5294      54f0      0         0
+         - GetModuleFileNameExW             57c6                57c6                f
+
+
+Relocations
+===========
+1000      134
+    - HIGHLOW   1
+    - HIGHLOW   11
+    - HIGHLOW   2c
+    - HIGHLOW   81
+    - HIGHLOW   91
+    - HIGHLOW   a1
+    - HIGHLOW   b9
+    - HIGHLOW   15f
+    - HIGHLOW   16d
+    - HIGHLOW   178
+    - HIGHLOW   17f
+    - HIGHLOW   18c
+    - HIGHLOW   193
+    - HIGHLOW   19c
+    - HIGHLOW   1ae
+    - HIGHLOW   1b5
+    - HIGHLOW   41e
+    - HIGHLOW   441
+    - HIGHLOW   453
+    - HIGHLOW   483
+    - HIGHLOW   4a0
+    - HIGHLOW   4f1
+    - HIGHLOW   501
+    - HIGHLOW   516
+    - HIGHLOW   540
+    - HIGHLOW   586
+    - HIGHLOW   598
+    - HIGHLOW   5b3
+    - HIGHLOW   8c5
+    - HIGHLOW   8d2
+    - HIGHLOW   8dd
+    - HIGHLOW   8e2
+    - HIGHLOW   8e8
+    - HIGHLOW   8ef
+    - HIGHLOW   934
+    - HIGHLOW   94b
+    - HIGHLOW   a0d
+    - HIGHLOW   a18
+    - HIGHLOW   a1f
+    - HIGHLOW   a49
+    - HIGHLOW   acc
+    - HIGHLOW   afd
+    - HIGHLOW   b03
+    - HIGHLOW   b1e
+    - HIGHLOW   b53
+    - HIGHLOW   c1e
+    - HIGHLOW   c24
+    - HIGHLOW   c6c
+    - HIGHLOW   ca3
+    - HIGHLOW   cef
+    - HIGHLOW   d6d
+    - HIGHLOW   d98
+    - HIGHLOW   da8
+    - HIGHLOW   db2
+    - HIGHLOW   db8
+    - HIGHLOW   dbe
+    - HIGHLOW   dc4
+    - HIGHLOW   dca
+    - HIGHLOW   dd0
+    - HIGHLOW   dd6
+    - HIGHLOW   ddc
+    - HIGHLOW   de2
+    - HIGHLOW   de8
+    - HIGHLOW   dee
+    - HIGHLOW   df4
+    - HIGHLOW   dfa
+    - HIGHLOW   e00
+    - HIGHLOW   e06
+    - HIGHLOW   e0c
+    - HIGHLOW   e12
+    - HIGHLOW   e18
+    - HIGHLOW   e1e
+    - HIGHLOW   e24
+    - HIGHLOW   e2a
+    - HIGHLOW   e30
+    - HIGHLOW   e36
+    - HIGHLOW   e3c
+    - HIGHLOW   e42
+    - HIGHLOW   e48
+    - HIGHLOW   e4e
+    - HIGHLOW   e54
+    - HIGHLOW   e5a
+    - HIGHLOW   e60
+    - HIGHLOW   e66
+    - HIGHLOW   e6c
+    - HIGHLOW   e72
+    - HIGHLOW   e78
+    - HIGHLOW   e7e
+    - HIGHLOW   e84
+    - HIGHLOW   e8a
+    - HIGHLOW   e90
+    - HIGHLOW   e96
+    - HIGHLOW   e9c
+    - HIGHLOW   ea2
+    - HIGHLOW   ea8
+    - HIGHLOW   eae
+    - HIGHLOW   eb4
+    - HIGHLOW   eba
+    - HIGHLOW   ec0
+    - HIGHLOW   ec6
+    - HIGHLOW   ecc
+    - HIGHLOW   ed2
+    - HIGHLOW   ed8
+    - HIGHLOW   ede
+    - HIGHLOW   ee4
+    - HIGHLOW   eea
+    - HIGHLOW   ef0
+    - HIGHLOW   ef6
+    - HIGHLOW   efc
+    - HIGHLOW   f02
+    - HIGHLOW   f08
+    - HIGHLOW   f0e
+    - HIGHLOW   f14
+    - HIGHLOW   f1a
+    - HIGHLOW   f20
+    - HIGHLOW   f26
+    - HIGHLOW   f2c
+    - HIGHLOW   f32
+    - HIGHLOW   f38
+    - HIGHLOW   f3e
+    - HIGHLOW   f44
+    - HIGHLOW   f4a
+    - HIGHLOW   f50
+    - HIGHLOW   f56
+    - HIGHLOW   f5c
+    - HIGHLOW   f62
+    - HIGHLOW   f68
+    - HIGHLOW   f6e
+    - HIGHLOW   f74
+    - HIGHLOW   f7a
+    - HIGHLOW   f80
+    - HIGHLOW   f86
+    - HIGHLOW   f8c
+    - HIGHLOW   f92
+    - HIGHLOW   f98
+    - HIGHLOW   f9e
+    - HIGHLOW   fa4
+    - HIGHLOW   faa
+    - HIGHLOW   fb0
+    - HIGHLOW   fb6
+    - HIGHLOW   fbc
+    - HIGHLOW   fc2
+    - HIGHLOW   fc8
+    - HIGHLOW   fce
+    - HIGHLOW   fd4
+    - HIGHLOW   fda
+    - HIGHLOW   fe7
+    - HIGHLOW   fee
+    - HIGHLOW   ff3
+    - ABSOLUTE  0
+
+
+Resources
+=========
+  [Directory] sYՓ傉䝎਍ਚ ഀ䡉剄 送 阀̈ 윀⹏W 
+  [Directory] ID: 03 - ICON
+    [Directory] ID: 01
+      [Data] ID: 00 - NEUTRAL/DEFAULT
+  [Directory] ID: 05 - DIALOG
+    [Directory] 
+      [Data] ID: 2052 - CHINESE/CHINESE_SIMPLIFIED
+    [Directory] ID: 102
+      [Data] ID: 2052 - CHINESE/CHINESE_SIMPLIFIED
+  [Directory] ID: 06 - STRING
+    [Directory] ID: 07
+      [Data] ID: 04 - CHINESE/DEFAULT
+  [Directory] ID: 14 - GROUP_ICON
+    [Directory] ID: 01
+      [Data] ID: 00 - NEUTRAL/DEFAULT
+  [Directory] ID: 16 - VERSION
+    [Directory] ID: 05
+      [Data] ID: 2052 - CHINESE/CHINESE_SIMPLIFIED
+
+Types: ICON - DIALOG - STRING - GROUP_ICON - VERSION
+
+Langs: NEUTRAL - CHINESE
+
+Sub-langs: CHINESE_SIMPLIFIED - DEFAULT
+
+Version
+=======
+
+type: 0
+key:  VS_VERSION_INFO
+
+Fixed file info
+===============
+Signature:       feef04bd
+Struct version:  10000
+File version:    1 - 0 - 0 - 1
+Product version: 1 - 0 - 0 - 1
+File OS:         NT_WINDOWS32
+File type:       APP
+
+String file info
+================
+type:  1
+key:   StringFileInfo
+
+type:   1
+key:    040f04e8: (ICELANDIC - DEFAULT - WINDOWS_1256)
+Items:
+    'Comments': ''
+    'CompanyName': ' '
+    'FileDescription': 'tool'
+    'FileVersion': '1, 0, 0, 1'
+    'InternalName': 'tool'
+    'LegalCopyright': 'Copyright ? 2014'
+    'LegalTrademarks': ''
+    'OriginalFilename': 'tool.exe'
+    'PrivateBuild': ''
+    'ProductName': 'tool'
+    'ProductVersion': '1, 0, 0, 1'
+    'SpecialBuild': ''
+
+
+Var file info
+=============
+type:         1
+key:          VarFileInfo
+Translations: WINDOWS_1256/ICELANDIC/DEFAULT
+
+
+Icon #0 :
+ID:                              1
+Size:                            48x48 pixels
+Color count:                     0
+Reserved:                        0
+Planes:                          1
+Bit count:                       20
+Hash:                            ffffffff83109fa1
+
+Dialog #0 :
+DIALOGEX 0, 0, 320, 200
+Version: 1
+Signature: ffff
+Styles: SYSMENU, DLGFRAME, BORDER, CAPTION, VISIBLE, POPUP
+Dialog box styles: SETFONT, SHELLFONT, MODALFRAME
+Extended styles: APPWINDOW
+Lang: CHINESE / CHINESE_SIMPLIFIED
+Title: "mychattool"
+Font: "9 宋体", false, 1
+{
+    "发送", 1003, MAXIMIZEBOX, VISIBLE, CHILD, 25, 172, 50, 14
+    "接受数据", 4294967295, VISIBLE, CHILD, 13, 7, 293, 128
+    "发送数据", 4294967295, VISIBLE, CHILD, 14, 142, 293, 27
+    "PAddress1", 1000, MAXIMIZEBOX, VISIBLE, CHILD, 19, 151, 76, 12
+    "", 1001, MAXIMIZEBOX, BORDER, CAPTION, VISIBLE, CHILD, 110, 151, 182, 13
+    "", 1002, MAXIMIZEBOX, BORDER, CAPTION, VISIBLE, CHILD, 17, 17, 284, 111
+}
+
+
+
+Symbols
+=======
+

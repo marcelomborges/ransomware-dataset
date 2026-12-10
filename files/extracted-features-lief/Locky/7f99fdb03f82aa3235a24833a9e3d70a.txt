@@ -1,0 +1,214 @@
+Dos Header
+==========
+Magic:                        5a4d
+Used Bytes In The LastPage:   90
+File Size In Pages:           3
+Number Of Relocation:         0
+Header Size In Paragraphs:    4
+Minimum Extra Paragraphs:     0
+Maximum Extra Paragraphs:     ffff
+Initial Relative SS:          0
+Initial SP:                   b8
+Checksum:                     0
+Initial IP:                   0
+Initial Relative CS:          0
+Address Of Relocation Table:  40
+Overlay Number:               0
+OEM id:                       0
+OEM info:                     0
+Address Of New Exe Header:    c0
+
+Rich Header
+===========
+Key: 89b17c87
+  - ID: 0x6000 Build ID: 0x6c70 Count: 1
+  - ID: 0x1200 Build ID: 0x20fc Count: 1
+  - ID: 0x1300 Build ID: 0x1f8e Count: 36
+  - ID: 0x0000 Build ID: 0x0000 Count: 0
+
+
+Header
+======
+Signature:                    50 45 0 0 
+Machine:                      I386
+Number Of Sections:           4
+Pointer To Symbol Table:      0
+Number Of Symbols:            0
+Size Of Optional Header:      e0
+Characteristics:              RELOCS_STRIPPED - EXECUTABLE_IMAGE - LINE_NUMS_STRIPPED - LOCAL_SYMS_STRIPPED - CHARA_32BIT_MACHINE
+Time Date Stamp:              4fa97211
+
+Optional Header
+===============
+Magic:                           10b
+Major Linker Version:            6
+Minor Linker Version:            0
+Size Of Code:                    56000
+Size Of Initialized Data:        5000
+Size Of Uninitialized Data:      0
+Address Of Entry Point:          b0d2
+Base Of Code:                    1000
+Base Of Data:                    57000
+Image Base:                      400000
+Section Alignment:               1000
+File Alignment:                  1000
+Major Operating System Version:  4
+Minor Operating System Version:  0
+Major Image Version:             0
+Minor Image Version:             0
+Major Subsystem Version:         4
+Minor Subsystem Version:         0
+Win32 Version Value:             0
+Size Of Image:                   5c000
+Size Of Headers:                 1000
+CheckSum:                        63c80
+Subsystem:                       WINDOWS_GUI
+DLL Characteristics:             
+Size Of Stack Reserve:           100000
+Size Of Stack Commit:            1000
+Size Of Heap Reserve:            100000
+Size Of Heap Commit:             1000
+Loader Flags:                    0
+Number Of RVA And Size:          10
+
+Data directories
+================
+Data directory "EXPORT_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "IMPORT_TABLE"
+RVA: 0x   5aab6
+Size: 0x  78
+Section:  .data
+
+Data directory "RESOURCE_TABLE"
+RVA: 0x   5b000
+Size: 0x  130
+Section:  .rsrc
+
+Data directory "EXCEPTION_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "CERTIFICATE_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "BASE_RELOCATION_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "DEBUG"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "ARCHITECTURE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "GLOBAL_PTR"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "TLS_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "LOAD_CONFIG_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "BOUND_IMPORT"
+RVA: 0x   258
+Size: 0x  6a
+
+Data directory "IAT"
+RVA: 0x   57000
+Size: 0x  100
+Section:  .rdata
+
+Data directory "DELAY_IMPORT_DESCRIPTOR"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "CLR_RUNTIME_HEADER"
+RVA: 0x   0
+Size: 0x  0
+
+
+Sections
+========
+.text     55205     1000      56000     1000      0         7.91854   CNT_CODE - MEM_EXECUTE - MEM_READ
+.rdata    20db      57000     3000      57000     0         0.193432  CNT_INITIALIZED_DATA - MEM_READ
+.data     e12       5a000     1000      5a000     0         6.65453   CNT_INITIALIZED_DATA - MEM_READ - MEM_WRITE
+.rsrc     130       5b000     1000      5b000     0         4.22376   CNT_INITIALIZED_DATA - MEM_READ
+
+Imports
+=======
+user32.dll          5ab2e     57000     ffffffff  ffffffff  
+	 - DialogBoxParamW                  5abca               5abca               691                 
+	 - CharPrevA                        5ac24               5ac24               617                 
+	 - DrawTextA                        5ac4e               5ac4e               6b2                 
+	 - GetMessageA                      5ac06               5ac06               73e                 
+	 - SendMessageA                     5ac14               5ac14               860                 
+	 - FindWindowW                      5ac40               5ac40               6dc                 
+	 - IsDialogMessageA                 5ac5a               5ac5a               7b1                 
+	 - DrawIcon                         5abdc               5abdc               6ac                 
+	 - IsCharUpperA                     5ac30               5ac30               7ac                 
+	 - GetPropA                         5abfa               5abfa               81c                 
+	 - GetDlgItemTextW                  5abe8               5abe8               70f                 
+
+untfs.dll           5ab5e     57030     ffffffff  ffffffff  
+	 - FormatEx                         5aca2               5aca2               98                  
+	 - Recover                          5ac8e               5ac8e               10                  
+	 - Format                           5ac98               5ac98               97                  
+	 - Extend                           5ac84               5ac84               96                  
+	 - Chkdsk                           5ac7a               5ac7a               94                  
+
+mprapi.dll          5ab76     57048     ffffffff  ffffffff  
+	 - MprAdminDeviceEnum               5acce               5acce               a                   
+	 - MprAdminBufferFree               5acb8               5acb8               2                   
+
+kernel32.dll        5ab82     57054     ffffffff  ffffffff  
+	 - WriteFile                        5adaa               5adaa               37e                 
+	 - CopyFileW                        5ad88               5ad88               72                  
+	 - CreateDirectoryA                 5ad14               5ad14               7e                  
+	 - GetStartupInfoA                  5ad44               5ad44               264                 
+	 - lstrcpynW                        5ad38               5ad38               54c                 
+	 - DeleteFileW                      5ad56               5ad56               d6                  
+	 - WaitForSingleObject              5ad94               5ad94               4b6                 
+	 - GetProcessHeap                   5acf0               5acf0               24c                 
+	 - GetProcAddress                   5ad02               5ad02               cd                  
+	 - GetDriveTypeA                    5ad78               5ad78               1d4                 
+	 - GetModuleHandleA                 5ad64               5ad64               218                 
+	 - GetStdHandle                     5ad28               5ad28               266                 
+	 - QueryDosDeviceA                  5adb6               5adb6               3a0                 
+
+dhcpcsvc.dll        5abba     5708c     ffffffff  ffffffff  
+	 - DhcpEnumClasses                  5adf2               5adf2               c                   
+	 - McastGenUID                      5ade4               5ade4               3e                  
+	 - DhcpFreeMem                      5add6               5add6               11                  
+
+
+Resources
+=========
+  [[36mDirectory[0m] [44mA[0m
+    [[36mDirectory[0m] ID: 512
+      [[33mData[0m] ID: 1033 - ENGLISH/ENGLISH_US
+  [[36mDirectory[0m] ID: 11 - MESSAGETABLE
+    [[36mDirectory[0m] ID: 512
+      [[33mData[0m] ID: 1033 - ENGLISH/ENGLISH_US
+
+Types: MESSAGETABLE
+
+Langs: ENGLISH
+
+Sub-langs: ENGLISH_US
+
+
+
+Symbols
+=======
+
+

@@ -1,0 +1,251 @@
+Dos Header
+==========
+Magic:                        5a4d
+Used Bytes In The LastPage:   90  
+File Size In Pages:           3   
+Number Of Relocation:         0   
+Header Size In Paragraphs:    4
+Minimum Extra Paragraphs:     0
+Maximum Extra Paragraphs:     ffff
+Initial Relative SS:          0
+Initial SP:                   b8
+Checksum:                     0
+Initial IP:                   0
+Initial Relative CS:          0
+Address Of Relocation Table:  40
+Overlay Number:               0
+OEM id:                       0
+OEM info:                     0
+Address Of New Exe Header:    80
+
+Header
+======
+Signature:                    50 45 0 0
+Machine:                      I386
+Number Of Sections:           3
+Pointer To Symbol Table:      0
+Number Of Symbols:            0
+Size Of Optional Header:      e0
+Characteristics:              EXECUTABLE_IMAGE - CHARA_32BIT_MACHINE
+Time Date Stamp:              56ddd20c
+
+Optional Header
+===============
+Magic:                           10b
+Major Linker Version:            b
+Minor Linker Version:            0
+Size Of Code:                    2a00
+Size Of Initialized Data:        a00
+Size Of Uninitialized Data:      0
+Address Of Entry Point:          492e
+Base Of Code:                    2000
+Base Of Data:                    6000
+Image Base:                      400000
+Section Alignment:               2000
+File Alignment:                  200
+Major Operating System Version:  4
+Minor Operating System Version:  0
+Major Image Version:             0
+Minor Image Version:             0
+Major Subsystem Version:         4
+Minor Subsystem Version:         0
+Win32 Version Value:             0
+Size Of Image:                   a000
+Size Of Headers:                 200
+CheckSum:                        0
+Subsystem:                       WINDOWS_GUI
+DLL Characteristics:
+- DYNAMIC_BASE
+- NX_COMPAT
+- NO_SEH
+- TERMINAL_SERVER_AWARE
+Size Of Stack Reserve:           100000
+Size Of Stack Commit:            1000
+Size Of Heap Reserve:            100000
+Size Of Heap Commit:             1000
+Loader Flags:                    0
+Number Of RVA And Size:          10
+
+Data directories
+================
+Data directory "EXPORT_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "IMPORT_TABLE"
+RVA: 0x   48dc
+Size: 0x  4f
+Section:  .text
+
+Data directory "RESOURCE_TABLE"
+RVA: 0x   6000
+Size: 0x  630
+Section:  .rsrc
+
+Data directory "EXCEPTION_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "CERTIFICATE_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "BASE_RELOCATION_TABLE"
+RVA: 0x   8000
+Size: 0x  c
+Section:  .reloc
+
+Data directory "DEBUG"
+RVA: 0x   47a4
+Size: 0x  1c
+Section:  .text
+
+Data directory "ARCHITECTURE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "GLOBAL_PTR"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "TLS_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "LOAD_CONFIG_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "BOUND_IMPORT"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "IAT"
+RVA: 0x   2000
+Size: 0x  8
+Section:  .text
+
+Data directory "DELAY_IMPORT_DESCRIPTOR"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "CLR_RUNTIME_HEADER"
+RVA: 0x   2008
+Size: 0x  48
+Section:  .text
+
+
+Sections
+========
+.text     2934      2000      2a00      200       0         5.77815   CNT_CODE - MEM_EXECUTE - MEM_READ
+.rsrc     630       6000      800       2c00      0         4.1905    CNT_INITIALIZED_DATA - MEM_READ
+.reloc    c         8000      200       3400      0         1.58496   CNT_INITIALIZED_DATA - MEM_DISCARDABLE - MEM_READ     
+
+Imports
+=======
+mscoree.dll         4904      2000      0         0
+         - _CorExeMain                      4910                4910                0
+
+
+Debug
+=====
+Characteristics:    0
+Timestamp:          56ddd20c
+Major version:      0
+Minor version:      0
+Type:               CODEVIEW
+Size of data:       11c
+Address of rawdata: 47c0
+Pointer to rawdata: 29c0
+
+Code View Signature:  PDB_70
+
+
+
+Relocations
+===========
+4000      c
+    - HIGHLOW   930
+    - ABSOLUTE  0
+
+
+Resources
+=========
+  [Directory] ID: 16 - VERSION
+    [Directory] ID: 01
+      [Data] ID: 00 - NEUTRAL/DEFAULT
+  [Directory] ID: 24 - MANIFEST
+    [Directory] ID: 01
+      [Data] ID: 00 - NEUTRAL/DEFAULT
+
+Types: VERSION - MANIFEST
+
+Langs: NEUTRAL
+
+Sub-langs: DEFAULT
+
+Manifest
+========
+
+﻿<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<assembly xmlns="urn:schemas-microsoft-com:asm.v1" manifestVersion="1.0">
+  <assemblyIdentity version="1.0.0.0" name="MyApplication.app"/>
+  <trustInfo xmlns="urn:schemas-microsoft-com:asm.v2">
+    <security>
+      <requestedPrivileges xmlns="urn:schemas-microsoft-com:asm.v3">
+        <requestedExecutionLevel level="asInvoker" uiAccess="false"/>
+      </requestedPrivileges>
+    </security>
+  </trustInfo>
+</assembly>
+
+
+Version
+=======
+
+type: 0
+key:  VS_VERSION_INFO
+
+Fixed file info
+===============
+Signature:       feef04bd
+Struct version:  10000
+File version:    1 - 3 - 2 - 0
+Product version: 1 - 3 - 2 - 0
+File OS:         WINDOWS32
+File type:       APP
+
+String file info
+================
+type:  1
+key:   StringFileInfo
+
+type:   1
+key:    000004b0: (NEUTRAL - DEFAULT - UTF_16)
+Items:
+    'Assembly Version': '1.3.2.0'
+    'Comments': 'Sanction Ransom'
+    'CompanyName': 'Sanction Ransom'
+    'FileDescription': 'Sanction Ransom'
+    'FileVersion': '1.3.2.0'
+    'InternalName': 'Sanction Ransom.exe'
+    'LegalCopyright': 'Copyright ©  2015'
+    'LegalTrademarks': 'Sanction Ransom'
+    'OriginalFilename': 'Sanction Ransom.exe'
+    'ProductName': 'Sanction Ransom'
+    'ProductVersion': '1.3.2.0'
+
+
+Var file info
+=============
+type:         1
+key:          VarFileInfo
+Translations: Out of range/Out of range/DEFAULT - Out of range/Out of range/DEFAULT - Out of range/Out of range/DEFAULT - Out of range/Out of range/DEFAULT - Out of range/Out of range/DEFAULT - Out of range/NEUTRAL/DEFAULT - UTF_16/NEUTRAL/DEFAULT 
+- Out of range/Out of range/DEFAULT - Out of range/ARABIC/DEFAULT
+
+
+
+
+Symbols
+=======
+

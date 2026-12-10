@@ -1,0 +1,285 @@
+Dos Header
+==========
+Magic:                        5a4d
+Used Bytes In The LastPage:   90
+File Size In Pages:           3
+Number Of Relocation:         0
+Header Size In Paragraphs:    4
+Minimum Extra Paragraphs:     0
+Maximum Extra Paragraphs:     ffff
+Initial Relative SS:          0
+Initial SP:                   b8
+Checksum:                     0
+Initial IP:                   0
+Initial Relative CS:          0
+Address Of Relocation Table:  40
+Overlay Number:               0
+OEM id:                       0
+OEM info:                     0
+Address Of New Exe Header:    108
+
+Rich Header
+===========
+Key: 88214e15
+  - ID: 0x1020 Build ID: 0x5d6e Count: 1
+  - ID: 0xff00 Build ID: 0x5d6e Count: 1
+  - ID: 0x1050 Build ID: 0x5d6e Count: 2
+  - ID: 0x1000 Build ID: 0x0000 Count: 112
+  - ID: 0x9300 Build ID: 0x7809 Count: 13
+  - ID: 0x1040 Build ID: 0x5d63 Count: 35
+  - ID: 0x1050 Build ID: 0x5d63 Count: 58
+  - ID: 0x1030 Build ID: 0x5d63 Count: 22
+  - ID: 0xf200 Build ID: 0x9cb4 Count: 29
+  - ID: 0xf300 Build ID: 0x9cb4 Count: 161
+  - ID: 0xf100 Build ID: 0x9cb4 Count: 12
+  - ID: 0x0000 Build ID: 0x0000 Count: 0
+
+
+Header
+======
+Signature:                    50 45 0 0 
+Machine:                      I386
+Number Of Sections:           3
+Pointer To Symbol Table:      0
+Number Of Symbols:            0
+Size Of Optional Header:      e0
+Characteristics:              RELOCS_STRIPPED - EXECUTABLE_IMAGE - CHARA_32BIT_MACHINE
+Time Date Stamp:              5997f4f9
+
+Optional Header
+===============
+Magic:                           10b
+Major Linker Version:            e
+Minor Linker Version:            0
+Size Of Code:                    20000
+Size Of Initialized Data:        1000
+Size Of Uninitialized Data:      2c000
+Address Of Entry Point:          4be80
+Base Of Code:                    2d000
+Base Of Data:                    4d000
+Image Base:                      400000
+Section Alignment:               1000
+File Alignment:                  200
+Major Operating System Version:  5
+Minor Operating System Version:  1
+Major Image Version:             0
+Minor Image Version:             0
+Major Subsystem Version:         5
+Minor Subsystem Version:         1
+Win32 Version Value:             0
+Size Of Image:                   4e000
+Size Of Headers:                 1000
+CheckSum:                        0
+Subsystem:                       WINDOWS_GUI
+DLL Characteristics:             
+- TERMINAL_SERVER_AWARE
+Size Of Stack Reserve:           100000
+Size Of Stack Commit:            1000
+Size Of Heap Reserve:            100000
+Size Of Heap Commit:             1000
+Loader Flags:                    0
+Number Of RVA And Size:          10
+
+Data directories
+================
+Data directory "EXPORT_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "IMPORT_TABLE"
+RVA: 0x   4d9b8
+Size: 0x  1c0
+Section:  .rsrc
+
+Data directory "RESOURCE_TABLE"
+RVA: 0x   4d000
+Size: 0x  9b8
+Section:  .rsrc
+
+Data directory "EXCEPTION_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "CERTIFICATE_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "BASE_RELOCATION_TABLE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "DEBUG"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "ARCHITECTURE"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "GLOBAL_PTR"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "TLS_TABLE"
+RVA: 0x   4c044
+Size: 0x  18
+Section:  UPX1
+
+Data directory "LOAD_CONFIG_TABLE"
+RVA: 0x   4c064
+Size: 0x  5c
+Section:  UPX1
+
+Data directory "BOUND_IMPORT"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "IAT"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "DELAY_IMPORT_DESCRIPTOR"
+RVA: 0x   0
+Size: 0x  0
+
+Data directory "CLR_RUNTIME_HEADER"
+RVA: 0x   0
+Size: 0x  0
+
+
+Sections
+========
+UPX0      2c000     1000      0         400       0         -0        CNT_UNINITIALIZED_DATA - MEM_EXECUTE - MEM_READ - MEM_WRITE
+UPX1      20000     2d000     1f200     400       0         7.93653   CNT_INITIALIZED_DATA - MEM_EXECUTE - MEM_READ - MEM_WRITE
+.rsrc     1000      4d000     c00       1f600     0         3.78757   CNT_INITIALIZED_DATA - MEM_READ - MEM_WRITE
+
+TLS
+===
+Address Of Index:                       445804
+Address Of Callbacks:                   0
+Virtual Address of RawData (start):     44c05c
+Virtual Address of RawData (end):       44c064
+Size Of Zero Fill:                      0
+Associated section:                     UPX1
+
+
+Imports
+=======
+KERNEL32.DLL        0         4da44     0         0         
+	 - LoadLibraryA                     4dad2               4dad2               0                   
+	 - GetProcAddress                   4dae0               4dae0               0                   
+	 - VirtualProtect                   4daf0               4daf0               0                   
+	 - VirtualAlloc                     4db00               4db00               0                   
+	 - VirtualFree                      4db0e               4db0e               0                   
+	 - ExitProcess                      4db1c               4db1c               0                   
+
+ADVAPI32.dll        0         4da60     0         0         
+	 - SystemFunction036                4db2a               4db2a               0                   
+
+NETAPI32.dll        0         4da68     0         0         
+	 - NetWkstaGetInfo                  4db3e               4db3e               0                   
+
+OLEAUT32.dll        0         4da70     0         0         
+	 - 8000001d            8000001d            0                   
+
+SHELL32.dll         0         4da78     0         0         
+	 - ShellExecuteA                    4db50               4db50               0                   
+
+USER32.dll          0         4da80     0         0         
+	 - CopyAcceleratorTableA            4db60               4db60               0                   
+
+
+Resources
+=========
+  [[36mDirectory[0m] ID: 01 - CURSOR
+    [[36mDirectory[0m] ID: 01
+      [[33mData[0m] ID: 1033 - ENGLISH/ENGLISH_US
+  [[36mDirectory[0m] ID: 02 - BITMAP
+    [[36mDirectory[0m] ID: 113
+      [[33mData[0m] ID: 1036 - FRENCH/FRENCH
+  [[36mDirectory[0m] ID: 12 - GROUP_CURSOR
+    [[36mDirectory[0m] ID: 106
+      [[33mData[0m] ID: 1033 - ENGLISH/ENGLISH_US
+  [[36mDirectory[0m] ID: 16 - VERSION
+    [[36mDirectory[0m] ID: 01
+      [[33mData[0m] ID: 1036 - FRENCH/FRENCH
+
+Types: CURSOR - BITMAP - GROUP_CURSOR - VERSION
+
+Langs: ENGLISH - FRENCH
+
+Sub-langs: ENGLISH_US - FRENCH
+
+Version
+=======
+
+type: 0
+key:  VS_VERSION_INFO
+
+Fixed file info
+===============
+Signature:       feef04bd
+Struct version:  10000
+File version:    1 - 0 - 0 - 1
+Product version: 1 - 0 - 0 - 1
+File OS:         NT_WINDOWS32
+File type:       APP
+
+String file info
+================
+type:  1
+key:   StringFileInfo
+
+type:   1
+key:    040c04b0: (FRENCH - FRENCH - UTF_16)
+Items:  
+    'FileVersion': '1.0.0.1'
+    'InternalName': 'orjfijroe'
+    'LegalCopyright': 'Copyright (C) 2017'
+    'OriginalFilename': 'orjfijroe'
+    'ProductName': 'TODO: <Product name>'
+    'ProductVersion': '1.0.0.1'
+
+
+Var file info
+=============
+type:         1
+key:          VarFileInfo
+Translations: UTF_16/FRENCH/FRENCH
+
+
+
+
+Symbols
+=======
+
+Load Configuration
+==================
+Version:                                     WIN_8_1
+Characteristics:                             0x5c
+Timedatestamp:                               0
+Major version:                               0
+Minor version:                               0
+Global flags clear:                          0
+Global flags set:                            0
+Critical section default timeout:            0
+Decommit free block threshold:               0
+Decommit total free threshold:               0
+Lock prefix table:                           0
+Maximum allocation size:                     0
+Virtual memory threshold:                    0
+Process affinity mask:                       0
+Process heap flags:                          0
+CSD Version:                                 0
+Reserved 1:                                  0
+Edit list:                                   0
+Security cookie:                             0x444150
+SE handler table:                            0
+SE handler count:                            0
+GCF check function pointer:                  0x435190
+GCF dispatch function pointer:               0
+GCF function table :                         0
+GCF Function count:                          0
+Guard flags:                                 INSTRUMENTED (0x100)
+
+
